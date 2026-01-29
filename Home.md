@@ -87,7 +87,7 @@ Experience the full power of AUTO.AE on your phone.
       </td>
       <td align="center">
         <a href="https://appgallery.huawei.com/app/C112528747">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Huawei_AppGallery_black_badge_EN.png" width="140" alt="Explore it on AppGallery">
+          <img src="images/Huawei_AppGallery.svg.png" width="140" alt="Explore it on AppGallery">
         </a>
       </td>
     </tr>
