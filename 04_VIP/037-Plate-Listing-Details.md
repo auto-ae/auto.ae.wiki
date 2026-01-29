@@ -37,7 +37,7 @@ A VIP plate listing on AUTO.AE highlights the visual appeal of the number. The l
 
 Listings show a clear preview of the plate design and price.
 
-![AUTO.AE VIP Listing](images/vip_listings.png)
+![AUTO.AE Plate Listing](images/vip_listing_page.png)
 
 ## Important tips
 

@@ -36,7 +36,7 @@ Owning a car in the UAE involves more than just buying one. You need to understa
 
 The AUTO.AE blog regularly updates users on new regulations.
 
-![AUTO.AE Blog](images/blog_page.png)
+![AUTO.AE Blog](images/blog_main.png)
 
 ## Important tips
 

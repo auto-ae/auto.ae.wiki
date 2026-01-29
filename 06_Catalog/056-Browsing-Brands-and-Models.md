@@ -36,7 +36,7 @@ Navigating the catalog is intuitive. You drill down from Brand -> Model -> Gener
 
 Brands are listed alphabetically or by popularity.
 
-![AUTO.AE Catalog Brands](images/catalog_page.png)
+![AUTO.AE Catalog Brands](images/catalog_main_page.png)
 
 ## Important tips
 

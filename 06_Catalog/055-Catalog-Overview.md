@@ -36,7 +36,7 @@ The AUTO.AE Catalog is a comprehensive encyclopedia of cars available in the UAE
 
 The Catalog home page presents a clean grid of car manufacturers and popular models.
 
-![AUTO.AE Catalog Home](images/catalog_page.png)
+![AUTO.AE Car Catalog](images/catalog_main_page.png)
 
 ## Important tips
 

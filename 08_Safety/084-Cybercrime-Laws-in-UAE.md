@@ -36,7 +36,7 @@ The UAE has strictly enforced Cybercrime laws. Understanding them protects you f
 
 The Privacy Policy references local laws.
 
-![AUTO.AE Privacy Policy](images/privacy_page.png)
+![AUTO.AE Privacy Policy](images/privacy_policy_dark.png)
 
 ## Important tips
 

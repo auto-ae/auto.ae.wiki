@@ -36,7 +36,7 @@ Parking in UAE cities is paid and strictly monitored. Zones are divided by codes
 
 Always check the sign for the correct Zone Code.
 
-![AUTO.AE Blog](images/blog_page.png)
+![AUTO.AE Blog](images/blog_main.png)
 
 ## Important tips
 

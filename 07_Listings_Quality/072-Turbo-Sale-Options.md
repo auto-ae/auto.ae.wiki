@@ -36,7 +36,7 @@
 
 Turbo ads have special badges.
 
-![AUTO.AE Turbo Options](images/add_listing_page.png)
+![AUTO.AE Turbo Options](images/add_listing_step2.png)
 
 ## Important tips
 

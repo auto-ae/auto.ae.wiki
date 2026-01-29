@@ -36,7 +36,7 @@ Even experienced car buyers can make mistakes. The GCC market has specific nuanc
 
 Use the search filters to check if the price is realistic compared to other similar cars.
 
-![AUTO.AE Search Filters](images/buy_search_page.png)
+![AUTO.AE Search Filters](images/search_interface.png)
 
 ## Important tips
 

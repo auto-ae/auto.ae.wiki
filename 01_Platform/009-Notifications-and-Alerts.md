@@ -39,7 +39,7 @@ Staying updated is critical in a fast-moving marketplace. AUTO.AE provides a not
 
 The "Favorites" and account sections are where you manage your saved interests.
 
-![AUTO.AE Favorites and Alerts](images/homepage.png)
+![AUTO.AE Favorites and Alerts](images/favorites_page.png)
 
 ## Important tips
 

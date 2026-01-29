@@ -37,7 +37,7 @@ A video is worth a thousand photos. While the primary listing format is image-ba
 
 Mentioning "Video Available" in the title attracts serious buyers.
 
-![AUTO.AE Listing Title](images/add_listing_page.png)
+![AUTO.AE Listing Title](images/add_listing_step2.png)
 
 ## Important tips
 

@@ -36,7 +36,7 @@ Sometimes a deal goes wrong. Maybe the car had a hidden fault, or the buyer back
 
 Keep your conversations inside the app for evidence.
 
-![AUTO.AE Privacy Policy](images/privacy_page.png)
+![AUTO.AE Privacy Policy](images/privacy_policy_dark.png)
 
 ## Important tips
 

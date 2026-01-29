@@ -36,7 +36,7 @@ Salik is Dubai's automated toll collection system. There are no toll booths; you
 
 The blog often covers new toll gate announcements.
 
-![AUTO.AE Blog](images/blog_page.png)
+![AUTO.AE Blog](images/blog_main.png)
 
 ## Important tips
 

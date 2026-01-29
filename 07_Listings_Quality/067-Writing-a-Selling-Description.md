@@ -39,7 +39,7 @@ While the photos catch the eye, the description closes the deal. A good descript
 
 A detailed description field is available during the listing process.
 
-![AUTO.AE Description Field](images/add_listing_page.png)
+![AUTO.AE Description Field](images/sell_car_form_vin.png)
 
 ## Important tips
 

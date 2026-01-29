@@ -36,7 +36,7 @@ A common confusion for new users is the difference between the "Catalog" and the
 
 The Catalog has "Reviews" and "Specs". The Marketplace has "Contact Seller".
 
-![AUTO.AE Navigation](images/catalog_page.png)
+![AUTO.AE Navigation](images/catalog_main_page.png)
 
 ## Important tips
 

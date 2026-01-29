@@ -37,7 +37,7 @@ Once you select a specific generation and modification, you reach the "Tech Spec
 
 Detailed data helps you understand what you are buying.
 
-![AUTO.AE Specs](images/catalog_model_page.png)
+![AUTO.AE Specs](images/catalog_specs_main.png)
 
 ## Important tips
 

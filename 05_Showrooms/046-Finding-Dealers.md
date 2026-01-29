@@ -38,7 +38,7 @@ If you prefer to browse cars physically, the best way is to visit a showroom hub
 
 Filters help you narrow down the hundreds of available showrooms.
 
-![AUTO.AE Showrooms Search](images/showrooms_list_page.png)
+![AUTO.AE Showrooms List](images/showrooms_list_page.png)
 
 ## Important tips
 

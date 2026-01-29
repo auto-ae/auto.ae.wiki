@@ -45,7 +45,7 @@ This page explains the mechanics of the platform:
 
 The search interface allows precise filtering to find exactly what you need.
 
-![AUTO.AE Search Interface showing listings and filters](images/buy_search_page.png)
+![AUTO.AE Search Interface showing listings and filters](images/search_interface.png)
 
 ## Important tips
 

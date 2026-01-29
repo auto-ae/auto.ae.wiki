@@ -38,7 +38,7 @@ The number one reason cars don't sell is unrealistic pricing. Sentimentality has
 
 The listing page asks for your asking price.
 
-![AUTO.AE Price Input](images/add_listing_page.png)
+![AUTO.AE Price Input](images/add_listing_step2.png)
 
 ## Important tips
 

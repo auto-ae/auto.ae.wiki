@@ -37,7 +37,7 @@ Community reporting is the fastest way to remove scammers. If you see a fake ad 
 
 Reporting tools are usually located near the contact buttons and in legal footers.
 
-![AUTO.AE Privacy Policy](images/privacy_page.png)
+![AUTO.AE Privacy Policy](images/privacy_policy_dark.png)
 
 ## Important tips
 

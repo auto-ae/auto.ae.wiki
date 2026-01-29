@@ -37,7 +37,7 @@ One of the biggest cost-saving opportunities on AUTO.AE is choosing the right re
 
 Price per day drops significantly for longer commitments.
 
-![AUTO.AE Rental Pricing](images/rental_search_page.png)
+![AUTO.AE Date Filter](images/rental_filter_dates.png)
 
 ## Important tips
 

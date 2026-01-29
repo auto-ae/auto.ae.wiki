@@ -38,7 +38,7 @@ AUTO.AE operates across 9 countries, including the entire GCC region (UAE, KSA, 
 
 The platform tailors listings to the local market.
 
-![AUTO.AE Country Selection](images/homepage.png)
+![AUTO.AE Country Selection](images/country_list.png)
 
 ## Important tips
 

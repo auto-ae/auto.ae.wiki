@@ -40,7 +40,7 @@ Every car over 3 years old in UAE must pass an annual technical inspection to re
 
 Centers are busy, especially at month-end.
 
-![AUTO.AE Blog](images/blog_page.png)
+![AUTO.AE Blog](images/blog_main.png)
 
 ## Important tips
 

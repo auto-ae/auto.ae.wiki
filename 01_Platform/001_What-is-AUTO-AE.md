@@ -43,7 +43,7 @@ To start using AUTO.AE:
 
 The homepage provides immediate access to all core sections.
 
-![AUTO.AE Homepage Interface showing main services](images/homepage.png)
+![AUTO.AE Homepage Interface showing main services](images/homepage_header.png)
 
 ## Important tips
 

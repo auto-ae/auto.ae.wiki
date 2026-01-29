@@ -36,7 +36,7 @@ The UAE is a hub for car exports to Saudi Arabia, Africa, and Russia. This attra
 
 Export deals require extra documentation.
 
-![AUTO.AE Privacy Policy](images/privacy_page.png)
+![AUTO.AE Privacy Policy](images/privacy_policy_dark.png)
 
 ## Important tips
 

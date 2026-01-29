@@ -36,7 +36,7 @@ Phishing is when scammers create fake websites that look like AUTO.AE to steal y
 
 Legitimate AUTO.AE links are clean and simple.
 
-![AUTO.AE Privacy Policy](images/privacy_page.png)
+![AUTO.AE Privacy Policy](images/privacy_policy_dark.png)
 
 ## Important tips
 

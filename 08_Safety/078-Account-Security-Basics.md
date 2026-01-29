@@ -36,7 +36,7 @@ Your AUTO.AE account contains your phone number, chat history, and potentially s
 
 The Privacy Policy outlines how your data is protected.
 
-![AUTO.AE Privacy Policy](images/privacy_page.png)
+![AUTO.AE Privacy Policy](images/privacy_policy_dark.png)
 
 ## Important tips
 

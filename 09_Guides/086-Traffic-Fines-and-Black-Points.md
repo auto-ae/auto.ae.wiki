@@ -36,7 +36,7 @@ UAE traffic fines can be expensive. More importantly, the "Black Points" system 
 
 Fine payment portals often show the location and time of the offense.
 
-![AUTO.AE Blog](images/blog_page.png)
+![AUTO.AE Blog](images/blog_main.png)
 
 ## Important tips
 

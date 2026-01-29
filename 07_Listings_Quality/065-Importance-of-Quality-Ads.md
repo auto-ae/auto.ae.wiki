@@ -36,7 +36,7 @@ The UAE car market is competitive. With thousands of cars listed on AUTO.AE, sim
 
 A comparison of a "Good Ad" vs "Bad Ad" concept.
 
-![AUTO.AE Add Listing](images/add_listing_page.png)
+![AUTO.AE Add Listing](images/add_listing_step2.png)
 
 ## Important tips
 

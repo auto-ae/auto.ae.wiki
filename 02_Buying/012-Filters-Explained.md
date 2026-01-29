@@ -41,7 +41,7 @@ AUTO.AE provides advanced filters to help buyers sort through thousands of listi
 
 Filters allow you to target specific specs like "GCC" or "Warranty".
 
-![AUTO.AE Filters Panel](images/buy_search_page.png)
+![AUTO.AE Filters Panel](image: search_interface.png)
 
 ## Important tips
 

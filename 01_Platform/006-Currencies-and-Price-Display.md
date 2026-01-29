@@ -38,7 +38,7 @@ AUTO.AE displays vehicle prices in the local currency of the listing's country. 
 
 Prices are clearly marked in AED on every card.
 
-![AUTO.AE Listing showing AED Price](images/homepage.png)
+![AUTO.AE Currency Selection Menu](images/currency_list.png)
 
 ## Important tips
 

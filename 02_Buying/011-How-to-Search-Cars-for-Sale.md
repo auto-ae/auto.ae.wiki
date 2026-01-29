@@ -39,7 +39,7 @@ Finding the right car on AUTO.AE is designed to be intuitive and fast. The platf
 
 The search bar and filters are central to the buying experience.
 
-![AUTO.AE Search Interface](images/buy_search_page.png)
+![AUTO.AE Search Interface](images/search_interface.png)
 
 ## Important tips
 

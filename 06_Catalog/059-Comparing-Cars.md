@@ -10,7 +10,7 @@ Making the right choice often comes down to comparing the fine details. While AU
 - **Dimensions**: Length and Width (Parking fit).
 - **Consumption**: Fuel economy (L/100km).
 
-## How to compare effectively
+![AUTO.AE Car Comparison](images/catalog_comparison_page.png)
 
 1. **Use the Tool**: Look for the "Comparisons" icon (scales) in the top header.
 2. **Add Cars**: While browsing, click the compare icon on any listing to add it to your bucket.

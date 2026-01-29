@@ -45,7 +45,7 @@ On AUTO.AE, you can buy cars from two main types of sellers: Private Individuals
 
 Dealer profiles are comprehensive, showing location, reviews, and total ads.
 
-![AUTO.AE Dealer Profile](images/showroom_profile.png)
+![AUTO.AE Dealer Profile](images/showroom_profile_page.png)
 
 ## Important tips
 

@@ -37,7 +37,7 @@ Car specifications can be confusing if you aren't an engineer. This page breaks 
 
 The Specs table lists these acronyms clearly.
 
-![AUTO.AE Specs](images/catalog_model_page.png)
+![AUTO.AE Specs](images/catalog_specs_engine.png)
 
 ## Important tips
 

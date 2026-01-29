@@ -38,7 +38,7 @@ The security deposit is a standard part of the rental process in the UAE. It pro
 
 The blocked amount varies by car class (Economy vs Luxury).
 
-![AUTO.AE Rental Terms](images/rental_listing_page.png)
+![AUTO.AE Rental Conditions](images/rental_deposit_conditions.png)
 
 ## Important tips
 

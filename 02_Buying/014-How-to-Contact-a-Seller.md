@@ -40,7 +40,7 @@ Once you find a car you like, the next step is to contact the seller. AUTO.AE fa
 
 Contact buttons are always prominent on the listing.
 
-![AUTO.AE Contact Buttons](images/listing_page.png)
+![AUTO.AE Contact Options](images/listing_contact_options.png)
 
 ## Important tips
 

@@ -36,7 +36,7 @@ AUTO.AE moderates listings to keep the marketplace clean. If your ad was rejecte
 
 Maintain a clean "My Ads" dashboard to avoid issues.
 
-![AUTO.AE My Ads](images/add_listing_page.png)
+![AUTO.AE My Ads](images/add_listing_step2.png)
 
 ## Important tips
 
