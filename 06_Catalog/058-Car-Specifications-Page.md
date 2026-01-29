@@ -5,15 +5,15 @@
 Once you select a specific generation and modification, you reach the "Tech Specs" page. This is the holy grail for car enthusiasts, listing everything from ground clearance to gear ratios.
 
 ## 📑 Table of contents
-- [[What this page covers|#what-this-page-covers]]
-- [[Key concepts explained|#key-concepts-explained]]
-- [[Step-by-step guide|#step-by-step-guide]]
-- [[Visual example|#visual-example]]
-- [[Important tips|#important-tips]]
-- [[Common mistakes|#common-mistakes]]
-- [[Useful links|#useful-links]]
-- [[Related pages|#related-pages]]
-- [[Next step|#next-step]]
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
+- [Important tips](#important-tips)
+- [Common mistakes](#common-mistakes)
+- [Useful links](#useful-links)
+- [Related pages](#related-pages)
+- [Next step](#next-step)
 
 ## 🎯 What this page covers
 

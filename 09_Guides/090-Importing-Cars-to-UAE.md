@@ -5,15 +5,15 @@
 Importing a car from the US, Japan, or Europe is popular due to cost savings. However, the process involves strict customs procedures and regulations.
 
 ## 📑 Table of contents
-- [[What this page covers|#what-this-page-covers]]
-- [[Key concepts explained|#key-concepts-explained]]
-- [[Step-by-step guide|#step-by-step-guide]]
-- [[Visual example|#visual-example]]
-- [[Important tips|#important-tips]]
-- [[Common mistakes|#common-mistakes]]
-- [[Useful links|#useful-links]]
-- [[Related pages|#related-pages]]
-- [[Next step|#next-step]]
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
+- [Important tips](#important-tips)
+- [Common mistakes](#common-mistakes)
+- [Useful links](#useful-links)
+- [Related pages](#related-pages)
+- [Next step](#next-step)
 
 ## 🎯 What this page covers
 

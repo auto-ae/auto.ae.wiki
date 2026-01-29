@@ -5,15 +5,15 @@
 Cars rarely change drastically every year. Instead, they go through "Generations" (a major redesign every 5-7 years) and "Facelifts" (minor updates in between). The Catalog organizes cars by these generations.
 
 ## 📑 Table of contents
-- [[What this page covers|#what-this-page-covers]]
-- [[Key concepts explained|#key-concepts-explained]]
-- [[Step-by-step guide|#step-by-step-guide]]
-- [[Visual example|#visual-example]]
-- [[Important tips|#important-tips]]
-- [[Common mistakes|#common-mistakes]]
-- [[Useful links|#useful-links]]
-- [[Related pages|#related-pages]]
-- [[Next step|#next-step]]
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
+- [Important tips](#important-tips)
+- [Common mistakes](#common-mistakes)
+- [Useful links](#useful-links)
+- [Related pages](#related-pages)
+- [Next step](#next-step)
 
 ## 🎯 What this page covers
 

@@ -5,15 +5,15 @@
 The financial transaction is the riskiest part of buying a car. Understanding how deposits work and when to make the full payment is critical to protecting your money.
 
 ## 📑 Table of contents
-- [[What this page covers|#what-this-page-covers]]
-- [[Key concepts explained|#key-concepts-explained]]
-- [[Step-by-step guide|#step-by-step-guide]]
-- [[Visual example|#visual-example]]
-- [[Important tips|#important-tips]]
-- [[Common mistakes|#common-mistakes]]
-- [[Useful links|#useful-links]]
-- [[Related pages|#related-pages]]
-- [[Next step|#next-step]]
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
+- [Important tips](#important-tips)
+- [Common mistakes](#common-mistakes)
+- [Useful links](#useful-links)
+- [Related pages](#related-pages)
+- [Next step](#next-step)
 
 ## 🎯 What this page covers
 

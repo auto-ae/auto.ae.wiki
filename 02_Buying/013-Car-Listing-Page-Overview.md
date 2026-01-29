@@ -5,15 +5,15 @@
 The listing page contains all the critical information about a specific car. It is designed to give you a complete picture of the vehicle's condition, specifications, and history before you even contact the seller.
 
 ## 📑 Table of contents
-- [[What this page covers|#what-this-page-covers]]
-- [[Key concepts explained|#key-concepts-explained]]
-- [[Step-by-step guide|#step-by-step-guide]]
-- [[Visual example|#visual-example]]
-- [[Important tips|#important-tips]]
-- [[Common mistakes|#common-mistakes]]
-- [[Useful links|#useful-links]]
-- [[Related pages|#related-pages]]
-- [[Next step|#next-step]]
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
+- [Important tips](#important-tips)
+- [Common mistakes](#common-mistakes)
+- [Useful links](#useful-links)
+- [Related pages](#related-pages)
+- [Next step](#next-step)
 
 ## 🎯 What this page covers
 

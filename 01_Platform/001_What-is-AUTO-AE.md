@@ -5,15 +5,15 @@
 AUTO.AE is a comprehensive digital automotive marketplace serving the UAE and GCC region. It connects buyers, sellers, renters, and automotive dealers on a single platform available via both a website and mobile apps. The platform facilitates the [buying](https://auto.ae/sale/car/all/) and selling of new and used cars, [car rentals](https://auto.ae/rent/car/), and the trading of [Car Plates](https://auto.ae/sale/vrp/).
 
 ## 📑 Table of contents
-- [[What this page covers|#what-this-page-covers]]
-- [[Key concepts explained|#key-concepts-explained]]
-- [[Step-by-step guide|#step-by-step-guide]]
-- [[Visual example|#visual-example]]
-- [[Important tips|#important-tips]]
-- [[Common mistakes|#common-mistakes]]
-- [[Useful links|#useful-links]]
-- [[Related pages|#related-pages]]
-- [[Next step|#next-step]]
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
+- [Important tips](#important-tips)
+- [Common mistakes](#common-mistakes)
+- [Useful links](#useful-links)
+- [Related pages](#related-pages)
+- [Next step](#next-step)
 
 ## 🎯 What this page covers
 
