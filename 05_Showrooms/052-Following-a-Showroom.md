@@ -13,7 +13,7 @@ If you are hunting for a specific type of car (e.g., JDM imports or Supercars), 
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|053-Becoming-a-Dealer]]
+- [[Next step|05_Showrooms/053-Becoming-a-Dealer]]
 
 ## What this page covers
 
@@ -54,13 +54,13 @@ The button allows you to build a curated list of trusted sellers.
 
 ## Related pages
 
-- [[Platform – Notifications and Alerts|009-Notifications-and-Alerts]]
+- [[Platform – Notifications and Alerts|01_Platform/009-Notifications-and-Alerts]]
 - [[Platform – AUTO.AE Mobile Apps Overview]]
-- [[Showrooms – Showroom Overview|045-Showroom-Overview]]
+- [[Showrooms – Showroom Overview|05_Showrooms/045-Showroom-Overview]]
 
 ## Next step
 
-- [[Showrooms – Becoming a Dealer|053-Becoming-a-Dealer]]
+- [[Showrooms – Becoming a Dealer|05_Showrooms/053-Becoming-a-Dealer]]
 
 ## Last updated
 

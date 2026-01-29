@@ -13,7 +13,7 @@ Your data is valuable. AUTO.AE collects specific information to make the platfor
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|080-Dealing-with-Disputes]]
+- [[Next step|08_Safety/080-Dealing-with-Disputes]]
 
 ## What this page covers
 
@@ -53,13 +53,13 @@ The full policy is available in the footer.
 
 ## Related pages
 
-- [[Safety – Account Security Basics|078-Account-Security-Basics]]
-- [[Platform – Contact and Support|010-Contact-and-Support]]
-- [[Safety – General Safety Guidelines|075-General-Safety-Guidelines]]
+- [[Safety – Account Security Basics|08_Safety/078-Account-Security-Basics]]
+- [[Platform – Contact and Support|01_Platform/010-Contact-and-Support]]
+- [[Safety – General Safety Guidelines|08_Safety/075-General-Safety-Guidelines]]
 
 ## Next step
 
-- [[Safety – Dealing with Disputes|080-Dealing-with-Disputes]]
+- [[Safety – Dealing with Disputes|08_Safety/080-Dealing-with-Disputes]]
 
 ## Last updated
 

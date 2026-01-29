@@ -13,7 +13,7 @@ One major advantage of buying from a showroom is the "One-Stop Shop" experience.
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|051-Dealer-Locations-Map]]
+- [[Next step|05_Showrooms/051-Dealer-Locations-Map]]
 
 ## What this page covers
 
@@ -55,13 +55,13 @@ Services are often listed in the "About" section of the profile.
 
 ## Related pages
 
-- [[Showrooms – Showroom Overview|045-Showroom-Overview]]
-- [[Buying – Deposits and Payments|020-Deposits-and-Payments]]
-- [[Buying – Inspection Checklist|018-Inspection-Checklist]]
+- [[Showrooms – Showroom Overview|05_Showrooms/045-Showroom-Overview]]
+- [[Buying – Deposits and Payments|02_Buying/020-Deposits-and-Payments]]
+- [[Buying – Inspection Checklist|02_Buying/018-Inspection-Checklist]]
 
 ## Next step
 
-- [[Showrooms – Dealer Locations Map|051-Dealer-Locations-Map]]
+- [[Showrooms – Dealer Locations Map|05_Showrooms/051-Dealer-Locations-Map]]
 
 ## Last updated
 

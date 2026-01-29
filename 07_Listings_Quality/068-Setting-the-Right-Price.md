@@ -13,7 +13,7 @@ The number one reason cars don't sell is unrealistic pricing. Sentimentality has
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|069-Video-Walkthroughs]]
+- [[Next step|07_Listings_Quality/069-Video-Walkthroughs]]
 
 ## What this page covers
 
@@ -56,13 +56,13 @@ The listing page asks for your asking price.
 
 ## Related pages
 
-- [[Listings Quality – Importance of Quality Ads|065-Importance-of-Quality-Ads]]
-- [[Buying – Negotiation Tips|017-Negotiation-Tips]]
-- [[Listings Quality – Featured vs Standard Ads|071-Featured-vs-Standard-Ads]]
+- [[Listings Quality – Importance of Quality Ads|07_Listings_Quality/065-Importance-of-Quality-Ads]]
+- [[Buying – Negotiation Tips|02_Buying/017-Negotiation-Tips]]
+- [[Listings Quality – Featured vs Standard Ads|07_Listings_Quality/071-Featured-vs-Standard-Ads]]
 
 ## Next step
 
-- [[Listings Quality – Video Walkthroughs|069-Video-Walkthroughs]]
+- [[Listings Quality – Video Walkthroughs|07_Listings_Quality/069-Video-Walkthroughs]]
 
 ## Last updated
 

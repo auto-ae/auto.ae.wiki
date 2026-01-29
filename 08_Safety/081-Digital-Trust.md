@@ -13,7 +13,7 @@ Trust is currency. On AUTO.AE, specific signals help you identify reliable users
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|082-Physical-Safety]]
+- [[Next step|08_Safety/082-Physical-Safety]]
 
 ## What this page covers
 
@@ -53,9 +53,9 @@ Trust signals appear on the listing header.
 
 ## Related pages
 
-- [[Showrooms – Showroom Overview|045-Showroom-Overview]]
-- [[Safety – General Safety Guidelines|075-General-Safety-Guidelines]]
-- [[Listings Quality – Importance of Quality Ads|065-Importance-of-Quality-Ads]]
+- [[Showrooms – Showroom Overview|05_Showrooms/045-Showroom-Overview]]
+- [[Safety – General Safety Guidelines|08_Safety/075-General-Safety-Guidelines]]
+- [[Listings Quality – Importance of Quality Ads|07_Listings_Quality/065-Importance-of-Quality-Ads]]
 
 ## Next step
 

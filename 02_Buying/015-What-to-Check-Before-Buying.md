@@ -13,7 +13,7 @@ Buying a used car requires due diligence. Before you sign any papers or hand ove
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|016-VIN-and-History-Basics]]
+- [[Next step|02_Buying/016-VIN-and-History-Basics]]
 
 ## What this page covers
 
@@ -56,13 +56,13 @@ Check the "Details" section for key data points like Specs and Mileage.
 
 ## Related pages
 
-- [[Buying – Inspection Checklist|018-Inspection-Checklist]]
-- [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
-- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
+- [[Buying – Inspection Checklist|02_Buying/018-Inspection-Checklist]]
+- [[Buying – VIN and History Basics|02_Buying/016-VIN-and-History-Basics]]
+- [[Buying – Common Buyer Mistakes|02_Buying/021-Common-Buyer-Mistakes]]
 
 ## Next step
 
-- [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
+- [[Buying – VIN and History Basics|02_Buying/016-VIN-and-History-Basics]]
 
 ## Last updated
 

@@ -13,7 +13,7 @@ In the UAE, car license plates are more than just registration identifiers; they
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|036-Searching-for-VIP-Plates]]
+- [[Next step|04_VIP/036-Searching-for-VIP-Plates]]
 
 ## What this page covers
 
@@ -59,9 +59,9 @@ The VIP section showcases plates from all Emirates.
 
 ## Related pages
 
-- [[VIP – Emirates and Codes Explained|038-Emirates-and-Codes-Explained]]
-- [[VIP – Pricing and Valuation|042-Pricing-and-Valuation]]
-- [[VIP – Buying a Plate|039-Buying-a-Plate]]
+- [[VIP – Emirates and Codes Explained|04_VIP/038-Emirates-and-Codes-Explained]]
+- [[VIP – Pricing and Valuation|04_VIP/042-Pricing-and-Valuation]]
+- [[VIP – Buying a Plate|04_VIP/039-Buying-a-Plate]]
 
 ## Next step
 

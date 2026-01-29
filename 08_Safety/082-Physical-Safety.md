@@ -13,7 +13,7 @@ The internet is safe, but car deals happen in the real world. Meeting a stranger
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|083-Cross-Border-Safety]]
+- [[Next step|08_Safety/083-Cross-Border-Safety]]
 
 ## What this page covers
 
@@ -53,9 +53,9 @@ Use the in-app map to find public landmarks.
 
 ## Related pages
 
-- [[Buying – Test Drive Checklist|019-Test-Drive-Checklist]]
-- [[Listings Quality – Safety for Sellers|074-Safety-for-Sellers]]
-- [[Safety – General Safety Guidelines|075-General-Safety-Guidelines]]
+- [[Buying – Test Drive Checklist|02_Buying/019-Test-Drive-Checklist]]
+- [[Listings Quality – Safety for Sellers|07_Listings_Quality/074-Safety-for-Sellers]]
+- [[Safety – General Safety Guidelines|08_Safety/075-General-Safety-Guidelines]]
 
 ## Next step
 

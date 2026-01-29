@@ -13,7 +13,7 @@ AUTO.AE offers a feature-rich mobile application for iOS, Android, and Huawei de
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|008-Website-vs-Mobile-App]]
+- [[Next step|01_Platform/008-Website-vs-Mobile-App]]
 
 ## What this page covers
 
@@ -61,13 +61,13 @@ The app is available on all major app stores.
 
 ## Related pages
 
-- [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
-- [[Platform – Notifications and Alerts|009-Notifications-and-Alerts]]
+- [[Platform – Website vs Mobile App|01_Platform/008-Website-vs-Mobile-App]]
+- [[Platform – Notifications and Alerts|01_Platform/009-Notifications-and-Alerts]]
 - [[Platform – What is AUTO.AE]]
 
 ## Next step
 
-- [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
+- [[Platform – Website vs Mobile App|01_Platform/008-Website-vs-Mobile-App]]
 
 ## Last updated
 

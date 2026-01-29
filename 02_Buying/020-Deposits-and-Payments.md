@@ -13,7 +13,7 @@ The financial transaction is the riskiest part of buying a car. Understanding ho
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|021-Common-Buyer-Mistakes]]
+- [[Next step|02_Buying/021-Common-Buyer-Mistakes]]
 
 ## What this page covers
 
@@ -57,12 +57,12 @@ Agree on the price using the chat or phone before meeting for the transfer.
 ## Related pages
 
 - [[Safety – Payment Safety]]
-- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
-- [[Buying – Dealer vs Private Seller|022-Dealer-vs-Private-Seller]]
+- [[Buying – Common Buyer Mistakes|02_Buying/021-Common-Buyer-Mistakes]]
+- [[Buying – Dealer vs Private Seller|02_Buying/022-Dealer-vs-Private-Seller]]
 
 ## Next step
 
-- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
+- [[Buying – Common Buyer Mistakes|02_Buying/021-Common-Buyer-Mistakes]]
 
 ## Last updated
 

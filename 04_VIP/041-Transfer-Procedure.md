@@ -13,7 +13,7 @@ The transfer of a number plate is a formal government procedure. It must be done
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|042-Pricing-and-Valuation]]
+- [[Next step|04_VIP/042-Pricing-and-Valuation]]
 
 ## What this page covers
 
@@ -57,13 +57,13 @@ The listing details often mention if the plate is "Ready for Transfer".
 
 ## Related pages
 
-- [[VIP – Buying a Plate|039-Buying-a-Plate]]
-- [[VIP – Selling Your Plate|040-Selling-Your-Plate]]
-- [[VIP – Emirates and Codes Explained|038-Emirates-and-Codes-Explained]]
+- [[VIP – Buying a Plate|04_VIP/039-Buying-a-Plate]]
+- [[VIP – Selling Your Plate|04_VIP/040-Selling-Your-Plate]]
+- [[VIP – Emirates and Codes Explained|04_VIP/038-Emirates-and-Codes-Explained]]
 
 ## Next step
 
-- [[VIP – Pricing and Valuation|042-Pricing-and-Valuation]]
+- [[VIP – Pricing and Valuation|04_VIP/042-Pricing-and-Valuation]]
 
 ## Last updated
 

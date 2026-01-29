@@ -13,7 +13,7 @@ The test drive is the moment of truth. It is not just about driving the car; it 
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|020-Deposits-and-Payments]]
+- [[Next step|02_Buying/020-Deposits-and-Payments]]
 
 ## What this page covers
 
@@ -56,13 +56,13 @@ Arrange with the seller to meet in a location that allows for both city and high
 
 ## Related pages
 
-- [[Buying – Inspection Checklist|018-Inspection-Checklist]]
-- [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
+- [[Buying – Inspection Checklist|02_Buying/018-Inspection-Checklist]]
+- [[Buying – What to Check Before Buying|02_Buying/015-What-to-Check-Before-Buying]]
 - [[Safety – Safe Meetings]]
 
 ## Next step
 
-- [[Buying – Deposits and Payments|020-Deposits-and-Payments]]
+- [[Buying – Deposits and Payments|02_Buying/020-Deposits-and-Payments]]
 
 ## Last updated
 

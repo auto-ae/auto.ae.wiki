@@ -13,7 +13,7 @@ Owning a car in the UAE involves more than just buying one. You need to understa
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|086-Traffic-Fines-and-Black-Points]]
+- [[Next step|09_Guides/086-Traffic-Fines-and-Black-Points]]
 
 ## What this page covers
 
@@ -53,13 +53,13 @@ The AUTO.AE blog regularly updates users on new regulations.
 
 ## Related pages
 
-- [[Guides – Traffic Fines and Black Points|086-Traffic-Fines-and-Black-Points]]
+- [[Guides – Traffic Fines and Black Points|09_Guides/086-Traffic-Fines-and-Black-Points]]
 - [[Guides – Salik (Toll Gate) System]]
 - [[Guides – Glossary: A-E (Agency, Chassis, Export)]]
 
 ## Next step
 
-- [[Guides – Traffic Fines and Black Points|086-Traffic-Fines-and-Black-Points]]
+- [[Guides – Traffic Fines and Black Points|09_Guides/086-Traffic-Fines-and-Black-Points]]
 
 ## Last updated
 

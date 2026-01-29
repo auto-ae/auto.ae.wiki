@@ -13,7 +13,7 @@ In the GCC, number plates are often termed "Asset Class on Wheels". They histori
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|045-Showroom-Overview]]
+- [[Next step|05_Showrooms/045-Showroom-Overview]]
 
 ## What this page covers
 
@@ -55,13 +55,13 @@ High-value plates listed on AUTO.AE often show stable or increasing asking price
 
 ## Related pages
 
-- [[VIP – Pricing and Valuation|042-Pricing-and-Valuation]]
-- [[VIP – Buying a Plate|039-Buying-a-Plate]]
-- [[VIP – Selling Your Plate|040-Selling-Your-Plate]]
+- [[VIP – Pricing and Valuation|04_VIP/042-Pricing-and-Valuation]]
+- [[VIP – Buying a Plate|04_VIP/039-Buying-a-Plate]]
+- [[VIP – Selling Your Plate|04_VIP/040-Selling-Your-Plate]]
 
 ## Next step
 
-- [[Showrooms – Finding Dealers|046-Finding-Dealers]]
+- [[Showrooms – Finding Dealers|05_Showrooms/046-Finding-Dealers]]
 
 ## Last updated
 

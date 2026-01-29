@@ -13,7 +13,7 @@ The listing page contains all the critical information about a specific car. It 
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|014-How-to-Contact-a-Seller]]
+- [[Next step|02_Buying/014-How-to-Contact-a-Seller]]
 
 ## What this page covers
 
@@ -63,13 +63,13 @@ Every listing follows a standard layout for easy reading.
 
 ## Related pages
 
-- [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
-- [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
+- [[Buying – How to Contact a Seller|02_Buying/014-How-to-Contact-a-Seller]]
+- [[Buying – VIN and History Basics|02_Buying/016-VIN-and-History-Basics]]
 - [[Listing – Photo Guidelines]]
 
 ## Next step
 
-- [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
+- [[Buying – How to Contact a Seller|02_Buying/014-How-to-Contact-a-Seller]]
 
 ## Last updated
 

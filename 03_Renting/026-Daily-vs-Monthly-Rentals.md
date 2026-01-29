@@ -13,7 +13,7 @@ One of the biggest cost-saving opportunities on AUTO.AE is choosing the right re
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|027-Insurance-for-Rentals]]
+- [[Next step|03_Renting/027-Insurance-for-Rentals]]
 
 ## What this page covers
 
@@ -55,13 +55,13 @@ Price per day drops significantly for longer commitments.
 
 ## Related pages
 
-- [[Renting – Insurance for Rentals|027-Insurance-for-Rentals]]
-- [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
+- [[Renting – Insurance for Rentals|03_Renting/027-Insurance-for-Rentals]]
+- [[Renting – Deposits and Refunds|03_Renting/028-Deposits-and-Refunds]]
 - [[Guides – Long Trip Cars]]
 
 ## Next step
 
-- [[Renting – Insurance for Rentals|027-Insurance-for-Rentals]]
+- [[Renting – Insurance for Rentals|03_Renting/027-Insurance-for-Rentals]]
 
 ## Last updated
 

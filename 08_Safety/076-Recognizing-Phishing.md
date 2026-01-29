@@ -13,7 +13,7 @@ Phishing is when scammers create fake websites that look like AUTO.AE to steal y
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|077-Reporting-Suspicious-Activity]]
+- [[Next step|08_Safety/077-Reporting-Suspicious-Activity]]
 
 ## What this page covers
 
@@ -52,13 +52,13 @@ Legitimate AUTO.AE links are clean and simple.
 
 ## Related pages
 
-- [[Safety – Reporting Suspicious Activity|077-Reporting-Suspicious-Activity]]
-- [[Safety – Account Security Basics|078-Account-Security-Basics]]
-- [[Listings Quality – Safety for Sellers|074-Safety-for-Sellers]]
+- [[Safety – Reporting Suspicious Activity|08_Safety/077-Reporting-Suspicious-Activity]]
+- [[Safety – Account Security Basics|08_Safety/078-Account-Security-Basics]]
+- [[Listings Quality – Safety for Sellers|07_Listings_Quality/074-Safety-for-Sellers]]
 
 ## Next step
 
-- [[Safety – Reporting Suspicious Activity|077-Reporting-Suspicious-Activity]]
+- [[Safety – Reporting Suspicious Activity|08_Safety/077-Reporting-Suspicious-Activity]]
 
 ## Last updated
 

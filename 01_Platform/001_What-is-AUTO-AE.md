@@ -13,7 +13,7 @@ AUTO.AE is a comprehensive digital automotive marketplace serving the UAE and GC
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|002_How-AUTO-AE-Works]]
+- [[Next step|01_Platform/002_How-AUTO-AE-Works]]
 
 ## What this page covers
 
@@ -68,8 +68,8 @@ The homepage provides immediate access to all core sections.
 ## Related pages
 
 - [[Platform – How AUTO.AE Works]]
-- [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
-- [[Buying – Car Listing Page Overview|013-Car-Listing-Page-Overview]]
+- [[Platform – Website vs Mobile App|01_Platform/008-Website-vs-Mobile-App]]
+- [[Buying – Car Listing Page Overview|02_Buying/013-Car-Listing-Page-Overview]]
 
 ## Next step
 

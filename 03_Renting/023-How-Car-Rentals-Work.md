@@ -13,7 +13,7 @@ AUTO.AE offers a wide range of rental vehicles classified into clear categories:
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|024-Searching-Rental-Cars]]
+- [[Next step|03_Renting/024-Searching-Rental-Cars]]
 
 ## What this page covers
 
@@ -56,13 +56,13 @@ The "Rent a Car" section is distinct from the buying section.
 
 ## Related pages
 
-- [[Renting – Searching Rental Cars|024-Searching-Rental-Cars]]
-- [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
+- [[Renting – Searching Rental Cars|03_Renting/024-Searching-Rental-Cars]]
+- [[Renting – Deposits and Refunds|03_Renting/028-Deposits-and-Refunds]]
 - [[Renting – Rental Agreement Basics]]
 
 ## Next step
 
-- [[Renting – Searching Rental Cars|024-Searching-Rental-Cars]]
+- [[Renting – Searching Rental Cars|03_Renting/024-Searching-Rental-Cars]]
 
 ## Last updated
 

@@ -13,7 +13,7 @@ If you own a special number, you can sell it on AUTO.AE to thousand of collector
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|041-Transfer-Procedure]]
+- [[Next step|04_VIP/041-Transfer-Procedure]]
 
 ## What this page covers
 
@@ -55,13 +55,13 @@ Sellers can upload a graphic of the plate design to attract more buyers.
 
 ## Related pages
 
-- [[VIP – Pricing and Valuation|042-Pricing-and-Valuation]]
-- [[VIP – Transfer Procedure|041-Transfer-Procedure]]
-- [[Platform – Contact and Support|010-Contact-and-Support]]
+- [[VIP – Pricing and Valuation|04_VIP/042-Pricing-and-Valuation]]
+- [[VIP – Transfer Procedure|04_VIP/041-Transfer-Procedure]]
+- [[Platform – Contact and Support|01_Platform/010-Contact-and-Support]]
 
 ## Next step
 
-- [[VIP – Transfer Procedure|041-Transfer-Procedure]]
+- [[VIP – Transfer Procedure|04_VIP/041-Transfer-Procedure]]
 
 ## Last updated
 

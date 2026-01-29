@@ -13,7 +13,7 @@ Found the perfect car description? You can share specifications directly from th
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|065-Importance-of-Quality-Ads]]
+- [[Next step|07_Listings_Quality/065-Importance-of-Quality-Ads]]
 
 ## What this page covers
 
@@ -54,9 +54,9 @@ Share buttons are located in the top header.
 
 ## Related pages
 
-- [[Catalog – Catalog Overview|055-Catalog-Overview]]
-- [[Buying – Negotiation Tips|017-Negotiation-Tips]]
-- [[Platform – Contact and Support|010-Contact-and-Support]]
+- [[Catalog – Catalog Overview|06_Catalog/055-Catalog-Overview]]
+- [[Buying – Negotiation Tips|02_Buying/017-Negotiation-Tips]]
+- [[Platform – Contact and Support|01_Platform/010-Contact-and-Support]]
 
 ## Next step
 

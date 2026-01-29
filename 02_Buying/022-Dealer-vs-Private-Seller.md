@@ -13,7 +13,7 @@ On AUTO.AE, you can buy cars from two main types of sellers: Private Individuals
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|023-How-Car-Rentals-Work]]
+- [[Next step|03_Renting/023-How-Car-Rentals-Work]]
 
 ## What this page covers
 
@@ -64,13 +64,13 @@ Dealer profiles are comprehensive, showing location, reviews, and total ads.
 
 ## Related pages
 
-- [[Showrooms – Showroom Overview|045-Showroom-Overview]]
-- [[Buying – Negotiation Tips|017-Negotiation-Tips]]
+- [[Showrooms – Showroom Overview|05_Showrooms/045-Showroom-Overview]]
+- [[Buying – Negotiation Tips|02_Buying/017-Negotiation-Tips]]
 - [[Platform – AUTO.AE Marketplace Overview]]
 
 ## Next step
 
-- [[Renting – How Car Rentals Work|023-How-Car-Rentals-Work]]
+- [[Renting – How Car Rentals Work|03_Renting/023-How-Car-Rentals-Work]]
 
 ## Last updated
 

@@ -13,7 +13,7 @@ The UAE car market is competitive. With thousands of cars listed on AUTO.AE, sim
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|066-Taking-the-Perfect-Photo]]
+- [[Next step|07_Listings_Quality/066-Taking-the-Perfect-Photo]]
 
 ## What this page covers
 
@@ -53,13 +53,13 @@ A comparison of a "Good Ad" vs "Bad Ad" concept.
 
 ## Related pages
 
-- [[Listings Quality – Taking the Perfect Photo|066-Taking-the-Perfect-Photo]]
-- [[Listings Quality – Writing a Selling Description|067-Writing-a-Selling-Description]]
+- [[Listings Quality – Taking the Perfect Photo|07_Listings_Quality/066-Taking-the-Perfect-Photo]]
+- [[Listings Quality – Writing a Selling Description|07_Listings_Quality/067-Writing-a-Selling-Description]]
 - [[Listings Quality – Common Rejection Reasons (Moderation)]]
 
 ## Next step
 
-- [[Listings Quality – Taking the Perfect Photo|066-Taking-the-Perfect-Photo]]
+- [[Listings Quality – Taking the Perfect Photo|07_Listings_Quality/066-Taking-the-Perfect-Photo]]
 
 ## Last updated
 

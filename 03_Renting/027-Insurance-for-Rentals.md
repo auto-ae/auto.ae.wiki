@@ -13,7 +13,7 @@ Understanding rental insurance is crucial to avoiding huge bills in case of an a
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|028-Deposits-and-Refunds]]
+- [[Next step|03_Renting/028-Deposits-and-Refunds]]
 
 ## What this page covers
 
@@ -56,13 +56,13 @@ Terms regarding insurance are often detailed in the description.
 
 ## Related pages
 
-- [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
+- [[Renting – Deposits and Refunds|03_Renting/028-Deposits-and-Refunds]]
 - [[Safety – Emergency Contacts]]
-- [[Renting – Common Rental Mistakes|033-Common-Rental-Mistakes]]
+- [[Renting – Common Rental Mistakes|03_Renting/033-Common-Rental-Mistakes]]
 
 ## Next step
 
-- [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
+- [[Renting – Deposits and Refunds|03_Renting/028-Deposits-and-Refunds]]
 
 ## Last updated
 
