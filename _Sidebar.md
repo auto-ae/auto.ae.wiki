@@ -82,6 +82,7 @@
 - [[Generations|057-Understanding-Generations]]
 - [[Tech Specs|058-Car-Specifications-Page]]
 - [[Comparing|059-Comparing-Cars]]
+- [[Understanding Trims|060-Understanding-Trims]]
 - [[Interpreting Specs|061-Interpreting-Specs]]
 - [[Catalog vs Ads|062-Catalog-vs-For-Sale]]
 - [[Mobile Features|063-Mobile-Catalog-Features]]
