@@ -39,9 +39,29 @@ The dashboard gives you full control.
 
 <div align="center">
 
-!AUTO.AE My Ads
+![AUTO.AE Active Ads Dashboard](images/ad_status_active.png)
 
-<p><em>Figure 1: AUTO.AE My Ads</em></p>
+<p><em>Figure 1: AUTO.AE Active Ads Dashboard</em></p>
+
+### Other Statuses
+
+**Moderation**: The ad is currently being reviewed.
+
+![AUTO.AE Ad Under Moderation](images/ad_status_moderation.png)
+
+<p><em>Figure 2: AUTO.AE Ad Under Moderation</em></p>
+
+**Rejected**: The ad needs changes (check email for reasons).
+
+![AUTO.AE Rejected Ad Status](images/ad_status_rejected.png)
+
+<p><em>Figure 3: AUTO.AE Rejected Ad Status</em></p>
+
+**Draft**: The ad is saved but not published.
+
+![AUTO.AE Draft Ad Status](images/my_ads_dashboard.png)
+
+<p><em>Figure 4: AUTO.AE Draft Ad Status</em></p>
 
 </div>
 

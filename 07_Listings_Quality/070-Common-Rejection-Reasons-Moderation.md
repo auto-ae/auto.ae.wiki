@@ -37,13 +37,21 @@ AUTO.AE moderates listings to keep the marketplace clean. If your ad was rejecte
 
 Maintain a clean "My Ads" dashboard to avoid issues.
 
-<div align="center">
+![AUTO.AE Rejected Ad Status](images/ad_status_rejected.png)
 
-!AUTO.AE My Ads
-
-<p><em>Figure 1: AUTO.AE My Ads</em></p>
+<p><em>Figure 1: AUTO.AE Rejected Ad Status</em></p>
 
 </div>
+
+### Checking Status
+
+When you first submit or edit an ad, it enters the **Moderation** queue.
+
+<div align="center">
+
+![AUTO.AE Ad Under Moderation](images/ad_status_moderation.png)
+
+<p><em>Figure 2: AUTO.AE Ad Under Moderation</em></p>
 
 ## Important tips
 
