@@ -39,7 +39,7 @@ The list displays dealers sorted by premium status and location.
 
 <div align="center">
 
-![AUTO.AE [Showrooms](https://auto.ae/showroom/) List](images/[showrooms](https://auto.ae/showroom/)_list_page.png)
+![AUTO.AE Showrooms List](images/[showrooms](https://auto.ae/showroom/)_list_page.png)
 
 <p><em>Figure 1: AUTO.AE [Showrooms</em></p>
 
