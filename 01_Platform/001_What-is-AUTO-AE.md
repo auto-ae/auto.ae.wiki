@@ -1,10 +1,10 @@
 # 🏗️ Platform – What is AUTO.AE
 
-## ℹ️ Overview
+## Overview
 
 AUTO.AE is a comprehensive digital automotive marketplace serving the UAE and GCC region. It connects buyers, sellers, renters, and automotive dealers on a single platform available via both a website and mobile apps. The platform facilitates the [buying](https://auto.ae/sale/car/all/) and selling of new and used cars, [car rentals](https://auto.ae/rent/car/), and the trading of [Car Plates](https://auto.ae/sale/vrp/).
 
-## 📑 Table of contents
+## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -13,9 +13,9 @@ AUTO.AE is a comprehensive digital automotive marketplace serving the UAE and GC
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[Next step|002_How-AUTO-AE-Works]]
 
-## 🎯 What this page covers
+## What this page covers
 
 This page introduces the core ecosystem of AUTO.AE:
 - Main services offered (Sale, Rent, Plates)
@@ -23,14 +23,14 @@ This page introduces the core ecosystem of AUTO.AE:
 - Platform accessibility (Web & App)
 - Key user roles (Buyer, Seller, Renter)
 
-## 💡 Key concepts explained
+## Key concepts explained
 
 - **Marketplace**: The central hub where users can list and search for vehicles and items.
 - **Showroom**: A dedicated profile for professional car dealers to display their inventory.
 - **Car Plates (VRP)**: A unique section for trading prestigious car license plates.
 - **Catalog**: A detailed database of car specifications and models for research.
 
-## 📝 Step-by-step guide
+## Step-by-step guide
 
 To start using AUTO.AE:
 
@@ -39,24 +39,24 @@ To start using AUTO.AE:
 3. **Browse or Search**: Use the search bar or category icons to find specific makes like Toyota, Mercedes-Benz, or Nissan.
 4. **Connect**: Click on a listing to view details and contact the seller via Call, WhatsApp, or in-app Chat.
 
-## 🖼️ Visual example
+## Visual example
 
 The homepage provides immediate access to all core sections.
 
 ![[AUTO.AE Homepage Interface showing main services|homepage.png]]
 
-## ⚠️ Important tips
+## Important tips
 
 - **Download the App**: For the best experience with notifications and chat, use the mobile app.
 - **Region specific**: The platform is tailored for the GCC market (UAE, Saudi Arabia, etc.), ensuring relevant listings.
 - **Check the Catalog**: Before buying, use the Catalog section to research car specs and generations.
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **Confusing Web vs App**: While the website is full-featured, some real-time features like push notifications are best on the app.
 - **Ignoring Location**: Ensure you are looking at listings in your specific Emirate or country (e.g., Dubai vs Abu Dhabi).
 
-## 🔗 Useful links
+## Useful links
 
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Rent a Car](https://auto.ae/rent/car/)
@@ -65,16 +65,16 @@ The homepage provides immediate access to all core sections.
 - [Catalog](https://auto.ae/catalog/)
 - [Blog](https://auto.ae/blog/car/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Platform – How AUTO.AE Works]]
 - [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
 - [[Buying – Car Listing Page Overview|013-Car-Listing-Page-Overview]]
 
-## ➡️ Next step
+## Next step
 
 - [[Platform – How AUTO.AE Works]]
 
-## 🕒 Last updated
+## Last updated
 
 January 2026

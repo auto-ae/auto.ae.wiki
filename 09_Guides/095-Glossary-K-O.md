@@ -1,6 +1,6 @@
 # 🧭 Guides – Glossary: K-O (Keyless, Mulkiya, Odometer)
 
-## ℹ️ Overview
+## Overview
 
 A dictionary of common terms you will hear in the UAE car market.
 
@@ -28,7 +28,7 @@ A dictionary of common terms you will hear in the UAE car market.
 - **Off-road**: Driving on unpaved surfaces (Sand, Gravel).
 - **Overheating**: When the engine gets too hot. A common issue in summer.
 
-## 📚 Related pages
+## Related pages
 
 - [[Guides – Glossary: P-T (Pass, Salik, Tasjeel)]]
 - [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]

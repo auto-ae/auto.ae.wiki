@@ -1,10 +1,10 @@
 # 🛡️ Safety & Trust – General Safety Guidelines
 
-## ℹ️ Overview
+## Overview
 
 AUTO.AE is a marketplace that connects buyers and sellers. While we vet verified dealers, many interactions happen between private individuals. Following these core safety rules will protect you from 99% of risks.
 
-## 📑 Table of contents
+## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -13,55 +13,55 @@ AUTO.AE is a marketplace that connects buyers and sellers. While we vet verified
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[Next step|076-Recognizing-Phishing]]
 
-## 🎯 What this page covers
+## What this page covers
 
 - The "Golden Rules" of trading
 - Meeting locations
 - Data privacy
 
-## 💡 Key concepts explained
+## Key concepts explained
 
 - **In-App Chat**: The safest way to communicate. It keeps a record of the conversation in case of disputes, unlike WhatsApp or Calls.
 - **Physical Handover**: The principle that the item and money should change hands simultaneously at the time of official transfer.
 
-## 📝 Step-by-step guide
+## Step-by-step guide
 
 1. **Chat First**: Ask all questions via the app.
 2. **Meet Publicly**: Agree on a busy location (Mall, RTA Center).
 3. **Inspect**: Check the car/item thoroughly.
 4. **Pay Securely**: Use Manager's Cheque or Cash inside a bank.
 
-## 🖼️ Visual example
+## Visual example
 
 The platform emphasizes transparency in its Terms.
 
 ![[AUTO.AE Privacy Policy|privacy_page.png]]
 
-## ⚠️ Important tips
+## Important tips
 
 - **Trust your gut**: If a deal looks too good to be true (e.g., 2024 Land Cruiser for 50k AED), it is a scam.
 - **No Remote Payments**: Never send Western Union, Crypto, or Wire Transfers to "reserve" a car you haven't seen.
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **Sharing OTPs**: AUTO.AE support will NEVER ask for your SMS Login Code (OTP). If someone asks, they are stealing your account.
 
-## 🔗 Useful links
+## Useful links
 
 - [Terms of Use](https://auto.ae/terms_of_use/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Safety – Recognizing Phishing|076-Recognizing-Phishing]]
 - [[Safety – Reporting Suspicious Activity|077-Reporting-Suspicious-Activity]]
 - [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
 
-## ➡️ Next step
+## Next step
 
 - [[Safety – Recognizing Phishing|076-Recognizing-Phishing]]
 
-## 🕒 Last updated
+## Last updated
 
 January 2026

@@ -1,10 +1,10 @@
 # ✨ Listings Quality – Safety for Sellers
 
-## ℹ️ Overview
+## Overview
 
 Sellers are targets for scams just as often as buyers. From fake cheques to test drive thefts, you need to protect yourself and your asset.
 
-## 📑 Table of contents
+## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -13,54 +13,54 @@ Sellers are targets for scams just as often as buyers. From fake cheques to test
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[Next step|075-General-Safety-Guidelines]]
 
-## 🎯 What this page covers
+## What this page covers
 
 - Payment Scams (Fake transfers, bounced cheques)
 - Test Drive safety
 - Document security
 
-## 💡 Key concepts explained
+## Key concepts explained
 
 - **Manager's Cheque**: A cheque guaranteed by the bank. Safer than a personal cheque, but verify it inside the bank branch before signing.
 - **RTA Transfer**: The moment of truth. ownership only changes when the RTA official processes it. Never hand over the car before this.
 
-## 📝 Step-by-step guide
+## Step-by-step guide
 
 1. **Verify Buyer**: Check their Emirates ID before the test drive. Take a photo of it.
 2. **Ride Along**: Never let the buyer test drive alone. Sit in the passenger seat.
 3. **Payment**: Accept cash inside a bank or transfer at the exchange center. Do not accept PayPal or online links.
 
-## 🖼️ Visual example
+## Visual example
 
 Legitimate buyers won't hesitate to show ID.
 
 ![[AUTO.AE Safety Tips|add_listing_page.png]]
 
-## ⚠️ Important tips
+## Important tips
 
 - **The "Overpayment" Scam**: If someone sends you a "receipt" for more than the asking price and asks you to refund the difference, IT IS A SCAM.
 - **Location**: Meet in public places (Mall parking, Petrol station). Never at your home for the first meeting.
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **Leaving key in ignition**: When swapping seats for the test drive, take the key with you. Thieves watch for this moment.
 
-## 🔗 Useful links
+## Useful links
 
 - [Dubai Police Cybercrime](https://www.dubaipolice.gov.ae)
 
-## 📚 Related pages
+## Related pages
 
 - [[Safety – Avoiding Scams]]
 - [[Safety – Reporting Fraud]]
 - [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
 
-## ➡️ Next step
+## Next step
 
 - [[Safety – General Safety Guidelines|075-General-Safety-Guidelines]]
 
-## 🕒 Last updated
+## Last updated
 
 January 2026

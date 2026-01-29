@@ -1,10 +1,10 @@
 # 🔑 Renting – How Car Rentals Work
 
-## ℹ️ Overview
+## Overview
 
 AUTO.AE offers a wide range of rental vehicles classified into clear categories: **Economy**, **Standard**, **Business**, **Sport**, **Luxury**, and **Electric**. The platform connects you directly with rental companies for transparent daily or monthly booking.
 
-## 📑 Table of contents
+## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -13,57 +13,57 @@ AUTO.AE offers a wide range of rental vehicles classified into clear categories:
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[Next step|024-Searching-Rental-Cars]]
 
-## 🎯 What this page covers
+## What this page covers
 
 - Types of rentals (Daily, Monthly contracts)
 - Requirements for renting
 - Included services
 
-## 💡 Key concepts explained
+## Key concepts explained
 
 - **Refundable Deposit**: A security amount blocked on your credit card to cover fines or damage.
 - **Salik**: The Dubai toll gate system. You are responsible for paying toll charges incurred during your rental.
 - **Insurance**: Basic insurance is mandatory, but full coverage (CDW) is often an optional extra.
 
-## 📝 Step-by-step guide
+## Step-by-step guide
 
 1. **Search**: Select "Rent a Car" and your desired dates.
 2. **Book**: Use the **"Book Now"** button or contact the company via WhatsApp to reserve.
 3. **Documents**: Send your driving license and ID via WhatsApp.
 4. **Delivery**: Arrange for the car to be delivered to your hotel or pick it up from the office.
 
-## 🖼️ Visual example
+## Visual example
 
 The "Rent a Car" section is distinct from the buying section.
 
 ![[AUTO.AE Rental Search|rental_search_page.png]]
 
-## ⚠️ Important tips
+## Important tips
 
 - **Check Usage Limits**: Most rentals have a daily mileage limit (e.g., 250 km). Exceeding it costs extra.
 - **Inspect on Delivery**: Take a video of the car *before* you drive away to prove existing scratches weren't your fault.
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **Booking last minute**: Luxury cars are often fully booked on weekends. Reserve 2-3 days in advance.
 - **Forgetting the deposit return**: Deposits can take 14-30 days to release (to account for late traffic fines).
 
-## 🔗 Useful links
+## Useful links
 
 - [Rent a Car](https://auto.ae/rent/car/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Renting – Searching Rental Cars|024-Searching-Rental-Cars]]
 - [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
 - [[Renting – Rental Agreement Basics]]
 
-## ➡️ Next step
+## Next step
 
 - [[Renting – Searching Rental Cars|024-Searching-Rental-Cars]]
 
-## 🕒 Last updated
+## Last updated
 
 January 2026

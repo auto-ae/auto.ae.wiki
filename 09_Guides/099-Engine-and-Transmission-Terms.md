@@ -1,6 +1,6 @@
 # 🧭 Guides – Engine and Transmission Terms
 
-## ℹ️ Overview
+## Overview
 
 Understanding what's under the hood helps you choose the right car for your needs (and wallet).
 
@@ -34,7 +34,7 @@ Understanding what's under the hood helps you choose the right car for your need
 ### Manual (MT)
 - Rare in UAE. Mostly found on sports cars or basic work trucks.
 
-## 📚 Related pages
+## Related pages
 
 - [[Guides – Glossary: F-J (FSH, GCC, HP)]]
 - [[Catalog – Interpreting Specs (Hp, Torque)]]

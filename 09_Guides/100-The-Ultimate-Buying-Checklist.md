@@ -1,6 +1,6 @@
 # Guides – The Ultimate 🛒 Buying Checklist
 
-## ℹ️ Overview
+## Overview
 
 You made it to the end! Here is the summary checklist to use when you are finally standing in front of your dream car.
 
@@ -33,11 +33,11 @@ You made it to the end! Here is the summary checklist to use when you are finall
 ## Conclusion
 If the car passes all these checks, you are ready to negotiate. Good luck, and drive safe!
 
-## 🔗 Useful links
+## Useful links
 
 - [Calculate Fees](https://www.rta.ae)
 
-## 📚 Related pages
+## Related pages
 
 - [[Buying – Pre-Purchase Inspection Explained]]
 - [[Buying – Negotiation Tips|017-Negotiation-Tips]]

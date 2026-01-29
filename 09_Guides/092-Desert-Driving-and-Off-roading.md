@@ -1,10 +1,10 @@
 # 🧭 Guides – Desert Driving and Off-roading
 
-## ℹ️ Overview
+## Overview
 
 One of the best parts of living in UAE is the desert. But driving on sand requires skill and specialized equipment. Going unprepared is dangerous.
 
-## 📑 Table of contents
+## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -13,55 +13,55 @@ One of the best parts of living in UAE is the desert. But driving on sand requir
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[Next step|093-Glossary-A-E]]
 
-## 🎯 What this page covers
+## What this page covers
 
 - Deflating tires (PSI)
 - Essential Recovery Gear
 - Driving techniques
 
-## 💡 Key concepts explained
+## Key concepts explained
 
 - **Deflation**: Lowering tire pressure to 12-15 PSI creates a wider "footprint", allowing the car to float on sand.
 - **Momentum**: Speed is your friend. If you stop on an incline, you get stuck.
 
-## 📝 Step-by-step guide
+## Step-by-step guide
 
 1. **Prepare**: Tow rope, shovel, pressure gauge, compressor.
 2. **Deflate**: Drop pressure before entering sand.
 3. **Drive**: Keep revs high. Avoid sharp turns.
 4. **Stuck?**: Don't spin wheels (it digs deeper). Dig out sand, lower pressure further.
 
-## 🖼️ Visual example
+## Visual example
 
 Off-roading is a popular weekend activity.
 
 ![[AUTO.AE Blog|blog_page.png]]
 
-## ⚠️ Important tips
+## Important tips
 
 - **Never Go Alone**: Always go with at least 2 cars. If one gets stuck/breaks, the other can help.
 - **Flag**: Use a long safety flag so other cars can see you over the dunes.
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **Forgetting to inflate**: Driving on tarmac with 15 PSI tires destroys them in kilometers. Inflate as soon as you exit the sand.
 
-## 🔗 Useful links
+## Useful links
 
 - [Offroad Clubs UAE](https://www.meetup.com)
 
-## 📚 Related pages
+## Related pages
 
 - [[Guides – Summer Car Care Guide|091-Summer-Car-Care-Guide]]
 - [[Guides – Glossary: A-E (Agency, Chassis, Export)]]
 - [[Buying – Inspecting a Used Car]]
 
-## ➡️ Next step
+## Next step
 
 - [[Guides – Glossary: A-E (Agency, Chassis, Export)]]
 
-## 🕒 Last updated
+## Last updated
 
 January 2026

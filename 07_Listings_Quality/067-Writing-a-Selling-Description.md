@@ -1,10 +1,10 @@
 # ✨ Listings Quality – Writing a Selling Description
 
-## ℹ️ Overview
+## Overview
 
 While the photos catch the eye, the description closes the deal. A good description answers the buyer's questions before they even ask, saving you time on phone calls.
 
-## 📑 Table of contents
+## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -13,20 +13,20 @@ While the photos catch the eye, the description closes the deal. A good descript
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[Next step|068-Setting-the-Right-Price]]
 
-## 🎯 What this page covers
+## What this page covers
 
 - The "Story" of the car
 - Service history details
 - Honesty about flaws
 
-## 💡 Key concepts explained
+## Key concepts explained
 
 - **Service History**: "FSH" (Full Service History) is the magic acronym. State if it was "Agency maintained" (Official dealer) or "Specialist maintained".
 - **Specs**: Mention key features that photos might miss (e.g., "Blind Spot Monitor", "Cooled Seats").
 
-## 📝 Step-by-step guide
+## Step-by-step guide
 
 1. **Headline**: Write a catchy summary (e.g., "Single Owner, Agency Maintained, No Accidents").
 2. **Body**:
@@ -35,36 +35,36 @@ While the photos catch the eye, the description closes the deal. A good descript
     - Warranty status.
 3. **Closing**: Call to action (e.g., "Price slightly negotiable for serious cash buyers").
 
-## 🖼️ Visual example
+## Visual example
 
 A detailed description field is available during the listing process.
 
 ![[AUTO.AE Description Field|add_listing_page.png]]
 
-## ⚠️ Important tips
+## Important tips
 
 - **Keywords**: Use words people search for (e.g., "GCC Specs", "Lady Driven", "Low Mileage").
 - **Language**: English is mandatory for maximum reach, but adding an Arabic translation helps.
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **"Car in perfect condition"**: This is vague. Be specific: "New tires installed last month", "AC blows ice cold".
 - **ALL CAPS**: Don't shout at the buyer. It looks like spam.
 
-## 🔗 Useful links
+## Useful links
 
 - [Create Listing](https://auto.ae/sale/car/add/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Listings Quality – Taking the Perfect Photo|066-Taking-the-Perfect-Photo]]
 - [[Listings Quality – Setting the Right Price|068-Setting-the-Right-Price]]
 - [[Listings Quality – Common Rejection Reasons (Moderation)]]
 
-## ➡️ Next step
+## Next step
 
 - [[Listings Quality – Setting the Right Price|068-Setting-the-Right-Price]]
 
-## 🕒 Last updated
+## Last updated
 
 January 2026

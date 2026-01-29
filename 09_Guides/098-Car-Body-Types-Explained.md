@@ -1,6 +1,6 @@
 # 🧭 Guides – Car Body Types Explained
 
-## ℹ️ Overview
+## Overview
 
 Cars come in all shapes and sizes. In UAE, knowing the difference between an SUV and a Crossover is important for off-road legality and insurance.
 
@@ -36,7 +36,7 @@ Cars come in all shapes and sizes. In UAE, knowing the difference between an SUV
 - **Pros**: Fun in winter.
 - **Cons**: Unusable in summer (too hot).
 
-## 📚 Related pages
+## Related pages
 
 - [[Guides – Glossary: P-T (Pass, Salik, Tasjeel)]]
 - [[Catalog – Browsing Brands and Models|056-Browsing-Brands-and-Models]]

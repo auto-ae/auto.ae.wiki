@@ -1,10 +1,10 @@
 # 📖 Catalog – Catalog vs "For Sale"
 
-## ℹ️ Overview
+## Overview
 
 A common confusion for new users is the difference between the "Catalog" and the "Marketplace". This page clarifies why you can't "buy" a car directly from the Catalog page.
 
-## 📑 Table of contents
+## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -13,54 +13,54 @@ A common confusion for new users is the difference between the "Catalog" and the
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[Next step|063-Mobile-Catalog-Features]]
 
-## 🎯 What this page covers
+## What this page covers
 
 - Purpose of the Catalog (Info only)
 - Purpose of the Marketplace (Sales)
 - How to switch between them
 
-## 💡 Key concepts explained
+## Key concepts explained
 
 - **Catalog**: A library of facts. It lists *every* car made, even if no one is selling one right now.
 - **Marketplace**: A list of *current* ads. If no one is selling a 1995 Supra, it won't appear here, but it will be in the Catalog.
 
-## 📝 Step-by-step guide
+## Step-by-step guide
 
 1. **Research**: Use **Catalog** to decide you want a "Honda Civic 2020".
 2. **Switch**: Click the "Buy a Car" tab.
 3. **Search**: Enter "Honda Civic 2020" to see active listings.
 
-## 🖼️ Visual example
+## Visual example
 
 The Catalog has "Reviews" and "Specs". The Marketplace has "Contact Seller".
 
 ![[AUTO.AE Navigation|catalog_page.png]]
 
-## ⚠️ Important tips
+## Important tips
 
 - **Price**: The Catalog shows the "Manufacturer Suggested Retail Price" (MSRP) when new. The Marketplace shows the actual "Market Value" used.
 - **Link**: Catalog pages often have a "See Used Cars" button that shortcuts you to the relevant marketplace search.
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **Asking for a test drive in Catalog**: There is no seller to ask. You are looking at a database entry.
 
-## 🔗 Useful links
+## Useful links
 
 - [Go to Marketplace](https://auto.ae/sale/car/all/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Catalog – Catalog Overview|055-Catalog-Overview]]
 - [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
 - [[Platform – AUTO.AE Marketplace Overview]]
 
-## ➡️ Next step
+## Next step
 
 - [[Catalog – Mobile Catalog Features|063-Mobile-Catalog-Features]]
 
-## 🕒 Last updated
+## Last updated
 
 January 2026

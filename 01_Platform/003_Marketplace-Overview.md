@@ -1,10 +1,10 @@
 # Platform – AUTO.AE Marketplace ℹ️ Overview
 
-## ℹ️ Overview
+## Overview
 
 The AUTO.AE Marketplace is a hybrid ecosystem that combines the inventory of professional car dealerships ("Showrooms") with listings from private individual sellers. This structure ensures users have access to the widest possible range of vehicles, from certified pre-owned dealer cars to direct-from-owner bargains.
 
-## 📑 Table of contents
+## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -13,22 +13,22 @@ The AUTO.AE Marketplace is a hybrid ecosystem that combines the inventory of pro
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[Next step|004-Supported-Countries]]
 
-## 🎯 What this page covers
+## What this page covers
 
 - The difference between Dealer and Private listings
 - How Showrooms operate on the platform
 - Trust markers for marketplace participants
 
-## 💡 Key concepts explained
+## Key concepts explained
 
 - **Private Seller**: An individual selling their personal car. Usually offers a lower price but no warranty.
 - **Dealer (Showroom)**: A registered business. Often provides additional services like finance, insurance, and warranty.
 - **Unified Account**: You can use one login to buy, sell, and rent across the entire marketplace.
 - **Transaction Styles**: The flexibility to buy for Cash, Finance, or Rent.
 
-## 📝 Step-by-step guide
+## Step-by-step guide
 
 ### Identifying Seller Type
 1. **Browse Listings**: Open any car listing.
@@ -37,13 +37,13 @@ The AUTO.AE Marketplace is a hybrid ecosystem that combines the inventory of pro
     - If it has a logo and company name (e.g., "Elite Motors"), it is a Showroom.
 3. **Visit Showroom Page**: Click on the specific Showroom tab to see their full inventory map.
 
-## 🖼️ Visual example
+## Visual example
 
 The Showrooms section gathers all professional dealers in one place.
 
 ![[AUTO.AE Showrooms Section|showrooms.png]]
 
-## 🏢 1. The Sales Marketplace
+## 1. The Sales Marketplace
 
 - **Price Range**: From budget cars (1,000 AED) to hypercars (35,000,000+ AED).
 - **Participants**: Private Sellers and Registered Showrooms.
@@ -52,7 +52,7 @@ The Showrooms section gathers all professional dealers in one place.
   - "My Ads" dashboard for managing listings.
 - **Notable Showrooms**: PUPIL OF FATE MOTORS, DEIZ.
 
-## 🚗 2. The Rental Marketplace
+## 2. The Rental Marketplace
 
 - **Core Metric**: Daily Rate (Primary filter). Note: Monthly filters are not available, but long-term deals exist.
 - **Participants**: Rental Dealers (Not "Agencies").
@@ -60,41 +60,41 @@ The Showrooms section gathers all professional dealers in one place.
   - Clear Deposit requirements.
   - Broad range: From Economy (60 AED/day) to Luxury (3000+ AED/day).
 
-## 💎 3. The Car Plates Marketplace
+## 3. The Car Plates Marketplace
 
 - **Product**: You are buying the *Ownership Right* to the number, not just the physical metallic plate.
 - **Key Features**:
   - Filter by Code and Digit Count.
   - Direct transfer at RTA.
 
-## ⚠️ Important tips
+## Important tips
 
 - **Compare pricing**: Dealers might be priced higher due to overhead and value-add services (polishing, warranty).
 - **Check reviews**: Showrooms often have established reputations you can verify outside the platform.
 - **Chats**: Messages are organized by individual chats with sellers.
 - **Currencies**: Sellers can create listings in SAR, OMR, or AED. The system handles display conversion.
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **Expecting warranty from everyone**: Private sellers sell "as is". Only dealers typically offer warranties.
 - **Ignoring location**: Verify if the car is physically in the UAE.
 
-## 🔗 Useful links
+## Useful links
 
 - [All Showrooms](https://auto.ae/showrooms/)
 - [Private Listings](https://auto.ae/sale/car/all/)
 - [Safety Guide](https://auto.ae/terms_of_use/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Showrooms – Finding Dealers|046-Finding-Dealers]]
 - [[Buying – Dealer vs Private Seller|022-Dealer-vs-Private-Seller]]
 - [[Platform – Supported Countries|004-Supported-Countries]]
 
-## ➡️ Next step
+## Next step
 
 - [[Platform – Supported Countries|004-Supported-Countries]]
 
-## 🕒 Last updated
+## Last updated
 
 January 2026

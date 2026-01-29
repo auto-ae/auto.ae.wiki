@@ -1,6 +1,6 @@
 # 🧭 Guides – Glossary: A-E (Agency, Chassis, Export)
 
-## ℹ️ Overview
+## Overview
 
 A dictionary of common terms you will hear in the UAE car market.
 
@@ -30,7 +30,7 @@ A dictionary of common terms you will hear in the UAE car market.
 - **Export Plates**: Blue license plates used for shipping a car out of the country.
 - **Extended Warranty**: Extra warranty purchased after the manufacturer warranty expires.
 
-## 📚 Related pages
+## Related pages
 
 - [[Guides – Glossary: F-J (FSH, GCC, HP)]]
 - [[Guides – Traffic Fines and Black Points|086-Traffic-Fines-and-Black-Points]]

@@ -1,10 +1,10 @@
 # 🏗️ Platform – Website vs Mobile App
 
-## ℹ️ Overview
+## Overview
 
 While both the AUTO.AE website and mobile app allow you to buy and sell, they are optimized for different use cases. The website is excellent for deep research and browsing on a large screen, while the app is essential for real-time communication and managing active listings.
 
-## 📑 Table of contents
+## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -13,19 +13,19 @@ While both the AUTO.AE website and mobile app allow you to buy and sell, they ar
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[Next step|009-Notifications-and-Alerts]]
 
-## 🎯 What this page covers
+## What this page covers
 
 - Feature comparison between Web and App
 - When to use which platform
 
-## 💡 Key concepts explained
+## Key concepts explained
 
 - **Responsive Web**: The website (`auto.ae`) works on phone browsers but lacks native system integrations (like push notifications).
 - **Native App**: Installed software that can access your camera directly for easier photo uploads.
 
-## 📝 Step-by-step guide
+## Step-by-step guide
 
 ### When to use the Website
 1. **Complicated Searching**: When you want to compare 10 different tabs of cars side-by-side.
@@ -35,37 +35,37 @@ While both the AUTO.AE website and mobile app allow you to buy and sell, they ar
 1. **Chatting**: The instant messenger experience is far superior on the app.
 2. **Uploading**: Taking photos of your car and uploading them directly from your gallery is seamless.
 
-## 🖼️ Visual example
+## Visual example
 
 The App offers a streamlined interface for on-the-go usage.
 
 ![[AUTO.AE App Interface|app_download.png]]
 
-## ⚠️ Important tips
+## Important tips
 
 - **Use Both**: You can start a draft of your ad on the phone (uploading photos) and finish writing the detailed description on your laptop.
 - **Sync**: Your "Favorites" and "Chats" sync instantly between both platforms if you are logged in.
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **Missing notifications**: Relying only on the website means you might miss a message from a buyer until you check your email.
 - **Web uploads**: Uploading HEIC photos from an iPhone to the web version can sometimes be trickier than using the app.
 
-## 🔗 Useful links
+## Useful links
 
 - [Go to Website](https://auto.ae)
 - [Get the App](https://auto.ae/download/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Platform – AUTO.AE Mobile Apps Overview]]
 - [[Platform – Notifications and Alerts|009-Notifications-and-Alerts]]
 - [[Listing – Photo Guidelines]]
 
-## ➡️ Next step
+## Next step
 
 - [[Platform – Notifications and Alerts|009-Notifications-and-Alerts]]
 
-## 🕒 Last updated
+## Last updated
 
 January 2026

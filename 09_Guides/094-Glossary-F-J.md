@@ -1,6 +1,6 @@
 # 🧭 Guides – Glossary: F-J (FSH, GCC, HP)
 
-## ℹ️ Overview
+## Overview
 
 A dictionary of common terms you will hear in the UAE car market.
 
@@ -29,7 +29,7 @@ A dictionary of common terms you will hear in the UAE car market.
 ### J
 - **Japanese Specs**: Cars imported from Japan. Often low mileage and high quality, but might have RHD converted to LHD (illegal) or radio frequency differences.
 
-## 📚 Related pages
+## Related pages
 
 - [[Guides – Glossary: K-O (Keyless, Mulkiya, Odometer)]]
 - [[Buying – GCC vs Import Specs]]

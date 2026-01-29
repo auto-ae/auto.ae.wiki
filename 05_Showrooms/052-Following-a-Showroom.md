@@ -1,10 +1,10 @@
 # 🏢 Showrooms – Following a Showroom
 
-## ℹ️ Overview
+## Overview
 
 If you are hunting for a specific type of car (e.g., JDM imports or Supercars), "Following" a specialized dealer gives you an edge. You get notified of their new inventory before the general public spots it.
 
-## 📑 Table of contents
+## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -13,55 +13,55 @@ If you are hunting for a specific type of car (e.g., JDM imports or Supercars), 
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[Next step|053-Becoming-a-Dealer]]
 
-## 🎯 What this page covers
+## What this page covers
 
 - The "Follow" button
 - Notification Feed
 - Maintaining your list
 
-## 💡 Key concepts explained
+## Key concepts explained
 
 - **Follower**: You subscribe to the Dealer's feed.
 - **Push Notification**: An alert on your phone when they post a new car (requires the Mobile App).
 
-## 📝 Step-by-step guide
+## Step-by-step guide
 
 1. **Sign In**: You must have an AUTO.AE account.
 2. **Find Dealer**: Go to their profile page.
 3. **Tap Follow**: Click the **"+ Follow"** button under the dealer's logo.
 4. **Check Feed**: New cars will appear in your "Favorites" or "Feed" tab.
 
-## 🖼️ Visual example
+## Visual example
 
 The button allows you to build a curated list of trusted sellers.
 
 ![[AUTO.AE Showroom Profile|showroom_profile_page.png]]
 
-## ⚠️ Important tips
+## Important tips
 
 - **Curate**: Only follow dealers who consistently post high-quality cars. If they spam, unfollow them.
 - **Notifications**: Enable push notifications for the AUTO.AE app in your phone settings.
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **Following too many**: If you follow 50 dealers, your feed will be noise. Stick to the top 3-5 relevant to your niche.
 
-## 🔗 Useful links
+## Useful links
 
 - [My Favorites](https://auto.ae/favourite/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Platform – Notifications and Alerts|009-Notifications-and-Alerts]]
 - [[Platform – AUTO.AE Mobile Apps Overview]]
 - [[Showrooms – Showroom Overview|045-Showroom-Overview]]
 
-## ➡️ Next step
+## Next step
 
 - [[Showrooms – Becoming a Dealer|053-Becoming-a-Dealer]]
 
-## 🕒 Last updated
+## Last updated
 
 January 2026

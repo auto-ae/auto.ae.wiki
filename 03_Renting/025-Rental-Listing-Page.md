@@ -1,10 +1,10 @@
 # 🔑 Renting – Rental Listing Page
 
-## ℹ️ Overview
+## Overview
 
 A rental listing on AUTO.AE is different from a sale listing. It focuses on the terms of use, such as daily limits and deposit requirements, rather than the car's mechanical history.
 
-## 📑 Table of contents
+## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -13,21 +13,21 @@ A rental listing on AUTO.AE is different from a sale listing. It focuses on the 
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[Next step|026-Daily-vs-Monthly-Rentals]]
 
-## 🎯 What this page covers
+## What this page covers
 
 - Rental price breakdown
 - Security Deposit information
 - Mileage limits
 
-## 💡 Key concepts explained
+## Key concepts explained
 
 - **Mileage Limit**: The maximum distance you can drive per day (e.g., 250 km). Extra km are charged separately.
 - **Minimum Age**: most companies require the driver to be 21+ or 25+ for luxury cars.
 - **Delivery**: Whether the company brings the car to you or you pick it up.
 
-## 📝 Step-by-step guide
+## Step-by-step guide
 
 1. **Check Availability**: Look for the **"Available today"** tag on the listing card.
 2. **Review Pricing**: Check if the price includes VAT.
@@ -38,36 +38,36 @@ A rental listing on AUTO.AE is different from a sale listing. It focuses on the 
 4. **Book**: Click the red **"Book Now"** button to request the car for your dates.
 5. **Read Features**: Does it have Apple CarPlay? Tinted windows?
 
-## 🖼️ Visual example
+## Visual example
 
 The listing explicitly states the deposit and mileage terms.
 
 ![[AUTO.AE Rental Listing|rental_listing_page.png]]
 
-## ⚠️ Important tips
+## Important tips
 
 - **Check "Collision Damage Waiver" (CDW)**: See if full insurance is included or extra.
 - **Transmission**: Ensure you aren't booking a manual car if you only drive automatic (though most rentals are automatic).
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **Ignoring the mileage cap**: Driving to Abu Dhabi and back might exceed the 250km limit, resulting in extra fees.
 - **Booking without a credit card**: Most companies require a credit card for the deposit.
 
-## 🔗 Useful links
+## Useful links
 
 - [Sample Rental Listings](https://auto.ae/rent/car/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Renting – Daily vs Monthly Rentals|026-Daily-vs-Monthly-Rentals]]
 - [[Renting – Insurance for Rentals|027-Insurance-for-Rentals]]
 - [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
 
-## ➡️ Next step
+## Next step
 
 - [[Renting – Daily vs Monthly Rentals|026-Daily-vs-Monthly-Rentals]]
 
-## 🕒 Last updated
+## Last updated
 
 January 2026

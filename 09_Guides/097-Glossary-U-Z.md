@@ -1,6 +1,6 @@
 # 🧭 Guides – Glossary: U-Z (VIN, Warranty, Zero-Km)
 
-## ℹ️ Overview
+## Overview
 
 A dictionary of common terms you will hear in the UAE car market.
 
@@ -28,7 +28,7 @@ A dictionary of common terms you will hear in the UAE car market.
 ### Z
 - **Zero-Km**: A brand new car that has never been registered, but is being sold by a private trader/grey market dealer, not the official agency.
 
-## 📚 Related pages
+## Related pages
 
 - [[Guides – Glossary: A-E (Agency, Chassis, Export)]]
 - [[Buying – VAT on Cars]]

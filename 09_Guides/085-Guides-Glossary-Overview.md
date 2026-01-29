@@ -1,10 +1,10 @@
 # Guides – Guides & Glossary ℹ️ Overview
 
-## ℹ️ Overview
+## Overview
 
 Owning a car in the UAE involves more than just buying one. You need to understand the local systems for tolls, testing, and traffic laws. This section serves as your owner's manual for driving in the Emirates.
 
-## 📑 Table of contents
+## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -13,54 +13,54 @@ Owning a car in the UAE involves more than just buying one. You need to understa
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[Next step|086-Traffic-Fines-and-Black-Points]]
 
-## 🎯 What this page covers
+## What this page covers
 
 - Mandatory Government Services (Salik, Tasjeel)
 - Maintenance in Desert Climate
 - Glossary of local terms
 
-## 💡 Key concepts explained
+## Key concepts explained
 
 - **RTA (Roads and Transport Authority)**: The government body in Dubai managing everything related to cars.
 - **Federal vs Local**: Some laws (like traffic fines) are federal (entire UAE), while others (like Salik tolls) are local (Dubai only).
 
-## 📝 Step-by-step guide
+## Step-by-step guide
 
 1. **Browse Topics**: Use the sidebar to find the specific guide you need.
 2. **Check Terminology**: Use the Glossary pages if you don't understand a term like "GCC Specs" or "Mulkiya".
 3. **Stay Updated**: Laws change. We link to official sources for the latest fees.
 
-## 🖼️ Visual example
+## Visual example
 
 The AUTO.AE blog regularly updates users on new regulations.
 
 ![[AUTO.AE Blog|blog_page.png]]
 
-## ⚠️ Important tips
+## Important tips
 
 - **Don't Assume**: Driving rules here might differ from your home country (e.g., zero tolerance for alcohol).
 - **Digital First**: Almost all services (Fines, Salik, Parking) are paid via Apps, not cash.
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **Ignoring SMS**: If you get an SMS from "RTA" or "Police", read it. Ignoring a fine notification leads to late fees.
 
-## 🔗 Useful links
+## Useful links
 
 - [AUTO.AE Blog](https://auto.ae/blog/car/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Guides – Traffic Fines and Black Points|086-Traffic-Fines-and-Black-Points]]
 - [[Guides – Salik (Toll Gate) System]]
 - [[Guides – Glossary: A-E (Agency, Chassis, Export)]]
 
-## ➡️ Next step
+## Next step
 
 - [[Guides – Traffic Fines and Black Points|086-Traffic-Fines-and-Black-Points]]
 
-## 🕒 Last updated
+## Last updated
 
 January 2026

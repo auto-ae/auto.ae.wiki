@@ -1,10 +1,10 @@
 # Buying – Car Listing Page ℹ️ Overview
 
-## ℹ️ Overview
+## Overview
 
 The listing page contains all the critical information about a specific car. It is designed to give you a complete picture of the vehicle's condition, specifications, and history before you even contact the seller.
 
-## 📑 Table of contents
+## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -13,15 +13,15 @@ The listing page contains all the critical information about a specific car. It 
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[Next step|014-How-to-Contact-a-Seller]]
 
-## 🎯 What this page covers
+## What this page covers
 
 - Breakdown of the listing interface
 - Price History and Currency display
 - Seller notes and description
 
-## 💡 Key concepts explained
+## Key concepts explained
 
 - **Specs Breakdown**: A table showing Engine, Transmission, Color, and Trim.
 - **VIN (Vehicle Identification Number)**: A 17-character unique code used to check the car's history.
@@ -29,7 +29,7 @@ The listing page contains all the critical information about a specific car. It 
 - **Contact Buttons**: Direct options to **Call Now**, **WhatsApp**, or Request a **Callback**.
 - **Location Map**: A map view showing the showroom location (e.g., "Alo Cars").
 
-## 📝 Step-by-step guide
+## Step-by-step guide
 
 1. **Title**: Check the exact Year, Make, Model, and Trim (e.g., "Toyota Land Cruiser GXR 2022").
 2. **Photos**: Scroll through the gallery. Look for interior shots and dashboard photos.
@@ -41,36 +41,36 @@ The listing page contains all the critical information about a specific car. It 
 5. **Financials**: Check the **Price History** arrow or Loan Calculator.
 5. **Description**: Read the seller's text for details on modifications, accidents, or service history.
 
-## 🖼️ Visual example
+## Visual example
 
 Every listing follows a standard layout for easy reading.
 
 ![[AUTO.AE Car Listing Example|listing_page.png]]
 
-## ⚠️ Important tips
+## Important tips
 
 - **Look for the VIN**: If the VIN is hidden, ask the seller for it immediately.
 - **Date Posted**: Check when the ad was posted. Old ads (e.g., >3 months) might mean the car has issues or is overpriced.
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **Skipping the description**: Photos don't tell the whole story. The seller might mention "Needs gearbox repair" in the text.
 - **Assuming "Full Option"**: Verify the buttons in the photos (e.g., Sunroof, Leather) match the "Full Option" claim.
 
-## 🔗 Useful links
+## Useful links
 
 - [Sample Toyota Listings](https://auto.ae/sale/car/toyota/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
 - [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
 - [[Listing – Photo Guidelines]]
 
-## ➡️ Next step
+## Next step
 
 - [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
 
-## 🕒 Last updated
+## Last updated
 
 January 2026

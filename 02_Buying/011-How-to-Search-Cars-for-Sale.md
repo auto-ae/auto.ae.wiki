@@ -1,10 +1,10 @@
 # 🛒 Buying – How to Search Cars for Sale
 
-## ℹ️ Overview
+## Overview
 
 Finding the right car on AUTO.AE is designed to be intuitive and fast. The platform offers a powerful search engine with toggles for **New** vs **Used** cars and tabs to filter between **Showroom** and **Private person** listings, ensuring you avoid confusion.
 
-## 📑 Table of contents
+## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -13,21 +13,21 @@ Finding the right car on AUTO.AE is designed to be intuitive and fast. The platf
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[Next step|012-Filters-Explained]]
 
-## 🎯 What this page covers
+## What this page covers
 
 - How to access the search interface
 - Different ways to search (Keywords vs. Categories)
 - Sorting results
 
-## 💡 Key concepts explained
+## Key concepts explained
 
 - **Quick Search**: Using the main search bar to type a specific model (e.g., "Camry").
 - **Category Icons**: Selecting "SUV", "Sedan", or specific brands directly from the homepage.
 - **Listing Count**: The number displayed (e.g., "19,031 offers") showing how many cars match your criteria.
 
-## 📝 Step-by-step guide
+## Step-by-step guide
 
 1. **Start**: On the homepage, ensure the "Buy a Car" tab is selected.
 2. **Select Make**: Click on a brand logo (e.g., Toyota, Nissan) or use the dropdown "Make" menu.
@@ -35,37 +35,37 @@ Finding the right car on AUTO.AE is designed to be intuitive and fast. The platf
 4. **Refine**: Add "Year from" and "Price to" to narrow down the list.
 5. **View Results**: Click "Show offers" to see the list of cars.
 
-## 🖼️ Visual example
+## Visual example
 
 The search bar and filters are central to the buying experience.
 
 ![[AUTO.AE Search Interface|buy_search_page.png]]
 
-## ⚠️ Important tips
+## Important tips
 
 - **Save Search**: If you don't find the perfect car today, save the search to get alerted later.
 - **Sort by Date**: Use the sorting option to see "Newest" listings first, as good deals sell quickly.
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **Too specific**: Searching for a very rare combination (e.g., "Yellow Ferrari 2005 Manual") might return zero results. Start broad and narrow down.
 - **Wrong City**: Ensure you aren't filtering for "Abu Dhabi" if you are willing to travel to Dubai for a car.
 
-## 🔗 Useful links
+## Useful links
 
 - [Search all Cars](https://auto.ae/sale/car/all/)
 - [Toyota Listings](https://auto.ae/sale/car/toyota/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Buying – Filters Explained|012-Filters-Explained]]
 - [[Buying – Car Listing Page Overview|013-Car-Listing-Page-Overview]]
 - [[Platform – How AUTO.AE Works]]
 
-## ➡️ Next step
+## Next step
 
 - [[Buying – Filters Explained|012-Filters-Explained]]
 
-## 🕒 Last updated
+## Last updated
 
 January 2026

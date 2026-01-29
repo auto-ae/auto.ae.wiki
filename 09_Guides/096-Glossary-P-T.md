@@ -1,6 +1,6 @@
 # 🧭 Guides – Glossary: P-T (Pass, Salik, Tasjeel)
 
-## ℹ️ Overview
+## Overview
 
 A dictionary of common terms you will hear in the UAE car market.
 
@@ -30,7 +30,7 @@ A dictionary of common terms you will hear in the UAE car market.
 - **Transfer**: Moving ownership from Seller to Buyer at the RTA.
 - **Turbo**: Engine component that adds power.
 
-## 📚 Related pages
+## Related pages
 
 - [[Guides – Glossary: U-Z (VIN, Warranty, Zero-Km)]]
 - [[Guides – Salik (Toll Gate) System]]

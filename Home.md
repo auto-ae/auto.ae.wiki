@@ -6,40 +6,40 @@ Whether you are looking for a **trusted** used car, a luxury rental, or an exclu
 
 ---
 
-## 📚 Wiki Sections
+## Wiki Sections
 
 This Wiki is your comprehensive guide to using the platform.
 
-### 🏢 [[Platform Overview|001_What-is-AUTO-AE]]
+### [[Platform Overview|001_What-is-AUTO-AE]]
 Understand the core features of AUTO.AE, supported countries, languages, and mobile apps.
 
-### 🚗 [[Buying Cars|011-How-to-Search-Cars-for-Sale]]
+### [[Buying Cars|011-How-to-Search-Cars-for-Sale]]
 A complete guide to finding your dream car, inspecting it, and negotiating safely.
 
-### 🔑 [[Renting Cars|023-How-Car-Rentals-Work]]
+### [[Renting Cars|023-How-Car-Rentals-Work]]
 Everything you need to know about daily and monthly rentals, insurance, and deposits.
 
-### 👑 [[VIP Plates|035-Understanding-VIP-Numbers]]
+### [[VIP Plates|035-Understanding-VIP-Numbers]]
 How to buy, sell, and transfer exclusive VIP license plates in the UAE.
 
-### 🏪 [[Showrooms|045-Showroom-Overview]]
+### [[Showrooms|045-Showroom-Overview]]
 For dealers: managing your inventory, leads, and reputation on AUTO.AE.
 
-### 📖 [[Catalog|055-Catalog-Overview]]
+### [[Catalog|055-Catalog-Overview]]
 Detailed specifications, trims, and comparisons for thousands of car models.
 
-### ✅ [[Listings Quality|065-Importance-of-Quality-Ads]]
+### [[Listings Quality|065-Importance-of-Quality-Ads]]
 Best practices for creating high-quality listings that sell faster.
 
-### 🛡️ [[Safety & Trust|075-General-Safety-Guidelines]]
+### [[Safety & Trust|075-General-Safety-Guidelines]]
 Essential tips to avoid scams and ensure safe transactions.
 
-### 💡 [[Guides & Glossary|085-Guides-Glossary-Overview]]
+### [[Guides & Glossary|085-Guides-Glossary-Overview]]
 Expert advice on choosing cars for the GCC climate, city driving, and more.
 
 ---
 
-## 🚀 Start Here
+## Start Here
 
 New to AUTO.AE? Check out these essential pages:
 
@@ -49,7 +49,7 @@ New to AUTO.AE? Check out these essential pages:
 
 ---
 
-## � Mobile Apps
+## Mobile Apps
 
 <div align="center">
   <table>
@@ -79,7 +79,7 @@ New to AUTO.AE? Check out these essential pages:
   </table>
 </div>
 
-## 🔗 Quick Shortcuts
+## Quick Shortcuts
 
 *   **Official Website:** [https://auto.ae](https://auto.ae)
 *   **Buy a Car:** [https://auto.ae/sale](https://auto.ae/sale)

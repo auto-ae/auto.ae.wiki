@@ -1,10 +1,10 @@
 # 🏢 Showrooms – Common Mistakes (Dealers)
 
-## ℹ️ Overview
+## Overview
 
 Even professional dealers make mistakes on their digital profiles. These errors can drive customers away or lead to wasted calls.
 
-## 📑 Table of contents
+## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -13,55 +13,55 @@ Even professional dealers make mistakes on their digital profiles. These errors 
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[Next step|055-Catalog-Overview]]
 
-## 🎯 What this page covers
+## What this page covers
 
 - Listing etiquette
 - Location accuracy
 - Response time
 
-## 💡 Key concepts explained
+## Key concepts explained
 
 - **Ghost Listings**: Ads for cars that were sold weeks ago but left online to "attract calls". This frustrates buyers and leads to bad reviews.
 - **Price on Call**: Hiding the price prevents serious buyers from filtering your car.
 
-## 📝 Step-by-step guide
+## Step-by-step guide
 
 1. **Audit Stock**: Every Friday, check your list and delete sold cars.
 2. **Update Prices**: If a car isn't selling, drop the price online, not just in your head.
 3. **Answer Chats**: Buyers expect a reply within 1-2 hours max.
 
-## 🖼️ Visual example
+## Visual example
 
 A clean profile has only active, priced cars.
 
 ![[AUTO.AE Showroom Profile|showroom_profile_page.png]]
 
-## ⚠️ Important tips
+## Important tips
 
 - **Quality Photos**: Even if you have 100 cars, take real photos for each. Stock photos kill trust.
 - **Answer the Phone**: If your "Call" button goes to a mobile that is switched off, you lose sales.
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **Wrong Location Pin**: Putting the pin in "Downtown" when you are actually in "Industrial Area 3" confuses customers.
 - **Ignoring WhatsApp**: 80% of leads come via WhatsApp. Don't ignore it.
 
-## 🔗 Useful links
+## Useful links
 
 - [Seller Guidelines](https://auto.ae/terms_of_use/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Showrooms – Contacting Dealerships|049-Contacting-Dealerships]]
 - [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
 - [[Platform – Contact and Support|010-Contact-and-Support]]
 
-## ➡️ Next step
+## Next step
 
 - [[Catalog – Understanding Car Specs]]
 
-## 🕒 Last updated
+## Last updated
 
 January 2026

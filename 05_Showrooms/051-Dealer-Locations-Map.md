@@ -1,10 +1,10 @@
 # 🏢 Showrooms – Dealer Locations Map
 
-## ℹ️ Overview
+## Overview
 
 Unlike many online-only platforms, AUTO.AE supports physical dealerships with integrated mapping. Each showroom profile includes a Google Maps pin, ensuring you can navigate straight to the door.
 
-## 📑 Table of contents
+## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -13,55 +13,55 @@ Unlike many online-only platforms, AUTO.AE supports physical dealerships with in
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[Next step|052-Following-a-Showroom]]
 
-## 🎯 What this page covers
+## What this page covers
 
 - Finding the map pin
 - Navigating with Google Maps/Waze
 - Hub locations
 
-## 💡 Key concepts explained
+## Key concepts explained
 
 - **Al Aweer Auto Market (RAS Al Khor)**: A massive complex in Dubai hosting hundreds of dealers. Finding a specific one can be hard without a pin.
 - **Showroom ID**: Some markets use a number system (e.g., "Showroom 56").
 
-## 📝 Step-by-step guide
+## Step-by-step guide
 
 1. **Open Profile**: Go to the dealer's page on AUTO.AE.
 2. **Click Location**: Tap the "Location" or "Map" icon.
 3. **App Selection**: Your phone will prompt you to open Google Maps or Waze.
 4. **Drive**: Follow the simplified route.
 
-## 🖼️ Visual example
+## Visual example
 
 The map integration is seamless on both mobile and desktop.
 
 ![[AUTO.AE Showroom Profile|showroom_profile_page.png]]
 
-## ⚠️ Important tips
+## Important tips
 
 - **Parking**: Al Aweer market has paid parking zones. Keep some coins or use the parking app.
 - **Traffic**: Car markets are notoriously busy in the evenings (6 PM - 9 PM) . Go earlier if possible.
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **Typing the name manually**: Many dealers have similar names (e.g., "Al Futtaim" vs "Al Futtaim Automall"). Use the direct link from the profile to avoid going to the wrong branch.
 
-## 🔗 Useful links
+## Useful links
 
 - [Dealer Map](https://auto.ae/showrooms/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Showrooms – Contacting Dealerships|049-Contacting-Dealerships]]
 - [[Showrooms – Finding Dealers|046-Finding-Dealers]]
 - [[Platform – AUTO.AE Mobile Apps Overview]]
 
-## ➡️ Next step
+## Next step
 
 - [[Showrooms – Following a Showroom|052-Following-a-Showroom]]
 
-## 🕒 Last updated
+## Last updated
 
 January 2026

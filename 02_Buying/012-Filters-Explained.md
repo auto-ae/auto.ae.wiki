@@ -1,10 +1,10 @@
 # 🛒 Buying – Filters Explained
 
-## ℹ️ Overview
+## Overview
 
 AUTO.AE provides advanced filters to help buyers sort through thousands of listings. Understanding how to use these filters is the key to finding a car that meets specific technical and financial requirements without browsing aimlessly.
 
-## 📑 Table of contents
+## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -13,15 +13,15 @@ AUTO.AE provides advanced filters to help buyers sort through thousands of listi
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[Next step|013-Car-Listing-Page-Overview]]
 
-## 🎯 What this page covers
+## What this page covers
 
 - Core filters (Year, Price, Mileage)
 - Technical filters (Engine, Transmission, Drivetrain)
 - Status filters (Warranty, Finance)
 
-## 💡 Key concepts explained
+## Key concepts explained
 
 - **Generation**: Refers to the production cycle of a model (e.g., Land Cruiser 300 Series vs. 200 Series).
 - **Specs**: The market the car was built for (GCC, US, China). This describes technical features, not legality.
@@ -29,7 +29,7 @@ AUTO.AE provides advanced filters to help buyers sort through thousands of listi
 - **Export Only**: A legal status checkbox. These cars cannot be registered in the UAE and are sold strictly for export.
 - **Under Warranty**: Filter for cars that still have a valid manufacturer or dealer warranty.
 
-## 📝 Step-by-step guide
+## Step-by-step guide
 
 1. **Open Search**: Go to the listings page.
 2. **Basic Filters**: Set your Budget (Price) and Maximum Mileage first.
@@ -37,36 +37,36 @@ AUTO.AE provides advanced filters to help buyers sort through thousands of listi
 4. **Select Features**: Choose criteria like "Leather seats", "Sunroof", or "Camera".
 5. **Apply**: The results update automatically or upon clicking "Show".
 
-## 🖼️ Visual example
+## Visual example
 
 Filters allow you to target specific specs like "GCC" or "Warranty".
 
 ![[AUTO.AE Filters Panel|buy_search_page.png]]
 
-## ⚠️ Important tips
+## Important tips
 
 - **Check "GCC Specs"**: If you are new to the region, it is safest to filter for GCC Specs to ensure the car handles the heat.
 - **VIN Check**: Use the filter to show only listings with a provided VIN if you plan to do a history check.
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **Ignoring "Body Type"**: Don't just search by model; if you want an SUV, filter by "SUV" to see all options from different brands.
 - **Setting mileage too low**: Aim for a realistic mileage range; setting it to "0-10,000 km" excludes many good used cars.
 
-## 🔗 Useful links
+## Useful links
 
 - [Search with Filters](https://auto.ae/sale/car/all/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
 - [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
 - [[Catalog – Features Explained]]
 
-## ➡️ Next step
+## Next step
 
 - [[Buying – Car Listing Page Overview|013-Car-Listing-Page-Overview]]
 
-## 🕒 Last updated
+## Last updated
 
 January 2026
