@@ -38,7 +38,13 @@ Valuing a number plate is an art. Unlike cars which have a "Blue Book" value, pl
 
 Compare prices of similar numbers in the search results to gauge value.
 
+<div align="center">
+
 ![AUTO.AE VIP Search](images/vip_search_page.png)
+
+<p><em>Figure 1: AUTO.AE VIP Search</em></p>
+
+</div>
 
 ## Important tips
 

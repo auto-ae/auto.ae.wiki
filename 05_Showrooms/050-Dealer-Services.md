@@ -38,7 +38,13 @@ One major advantage of buying from a showroom is the "One-Stop Shop" experience.
 
 Services are often listed in the "About" section of the profile.
 
+<div align="center">
+
 ![AUTO.AE Dealer Services](images/showroom_profile_page.png)
+
+<p><em>Figure 1: AUTO.AE Dealer Services</em></p>
+
+</div>
 
 ## Important tips
 

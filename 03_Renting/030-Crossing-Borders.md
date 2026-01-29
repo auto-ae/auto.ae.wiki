@@ -37,7 +37,13 @@ Driving a rental car outside the UAE (to Oman or Saudi Arabia) is legally comple
 
 Always use the "Message" or "WhatsApp" button to confirm border policies before booking.
 
+<div align="center">
+
 ![AUTO.AE Contact Options](images/rental_listing_page.png)
+
+<p><em>Figure 1: AUTO.AE Contact Options</em></p>
+
+</div>
 
 ## Important tips
 

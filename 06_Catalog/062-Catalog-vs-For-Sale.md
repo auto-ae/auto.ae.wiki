@@ -37,7 +37,13 @@ A common confusion for new users is the difference between the "[Catalog](https:
 
 The [Catalog](https://auto.ae/catalog/) has "Reviews" and "Specs". The Marketplace has "Contact Seller".
 
+<div align="center">
+
 ![AUTO.AE Navigation](images/[catalog](https://auto.ae/catalog/)_main_page.png)
+
+<p><em>Figure 1: AUTO.AE Navigation</em></p>
+
+</div>
 
 ## Important tips
 

@@ -38,7 +38,13 @@ AUTO.AE is a marketplace that connects buyers and sellers. While we vet verified
 
 The platform emphasizes transparency in its Terms.
 
+<div align="center">
+
 ![AUTO.AE Privacy Policy](images/privacy_policy_dark.png)
+
+<p><em>Figure 1: AUTO.AE Privacy Policy</em></p>
+
+</div>
 
 ## Important tips
 

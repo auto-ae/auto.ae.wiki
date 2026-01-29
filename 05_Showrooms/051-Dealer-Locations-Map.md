@@ -38,7 +38,13 @@ Unlike many online-only platforms, AUTO.AE supports physical dealerships with in
 
 The map integration is seamless on both mobile and desktop.
 
+<div align="center">
+
 ![AUTO.AE Showroom Profile](images/showroom_profile_page.png)
+
+<p><em>Figure 1: AUTO.AE Showroom Profile</em></p>
+
+</div>
 
 ## Important tips
 

@@ -42,7 +42,13 @@ AUTO.AE offers a feature-rich mobile application for iOS, Android, and Huawei de
 
 The app is available on all major app stores.
 
+<div align="center">
+
 ![AUTO.AE on Google Play Store](images/app_download.png)
+
+<p><em>Figure 1: AUTO.AE on Google Play Store</em></p>
+
+</div>
 
 ## Important tips
 

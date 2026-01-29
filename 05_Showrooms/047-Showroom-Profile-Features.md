@@ -39,7 +39,13 @@ Each registered dealership on AUTO.AE has a dedicated profile page. This page ac
 
 The profile header displays the dealer's logo and quick contact buttons.
 
+<div align="center">
+
 ![AUTO.AE Showroom Profile](images/showroom_profile_page.png)
+
+<p><em>Figure 1: AUTO.AE Showroom Profile</em></p>
+
+</div>
 
 ## Important tips
 

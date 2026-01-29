@@ -39,7 +39,13 @@ The financial transaction is the riskiest part of buying a car. Understanding ho
 
 Agree on the price using the chat or phone before meeting for the transfer.
 
+<div align="center">
+
 ![AUTO.AE Price section](images/listing_page.png)
+
+<p><em>Figure 1: AUTO.AE Price section</em></p>
+
+</div>
 
 ## Important tips
 

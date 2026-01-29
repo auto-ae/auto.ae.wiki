@@ -38,7 +38,13 @@ Each of the 7 Emirates has its own licensing system. A "Code A" in Dubai is tota
 
 The color and layout of the plate immediately identify its Emirate.
 
+<div align="center">
+
 ![AUTO.AE VIP Search](images/vip_search_page.png)
+
+<p><em>Figure 1: AUTO.AE VIP Search</em></p>
+
+</div>
 
 ## Important tips
 

@@ -40,7 +40,13 @@ Searching for a rental car on AUTO.AE is similar to buying. You can find cars ba
 
 Filters allow you to find exact models available for rent.
 
+<div align="center">
+
 ![AUTO.AE Rental Filters](images/rental_search_page.png)
+
+<p><em>Figure 1: AUTO.AE Rental Filters</em></p>
+
+</div>
 
 ## Important tips
 

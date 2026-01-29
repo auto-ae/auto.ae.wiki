@@ -37,7 +37,13 @@ Navigating the [catalog](https://auto.ae/catalog/) is intuitive. You drill down 
 
 Brands are listed alphabetically or by popularity.
 
+<div align="center">
+
 ![AUTO.AE [Catalog](https://auto.ae/catalog/) Brands](images/[catalog](https://auto.ae/catalog/)_main_page.png)
+
+<p><em>Figure 1: AUTO.AE [Catalog</em></p>
+
+</div>
 
 ## Important tips
 

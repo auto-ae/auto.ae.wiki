@@ -44,7 +44,13 @@ Photos are the single most important part of your ad. Buyers scroll through hund
 
 The upload screen encourages you to add multiple photos.
 
+<div align="center">
+
 ![AUTO.AE Add Photos](images/add_listing_step2.png)
+
+<p><em>Figure 1: AUTO.AE Add Photos</em></p>
+
+</div>
 
 ## Important tips
 

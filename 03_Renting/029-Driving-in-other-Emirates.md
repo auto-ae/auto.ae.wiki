@@ -38,7 +38,13 @@ Driving between Emirates (e.g., Dubai to Abu Dhabi) is seamless in terms of road
 
 Check the "Mileage Limit" on the listing before planning a long trip.
 
+<div align="center">
+
 ![AUTO.AE Rental Mileage](images/rental_listing_page.png)
+
+<p><em>Figure 1: AUTO.AE Rental Mileage</em></p>
+
+</div>
 
 ## Important tips
 

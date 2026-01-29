@@ -39,7 +39,13 @@ AUTO.AE offers a wide range of rental vehicles classified into clear categories:
 
 The "[Rent a Car](https://auto.ae/rent/car/)" section is distinct from the buying section.
 
+<div align="center">
+
 ![AUTO.AE Rental Search](images/rental_search_page.png)
+
+<p><em>Figure 1: AUTO.AE Rental Search</em></p>
+
+</div>
 
 ## Important tips
 

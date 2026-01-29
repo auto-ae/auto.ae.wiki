@@ -38,7 +38,13 @@ If you are hunting for a specific type of car (e.g., JDM imports or Supercars), 
 
 The button allows you to build a curated list of trusted sellers.
 
+<div align="center">
+
 ![AUTO.AE Showroom Profile](images/showroom_profile_page.png)
+
+<p><em>Figure 1: AUTO.AE Showroom Profile</em></p>
+
+</div>
 
 ## Important tips
 

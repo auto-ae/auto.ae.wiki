@@ -47,7 +47,13 @@ AUTO.AE provides multiple channels for support. Whether you are a user needing h
 
 The "Report" feature allows users to flag issues directly to the moderation team.
 
+<div align="center">
+
 ![AUTO.AE Report Listing Dialog](images/report_dialog.png)
+
+<p><em>Figure 1: AUTO.AE Report Listing Dialog</em></p>
+
+</div>
 
 ## Important tips
 

@@ -42,7 +42,13 @@ The Vehicle Identification Number (VIN) is the car's fingerprint. Checking the V
 
 The VIN is often listed under the "Specifications" or "Details" tab. Note that on the main listing card, it might not be immediately visible; you often need to click for more details or contact the seller if it's hidden.
 
+<div align="center">
+
 ![AUTO.AE Specs and VIN Location](images/listing_specs_main.png)
+
+<p><em>Figure 1: AUTO.AE Specs and VIN Location</em></p>
+
+</div>
 
 ## Important tips
 

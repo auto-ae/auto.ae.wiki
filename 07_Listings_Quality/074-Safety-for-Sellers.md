@@ -37,7 +37,13 @@ Sellers are targets for scams just as often as buyers. From fake cheques to test
 
 Legitimate buyers won't hesitate to show ID.
 
+<div align="center">
+
 ![AUTO.AE Safety Tips](images/add_listing_step2.png)
+
+<p><em>Figure 1: AUTO.AE Safety Tips</em></p>
+
+</div>
 
 ## Important tips
 

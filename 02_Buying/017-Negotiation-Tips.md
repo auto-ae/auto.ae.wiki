@@ -43,7 +43,13 @@ Negotiation is a standard part of the car buying culture in the UAE and GCC. The
 
 Use the price of similar cars in the search results to back up your offer.
 
+<div align="center">
+
 ![AUTO.AE Search Results](images/search_interface.png)
+
+<p><em>Figure 1: AUTO.AE Search Results</em></p>
+
+</div>
 
 ## Important tips
 

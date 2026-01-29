@@ -38,7 +38,13 @@ If you own a car dealership in the UAE, listing on AUTO.AE can significantly boo
 
 Registered dealers get a dedicated "My Ads" dashboard with analytics.
 
+<div align="center">
+
 ![AUTO.AE Dealer Dashboard](images/showroom_profile_page.png)
+
+<p><em>Figure 1: AUTO.AE Dealer Dashboard</em></p>
+
+</div>
 
 ## Important tips
 

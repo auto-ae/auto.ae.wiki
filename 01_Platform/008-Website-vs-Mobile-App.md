@@ -44,7 +44,13 @@ While both the AUTO.AE website and mobile app allow you to buy and sell, they ar
 
 The App offers a streamlined interface for on-the-go usage.
 
+<div align="center">
+
 ![AUTO.AE App Interface](images/app_download.png)
+
+<p><em>Figure 1: AUTO.AE App Interface</em></p>
+
+</div>
 
 ## Important tips
 

@@ -40,7 +40,13 @@ AUTO.AE is a fully bilingual platform, offering native support for both English 
 
 The language toggle is located prominently in the header.
 
+<div align="center">
+
 ![AUTO.AE Header showing EN Toggle](images/language_menu.png)
+
+<p><em>Figure 1: AUTO.AE Header showing EN Toggle</em></p>
+
+</div>
 
 ## Important tips
 

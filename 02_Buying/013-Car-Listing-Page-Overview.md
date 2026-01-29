@@ -46,7 +46,13 @@ The listing page contains all the critical information about a specific car. It 
 
 Every listing follows a standard layout for easy reading.
 
+<div align="center">
+
 ![AUTO.AE Car Listing Example](images/listing_page.png)
+
+<p><em>Figure 1: AUTO.AE Car Listing Example</em></p>
+
+</div>
 
 ## Important tips
 

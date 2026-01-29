@@ -38,7 +38,13 @@ Buying a VIP plate is slightly different from buying a car because the asset is 
 
 The listing shows the exact price and sellers contact info.
 
+<div align="center">
+
 ![AUTO.AE VIP Listing](images/vip_listing_page.png)
+
+<p><em>Figure 1: AUTO.AE VIP Listing</em></p>
+
+</div>
 
 ## Important tips
 

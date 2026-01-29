@@ -39,7 +39,13 @@ The rental period ends when you hand back the keys and the car is inspected. A s
 
 Coordinate the return time via the "Messages" or WhatsApp.
 
+<div align="center">
+
 ![AUTO.AE Messages](images/rental_listing_page.png)
+
+<p><em>Figure 1: AUTO.AE Messages</em></p>
+
+</div>
 
 ## Important tips
 

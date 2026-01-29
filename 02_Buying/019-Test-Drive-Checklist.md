@@ -39,7 +39,13 @@ The test drive is the moment of truth. It is not just about driving the car; it 
 
 Arrange with the seller to meet in a location that allows for both city and highway driving.
 
+<div align="center">
+
 ![AUTO.AE Contact Seller](images/listing_page.png)
+
+<p><em>Figure 1: AUTO.AE Contact Seller</em></p>
+
+</div>
 
 ## Important tips
 

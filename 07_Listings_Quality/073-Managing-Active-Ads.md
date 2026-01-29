@@ -37,7 +37,13 @@ Your job isn't done once the ad is posted. Managing your listing actively ensure
 
 The dashboard gives you full control.
 
+<div align="center">
+
 ![AUTO.AE My Ads](images/add_listing_step2.png)
+
+<p><em>Figure 1: AUTO.AE My Ads</em></p>
+
+</div>
 
 ## Important tips
 

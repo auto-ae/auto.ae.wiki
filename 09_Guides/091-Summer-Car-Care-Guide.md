@@ -37,7 +37,13 @@ UAE summers reach 50°C. This extreme heat kills batteries, cracks dashboards, a
 
 Heat haze is real.
 
+<div align="center">
+
 ![AUTO.AE Blog](images/blog_main.png)
+
+<p><em>Figure 1: AUTO.AE Blog</em></p>
+
+</div>
 
 ## Important tips
 

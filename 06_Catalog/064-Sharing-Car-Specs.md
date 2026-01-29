@@ -38,7 +38,13 @@ Found the perfect car description? You can share specifications directly from th
 
 Share buttons are located in the top header.
 
+<div align="center">
+
 ![AUTO.AE [Catalog](https://auto.ae/catalog/) Share](images/[catalog](https://auto.ae/catalog/)_model_page.png)
+
+<p><em>Figure 1: AUTO.AE [Catalog</em></p>
+
+</div>
 
 ## Important tips
 

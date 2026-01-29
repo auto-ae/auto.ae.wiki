@@ -43,7 +43,13 @@ In the UAE, car license plates are more than just registration identifiers; they
 
 The VIP section showcases plates from all Emirates.
 
+<div align="center">
+
 ![AUTO.AE VIP Search](images/vip_search_page.png)
+
+<p><em>Figure 1: AUTO.AE VIP Search</em></p>
+
+</div>
 
 ## Important tips
 

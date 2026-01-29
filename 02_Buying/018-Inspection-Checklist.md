@@ -52,7 +52,13 @@ A thorough inspection is the only way to ensure you are buying a reliable vehicl
 
 Review the photos in the listing first to spot obvious damage before driving to inspect.
 
+<div align="center">
+
 ![AUTO.AE Listing Photos](images/listing_page.png)
+
+<p><em>Figure 1: AUTO.AE Listing Photos</em></p>
+
+</div>
 
 ## Important tips
 

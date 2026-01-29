@@ -37,7 +37,13 @@ Trust is currency. On AUTO.AE, specific signals help you identify reliable users
 
 Trust signals appear on the listing header.
 
+<div align="center">
+
 ![AUTO.AE Showroom Profile](images/showroom_profile_page.png)
+
+<p><em>Figure 1: AUTO.AE Showroom Profile</em></p>
+
+</div>
 
 ## Important tips
 

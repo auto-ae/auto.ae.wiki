@@ -37,7 +37,13 @@ Your data is valuable. AUTO.AE collects specific information to make the platfor
 
 The full policy is available in the footer.
 
+<div align="center">
+
 ![AUTO.AE Privacy Policy](images/privacy_policy_dark.png)
+
+<p><em>Figure 1: AUTO.AE Privacy Policy</em></p>
+
+</div>
 
 ## Important tips
 

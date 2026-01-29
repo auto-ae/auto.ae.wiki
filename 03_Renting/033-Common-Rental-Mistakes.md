@@ -37,7 +37,13 @@ Renting a car should be stress-free, but lack of preparation can lead to fines, 
 
 Always verify the car condition and terms on the listing page.
 
+<div align="center">
+
 ![AUTO.AE Rental Listing](images/rental_listing_page.png)
+
+<p><em>Figure 1: AUTO.AE Rental Listing</em></p>
+
+</div>
 
 ## Important tips
 

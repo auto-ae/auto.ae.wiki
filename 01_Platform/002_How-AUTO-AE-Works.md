@@ -50,7 +50,13 @@ This page explains the mechanics of the platform:
 
 The search interface allows precise filtering to find exactly what you need.
 
+<div align="center">
+
 ![AUTO.AE Search Interface showing listings and filters](images/search_interface.png)
+
+<p><em>Figure 1: AUTO.AE Search Interface showing listings and filters</em></p>
+
+</div>
 
 ## Important tips
 

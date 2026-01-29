@@ -37,7 +37,13 @@ Even professional dealers make mistakes on their digital profiles. These errors 
 
 A clean profile has only active, priced cars.
 
+<div align="center">
+
 ![AUTO.AE Showroom Profile](images/showroom_profile_page.png)
+
+<p><em>Figure 1: AUTO.AE Showroom Profile</em></p>
+
+</div>
 
 ## Important tips
 

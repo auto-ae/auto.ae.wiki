@@ -37,7 +37,13 @@ Unlike private sellers who prefer chat, dealerships are businesses equipped with
 
 The contact buttons are prominent on every dealer listing.
 
+<div align="center">
+
 ![AUTO.AE Contact Options](images/showroom_profile_page.png)
+
+<p><em>Figure 1: AUTO.AE Contact Options</em></p>
+
+</div>
 
 ## Important tips
 

@@ -44,7 +44,13 @@ The AUTO.AE Marketplace is a hybrid ecosystem that combines the inventory of pro
 
 The [Showrooms](https://auto.ae/showroom/) section gathers all professional dealers in one place.
 
+<div align="center">
+
 ![AUTO.AE [Showrooms](https://auto.ae/showroom/) Section](images/[showrooms](https://auto.ae/showroom/)_page.png)
+
+<p><em>Figure 1: AUTO.AE [Showrooms</em></p>
+
+</div>
 
 ## 1. The Sales Marketplace
 

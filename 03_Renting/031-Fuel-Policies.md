@@ -38,7 +38,13 @@ Fuel policy determines how much petrol the car should have when you pick it up a
 
 The car's description often mentions the fuel efficiency or engine type.
 
+<div align="center">
+
 ![AUTO.AE Rental Listing](images/rental_listing_page.png)
+
+<p><em>Figure 1: AUTO.AE Rental Listing</em></p>
+
+</div>
 
 ## Important tips
 

@@ -37,7 +37,13 @@ Cars rarely change drastically every year. Instead, they go through "Generations
 
 The timeline clearly shows how the car evolved over decades.
 
+<div align="center">
+
 ![AUTO.AE Car Generations](images/[catalog](https://auto.ae/catalog/)_model_page.png)
+
+<p><em>Figure 1: AUTO.AE Car Generations</em></p>
+
+</div>
 
 ## Important tips
 

@@ -37,7 +37,13 @@ The internet is safe, but car deals happen in the real world. Meeting a stranger
 
 Use the in-app map to find public landmarks.
 
+<div align="center">
+
 ![AUTO.AE Dealer Locations](images/showroom_profile_page.png)
+
+<p><em>Figure 1: AUTO.AE Dealer Locations</em></p>
+
+</div>
 
 ## Important tips
 

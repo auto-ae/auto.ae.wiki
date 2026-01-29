@@ -43,7 +43,13 @@ The search interface allows quick sorting by:
    - **Price**: Low to High / High to Low.
    - **Publication Date**: New to Old / Old to New.
 
+<div align="center">
+
 ![AUTO.AE VIP Filters](images/vip_search_page.png)
+
+<p><em>Figure 1: AUTO.AE VIP Filters</em></p>
+
+</div>
 
 ## Important tips
 

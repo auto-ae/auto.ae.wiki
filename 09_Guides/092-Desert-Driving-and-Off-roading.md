@@ -38,7 +38,13 @@ One of the best parts of living in UAE is the desert. But driving on sand requir
 
 Off-roading is a popular weekend activity.
 
+<div align="center">
+
 ![AUTO.AE Blog](images/blog_main.png)
+
+<p><em>Figure 1: AUTO.AE Blog</em></p>
+
+</div>
 
 ## Important tips
 

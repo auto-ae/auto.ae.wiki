@@ -38,7 +38,13 @@ One of the biggest cost-saving opportunities on AUTO.AE is choosing the right re
 
 Price per day drops significantly for longer commitments.
 
+<div align="center">
+
 ![AUTO.AE Date Filter](images/rental_filter_dates.png)
+
+<p><em>Figure 1: AUTO.AE Date Filter</em></p>
+
+</div>
 
 ## Important tips
 

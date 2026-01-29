@@ -37,7 +37,13 @@ The AUTO.AE mobile app puts the entire car encyclopedia in your pocket. The mobi
 
 Mobile interface is streamlined for one-handed use.
 
+<div align="center">
+
 ![AUTO.AE Mobile App](images/app_download.png)
+
+<p><em>Figure 1: AUTO.AE Mobile App</em></p>
+
+</div>
 
 ## Important tips
 

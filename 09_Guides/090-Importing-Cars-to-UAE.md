@@ -38,7 +38,13 @@ Importing a car from the US, Japan, or Europe is popular due to cost savings. Ho
 
 Imported cars usually have square license plate brackets (US Spec).
 
+<div align="center">
+
 ![AUTO.AE Blog](images/blog_main.png)
+
+<p><em>Figure 1: AUTO.AE Blog</em></p>
+
+</div>
 
 ## Important tips
 

@@ -39,7 +39,13 @@ Buying a used car requires due diligence. Before you sign any papers or hand ove
 
 Check the "Details" section for key data points like Specs and Mileage.
 
+<div align="center">
+
 ![AUTO.AE Listing Details](images/listing_page.png)
+
+<p><em>Figure 1: AUTO.AE Listing Details</em></p>
+
+</div>
 
 ## Important tips
 

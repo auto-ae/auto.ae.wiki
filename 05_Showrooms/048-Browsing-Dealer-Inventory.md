@@ -37,7 +37,13 @@ When you are on a specific showroom's profile, you can search exclusively within
 
 The inventory list is clean and allows quick filtering.
 
+<div align="center">
+
 ![AUTO.AE Showroom Inventory](images/showroom_profile_page.png)
+
+<p><em>Figure 1: AUTO.AE Showroom Inventory</em></p>
+
+</div>
 
 ## Important tips
 

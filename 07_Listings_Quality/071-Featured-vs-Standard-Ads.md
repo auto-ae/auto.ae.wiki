@@ -38,7 +38,13 @@ When posting an ad, you have the option to boost it. "Featured" ads appear at th
 
 The "Color Highlighting" option draws the eye.
 
+<div align="center">
+
 ![AUTO.AE Promotion Options](images/add_listing_step2.png)
+
+<p><em>Figure 1: AUTO.AE Promotion Options</em></p>
+
+</div>
 
 ## Important tips
 

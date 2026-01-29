@@ -37,7 +37,13 @@ The AUTO.AE [Catalog](https://auto.ae/catalog/) is a comprehensive encyclopedia 
 
 The [Catalog](https://auto.ae/catalog/) home page presents a clean grid of car manufacturers and popular models.
 
+<div align="center">
+
 ![AUTO.AE Car Catalog](images/[catalog](https://auto.ae/catalog/)_main_page.png)
+
+<p><em>Figure 1: AUTO.AE Car Catalog</em></p>
+
+</div>
 
 ## Important tips
 
