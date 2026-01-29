@@ -48,13 +48,19 @@ On AUTO.AE, you can buy cars from two main types of sellers: Private Individuals
 
 ## Visual example
 
-Dealer profiles are comprehensive, showing location, reviews, and total ads.
+Dealer profiles are comprehensive, showing location and total ads, while private sellers have a simpler profile.
 
 <div align="center">
 
-!AUTO.AE Dealer Profile
+![AUTO.AE Dealer Profile](images/showroom_profile_page.png)
 
-<p><em>Figure 1: AUTO.AE Dealer Profile</em></p>
+<p><em>Figure 1: Dealer Profile (Pupil of Fate Motors)</em></p>
+
+<br>
+
+![AUTO.AE Private Seller Profile](images/private_seller_profile.png)
+
+<p><em>Figure 2: Private Seller Profile (Bulat)</em></p>
 
 </div>
 

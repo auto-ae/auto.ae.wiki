@@ -38,13 +38,13 @@ Finding the right car on AUTO.AE is designed to be intuitive and fast. The platf
 
 ## Visual example
 
-The search bar and filters are central to the buying experience.
+High-quality listings provide all the details you need.
 
 <div align="center">
 
-![AUTO.AE Search Interface](images/search_interface.png)
+![AUTO.AE Listing Page](images/listing_page.png)
 
-<p><em>Figure 1: AUTO.AE Search Interface</em></p>
+<p><em>Figure 1: Example of a Premium Listing (Pupil of Fate Motors)</em></p>
 
 </div>
 
