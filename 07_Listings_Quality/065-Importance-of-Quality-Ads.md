@@ -39,7 +39,7 @@ A comparison of a "Good Ad" vs "Bad Ad" concept.
 
 <div align="center">
 
-![AUTO.AE Add Listing](images/add_listing_step2.png)
+!AUTO.AE Add Listing
 
 <p><em>Figure 1: AUTO.AE Add Listing</em></p>
 

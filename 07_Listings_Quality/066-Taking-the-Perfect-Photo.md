@@ -46,7 +46,7 @@ The upload screen encourages you to add multiple photos.
 
 <div align="center">
 
-![AUTO.AE Add Photos](images/add_listing_step2.png)
+!AUTO.AE Add Photos
 
 <p><em>Figure 1: AUTO.AE Add Photos</em></p>
 

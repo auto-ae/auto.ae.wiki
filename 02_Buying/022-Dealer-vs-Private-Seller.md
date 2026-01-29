@@ -52,7 +52,7 @@ Dealer profiles are comprehensive, showing location, reviews, and total ads.
 
 <div align="center">
 
-![AUTO.AE Dealer Profile](images/showroom_profile_page.png)
+!AUTO.AE Dealer Profile
 
 <p><em>Figure 1: AUTO.AE Dealer Profile</em></p>
 

@@ -54,7 +54,7 @@ Review the photos in the listing first to spot obvious damage before driving to 
 
 <div align="center">
 
-![AUTO.AE Listing Photos](images/listing_page.png)
+!AUTO.AE Listing Photos
 
 <p><em>Figure 1: AUTO.AE Listing Photos</em></p>
 

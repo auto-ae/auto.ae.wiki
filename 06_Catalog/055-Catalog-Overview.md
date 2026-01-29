@@ -39,7 +39,7 @@ The [Catalog](https://auto.ae/catalog/) home page presents a clean grid of car m
 
 <div align="center">
 
-![AUTO.AE Car Catalog](images/[catalog](https://auto.ae/catalog/)_main_page.png)
+!AUTO.AE Car Catalog_main_page.png)
 
 <p><em>Figure 1: AUTO.AE Car Catalog</em></p>
 

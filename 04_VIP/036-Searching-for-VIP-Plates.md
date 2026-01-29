@@ -45,7 +45,7 @@ The search interface allows quick sorting by:
 
 <div align="center">
 
-![AUTO.AE VIP Filters](images/vip_search_page.png)
+!AUTO.AE VIP Filters
 
 <p><em>Figure 1: AUTO.AE VIP Filters</em></p>
 

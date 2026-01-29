@@ -39,7 +39,7 @@ Turbo ads have special badges.
 
 <div align="center">
 
-![AUTO.AE Turbo Options](images/add_listing_step2.png)
+!AUTO.AE Turbo Options
 
 <p><em>Figure 1: AUTO.AE Turbo Options</em></p>
 

@@ -42,7 +42,7 @@ A detailed description field is available during the listing process.
 
 <div align="center">
 
-![AUTO.AE Description Field](images/sell_car_form_vin.png)
+!AUTO.AE Description Field
 
 <p><em>Figure 1: AUTO.AE Description Field</em></p>
 

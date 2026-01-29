@@ -39,7 +39,7 @@ Fine payment portals often show the location and time of the offense.
 
 <div align="center">
 
-![AUTO.AE Blog](images/blog_main.png)
+!AUTO.AE Blog
 
 <p><em>Figure 1: AUTO.AE Blog</em></p>
 

@@ -40,7 +40,7 @@ The listing shows the exact price and sellers contact info.
 
 <div align="center">
 
-![AUTO.AE VIP Listing](images/vip_listing_page.png)
+!AUTO.AE VIP Listing
 
 <p><em>Figure 1: AUTO.AE VIP Listing</em></p>
 

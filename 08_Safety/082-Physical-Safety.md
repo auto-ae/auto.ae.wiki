@@ -39,7 +39,7 @@ Use the in-app map to find public landmarks.
 
 <div align="center">
 
-![AUTO.AE Dealer Locations](images/showroom_profile_page.png)
+!AUTO.AE Dealer Locations
 
 <p><em>Figure 1: AUTO.AE Dealer Locations</em></p>
 

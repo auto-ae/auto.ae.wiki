@@ -40,7 +40,7 @@ The mileage limit is clearly stated on the car card.
 
 <div align="center">
 
-![AUTO.AE Rental Mileage](images/rental_listing_page.png)
+!AUTO.AE Rental Mileage
 
 <p><em>Figure 1: AUTO.AE Rental Mileage</em></p>
 

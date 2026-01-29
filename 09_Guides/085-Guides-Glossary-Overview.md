@@ -39,7 +39,7 @@ The AUTO.AE blog regularly updates users on new regulations.
 
 <div align="center">
 
-![AUTO.AE Blog](images/blog_main.png)
+!AUTO.AE Blog
 
 <p><em>Figure 1: AUTO.AE Blog</em></p>
 

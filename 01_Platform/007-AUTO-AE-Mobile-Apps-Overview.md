@@ -44,7 +44,7 @@ The app is available on all major app stores.
 
 <div align="center">
 
-![AUTO.AE on Google Play Store](images/app_download.png)
+!AUTO.AE on Google Play Store
 
 <p><em>Figure 1: AUTO.AE on Google Play Store</em></p>
 

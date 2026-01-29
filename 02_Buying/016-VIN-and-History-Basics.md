@@ -44,7 +44,7 @@ The VIN is often listed under the "Specifications" or "Details" tab. Note that o
 
 <div align="center">
 
-![AUTO.AE Specs and VIN Location](images/listing_specs_main.png)
+!AUTO.AE Specs and VIN Location
 
 <p><em>Figure 1: AUTO.AE Specs and VIN Location</em></p>
 

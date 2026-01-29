@@ -40,7 +40,7 @@ High-value plates listed on AUTO.AE often show stable or increasing asking price
 
 <div align="center">
 
-![AUTO.AE VIP Search](images/vip_search_page.png)
+!AUTO.AE VIP Search
 
 <p><em>Figure 1: AUTO.AE VIP Search</em></p>
 

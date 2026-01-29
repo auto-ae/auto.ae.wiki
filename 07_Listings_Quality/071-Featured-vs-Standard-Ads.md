@@ -40,7 +40,7 @@ The "Color Highlighting" option draws the eye.
 
 <div align="center">
 
-![AUTO.AE Promotion Options](images/add_listing_step2.png)
+!AUTO.AE Promotion Options
 
 <p><em>Figure 1: AUTO.AE Promotion Options</em></p>
 

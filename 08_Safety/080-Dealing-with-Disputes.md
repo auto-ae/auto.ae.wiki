@@ -39,7 +39,7 @@ Keep your conversations inside the app for evidence.
 
 <div align="center">
 
-![AUTO.AE Privacy Policy](images/privacy_policy_dark.png)
+!AUTO.AE Privacy Policy
 
 <p><em>Figure 1: AUTO.AE Privacy Policy</em></p>
 

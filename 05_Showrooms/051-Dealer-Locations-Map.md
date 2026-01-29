@@ -40,7 +40,7 @@ The map integration is seamless on both mobile and desktop.
 
 <div align="center">
 
-![AUTO.AE Showroom Profile](images/showroom_profile_page.png)
+!AUTO.AE Showroom Profile
 
 <p><em>Figure 1: AUTO.AE Showroom Profile</em></p>
 

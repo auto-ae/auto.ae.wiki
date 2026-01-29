@@ -40,7 +40,7 @@ Sellers can upload a graphic of the plate design to attract more buyers.
 
 <div align="center">
 
-![AUTO.AE Sell Page](images/vip_listing_page.png)
+!AUTO.AE Sell Page
 
 <p><em>Figure 1: AUTO.AE Sell Page</em></p>
 

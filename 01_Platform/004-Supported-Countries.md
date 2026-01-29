@@ -43,7 +43,7 @@ The platform tailors listings to the local market.
 
 <div align="center">
 
-![AUTO.AE Country Selection](images/country_list.png)
+!AUTO.AE Country Selection
 
 <p><em>Figure 1: AUTO.AE Country Selection</em></p>
 

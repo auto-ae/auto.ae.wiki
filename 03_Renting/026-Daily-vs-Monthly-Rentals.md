@@ -40,7 +40,7 @@ Price per day drops significantly for longer commitments.
 
 <div align="center">
 
-![AUTO.AE Date Filter](images/rental_filter_dates.png)
+!AUTO.AE Date Filter
 
 <p><em>Figure 1: AUTO.AE Date Filter</em></p>
 

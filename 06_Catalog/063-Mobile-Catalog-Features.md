@@ -39,7 +39,7 @@ Mobile interface is streamlined for one-handed use.
 
 <div align="center">
 
-![AUTO.AE Mobile App](images/app_download.png)
+!AUTO.AE Mobile App
 
 <p><em>Figure 1: AUTO.AE Mobile App</em></p>
 

@@ -41,7 +41,7 @@ Agree on the price using the chat or phone before meeting for the transfer.
 
 <div align="center">
 
-![AUTO.AE Price section](images/listing_page.png)
+!AUTO.AE Price section
 
 <p><em>Figure 1: AUTO.AE Price section</em></p>
 

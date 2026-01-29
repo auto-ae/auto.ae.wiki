@@ -40,7 +40,7 @@ Detailed data helps you understand what you are buying.
 
 <div align="center">
 
-![AUTO.AE Specs](images/[catalog](https://auto.ae/catalog/)_specs_main.png)
+!AUTO.AE Specs_specs_main.png)
 
 <p><em>Figure 1: AUTO.AE Specs</em></p>
 

@@ -45,7 +45,7 @@ Use the price of similar cars in the search results to back up your offer.
 
 <div align="center">
 
-![AUTO.AE Search Results](images/search_interface.png)
+!AUTO.AE Search Results
 
 <p><em>Figure 1: AUTO.AE Search Results</em></p>
 

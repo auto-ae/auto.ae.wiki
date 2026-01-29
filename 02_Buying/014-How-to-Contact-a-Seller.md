@@ -43,7 +43,7 @@ Contact buttons are always prominent on the listing.
 
 <div align="center">
 
-![AUTO.AE Contact Options](images/listing_contact_options.png)
+!AUTO.AE Contact Options
 
 <p><em>Figure 1: AUTO.AE Contact Options</em></p>
 

@@ -41,7 +41,7 @@ Terms regarding insurance are often detailed in the description.
 
 <div align="center">
 
-![AUTO.AE Rental Listing](images/rental_listing_page.png)
+!AUTO.AE Rental Listing
 
 <p><em>Figure 1: AUTO.AE Rental Listing</em></p>
 

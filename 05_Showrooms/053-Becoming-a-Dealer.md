@@ -40,7 +40,7 @@ Registered dealers get a dedicated "My Ads" dashboard with analytics.
 
 <div align="center">
 
-![AUTO.AE Dealer Dashboard](images/showroom_profile_page.png)
+!AUTO.AE Dealer Dashboard
 
 <p><em>Figure 1: AUTO.AE Dealer Dashboard</em></p>
 

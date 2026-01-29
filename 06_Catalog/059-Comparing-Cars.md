@@ -12,7 +12,7 @@ Making the right choice often comes down to comparing the fine details. While AU
 
 <div align="center">
 
-![AUTO.AE Car Comparison](images/[catalog](https://auto.ae/catalog/)_comparison_page.png)
+!AUTO.AE Car Comparison_comparison_page.png)
 
 <p><em>Figure 1: AUTO.AE Car Comparison</em></p>
 

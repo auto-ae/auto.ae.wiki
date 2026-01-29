@@ -40,7 +40,7 @@ The color and layout of the plate immediately identify its Emirate.
 
 <div align="center">
 
-![AUTO.AE VIP Search](images/vip_search_page.png)
+!AUTO.AE VIP Search
 
 <p><em>Figure 1: AUTO.AE VIP Search</em></p>
 

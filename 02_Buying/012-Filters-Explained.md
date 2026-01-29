@@ -44,7 +44,7 @@ Filters allow you to target specific specs like "GCC" or "Warranty".
 
 <div align="center">
 
-![AUTO.AE Filters Panel](image: search_interface.png)
+!AUTO.AE Filters Panel
 
 <p><em>Figure 1: AUTO.AE Filters Panel</em></p>
 

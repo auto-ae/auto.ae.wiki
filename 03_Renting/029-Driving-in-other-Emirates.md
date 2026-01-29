@@ -40,7 +40,7 @@ Check the "Mileage Limit" on the listing before planning a long trip.
 
 <div align="center">
 
-![AUTO.AE Rental Mileage](images/rental_listing_page.png)
+!AUTO.AE Rental Mileage
 
 <p><em>Figure 1: AUTO.AE Rental Mileage</em></p>
 

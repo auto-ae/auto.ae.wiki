@@ -41,7 +41,7 @@ The blocked amount varies by car class (Economy vs Luxury).
 
 <div align="center">
 
-![AUTO.AE Rental Conditions](images/rental_deposit_conditions.png)
+!AUTO.AE Rental Conditions
 
 <p><em>Figure 1: AUTO.AE Rental Conditions</em></p>
 

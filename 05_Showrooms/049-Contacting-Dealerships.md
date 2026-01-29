@@ -39,7 +39,7 @@ The contact buttons are prominent on every dealer listing.
 
 <div align="center">
 
-![AUTO.AE Contact Options](images/showroom_profile_page.png)
+!AUTO.AE Contact Options
 
 <p><em>Figure 1: AUTO.AE Contact Options</em></p>
 

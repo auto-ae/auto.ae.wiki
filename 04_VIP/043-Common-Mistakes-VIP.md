@@ -39,7 +39,7 @@ Always verify the exact Code and Number on the official listing.
 
 <div align="center">
 
-![AUTO.AE VIP Listing](images/vip_listing_page.png)
+!AUTO.AE VIP Listing
 
 <p><em>Figure 1: AUTO.AE VIP Listing</em></p>
 

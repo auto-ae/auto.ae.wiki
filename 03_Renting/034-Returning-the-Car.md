@@ -41,7 +41,7 @@ Coordinate the return time via the "Messages" or WhatsApp.
 
 <div align="center">
 
-![AUTO.AE Messages](images/rental_listing_page.png)
+!AUTO.AE Messages
 
 <p><em>Figure 1: AUTO.AE Messages</em></p>
 

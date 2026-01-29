@@ -39,7 +39,7 @@ The dashboard gives you full control.
 
 <div align="center">
 
-![AUTO.AE My Ads](images/add_listing_step2.png)
+!AUTO.AE My Ads
 
 <p><em>Figure 1: AUTO.AE My Ads</em></p>
 

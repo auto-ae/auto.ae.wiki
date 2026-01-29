@@ -39,7 +39,7 @@ The [Catalog](https://auto.ae/catalog/) has "Reviews" and "Specs". The Marketpla
 
 <div align="center">
 
-![AUTO.AE Navigation](images/[catalog](https://auto.ae/catalog/)_main_page.png)
+!AUTO.AE Navigation_main_page.png)
 
 <p><em>Figure 1: AUTO.AE Navigation</em></p>
 

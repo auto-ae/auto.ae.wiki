@@ -40,7 +40,7 @@ The Specs table lists these acronyms clearly.
 
 <div align="center">
 
-![AUTO.AE Specs](images/[catalog](https://auto.ae/catalog/)_specs_engine.png)
+!AUTO.AE Specs_specs_engine.png)
 
 <p><em>Figure 1: AUTO.AE Specs</em></p>
 
