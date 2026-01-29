@@ -22,10 +22,11 @@ The financial transaction is the riskiest part of buying a car. Understanding ho
 - Avoiding deposit scams
 
 ## Key concepts explained
-
-- **Refundable Deposit**: Money paid to reserve the car, which should be returned if the car fails inspection (get this in writing).
-- **RTA Transfer**: The official ownership transfer at the Roads and Transport Authority.
-- **Manager's Cheque**: A guaranteed bank cheque, often safer than carrying large amounts of cash.
+| Term | Definition |
+| :--- | :--- |
+| **Refundable Deposit** | Money paid to reserve the car, which should be returned if the car fails inspection (get this in writing). |
+| **RTA Transfer** | The official ownership transfer at the Roads and Transport Authority. |
+| **Manager's Cheque** | A guaranteed bank cheque, often safer than carrying large amounts of cash. |
 
 ## Step-by-step guide
 

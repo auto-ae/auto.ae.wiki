@@ -22,10 +22,11 @@ If you prefer to browse cars physically, the best way is to visit a showroom hub
 - Sorting by Inventory size
 
 ## Key concepts explained
-
-- **Al Aweer (DAZ)**: The main used car market in Dubai.
-- **Souq Al Haraj**: The main market in Sharjah.
-- **Motor World**: The main market in Abu Dhabi.
+| Term | Definition |
+| :--- | :--- |
+| **Al Aweer (DAZ)** | The main used car market in Dubai. |
+| **Souq Al Haraj** | The main market in Sharjah. |
+| **Motor World** | The main market in Abu Dhabi. |
 
 ## Step-by-step guide
 

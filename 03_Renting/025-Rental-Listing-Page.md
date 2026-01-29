@@ -22,10 +22,11 @@ A rental listing on AUTO.AE is different from a sale listing. It focuses on the 
 - Mileage limits
 
 ## Key concepts explained
-
-- **Mileage Limit**: The maximum distance you can drive per day (e.g., 250 km). Extra km are charged separately.
-- **Minimum Age**: most companies require the driver to be 21+ or 25+ for luxury cars.
-- **Delivery**: Whether the company brings the car to you or you pick it up.
+| Term | Definition |
+| :--- | :--- |
+| **Mileage Limit** | The maximum distance you can drive per day (e.g., 250 km). Extra km are charged separately. |
+| **Minimum Age** | most companies require the driver to be 21+ or 25+ for luxury cars. |
+| **Delivery** | Whether the company brings the car to you or you pick it up. |
 
 ## Step-by-step guide
 

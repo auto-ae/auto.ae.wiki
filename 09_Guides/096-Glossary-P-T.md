@@ -6,25 +6,35 @@ A dictionary of common terms you will hear in the UAE car market.
 
 ## Terms
 
-### P
+#
+
+## P
 - **Passing**: The act of passing the annual RTA inspection. "Car has passing paper".
 - **Premium**: The cost of the insurance policy.
 - **Third Party**: Basic insurance covering only the other person.
 
-### Q
+#
+
+## Q
 - **Quote**: An estimated price for insurance or repairs.
 
-### R
+#
+
+## R
 - **Renewal**: The annual process of updating registration/insurance.
 - **Resale Value**: How much cash you can get when you sell the car. Toyota/Nissan have high resale.
 - **Roadside Assistance**: Service that comes to help if you break down (Towing/Battery).
 
-### S
+#
+
+## S
 - **Salik**: Dubai's automated toll gate system.
 - **Salvage**: A car that was written off by insurance (usually in USA) and repaired cheaply. Avoid.
 - **SUV**: Sport Utility Vehicle. The most popular body type in UAE.
 
-### T
+#
+
+## T
 - **Tasjeel**: Official RTA vehicle testing partner.
 - **Total Loss**: When repair cost > car value.
 - **Transfer**: Moving ownership from Seller to Buyer at the RTA.

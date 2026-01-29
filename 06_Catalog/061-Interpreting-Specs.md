@@ -22,10 +22,11 @@ Car specifications can be confusing if you aren't an engineer. This page breaks 
 - Transmission types (CVT, AT, DCT)
 
 ## Key concepts explained
-
-- **Horsepower (HP)**: How fast you can hit the top speed. High HP = Good for highways.
-- **Torque (Nm)**: How fast you accelerate from a stop. High Torque = Good for city driving and towing.
-- **CVT**: A "gearless" transmission focused on fuel economy. Detailed in specs as "Continuously Variable".
+| Term | Definition |
+| :--- | :--- |
+| **Horsepower (HP)** | How fast you can hit the top speed. High HP = Good for highways. |
+| **Torque (Nm)** | How fast you accelerate from a stop. High Torque = Good for city driving and towing. |
+| **CVT** | A "gearless" transmission focused on fuel economy. Detailed in specs as "Continuously Variable". |
 
 ## Step-by-step guide
 

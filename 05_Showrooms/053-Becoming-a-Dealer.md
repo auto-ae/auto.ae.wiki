@@ -22,9 +22,10 @@ If you own a car dealership in the UAE, listing on AUTO.AE can significantly boo
 - Benefits (Dashboard, Analytics)
 
 ## Key concepts explained
-
-- **Trade License**: You must have a valid commercial license for "Car Trading" issued by a UAE Economic Department.
-- **DED Code**: The specific activity code on your license (e.g., "Used Cars Trading").
+| Term | Definition |
+| :--- | :--- |
+| **Trade License** | You must have a valid commercial license for "Car Trading" issued by a UAE Economic Department. |
+| **DED Code** | The specific activity code on your license (e.g., "Used Cars Trading"). |
 
 ## Step-by-step guide
 

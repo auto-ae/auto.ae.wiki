@@ -22,12 +22,13 @@ AUTO.AE provides advanced filters to help buyers sort through thousands of listi
 - Status filters (Warranty, Finance)
 
 ## Key concepts explained
-
-- **Generation**: Refers to the production cycle of a model (e.g., Land Cruiser 300 Series vs. 200 Series).
-- **Specs**: The market the car was built for (GCC, US, China). This describes technical features, not legality.
-- **Swap allowed**: Checkbox to find sellers willing to trade cars.
-- **Export Only**: A legal status checkbox. These cars cannot be registered in the UAE and are sold strictly for export.
-- **Under Warranty**: Filter for cars that still have a valid manufacturer or dealer warranty.
+| Term | Definition |
+| :--- | :--- |
+| **Generation** | Refers to the production cycle of a model (e.g., Land Cruiser 300 Series vs. 200 Series). |
+| **Specs** | The market the car was built for (GCC, US, China). This describes technical features, not legality. |
+| **Swap allowed** | Checkbox to find sellers willing to trade cars. |
+| **Export Only** | A legal status checkbox. These cars cannot be registered in the UAE and are sold strictly for export. |
+| **Under Warranty** | Filter for cars that still have a valid manufacturer or dealer warranty. |
 
 ## Step-by-step guide
 

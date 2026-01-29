@@ -22,10 +22,11 @@ Each of the 7 Emirates has its own licensing system. A "Code A" in Dubai is tota
 - Other Emirates systems
 
 ## Key concepts explained
-
-- **Dubai**: Uses Letters (A-Z) and now Double Letters (AA, BB). Code A is the oldest and most prestigious.
-- **Abu Dhabi**: Primarily uses "Category" numbers (e.g., Category 5 is the standard red band).
-- **Sharjah**: Uses Categories (1, 2, 3). Category 1 is the oldest/most expensive.
+| Term | Definition |
+| :--- | :--- |
+| **Dubai** | Uses Letters (A-Z) and now Double Letters (AA, BB). Code A is the oldest and most prestigious. |
+| **Abu Dhabi** | Primarily uses "Category" numbers (e.g., Category 5 is the standard red band). |
+| **Sharjah** | Uses Categories (1, 2, 3). Category 1 is the oldest/most expensive. |
 
 ## Step-by-step guide
 

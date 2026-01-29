@@ -22,9 +22,10 @@ Even experienced car buyers can make mistakes. The GCC market has specific nuanc
 - Financial errors
 
 ## Key concepts explained
-
-- **Impulse Buying**: Buying a car on the spot because it "looks nice" without checking history.
-- **US Specs Fraud**: Believing a cheap US import has "no accidents" without checking the VIN.
+| Term | Definition |
+| :--- | :--- |
+| **Impulse Buying** | Buying a car on the spot because it "looks nice" without checking history. |
+| **US Specs Fraud** | Believing a cheap US import has "no accidents" without checking the VIN. |
 
 ## Step-by-step guide
 

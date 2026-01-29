@@ -22,10 +22,11 @@ Understanding rental insurance is crucial to avoiding huge bills in case of an a
 - The "Excess" fee explained
 
 ## Key concepts explained
-
-- **Basic Insurance**: Covers damage to third parties and the car, but you must pay an "Excess" (e.g., 1500 AED) if the accident is your fault or "unknown" (hit and run).
-- **CDW (Collision Damage Waiver)**: An optional extra you pay per day to reduce the Excess to zero.
-- **Police Report**: A mandatory document for ANY accident in the UAE. Insurance pays nothing without it.
+| Term | Definition |
+| :--- | :--- |
+| **Basic Insurance** | Covers damage to third parties and the car, but you must pay an "Excess" (e.g., 1500 AED) if the accident is your fault or "unknown" (hit and run). |
+| **CDW (Collision Damage Waiver)** | An optional extra you pay per day to reduce the Excess to zero. |
+| **Police Report** | A mandatory document for ANY accident in the UAE. Insurance pays nothing without it. |
 
 ## Step-by-step guide
 

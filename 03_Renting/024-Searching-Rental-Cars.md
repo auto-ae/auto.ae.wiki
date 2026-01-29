@@ -22,10 +22,11 @@ Searching for a rental car on AUTO.AE is similar to buying. You can find cars ba
 - Finding "No Deposit" offers
 
 ## Key concepts explained
-
-- **Daily Rate**: The cost per 24 hours.
-- **Monthly Rate**: A significantly discounted rate for long-term rentals (often 30-50% cheaper per day).
-- **No Deposit**: Specialized listings where trust or insurance simplifies the requirement (rare but exists).
+| Term | Definition |
+| :--- | :--- |
+| **Daily Rate** | The cost per 24 hours. |
+| **Monthly Rate** | A significantly discounted rate for long-term rentals (often 30-50% cheaper per day). |
+| **No Deposit** | Specialized listings where trust or insurance simplifies the requirement (rare but exists). |
 
 ## Step-by-step guide
 

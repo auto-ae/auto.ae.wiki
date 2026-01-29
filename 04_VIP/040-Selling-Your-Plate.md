@@ -22,9 +22,10 @@ If you own a special number, you can sell it on AUTO.AE to thousand of collector
 - Closing the deal
 
 ## Key concepts explained
-
-- **Retention**: If the plate is currently on a car, you must first "Retain" it (remove it from the car) at the RTA before you can sell it.
-- **Digital Transfer**: Some modern transfers can be done via the Ministry of Interior app if both parties have UAE Pass (but physical meeting is safer for high value).
+| Term | Definition |
+| :--- | :--- |
+| **Retention** | If the plate is currently on a car, you must first "Retain" it (remove it from the car) at the RTA before you can sell it. |
+| **Digital Transfer** | Some modern transfers can be done via the Ministry of Interior app if both parties have UAE Pass (but physical meeting is safer for high value). |
 
 ## Step-by-step guide
 

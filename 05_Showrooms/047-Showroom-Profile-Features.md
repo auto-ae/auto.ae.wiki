@@ -23,10 +23,11 @@ Each registered dealership on AUTO.AE has a dedicated profile page. This page ac
 - Inventory Tabs (Buy a Car / License Plate)
 
 ## Key concepts explained
-
-- **Trade License**: Confirms the dealer has a physical presence.
-- **Location Map**: Integrated Google Maps link to help you drive there.
-- **Inventory Count**: Shows how many cars they currently have for sale.
+| Term | Definition |
+| :--- | :--- |
+| **Trade License** | Confirms the dealer has a physical presence. |
+| **Location Map** | Integrated Google Maps link to help you drive there. |
+| **Inventory Count** | Shows how many cars they currently have for sale. |
 
 ## Step-by-step guide
 

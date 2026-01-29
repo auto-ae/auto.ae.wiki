@@ -22,10 +22,11 @@ Once you select a specific generation and modification, you reach the "Tech Spec
 - Consumption data
 
 ## Key concepts explained
-
-- **Performance**: Acceleration and Top Speed data (where available).
-- **Dimensions**: Critical for checking if the car fits in your garage.
-- **Clearance**: Ground clearance is vital for UAE off-roading.
+| Term | Definition |
+| :--- | :--- |
+| **Performance** | Acceleration and Top Speed data (where available). |
+| **Dimensions** | Critical for checking if the car fits in your garage. |
+| **Clearance** | Ground clearance is vital for UAE off-roading. |
 
 ## Step-by-step guide
 

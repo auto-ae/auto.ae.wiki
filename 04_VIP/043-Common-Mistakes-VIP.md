@@ -22,9 +22,10 @@ The VIP plate market is high-stakes. A mistake here doesn't just mean a bad expe
 - Overvaluation traps
 
 ## Key concepts explained
-
-- **Certificate Validity**: Owning the physical plate means nothing. Only the RTA Ownership Certificate matters.
-- **Code Value**: "Code A" 12345 is worth significantly more than "Code S" 12345. Ignoring the code is a rookie mistake.
+| Term | Definition |
+| :--- | :--- |
+| **Certificate Validity** | Owning the physical plate means nothing. Only the RTA Ownership Certificate matters. |
+| **Code Value** | "Code A" 12345 is worth significantly more than "Code S" 12345. Ignoring the code is a rookie mistake. |
 
 ## Step-by-step guide
 
@@ -49,7 +50,7 @@ Always verify the exact Code and Number on the official listing.
 - **Forgetting VAT**: If buying from a company, 5% VAT applies.
 
 ## Useful links
-
+- [Official Website](https://auto.ae)
 - [RTA Fine Check](https://traffic.rta.ae/trfesrv/public_resources/revamp/common/public_request_service_info.do?entityId=-1&serviceCode=201&problemId=P501)
 
 ## Related pages

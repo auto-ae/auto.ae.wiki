@@ -22,9 +22,10 @@ Trust is currency. On AUTO.AE, specific signals help you identify reliable users
 - Account Age
 
 ## Key concepts explained
-
-- **Dealer Profile**: Professional dealers have a dedicated "Showroom" profile with logo and location map.
-- **Profile Age**: A user who joined "Today" is higher risk than a user who joined "5 Years Ago".
+| Term | Definition |
+| :--- | :--- |
+| **Dealer Profile** | Professional dealers have a dedicated "Showroom" profile with logo and location map. |
+| **Profile Age** | A user who joined "Today" is higher risk than a user who joined "5 Years Ago". |
 
 ## Step-by-step guide
 

@@ -22,10 +22,11 @@ The test drive is the moment of truth. It is not just about driving the car; it 
 - Speed bumps and steering
 
 ## Key concepts explained
-
-- **Cold Start**: Starting the car when the engine is completely cold.
-- **Hard Acceleration**: Pressing the pedal firmly to check for hesitation or smoke.
-- **Alignment**: Whether the car drives straight without pulling to one side.
+| Term | Definition |
+| :--- | :--- |
+| **Cold Start** | Starting the car when the engine is completely cold. |
+| **Hard Acceleration** | Pressing the pedal firmly to check for hesitation or smoke. |
+| **Alignment** | Whether the car drives straight without pulling to one side. |
 
 ## Step-by-step guide
 

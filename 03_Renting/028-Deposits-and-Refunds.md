@@ -22,10 +22,11 @@ The security deposit is a standard part of the rental process in the UAE. It pro
 - Refund timelines
 
 ## Key concepts explained
-
-- **Blocked Amount**: The money is not taken from your card but "frozen". It is released automatically if no fines are found.
-- **Traffic Fines**: In the UAE, fines (cameras, radars) go to the car owner (the rental company), who then charges you + an admin fee.
-- **Salik**: Toll gate charges are deducted from your deposit.
+| Term | Definition |
+| :--- | :--- |
+| **Blocked Amount** | The money is not taken from your card but "frozen". It is released automatically if no fines are found. |
+| **Traffic Fines** | In the UAE, fines (cameras, radars) go to the car owner (the rental company), who then charges you + an admin fee. |
+| **Salik** | Toll gate charges are deducted from your deposit. |
 
 ## Step-by-step guide
 

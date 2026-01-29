@@ -22,10 +22,11 @@ The transfer of a number plate is a formal government procedure. It must be done
 - Fees
 
 ## Key concepts explained
-
-- **Customer Service Center**: Main RTA centers (like Deira or Al Barsha) handle plate transfers.
-- **Smart App**: The MOI (Ministry of Interior) app allows digital transfers for some cases.
-- **Traffic File**: You must have a traffic file in the same Emirate as the plate to receive it.
+| Term | Definition |
+| :--- | :--- |
+| **Customer Service Center** | Main RTA centers (like Deira or Al Barsha) handle plate transfers. |
+| **Smart App** | The MOI (Ministry of Interior) app allows digital transfers for some cases. |
+| **Traffic File** | You must have a traffic file in the same Emirate as the plate to receive it. |
 
 ## Step-by-step guide
 
@@ -52,7 +53,7 @@ The listing details often mention if the plate is "Ready for Transfer".
 - **Forgetting IDs**: No transfer can happen without original Emirates IDs.
 
 ## Useful links
-
+- [Official Website](https://auto.ae)
 - [RTA Locations](https://www.rta.ae)
 
 ## Related pages

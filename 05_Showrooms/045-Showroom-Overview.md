@@ -22,9 +22,10 @@ Buying from a showroom often provides more security than a private sale. AUTO.AE
 - Types of showrooms
 
 ## Key concepts explained
-
-- **Registered Dealer**: A showroom that has submitted its trade license and official documents to AUTO.AE.
-- **Gray Market**: Dealers who import cars directly (e.g. from Canada or USA) outside the official agency channel. This is legal but affects warranty status.
+| Term | Definition |
+| :--- | :--- |
+| **Registered Dealer** | A showroom that has submitted its trade license and official documents to AUTO.AE. |
+| **Gray Market** | Dealers who import cars directly (e.g. from Canada or USA) outside the official agency channel. This is legal but affects warranty status. |
 
 ## Step-by-step guide
 

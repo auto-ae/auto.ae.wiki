@@ -22,10 +22,11 @@ Valuing a number plate is an art. Unlike cars which have a "Blue Book" value, pl
 - "Zero" significance
 
 ## Key concepts explained
-
-- **Zero**: A zero (0) in the number usually lowers the value compared to non-zero digits, unless it forms a pattern (e.g., 100).
-- **Pairs**: Numbers like "1122" or "5050" trade at a premium.
-- **Sandwich**: A number like "151" (digit-different-digit) is called a sandwich and is valuable.
+| Term | Definition |
+| :--- | :--- |
+| **Zero** | A zero (0) in the number usually lowers the value compared to non-zero digits, unless it forms a pattern (e.g., 100). |
+| **Pairs** | Numbers like "1122" or "5050" trade at a premium. |
+| **Sandwich** | A number like "151" (digit-different-digit) is called a sandwich and is valuable. |
 
 ## Step-by-step guide
 

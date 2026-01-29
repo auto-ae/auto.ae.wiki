@@ -22,9 +22,10 @@ The UAE has strictly enforced Cybercrime laws. Understanding them protects you f
 - Hacking/Unauthorized access
 
 ## Key concepts explained
-
-- **Defamation**: Insulting someone or damaging their reputation on social media/WhatsApp is a serious crime punishable by fines (up to 250k AED) and jail time.
-- **Privacy**: Recording a video of the seller without their consent is illegal.
+| Term | Definition |
+| :--- | :--- |
+| **Defamation** | Insulting someone or damaging their reputation on social media/WhatsApp is a serious crime punishable by fines (up to 250k AED) and jail time. |
+| **Privacy** | Recording a video of the seller without their consent is illegal. |
 
 ## Step-by-step guide
 
@@ -48,7 +49,7 @@ The Privacy Policy references local laws.
 - **Posting screenshots of chats**: Posting a private WhatsApp chat on public Facebook groups is a violation of privacy law.
 
 ## Useful links
-
+- [Official Website](https://auto.ae)
 - [eCrime Platform](https://ecrime.police.ae)
 
 ## Related pages

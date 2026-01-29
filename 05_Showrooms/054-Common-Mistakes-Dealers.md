@@ -22,9 +22,10 @@ Even professional dealers make mistakes on their digital profiles. These errors 
 - Response time
 
 ## Key concepts explained
-
-- **Ghost Listings**: Ads for cars that were sold weeks ago but left online to "attract calls". This frustrates buyers and leads to bad reviews.
-- **Price on Call**: Hiding the price prevents serious buyers from filtering your car.
+| Term | Definition |
+| :--- | :--- |
+| **Ghost Listings** | Ads for cars that were sold weeks ago but left online to "attract calls". This frustrates buyers and leads to bad reviews. |
+| **Price on Call** | Hiding the price prevents serious buyers from filtering your car. |
 
 ## Step-by-step guide
 

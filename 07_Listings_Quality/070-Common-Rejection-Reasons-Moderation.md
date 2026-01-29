@@ -22,9 +22,10 @@ AUTO.AE moderates listings to keep the marketplace clean. If your ad was rejecte
 - Incorrect Categories
 
 ## Key concepts explained
-
-- **Duplicate**: Posting the same car twice to get more views. This is banned.
-- **Watermarks**: Photos with giant "UsedCars.com" logos or phone numbers edited onto them are often rejected.
+| Term | Definition |
+| :--- | :--- |
+| **Duplicate** | Posting the same car twice to get more views. This is banned. |
+| **Watermarks** | Photos with giant "UsedCars.com" logos or phone numbers edited onto them are often rejected. |
 
 ## Step-by-step guide
 

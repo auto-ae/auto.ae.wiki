@@ -22,17 +22,22 @@ On AUTO.AE, you can buy cars from two main types of sellers: Private Individuals
 - Safety and reliability
 
 ## Key concepts explained
-
-- **Private Seller**: Typically selling their own used car. Lower price, no warranty, "sold as seen".
-- **Dealer**: Registered business. Higher price, often offers warranty, finance options, and trade-ins. Look for the "Showroom" badge.
+| Term | Definition |
+| :--- | :--- |
+| **Private Seller** | Typically selling their own used car. Lower price, no warranty, "sold as seen". |
+| **Dealer** | Registered business. Higher price, often offers warranty, finance options, and trade-ins. Look for the "Showroom" badge. |
 
 ## Step-by-step guide
 
-### Buying Private
+#
+
+## Buying Private
 - **Pros**: Cheaper, no VAT (usually), direct history from owner.
 - **Cons**: No warranty, risk of scams, cash only (usually).
 
-### Buying from Dealer
+#
+
+## Buying from Dealer
 - **Pros**: Consumer protection rights, easy finance arrangement, polished cars.
 - **Cons**: Higher price, admin fees, sales pressure.
 

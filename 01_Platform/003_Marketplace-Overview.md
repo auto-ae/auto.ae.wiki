@@ -22,15 +22,18 @@ The AUTO.AE Marketplace is a hybrid ecosystem that combines the inventory of pro
 - Trust markers for marketplace participants
 
 ## Key concepts explained
-
-- **Private Seller**: An individual selling their personal car. Usually offers a lower price but no warranty.
-- **Dealer (Showroom)**: A registered business. Often provides additional services like finance, insurance, and warranty.
-- **Unified Account**: You can use one login to buy, sell, and rent across the entire marketplace.
-- **Transaction Styles**: The flexibility to buy for Cash, Finance, or Rent.
+| Term | Definition |
+| :--- | :--- |
+| **Private Seller** | An individual selling their personal car. Usually offers a lower price but no warranty. |
+| **Dealer (Showroom)** | A registered business. Often provides additional services like finance, insurance, and warranty. |
+| **Unified Account** | You can use one login to buy, sell, and rent across the entire marketplace. |
+| **Transaction Styles** | The flexibility to buy for Cash, Finance, or Rent. |
 
 ## Step-by-step guide
 
-### Identifying Seller Type
+#
+
+## Identifying Seller Type
 1. **Browse Listings**: Open any car listing.
 2. **Check the Profile**: Look at the seller's name.
     - If it is a person's name (e.g., "Ahmed"), it is likely a Private Seller.

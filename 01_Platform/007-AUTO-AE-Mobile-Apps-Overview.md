@@ -22,10 +22,11 @@ AUTO.AE offers a feature-rich mobile application for iOS, Android, and Huawei de
 - How to download
 
 ## Key concepts explained
-
-- **Native App**: A dedicated application installed on your phone, faster and smoother than the mobile website.
-- **Push Notifications**: Instant alerts sent to your phone screen (e.g., when someone replies to your ad).
-- **Easy Photo Upload**: Use your phone's **Camera** or choose from the **Gallery** to add photos to your listing directly.
+| Term | Definition |
+| :--- | :--- |
+| **Native App** | A dedicated application installed on your phone, faster and smoother than the mobile website. |
+| **Push Notifications** | Instant alerts sent to your phone screen (e.g., when someone replies to your ad). |
+| **Easy Photo Upload** | Use your phone's **Camera** or choose from the **Gallery** to add photos to your listing directly. |
 
 ## Step-by-step guide
 
@@ -54,7 +55,7 @@ The app is available on all major app stores.
 - **Creating a new account**: You don't need a new account for the app; use the same login as the website.
 
 ## Useful links
-
+- [Official Website](https://auto.ae)
 - [Download on App Store](https://apps.apple.com/app/auto-ae-buy-sell-cars/id1645549622)
 - [Download on Google Play](https://play.google.com/store/apps/details?id=ae.auto)
 - [Download on AppGallery](https://appgallery.huawei.com/app/C112528747)

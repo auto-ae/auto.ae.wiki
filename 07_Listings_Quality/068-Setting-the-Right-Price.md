@@ -22,9 +22,10 @@ The number one reason cars don't sell is unrealistic pricing. Sentimentality has
 - Price drops
 
 ## Key concepts explained
-
-- **Market Value**: The price similar cars *actually sell* for, not what they are listed for.
-- **Buffer**: Adding 5-10% to your lowest price to allow the buyer to feel they "won" the negotiation.
+| Term | Definition |
+| :--- | :--- |
+| **Market Value** | The price similar cars *actually sell* for, not what they are listed for. |
+| **Buffer** | Adding 5-10% to your lowest price to allow the buyer to feel they "won" the negotiation. |
 
 ## Step-by-step guide
 

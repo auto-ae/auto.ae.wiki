@@ -22,10 +22,11 @@ Negotiation is a standard part of the car buying culture in the UAE and GCC. The
 - Closing the deal
 
 ## Key concepts explained
-
-- **Asking Price**: The price listed on AUTO.AE.
-- **Last Price**: The lowest price the seller is willing to accept (often asked too early by buyers).
-- **Cash Buyer**: Offering immediate payment, which is a strong negotiation lever.
+| Term | Definition |
+| :--- | :--- |
+| **Asking Price** | The price listed on AUTO.AE. |
+| **Last Price** | The lowest price the seller is willing to accept (often asked too early by buyers). |
+| **Cash Buyer** | Offering immediate payment, which is a strong negotiation lever. |
 
 ## Step-by-step guide
 

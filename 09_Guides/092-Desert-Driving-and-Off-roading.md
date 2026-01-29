@@ -22,9 +22,10 @@ One of the best parts of living in UAE is the desert. But driving on sand requir
 - Driving techniques
 
 ## Key concepts explained
-
-- **Deflation**: Lowering tire pressure to 12-15 PSI creates a wider "footprint", allowing the car to float on sand.
-- **Momentum**: Speed is your friend. If you stop on an incline, you get stuck.
+| Term | Definition |
+| :--- | :--- |
+| **Deflation** | Lowering tire pressure to 12-15 PSI creates a wider "footprint", allowing the car to float on sand. |
+| **Momentum** | Speed is your friend. If you stop on an incline, you get stuck. |
 
 ## Step-by-step guide
 
@@ -49,7 +50,7 @@ Off-roading is a popular weekend activity.
 - **Forgetting to inflate**: Driving on tarmac with 15 PSI tires destroys them in kilometers. Inflate as soon as you exit the sand.
 
 ## Useful links
-
+- [Official Website](https://auto.ae)
 - [Offroad Clubs UAE](https://www.meetup.com)
 
 ## Related pages

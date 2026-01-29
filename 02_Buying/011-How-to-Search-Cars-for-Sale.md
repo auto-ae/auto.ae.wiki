@@ -22,10 +22,11 @@ Finding the right car on AUTO.AE is designed to be intuitive and fast. The platf
 - Sorting results
 
 ## Key concepts explained
-
-- **Quick Search**: Using the main search bar to type a specific model (e.g., "Camry").
-- **Category Icons**: Selecting "SUV", "Sedan", or specific brands directly from the homepage.
-- **Listing Count**: The number displayed (e.g., "19,031 offers") showing how many cars match your criteria.
+| Term | Definition |
+| :--- | :--- |
+| **Quick Search** | Using the main search bar to type a specific model (e.g., "Camry"). |
+| **Category Icons** | Selecting "SUV", "Sedan", or specific brands directly from the homepage. |
+| **Listing Count** | The number displayed (e.g., "19,031 offers") showing how many cars match your criteria. |
 
 ## Step-by-step guide
 

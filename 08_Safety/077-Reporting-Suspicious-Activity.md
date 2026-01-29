@@ -22,9 +22,10 @@ Community reporting is the fastest way to remove scammers. If you see a fake ad 
 - Examples of reportable content
 
 ## Key concepts explained
-
-- **Flagging**: Sending a listing to the moderation team for review.
-- **Block**: Stopping a user from messaging you again.
+| Term | Definition |
+| :--- | :--- |
+| **Flagging** | Sending a listing to the moderation team for review. |
+| **Block** | Stopping a user from messaging you again. |
 
 ## Step-by-step guide
 

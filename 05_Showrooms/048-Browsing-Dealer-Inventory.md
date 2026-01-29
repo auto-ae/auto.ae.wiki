@@ -22,9 +22,10 @@ When you are on a specific showroom's profile, you can search exclusively within
 - Category tabs
 
 ## Key concepts explained
-
-- **In-Store Search**: A search bar that filters *only* the current dealer's cars, not the whole site.
-- **Categories**: Tabs separating "Cars for Sale", "Rentals", or "Plates" if the dealer offers multiple services.
+| Term | Definition |
+| :--- | :--- |
+| **In-Store Search** | A search bar that filters *only* the current dealer's cars, not the whole site. |
+| **Categories** | Tabs separating "Cars for Sale", "Rentals", or "Plates" if the dealer offers multiple services. |
 
 ## Step-by-step guide
 

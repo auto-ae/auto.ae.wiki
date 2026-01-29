@@ -22,10 +22,11 @@ Buying a used car requires due diligence. Before you sign any papers or hand ove
 - Documentation review
 
 ## Key concepts explained
-
-- **Accident History**: Previous crashes that might affect safety.
-- **Service History**: Records showing regular maintenance (oil changes, etc.).
-- **Odometer Rollback**: Fraudulent reduction of displayed mileage.
+| Term | Definition |
+| :--- | :--- |
+| **Accident History** | Previous crashes that might affect safety. |
+| **Service History** | Records showing regular maintenance (oil changes, etc.). |
+| **Odometer Rollback** | Fraudulent reduction of displayed mileage. |
 
 ## Step-by-step guide
 

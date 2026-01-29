@@ -22,10 +22,11 @@ Once you find a car you like, the next step is to contact the seller. AUTO.AE fa
 - Safety precautions
 
 ## Key concepts explained
-
-- **In-App Chat**: A built-in messenger that keeps your phone number private initially.
-- **WhatsApp**: The most popular communication method in the UAE. Most sellers prefer this for sharing locations and photos.
-- **Show Number**: Clicking this reveals the seller's registered mobile number.
+| Term | Definition |
+| :--- | :--- |
+| **In-App Chat** | A built-in messenger that keeps your phone number private initially. |
+| **WhatsApp** | The most popular communication method in the UAE. Most sellers prefer this for sharing locations and photos. |
+| **Show Number** | Clicking this reveals the seller's registered mobile number. |
 
 ## Step-by-step guide
 

@@ -22,9 +22,10 @@ Sometimes a deal goes wrong. Maybe the car had a hidden fault, or the buyer back
 - Step-by-step resolution
 
 ## Key concepts explained
-
-- **Sold as Seen**: Private car sales in UAE are generally "As Is". Once money changes hands and transfer is complete, it is very hard to return a car legally unless fraud was involved.
-- **Deposit Disputes**: If a buyer pays a deposit and ghosts you, or a seller takes a deposit and sells to someone else.
+| Term | Definition |
+| :--- | :--- |
+| **Sold as Seen** | Private car sales in UAE are generally "As Is". Once money changes hands and transfer is complete, it is very hard to return a car legally unless fraud was involved. |
+| **Deposit Disputes** | If a buyer pays a deposit and ghosts you, or a seller takes a deposit and sells to someone else. |
 
 ## Step-by-step guide
 
@@ -48,7 +49,7 @@ Keep your conversations inside the app for evidence.
 - **Badmouthing online**: Posting someone's photo on social media calling them a "Scammer" is a crime (Defamation) in UAE. Deal with it legally.
 
 ## Useful links
-
+- [Official Website](https://auto.ae)
 - [Dubai Consumer Rights](https://consumerrights.ae)
 
 ## Related pages

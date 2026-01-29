@@ -22,9 +22,10 @@ Cars rarely change drastically every year. Instead, they go through "Generations
 - Facelift vs New Generation
 
 ## Key concepts explained
-
-- **Generation (Gen)**: A complete overhaul of the car (chassis, engine, design).
-- **Restyling (Facelift)**: A mid-cycle refresh (new headlights, bumpers) but the same underlying car.
+| Term | Definition |
+| :--- | :--- |
+| **Generation (Gen)** | A complete overhaul of the car (chassis, engine, design). |
+| **Restyling (Facelift)** | A mid-cycle refresh (new headlights, bumpers) but the same underlying car. |
 
 ## Step-by-step guide
 

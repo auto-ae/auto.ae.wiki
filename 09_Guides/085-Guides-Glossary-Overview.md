@@ -22,9 +22,10 @@ Owning a car in the UAE involves more than just buying one. You need to understa
 - Glossary of local terms
 
 ## Key concepts explained
-
-- **RTA (Roads and Transport Authority)**: The government body in Dubai managing everything related to cars.
-- **Federal vs Local**: Some laws (like traffic fines) are federal (entire UAE), while others (like Salik tolls) are local (Dubai only).
+| Term | Definition |
+| :--- | :--- |
+| **RTA (Roads and Transport Authority)** | The government body in Dubai managing everything related to cars. |
+| **Federal vs Local** | Some laws (like traffic fines) are federal (entire UAE), while others (like Salik tolls) are local (Dubai only). |
 
 ## Step-by-step guide
 

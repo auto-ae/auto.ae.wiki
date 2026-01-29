@@ -22,10 +22,11 @@ AUTO.AE is a fully bilingual platform, offering native support for both English 
 - App vs. Website language settings
 
 ## Key concepts explained
-
-- **Interface Language**: The language of buttons, menus, and system text.
-- **Listing Language**: The text entered by the seller. The platform may offer automatic translation tools for descriptions.
-- **RTL (Right-to-Left)**: When switching to Arabic, the entire layout mirrors to accommodate standard Arabic reading direction.
+| Term | Definition |
+| :--- | :--- |
+| **Interface Language** | The language of buttons, menus, and system text. |
+| **Listing Language** | The text entered by the seller. The platform may offer automatic translation tools for descriptions. |
+| **RTL (Right-to-Left)** | When switching to Arabic, the entire layout mirrors to accommodate standard Arabic reading direction. |
 
 ## Step-by-step guide
 

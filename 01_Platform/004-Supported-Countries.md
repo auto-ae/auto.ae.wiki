@@ -22,14 +22,17 @@ AUTO.AE operates across 9 countries, including the entire GCC region (UAE, KSA, 
 - Filtering by Country
 
 ## Key concepts explained
-
-- **Specs (Market Origin)**: Refers to the technical standard the car was built for (e.g., **GCC Specs**, **American Specs**, **Japanese Specs**, **Australian Specs**, etc.). This determines features like cooling systems or dashboard language.
-- **Export Only**: A legal status. These cars cannot be registered in the UAE and are sold strictly for export to other countries.
-- **Country Filter**: You can view listings from specific countries (UAE, KSA, Egypt, etc.) using the filters.
+| Term | Definition |
+| :--- | :--- |
+| **Specs (Market Origin)** | Refers to the technical standard the car was built for (e.g., **GCC Specs**, **American Specs**, **Japanese Specs**, **Australian Specs**, etc.). This determines features like cooling systems or dashboard language. |
+| **Export Only** | A legal status. These cars cannot be registered in the UAE and are sold strictly for export to other countries. |
+| **Country Filter** | You can view listings from specific countries (UAE, KSA, Egypt, etc.) using the filters. |
 
 ## Step-by-step guide
 
-### Changing Country View
+#
+
+## Changing Country View
 1. **Go to Filters**: Open the search page.
 2. **Select Country**: Choose from the list (e.g., Saudi Arabia, Oman, UAE).
 3. **Currency Update**: Prices will automatically display in the local currency or your preferred currency if selected.

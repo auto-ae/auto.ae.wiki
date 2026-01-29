@@ -22,10 +22,11 @@ AUTO.AE offers a wide range of rental vehicles classified into clear categories:
 - Included services
 
 ## Key concepts explained
-
-- **Refundable Deposit**: A security amount blocked on your credit card to cover fines or damage.
-- **Salik**: The Dubai toll gate system. You are responsible for paying toll charges incurred during your rental.
-- **Insurance**: Basic insurance is mandatory, but full coverage (CDW) is often an optional extra.
+| Term | Definition |
+| :--- | :--- |
+| **Refundable Deposit** | A security amount blocked on your credit card to cover fines or damage. |
+| **Salik** | The Dubai toll gate system. You are responsible for paying toll charges incurred during your rental. |
+| **Insurance** | Basic insurance is mandatory, but full coverage (CDW) is often an optional extra. |
 
 ## Step-by-step guide
 

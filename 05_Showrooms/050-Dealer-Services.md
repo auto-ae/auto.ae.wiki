@@ -22,10 +22,11 @@ One major advantage of buying from a showroom is the "One-Stop Shop" experience.
 - Registration services
 
 ## Key concepts explained
-
-- **Bank Finance**: Dealers have relationships with banks (ADCB, ENBD, DIB) and can get your loan approved faster.
-- **Insurance**: They can print the insurance policy on the spot.
-- **Registration**: For a fee (e.g., 500 AED), they will take the car to RTA, pass the test, and put the plates on for you.
+| Term | Definition |
+| :--- | :--- |
+| **Bank Finance** | Dealers have relationships with banks (ADCB, ENBD, DIB) and can get your loan approved faster. |
+| **Insurance** | They can print the insurance policy on the spot. |
+| **Registration** | For a fee (e.g., 500 AED), they will take the car to RTA, pass the test, and put the plates on for you. |
 
 ## Step-by-step guide
 

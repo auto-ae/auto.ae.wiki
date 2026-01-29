@@ -22,9 +22,10 @@ A video is worth a thousand photos. While the primary listing format is image-ba
 - Content checklist
 
 ## Key concepts explained
-
-- **Cold Start**: A video showing the engine starting from cold. This proves the engine is healthy (no smoke, no rattling).
-- **Walkaround**: A continuous shot walking around the car to show bodywork alignment.
+| Term | Definition |
+| :--- | :--- |
+| **Cold Start** | A video showing the engine starting from cold. This proves the engine is healthy (no smoke, no rattling). |
+| **Walkaround** | A continuous shot walking around the car to show bodywork alignment. |
 
 ## Step-by-step guide
 
@@ -50,7 +51,7 @@ Mentioning "Video Available" in the title attracts serious buyers.
 - **Too Long**: Keep it under 2 minutes. No one watches a 10-minute vlog.
 
 ## Useful links
-
+- [Official Website](https://auto.ae)
 - [YouTube Creator Studio](https://studio.youtube.com/)
 
 ## Related pages

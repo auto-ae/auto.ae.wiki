@@ -22,9 +22,10 @@ Photos are the single most important part of your ad. Buyers scroll through hund
 - Essential angles checklist
 
 ## Key concepts explained
-
-- **Hero Shot**: The front 3/4 angle (45 degrees) that shows both the front and the side of the car. This should always be your main photo.
-- **Landscape Mode**: Always hold your phone horizontally. Vertical photos leave black bars on the website.
+| Term | Definition |
+| :--- | :--- |
+| **Hero Shot** | The front 3/4 angle (45 degrees) that shows both the front and the side of the car. This should always be your main photo. |
+| **Landscape Mode** | Always hold your phone horizontally. Vertical photos leave black bars on the website. |
 
 ## Step-by-step guide
 

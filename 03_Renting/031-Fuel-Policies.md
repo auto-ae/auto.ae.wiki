@@ -21,10 +21,11 @@ Fuel policy determines how much petrol the car should have when you pick it up a
 - Fuel types in UAE (Special vs Super)
 
 ## Key concepts explained
-
-- **Full to Full**: You pick up the car with a full tank and must return it full. This is the fairest policy.
-- **Same to Same**: If you receive it with 1/4 tank, return it with 1/4. Harder to judge accurately.
-- **Refueling Fee**: The penalty charge if you return it with less fuel (often 20-50 AED service fee + cost of petrol).
+| Term | Definition |
+| :--- | :--- |
+| **Full to Full** | You pick up the car with a full tank and must return it full. This is the fairest policy. |
+| **Same to Same** | If you receive it with 1/4 tank, return it with 1/4. Harder to judge accurately. |
+| **Refueling Fee** | The penalty charge if you return it with less fuel (often 20-50 AED service fee + cost of petrol). |
 
 ## Step-by-step guide
 
@@ -50,7 +51,7 @@ The car's description often mentions the fuel efficiency or engine type.
 - **Forgetting**: Rushing to the airport and forgetting to fill up leaves you paying a premium price for the missing fuel.
 
 ## Useful links
-
+- [Official Website](https://auto.ae)
 - [Fuel Prices (External)](https://www.flotilla.ae/petrol-prices)
 
 ## Related pages

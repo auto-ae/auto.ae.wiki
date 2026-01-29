@@ -22,12 +22,13 @@ Finding the perfect plate requires specific filters. You can search by specific 
 - Finding matching sets
 
 ## Key concepts explained
-
-- **Exact Match**: Searching for a specific number (e.g., "786").
-- **Category**: Select the emission source (e.g. Dubai, Abu Dhabi).
-- **Type**: Choose between **Private car**, **Motorcycle**, or **Classic**.
-- **Number of digits**: A dropdown to selecting 1, 2, 3, 4, or 5 digits.
-- **Number**: A search field to type a specific combination (e.g., "66066").
+| Term | Definition |
+| :--- | :--- |
+| **Exact Match** | Searching for a specific number (e.g., "786"). |
+| **Category** | Select the emission source (e.g. Dubai, Abu Dhabi). |
+| **Type** | Choose between **Private car**, **Motorcycle**, or **Classic**. |
+| **Number of digits** | A dropdown to selecting 1, 2, 3, 4, or 5 digits. |
+| **Number** | A search field to type a specific combination (e.g., "66066"). |
 
 ## Step-by-step guide
 

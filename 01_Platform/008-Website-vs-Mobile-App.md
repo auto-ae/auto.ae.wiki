@@ -21,17 +21,22 @@ While both the AUTO.AE website and mobile app allow you to buy and sell, they ar
 - When to use which platform
 
 ## Key concepts explained
-
-- **Responsive Web**: The website (`auto.ae`) works on phone browsers but lacks native system integrations (like push notifications).
-- **Native App**: Installed software that can access your camera directly for easier photo uploads.
+| Term | Definition |
+| :--- | :--- |
+| **Responsive Web** | The website (`auto.ae`) works on phone browsers but lacks native system integrations (like push notifications). |
+| **Native App** | Installed software that can access your camera directly for easier photo uploads. |
 
 ## Step-by-step guide
 
-### When to use the Website
+#
+
+## When to use the Website
 1. **Complicated Searching**: When you want to compare 10 different tabs of cars side-by-side.
 2. **Dealer Management**: For showrooms managing huge inventories, the desktop dashboard is often faster.
 
-### When to use the App
+#
+
+## When to use the App
 1. **Chatting**: The instant messenger experience is far superior on the app.
 2. **Uploading**: Taking photos of your car and uploading them directly from your gallery is seamless.
 

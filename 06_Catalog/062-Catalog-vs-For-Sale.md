@@ -22,9 +22,10 @@ A common confusion for new users is the difference between the "Catalog" and the
 - How to switch between them
 
 ## Key concepts explained
-
-- **Catalog**: A library of facts. It lists *every* car made, even if no one is selling one right now.
-- **Marketplace**: A list of *current* ads. If no one is selling a 1995 Supra, it won't appear here, but it will be in the Catalog.
+| Term | Definition |
+| :--- | :--- |
+| **Catalog** | A library of facts. It lists *every* car made, even if no one is selling one right now. |
+| **Marketplace** | A list of *current* ads. If no one is selling a 1995 Supra, it won't appear here, but it will be in the Catalog. |
 
 ## Step-by-step guide
 

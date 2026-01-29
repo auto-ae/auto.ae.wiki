@@ -22,10 +22,11 @@ A VIP plate listing on AUTO.AE highlights the visual appeal of the number. The l
 - Seller verification
 
 ## Key concepts explained
-
-- **Plate Design**: Dubai plates come in "Colored" (Rainbow) or "B&W". Abu Dhabi has "Red Band".
-- **Size**: Long (European style) or Short (US/Japan style). The number owns the right to print *any* size.
-- **Transfer Fees**: The listing price usually excludes the government transfer fee (approx 120 AED).
+| Term | Definition |
+| :--- | :--- |
+| **Plate Design** | Dubai plates come in "Colored" (Rainbow) or "B&W". Abu Dhabi has "Red Band". |
+| **Size** | Long (European style) or Short (US/Japan style). The number owns the right to print *any* size. |
+| **Transfer Fees** | The listing price usually excludes the government transfer fee (approx 120 AED). |
 
 ## Step-by-step guide
 

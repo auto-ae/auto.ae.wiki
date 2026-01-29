@@ -22,14 +22,16 @@ In the UAE, car license plates are more than just registration identifiers; they
 - Code/Letter significance
 
 ## Key concepts explained
-
-- **Digits**: The fewer digits, the higher the price.
-    - 1-Digit: Royalty/Ultra Exclusive (Millions)
+| Term | Definition |
+| :--- | :--- |
+| **Digits** | The fewer digits, the higher the price. |    - 1-Digit: Royalty/Ultra Exclusive (Millions)
     - 2-Digit: Very High Status (Millions)
     - 3-Digit: High Status (Hundred thousands)
     - 4-Digit: Entry Level Luxury (Ten thousands)
     - 5-Digit: Standard (unless it's a special pattern like 10000)
-- **Code**: The letter associated with the number. Older codes (like A, B in Dubai) are often more valuable.
+| Term | Definition |
+| :--- | :--- |
+| **Code** | The letter associated with the number. Older codes (like A, B in Dubai) are often more valuable. |
 
 ## Step-by-step guide
 

@@ -24,11 +24,12 @@ This page introduces the core ecosystem of AUTO.AE:
 - Key user roles (Buyer, Seller, Renter)
 
 ## Key concepts explained
-
-- **Marketplace**: The central hub where users can list and search for vehicles and items.
-- **Showroom**: A dedicated profile for professional car dealers to display their inventory.
-- **Car Plates (VRP)**: A unique section for trading prestigious car license plates.
-- **Catalog**: A detailed database of car specifications and models for research.
+| Term | Definition |
+| :--- | :--- |
+| **Marketplace** | The central hub where users can list and search for vehicles and items. |
+| **Showroom** | A dedicated profile for professional car dealers to display their inventory. |
+| **Car Plates (VRP)** | A unique section for trading prestigious car license plates. |
+| **Catalog** | A detailed database of car specifications and models for research. |
 
 ## Step-by-step guide
 

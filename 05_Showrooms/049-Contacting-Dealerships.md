@@ -22,9 +22,10 @@ Unlike private sellers who prefer chat, dealerships are businesses equipped with
 - "Call me back" requests
 
 ## Key concepts explained
-
-- **WhatsApp Business**: Most dealers use this. It's great because you can send the link of the car you are interested in directly, so there is no confusion.
-- **Landline**: Fixed numbers (starting with 04, 02, etc.) usually go to a receptionist who might not know the exact details of a specific car.
+| Term | Definition |
+| :--- | :--- |
+| **WhatsApp Business** | Most dealers use this. It's great because you can send the link of the car you are interested in directly, so there is no confusion. |
+| **Landline** | Fixed numbers (starting with 04, 02, etc.) usually go to a receptionist who might not know the exact details of a specific car. |
 
 ## Step-by-step guide
 

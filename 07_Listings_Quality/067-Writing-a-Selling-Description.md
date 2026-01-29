@@ -22,9 +22,10 @@ While the photos catch the eye, the description closes the deal. A good descript
 - Honesty about flaws
 
 ## Key concepts explained
-
-- **Service History**: "FSH" (Full Service History) is the magic acronym. State if it was "Agency maintained" (Official dealer) or "Specialist maintained".
-- **Specs**: Mention key features that photos might miss (e.g., "Blind Spot Monitor", "Cooled Seats").
+| Term | Definition |
+| :--- | :--- |
+| **Service History** | "FSH" (Full Service History) is the magic acronym. State if it was "Agency maintained" (Official dealer) or "Specialist maintained". |
+| **Specs** | Mention key features that photos might miss (e.g., "Blind Spot Monitor", "Cooled Seats"). |
 
 ## Step-by-step guide
 

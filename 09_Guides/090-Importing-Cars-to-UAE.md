@@ -22,9 +22,10 @@ Importing a car from the US, Japan, or Europe is popular due to cost savings. Ho
 - VCC (Vehicle Clearance Certificate)
 
 ## Key concepts explained
-
-- **VCC**: The "Birth Certificate" of the car in UAE. You cannot register an imported car without this paper from Customs.
-- **Salvage Title**: Cars marked as "Junk" or "Flood" in the US cannot be registered in UAE.
+| Term | Definition |
+| :--- | :--- |
+| **VCC** | The "Birth Certificate" of the car in UAE. You cannot register an imported car without this paper from Customs. |
+| **Salvage Title** | Cars marked as "Junk" or "Flood" in the US cannot be registered in UAE. |
 
 ## Step-by-step guide
 
@@ -49,7 +50,7 @@ Imported cars usually have square license plate brackets (US Spec).
 - **Buying a flooded car**: Always search the VIN on Google. Many "Clean" imports are actually repaired flood cars from Florida/Texas.
 
 ## Useful links
-
+- [Official Website](https://auto.ae)
 - [Dubai Customs](https://www.dubaicustoms.gov.ae)
 
 ## Related pages

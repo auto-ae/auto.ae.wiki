@@ -22,9 +22,10 @@ UAE traffic fines can be expensive. More importantly, the "Black Points" system 
 - How to pay
 
 ## Key concepts explained
-
-- **Black Points**: Penalty points added to your license. If you reach 24 points in a year, your license is suspended.
-- **Impoundment**: Severe offenses (e.g., racing, jumping red light) require the car to be locked up in a police lot for 7-30 days.
+| Term | Definition |
+| :--- | :--- |
+| **Black Points** | Penalty points added to your license. If you reach 24 points in a year, your license is suspended. |
+| **Impoundment** | Severe offenses (e.g., racing, jumping red light) require the car to be locked up in a police lot for 7-30 days. |
 
 ## Step-by-step guide
 
@@ -49,7 +50,7 @@ Fine payment portals often show the location and time of the offense.
 - **Not paying before registration**: You cannot renew your car registration until all fines are cleared.
 
 ## Useful links
-
+- [Official Website](https://auto.ae)
 - [Dubai Police Fines](https://www.dubaipolice.gov.ae)
 
 ## Related pages

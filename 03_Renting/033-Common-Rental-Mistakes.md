@@ -22,9 +22,10 @@ Renting a car should be stress-free, but lack of preparation can lead to fines, 
 - Return time disputes
 
 ## Key concepts explained
-
-- **Grace Period**: Most companies allow 1 hour late return. After that, they charge a full extra day.
-- **Cleanliness**: If you return the car extremely dirty (sand, stains), you will be charged a "cleaning fee".
+| Term | Definition |
+| :--- | :--- |
+| **Grace Period** | Most companies allow 1 hour late return. After that, they charge a full extra day. |
+| **Cleanliness** | If you return the car extremely dirty (sand, stains), you will be charged a "cleaning fee". |
 
 ## Step-by-step guide
 

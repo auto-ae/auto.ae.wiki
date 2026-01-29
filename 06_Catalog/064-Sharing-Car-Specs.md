@@ -22,9 +22,10 @@ Found the perfect car description? You can share specifications directly from th
 - Sending via WhatsApp
 
 ## Key concepts explained
-
-- **Deep Link**: The shared link will open the App if the recipient has it installed, or the website if they don't.
-- **Clean Format**: The shared message usually includes the car Name, Year, and a key image.
+| Term | Definition |
+| :--- | :--- |
+| **Deep Link** | The shared link will open the App if the recipient has it installed, or the website if they don't. |
+| **Clean Format** | The shared message usually includes the car Name, Year, and a key image. |
 
 ## Step-by-step guide
 

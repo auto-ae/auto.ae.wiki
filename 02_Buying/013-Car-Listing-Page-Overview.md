@@ -22,12 +22,13 @@ The listing page contains all the critical information about a specific car. It 
 - Seller notes and description
 
 ## Key concepts explained
-
-- **Specs Breakdown**: A table showing Engine, Transmission, Color, and Trim.
-- **VIN (Vehicle Identification Number)**: A 17-character unique code used to check the car's history.
-- **Price History**: A green arrow or indicator showing if the price has dropped (e.g., `- 2,000 AED`).
-- **Contact Buttons**: Direct options to **Call Now**, **WhatsApp**, or Request a **Callback**.
-- **Location Map**: A map view showing the showroom location (e.g., "Alo Cars").
+| Term | Definition |
+| :--- | :--- |
+| **Specs Breakdown** | A table showing Engine, Transmission, Color, and Trim. |
+| **VIN (Vehicle Identification Number)** | A 17-character unique code used to check the car's history. |
+| **Price History** | A green arrow or indicator showing if the price has dropped (e.g., `- 2,000 AED`). |
+| **Contact Buttons** | Direct options to **Call Now**, **WhatsApp**, or Request a **Callback**. |
+| **Location Map** | A map view showing the showroom location (e.g., "Alo Cars"). |
 
 ## Step-by-step guide
 

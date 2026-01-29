@@ -22,10 +22,11 @@ Driving between Emirates (e.g., Dubai to Abu Dhabi) is seamless in terms of road
 - Mileage considerations for long trips
 
 ## Key concepts explained
-
-- **Salik**: A toll system in Dubai. Each pass costs you ~5.25 AED (4 AED fee + rental admin surcharge).
-- **Darb**: The toll gate system in Abu Dhabi.
-- **Mileage Cap**: Driving to Abu Dhabi and back is ~300km. If your daily limit is 250km, you will pay extra.
+| Term | Definition |
+| :--- | :--- |
+| **Salik** | A toll system in Dubai. Each pass costs you ~5.25 AED (4 AED fee + rental admin surcharge). |
+| **Darb** | The toll gate system in Abu Dhabi. |
+| **Mileage Cap** | Driving to Abu Dhabi and back is ~300km. If your daily limit is 250km, you will pay extra. |
 
 ## Step-by-step guide
 
@@ -50,7 +51,7 @@ Check the "Mileage Limit" on the listing before planning a long trip.
 - **Thinking Abu Dhabi is "close"**: It is a 1.5-hour drive each way.
 
 ## Useful links
-
+- [Official Website](https://auto.ae)
 - [Calculate Tolls](https://www.salik.ae/en) (External)
 
 ## Related pages

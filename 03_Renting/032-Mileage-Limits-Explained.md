@@ -22,10 +22,11 @@ Unlike in some countries where "Unlimited Mileage" is standard, UAE rentals stri
 - Unlimited options
 
 ## Key concepts explained
-
-- **Standard Limit**: Usually 250 km/day or 4000-5000 km/month.
-- **Excess KM Charge**: A fee (e.g., 0.50 AED or 5 AED for supercars) for every single km over the limit.
-- **Cumulative**: If you rent for 3 days (250 x 3 = 750 km total), you can drive 50 km on Day 1 and 700 km on Day 2. It counts the total at the end.
+| Term | Definition |
+| :--- | :--- |
+| **Standard Limit** | Usually 250 km/day or 4000-5000 km/month. |
+| **Excess KM Charge** | A fee (e.g., 0.50 AED or 5 AED for supercars) for every single km over the limit. |
+| **Cumulative** | If you rent for 3 days (250 x 3 = 750 km total), you can drive 50 km on Day 1 and 700 km on Day 2. It counts the total at the end. |
 
 ## Step-by-step guide
 
@@ -50,7 +51,7 @@ The mileage limit is clearly stated on the car card.
 - **Assuming unlimited**: Never assume. Always check.
 
 ## Useful links
-
+- [Official Website](https://auto.ae)
 - [Calculate Distance](https://www.google.com/maps)
 
 ## Related pages

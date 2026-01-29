@@ -22,9 +22,10 @@ The AUTO.AE Catalog is a comprehensive encyclopedia of cars available in the UAE
 - Search functionality
 
 ## Key concepts explained
-
-- **Generation**: Cars are grouped by their production cycle (e.g., Camry XV70 2018-2024).
-- **Modification**: Specific engine and trim combinations (e.g., 3.5 V6 Limited).
+| Term | Definition |
+| :--- | :--- |
+| **Generation** | Cars are grouped by their production cycle (e.g., Camry XV70 2018-2024). |
+| **Modification** | Specific engine and trim combinations (e.g., 3.5 V6 Limited). |
 
 ## Step-by-step guide
 

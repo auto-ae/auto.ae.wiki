@@ -22,9 +22,10 @@ Phishing is when scammers create fake websites that look like AUTO.AE to steal y
 - Fake payment portals
 
 ## Key concepts explained
-
-- **URL Checking**: The only official domain is `auto.ae`. Anything like `auto-ae-verify.com` or `payment-auto.net` is FAKE.
-- **Urgency**: Scammers always try to rush you ("Pay now or account will be deleted").
+| Term | Definition |
+| :--- | :--- |
+| **URL Checking** | The only official domain is `auto.ae`. Anything like `auto-ae-verify.com` or `payment-auto.net` is FAKE. |
+| **Urgency** | Scammers always try to rush you ("Pay now or account will be deleted"). |
 
 ## Step-by-step guide
 

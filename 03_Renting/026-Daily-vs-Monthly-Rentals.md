@@ -22,10 +22,11 @@ One of the biggest cost-saving opportunities on AUTO.AE is choosing the right re
 - Maintenance responsibilities
 
 ## Key concepts explained
-
-- **Daily Rental**: Best for tourists or weekend trips. Higher cost per day.
-- **Monthly Rental**: A 30-day renewable contract. Can be 30-50% cheaper per day.
-- **Lease**: A long-term (1 year+) commitment, usually with a bank/dealership, not typically handled via simple rental booking.
+| Term | Definition |
+| :--- | :--- |
+| **Daily Rental** | Best for tourists or weekend trips. Higher cost per day. |
+| **Monthly Rental** | A 30-day renewable contract. Can be 30-50% cheaper per day. |
+| **Lease** | A long-term (1 year+) commitment, usually with a bank/dealership, not typically handled via simple rental booking. |
 
 ## Step-by-step guide
 

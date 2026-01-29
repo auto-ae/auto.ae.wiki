@@ -22,9 +22,10 @@ The UAE is a hub for car exports to Saudi Arabia, Africa, and Russia. This attra
 - Payment delays
 
 ## Key concepts explained
-
-- **Export Plates**: Special blue plates issued by RTA for cars leaving the country.
-- **Wire Transfer Delays**: International transfers take 3-5 days. Scammers use fake "Transfer Confirmation" PDFs to make you ship the car before money arrives.
+| Term | Definition |
+| :--- | :--- |
+| **Export Plates** | Special blue plates issued by RTA for cars leaving the country. |
+| **Wire Transfer Delays** | International transfers take 3-5 days. Scammers use fake "Transfer Confirmation" PDFs to make you ship the car before money arrives. |
 
 ## Step-by-step guide
 
@@ -48,7 +49,7 @@ Export deals require extra documentation.
 - **Shipping before payment**: "My agent is at your door, please give him the car, money is on the way". This is the #1 Export Scam.
 
 ## Useful links
-
+- [Official Website](https://auto.ae)
 - [Dubai Customs](https://www.dubaicustoms.gov.ae)
 
 ## Related pages

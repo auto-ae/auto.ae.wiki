@@ -22,9 +22,10 @@ Driving a rental car outside the UAE (to Oman or Saudi Arabia) is legally comple
 - Restrictions on categories
 
 ## Key concepts explained
-
-- **NOC**: An official letter from the car owner (rental firm) authorizing you to take the vehicle across the border.
-- **Orange Card**: Specific insurance coverage required for crossing into Oman.
+| Term | Definition |
+| :--- | :--- |
+| **NOC** | An official letter from the car owner (rental firm) authorizing you to take the vehicle across the border. |
+| **Orange Card** | Specific insurance coverage required for crossing into Oman. |
 
 ## Step-by-step guide
 

@@ -22,10 +22,11 @@ The Vehicle Identification Number (VIN) is the car's fingerprint. Checking the V
 - Identifying "Salvage" cars
 
 ## Key concepts explained
-
-- **Chassis Number**: Another name for VIN.
-- **Salvage Title**: A car that was declared a total loss (usually in the US/Canada) and imported to be repaired cheaply.
-- **MOI Check**: Ministry of Interior accident check (for UAE history).
+| Term | Definition |
+| :--- | :--- |
+| **Chassis Number** | Another name for VIN. |
+| **Salvage Title** | A car that was declared a total loss (usually in the US/Canada) and imported to be repaired cheaply. |
+| **MOI Check** | Ministry of Interior accident check (for UAE history). |
 
 ## Step-by-step guide
 
@@ -54,7 +55,7 @@ The VIN is often listed under the "Specifications" or "Details" tab. Note that o
 - **Accepting a printed report**: Sellers might show a fake or old report. Buy your own.
 
 ## Useful links
-
+- [Official Website](https://auto.ae)
 - [EVG (UAE Accident Check)](https://evg.ae) (External Resource)
 
 ## Related pages

@@ -22,9 +22,10 @@ The rental period ends when you hand back the keys and the car is inspected. A s
 - Deposit release
 
 ## Key concepts explained
-
-- **Check-out Report**: The document signed upon return, confirming the car's condition and mileage.
-- **Final Invoice**: A bill showing rental costs + any extras (Salik, Fuel, Delivery).
+| Term | Definition |
+| :--- | :--- |
+| **Check-out Report** | The document signed upon return, confirming the car's condition and mileage. |
+| **Final Invoice** | A bill showing rental costs + any extras (Salik, Fuel, Delivery). |
 
 ## Step-by-step guide
 

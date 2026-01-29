@@ -22,9 +22,10 @@ When posting an ad, you have the option to boost it. "Featured" ads appear at th
 - Cost vs Benefit
 
 ## Key concepts explained
-
-- **Color Highlighting**: Your ad gets a colored background (e.g., Yellow) to make it pop out among authorized white listings.
-- **Stickiness**: Featured ads stay at the top even as new standard ads are posted below them.
+| Term | Definition |
+| :--- | :--- |
+| **Color Highlighting** | Your ad gets a colored background (e.g., Yellow) to make it pop out among authorized white listings. |
+| **Stickiness** | Featured ads stay at the top even as new standard ads are posted below them. |
 
 ## Step-by-step guide
 

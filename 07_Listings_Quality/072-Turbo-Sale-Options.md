@@ -22,9 +22,10 @@
 - Duration of boost
 
 ## Key concepts explained
-
-- **Homepage Carousel**: Turbo listings often appear on the main landing page of the app/website, not just in search results.
-- **x10 Views**: Statistical average increase in views for Turbo ads.
+| Term | Definition |
+| :--- | :--- |
+| **Homepage Carousel** | Turbo listings often appear on the main landing page of the app/website, not just in search results. |
+| **x10 Views** | Statistical average increase in views for Turbo ads. |
 
 ## Step-by-step guide
 

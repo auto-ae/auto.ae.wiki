@@ -22,9 +22,10 @@ The UAE car market is competitive. With thousands of cars listed on AUTO.AE, sim
 - Search visibility
 
 ## Key concepts explained
-
-- **CTR (Click-Through-Rate)**: The percentage of people who see your main photo in the search results and click on it. A good photo = high CTR.
-- **Trust Score**: Buyers subconsciously trust detailed ads more. A one-line description screams "Scam" or "Lazy Seller".
+| Term | Definition |
+| :--- | :--- |
+| **CTR (Click-Through-Rate)** | The percentage of people who see your main photo in the search results and click on it. A good photo = high CTR. |
+| **Trust Score** | Buyers subconsciously trust detailed ads more. A one-line description screams "Scam" or "Lazy Seller". |
 
 ## Step-by-step guide
 

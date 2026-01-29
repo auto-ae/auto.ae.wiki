@@ -22,9 +22,10 @@ Unlike many online-only platforms, AUTO.AE supports physical dealerships with in
 - Hub locations
 
 ## Key concepts explained
-
-- **Al Aweer Auto Market (RAS Al Khor)**: A massive complex in Dubai hosting hundreds of dealers. Finding a specific one can be hard without a pin.
-- **Showroom ID**: Some markets use a number system (e.g., "Showroom 56").
+| Term | Definition |
+| :--- | :--- |
+| **Al Aweer Auto Market (RAS Al Khor)** | A massive complex in Dubai hosting hundreds of dealers. Finding a specific one can be hard without a pin. |
+| **Showroom ID** | Some markets use a number system (e.g., "Showroom 56"). |
 
 ## Step-by-step guide
 

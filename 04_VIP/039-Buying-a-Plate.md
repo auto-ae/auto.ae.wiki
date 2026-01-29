@@ -22,9 +22,10 @@ Buying a VIP plate is slightly different from buying a car because the asset is 
 - Meeting for the transfer
 
 ## Key concepts explained
-
-- **Ownership Certificate**: The official RTA document that proves who owns the number.
-- **Traffic File**: Your personal ID with the Roads and Transport Authority (RTA) where all your cars and plates are registered.
+| Term | Definition |
+| :--- | :--- |
+| **Ownership Certificate** | The official RTA document that proves who owns the number. |
+| **Traffic File** | Your personal ID with the Roads and Transport Authority (RTA) where all your cars and plates are registered. |
 
 ## Step-by-step guide
 
@@ -50,7 +51,7 @@ The listing shows the exact price and sellers contact info.
 - **Forgetting the transfer fee**: RTA charges a fee for transferring the number (approx 120 AED), usually paid by the buyer.
 
 ## Useful links
-
+- [Official Website](https://auto.ae)
 - [RTA Services (External)](https://www.rta.ae)
 
 ## Related pages

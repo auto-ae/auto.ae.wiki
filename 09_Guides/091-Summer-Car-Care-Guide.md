@@ -22,9 +22,10 @@ UAE summers reach 50°C. This extreme heat kills batteries, cracks dashboards, a
 - AC Maintenance
 
 ## Key concepts explained
-
-- **Coolant**: The green/red liquid in your radiator. Use high-quality premixed coolant, never tap water.
-- **Nitrogen**: Filling tires with Nitrogen helps keep pressure stable in heat.
+| Term | Definition |
+| :--- | :--- |
+| **Coolant** | The green/red liquid in your radiator. Use high-quality premixed coolant, never tap water. |
+| **Nitrogen** | Filling tires with Nitrogen helps keep pressure stable in heat. |
 
 ## Step-by-step guide
 
@@ -48,7 +49,7 @@ Heat haze is real.
 - **Using Water in Radiator**: Tap water boils at 100°C and causes rust. Proper coolant boils at ~125°C.
 
 ## Useful links
-
+- [Official Website](https://auto.ae)
 - [Weather Updates](https://www.ncms.ae)
 
 ## Related pages

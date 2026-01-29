@@ -22,9 +22,10 @@ Your AUTO.AE account contains your phone number, chat history, and potentially s
 - Recognizing login alerts
 
 ## Key concepts explained
-
-- **OTP (One-Time Password)**: A code sent to your mobile. Never share this.
-- **Linked Accounts**: Apple/Google login is generally more secure than a weak manual password because it uses biometric security.
+| Term | Definition |
+| :--- | :--- |
+| **OTP (One-Time Password)** | A code sent to your mobile. Never share this. |
+| **Linked Accounts** | Apple/Google login is generally more secure than a weak manual password because it uses biometric security. |
 
 ## Step-by-step guide
 

@@ -22,10 +22,11 @@ In the GCC, number plates are often termed "Asset Class on Wheels". They histori
 - Liquidity
 
 ## Key concepts explained
-
-- **Liquidity**: How fast you can sell the plate. A 10,000 AED plate sells in a day. A 10 Million AED plate might take months to find a buyer.
-- **Blue Chip**: Plates that rarely lose value (1, 2, and 3 digits).
-- **Trend Patterns**: Designs like "Repeated Pairs" (e.g. 5050) are trendy but can fluctuate.
+| Term | Definition |
+| :--- | :--- |
+| **Liquidity** | How fast you can sell the plate. A 10,000 AED plate sells in a day. A 10 Million AED plate might take months to find a buyer. |
+| **Blue Chip** | Plates that rarely lose value (1, 2, and 3 digits). |
+| **Trend Patterns** | Designs like "Repeated Pairs" (e.g. 5050) are trendy but can fluctuate. |
 
 ## Step-by-step guide
 

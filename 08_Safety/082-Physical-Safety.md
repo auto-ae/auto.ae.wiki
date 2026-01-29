@@ -22,9 +22,10 @@ The internet is safe, but car deals happen in the real world. Meeting a stranger
 - Carrying cash
 
 ## Key concepts explained
-
-- **Public Zone**: Malls, Petrol Stations, near Police Stations. Places with CCTV cameras.
-- **Daylight**: Always meet during the day. Inspecting a car in the dark hides scratches, and meeting at night is less safe.
+| Term | Definition |
+| :--- | :--- |
+| **Public Zone** | Malls, Petrol Stations, near Police Stations. Places with CCTV cameras. |
+| **Daylight** | Always meet during the day. Inspecting a car in the dark hides scratches, and meeting at night is less safe. |
 
 ## Step-by-step guide
 
@@ -48,7 +49,7 @@ Use the in-app map to find public landmarks.
 - **Meeting in remote areas**: "Come to my farm in the desert to see the car". No. Ask them to bring it to the city.
 
 ## Useful links
-
+- [Official Website](https://auto.ae)
 - [Dubai Police Safety](https://www.dubaipolice.gov.ae)
 
 ## Related pages

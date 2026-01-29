@@ -22,9 +22,10 @@ The AUTO.AE mobile app puts the entire car encyclopedia in your pocket. The mobi
 - Offline capabilities
 
 ## Key concepts explained
-
-- **Quick Specs**: On mobile, key stats (HP, 0-100) are highlighted at the top for faster reading.
-- **Swipe Navigation**: Navigate between generations by swiping left/right.
+| Term | Definition |
+| :--- | :--- |
+| **Quick Specs** | On mobile, key stats (HP, 0-100) are highlighted at the top for faster reading. |
+| **Swipe Navigation** | Navigate between generations by swiping left/right. |
 
 ## Step-by-step guide
 

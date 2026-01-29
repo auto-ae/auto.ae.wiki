@@ -22,10 +22,11 @@ AUTO.AE displays vehicle prices in the local currency of the listing's country. 
 - Negotiability of displayed prices
 
 ## Key concepts explained
-
-- **AED**: The currency code for Dirhams.
-- **Fixed vs. Negotiable**: The price displayed is the seller's asking price. It is usually open to negotiation unless stated otherwise.
-- **VAT**: Value Added Tax. Dealers typically include VAT in the final price, while private sellers do not charge VAT.
+| Term | Definition |
+| :--- | :--- |
+| **AED** | The currency code for Dirhams. |
+| **Fixed vs. Negotiable** | The price displayed is the seller's asking price. It is usually open to negotiation unless stated otherwise. |
+| **VAT** | Value Added Tax. Dealers typically include VAT in the final price, while private sellers do not charge VAT. |
 
 ## Step-by-step guide
 

@@ -22,9 +22,10 @@ Your data is valuable. AUTO.AE collects specific information to make the platfor
 - Deleting your data (Right to be forgotten)
 
 ## Key concepts explained
-
-- **Public Data**: Your display name and ads are public. Anyone on the internet can see them.
-- **Private Data**: Your email, password, and chat history are private and encrypted.
+| Term | Definition |
+| :--- | :--- |
+| **Public Data** | Your display name and ads are public. Anyone on the internet can see them. |
+| **Private Data** | Your email, password, and chat history are private and encrypted. |
 
 ## Step-by-step guide
 

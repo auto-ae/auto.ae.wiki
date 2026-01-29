@@ -22,9 +22,10 @@ Navigating the catalog is intuitive. You drill down from Brand -> Model -> Gener
 - Popularity sorting
 
 ## Key concepts explained
-
-- **Active Models**: Cars currently in production.
-- **Archive**: Models that are no longer made (e.g., Toyota FJ Cruiser) are still listed in the archive for reference.
+| Term | Definition |
+| :--- | :--- |
+| **Active Models** | Cars currently in production. |
+| **Archive** | Models that are no longer made (e.g., Toyota FJ Cruiser) are still listed in the archive for reference. |
 
 ## Step-by-step guide
 

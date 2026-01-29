@@ -23,20 +23,25 @@ This page explains the mechanics of the platform:
 - The role of AUTO.AE in the transaction (connection vs. sale)
 
 ## Key concepts explained
-
-- **Direct Connection**: AUTO.AE allows you to call, WhatsApp, or Chat with the seller directly; there is no middleman agent taking a commission on the connection.
-- **Filters**: Tools to narrow down results by Make, Model, Year, Price, and Mileage.
-- **Trust Signals**: Accounts or listings that have submitted additional documentation (e.g., dealer license) or have a solid history.
+| Term | Definition |
+| :--- | :--- |
+| **Direct Connection** | AUTO.AE allows you to call, WhatsApp, or Chat with the seller directly; there is no middleman agent taking a commission on the connection. |
+| **Filters** | Tools to narrow down results by Make, Model, Year, Price, and Mileage. |
+| **Trust Signals** | Accounts or listings that have submitted additional documentation (e.g., dealer license) or have a solid history. |
 
 ## Step-by-step guide
 
-### For Buyers & Renters
+#
+
+## For Buyers & Renters
 1. **Search**: Enter the parameters of the car you need (e.g., "SUV in Dubai").
 2. **Filter**: Use the side menu to select specific features like "Leather Seats" or "Sunroof".
 3. **Compare**: View multiple mockups and listing details.
 4. **Contact**: Click the "Call", "WhatsApp" or "Chat" button to speak with the owner immediately. Feature: You can also Request a Callback on showroom listings.
 
-### For Sellers
+#
+
+## For Sellers
 1. **Register**: Create an account using your mobile number.
 2. **Post Ad**: Upload photos, add details (VIN, mileage), and set a price.
 3. **Manage**: Use the "My Ads" section to update prices or mark items as sold.

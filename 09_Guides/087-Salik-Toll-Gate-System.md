@@ -22,9 +22,10 @@ Salik is Dubai's automated toll collection system. There are no toll booths; you
 - Recharging
 
 ## Key concepts explained
-
-- **Tag**: A sticker with an RFID chip. Must be placed on your windshield.
-- **Darb**: The toll system in Abu Dhabi (similar but uses a different account wallet).
+| Term | Definition |
+| :--- | :--- |
+| **Tag** | A sticker with an RFID chip. Must be placed on your windshield. |
+| **Darb** | The toll system in Abu Dhabi (similar but uses a different account wallet). |
 
 ## Step-by-step guide
 
@@ -48,7 +49,7 @@ The blog often covers new toll gate announcements.
 - **Thinking Salik covers Abu Dhabi**: Salik covers Dubai only. You need to register for "Darb" separately for Abu Dhabi tolls.
 
 ## Useful links
-
+- [Official Website](https://auto.ae)
 - [Salik Website](https://www.salik.ae)
 
 ## Related pages

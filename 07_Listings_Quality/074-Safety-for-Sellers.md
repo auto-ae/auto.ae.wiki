@@ -22,9 +22,10 @@ Sellers are targets for scams just as often as buyers. From fake cheques to test
 - Document security
 
 ## Key concepts explained
-
-- **Manager's Cheque**: A cheque guaranteed by the bank. Safer than a personal cheque, but verify it inside the bank branch before signing.
-- **RTA Transfer**: The moment of truth. ownership only changes when the RTA official processes it. Never hand over the car before this.
+| Term | Definition |
+| :--- | :--- |
+| **Manager's Cheque** | A cheque guaranteed by the bank. Safer than a personal cheque, but verify it inside the bank branch before signing. |
+| **RTA Transfer** | The moment of truth. ownership only changes when the RTA official processes it. Never hand over the car before this. |
 
 ## Step-by-step guide
 
@@ -48,7 +49,7 @@ Legitimate buyers won't hesitate to show ID.
 - **Leaving key in ignition**: When swapping seats for the test drive, take the key with you. Thieves watch for this moment.
 
 ## Useful links
-
+- [Official Website](https://auto.ae)
 - [Dubai Police Cybercrime](https://www.dubaipolice.gov.ae)
 
 ## Related pages

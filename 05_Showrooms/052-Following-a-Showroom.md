@@ -22,9 +22,10 @@ If you are hunting for a specific type of car (e.g., JDM imports or Supercars), 
 - Maintaining your list
 
 ## Key concepts explained
-
-- **Follower**: You subscribe to the Dealer's feed.
-- **Push Notification**: An alert on your phone when they post a new car (requires the Mobile App).
+| Term | Definition |
+| :--- | :--- |
+| **Follower** | You subscribe to the Dealer's feed. |
+| **Push Notification** | An alert on your phone when they post a new car (requires the Mobile App). |
 
 ## Step-by-step guide
 

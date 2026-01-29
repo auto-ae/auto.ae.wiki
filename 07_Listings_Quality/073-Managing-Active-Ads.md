@@ -22,9 +22,10 @@ Your job isn't done once the ad is posted. Managing your listing actively ensure
 - Auto-renewal
 
 ## Key concepts explained
-
-- **Refresh**: Ads naturally drop down the list as new ones appear. "Refreshing" or "Bumping" (often a paid feature or free every X days) brings it back to the top.
-- **Mark as Sold**: Crucial for stopping calls. Don't just delete it; mark it as sold to build your seller history.
+| Term | Definition |
+| :--- | :--- |
+| **Refresh** | Ads naturally drop down the list as new ones appear. "Refreshing" or "Bumping" (often a paid feature or free every X days) brings it back to the top. |
+| **Mark as Sold** | Crucial for stopping calls. Don't just delete it; mark it as sold to build your seller history. |
 
 ## Step-by-step guide
 

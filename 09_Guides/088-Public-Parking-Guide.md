@@ -22,9 +22,10 @@ Parking in UAE cities is paid and strictly monitored. Zones are divided by codes
 - Free Parking timings
 
 ## Key concepts explained
-
-- **Zone A vs B**: In Dubai, "A" zones are premium (short-term, usually street-side). "B", "C", "D" are standard (parking lots).
-- **M-Parking**: Paying via SMS.
+| Term | Definition |
+| :--- | :--- |
+| **Zone A vs B** | In Dubai, "A" zones are premium (short-term, usually street-side). "B", "C", "D" are standard (parking lots). |
+| **M-Parking** | Paying via SMS. |
 
 ## Step-by-step guide
 
@@ -49,7 +50,7 @@ Always check the sign for the correct Zone Code.
 - **Dubai Plate vs Other**: If you have an Abu Dhabi plate, you must include the code (e.g., `AUH12 12345`).
 
 ## Useful links
-
+- [Official Website](https://auto.ae)
 - [RTA Parking](https://www.rta.ae)
 
 ## Related pages

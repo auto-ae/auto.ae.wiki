@@ -22,9 +22,10 @@ AUTO.AE is a marketplace that connects buyers and sellers. While we vet verified
 - Data privacy
 
 ## Key concepts explained
-
-- **In-App Chat**: The safest way to communicate. It keeps a record of the conversation in case of disputes, unlike WhatsApp or Calls.
-- **Physical Handover**: The principle that the item and money should change hands simultaneously at the time of official transfer.
+| Term | Definition |
+| :--- | :--- |
+| **In-App Chat** | The safest way to communicate. It keeps a record of the conversation in case of disputes, unlike WhatsApp or Calls. |
+| **Physical Handover** | The principle that the item and money should change hands simultaneously at the time of official transfer. |
 
 ## Step-by-step guide
 
