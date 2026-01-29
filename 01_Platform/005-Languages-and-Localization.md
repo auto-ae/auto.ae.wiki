@@ -71,7 +71,7 @@ The language toggle is located prominently in the header.
 
 ## Next step
 
-- [[Platform – [[Currencies|006-Currencies-and-Price-Display]] and Price Display|006-Currencies-and-Price-Display]]
+- [[Platform – Currencies and Price Display|006-Currencies-and-Price-Display]]
 
 ## Last updated
 

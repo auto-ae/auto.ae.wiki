@@ -35,7 +35,7 @@ AUTO.AE operates across 9 countries, including the entire GCC region (UAE, KSA, 
 ## Changing Country View
 1. **Go to Filters**: Open the search page.
 2. **Select Country**: Choose from the list (e.g., Saudi Arabia, Oman, UAE).
-3. **[[Currencies|006-Currencies-and-Price-Display]] Update**: Prices will automatically display in the local currency or your preferred currency if selected.
+3. **Currencies Update**: Prices will automatically display in the local currency or your preferred currency if selected.
 
 ## Visual example
 
@@ -67,7 +67,7 @@ The platform tailors listings to the local market.
 ## Related pages
 
 - [[Platform – Languages and Localization|005-Languages-and-Localization]]
-- [[Platform – [[Currencies|006-Currencies-and-Price-Display]] and Price Display|006-Currencies-and-Price-Display]]
+- [[Platform – Currencies and Price Display|006-Currencies-and-Price-Display]]
 - [[Buying – Choosing a Car in GCC Climate|039-Buying-a-Plate]]
 
 ## Next step

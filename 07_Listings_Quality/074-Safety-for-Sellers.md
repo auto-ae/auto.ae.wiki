@@ -35,13 +35,13 @@ Sellers are targets for scams just as often as buyers. From fake cheques to test
 
 ## Visual example
 
-Legitimate buyers won't hesitate to show ID.
+If you suspect a user is attempting a scam, use the Report function immediately to alert the moderation team.
 
 <div align="center">
 
 ![AUTO.AE Safety Tips](images/report_dialog.png)
 
-<p><em>Figure 1: AUTO.AE Safety Tips</em></p>
+<p><em>Figure 1: Reporting a Suspicious User</em></p>
 
 </div>
 

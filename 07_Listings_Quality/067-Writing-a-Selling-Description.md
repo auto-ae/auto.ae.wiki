@@ -38,7 +38,7 @@ While the photos catch the eye, the description closes the deal. A good descript
 
 ## Visual example
 
-A detailed description field is available during the listing process.
+Select all relevant features to help buyers filter for your car.
 
 <div align="center">
 
