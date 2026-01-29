@@ -13,7 +13,7 @@ AUTO.AE operates as a direct-connection marketplace. It provides the technology 
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|01_Platform/003_Marketplace-Overview]]
+- [[Next step|003_Marketplace-Overview]]
 
 ## What this page covers
 
@@ -67,7 +67,7 @@ The search interface allows precise filtering to find exactly what you need.
 ## Related pages
 
 - [[Platform – AUTO.AE Marketplace Overview]]
-- [[Buying – How to Search Cars for Sale|02_Buying/011-How-to-Search-Cars-for-Sale]]
+- [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
 - [[Listing – Writing Listing Titles]]
 
 ## Next step

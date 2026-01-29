@@ -13,7 +13,7 @@ One of the best parts of living in UAE is the desert. But driving on sand requir
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|09_Guides/093-Glossary-A-E]]
+- [[Next step|093-Glossary-A-E]]
 
 ## What this page covers
 
@@ -54,7 +54,7 @@ Off-roading is a popular weekend activity.
 
 ## Related pages
 
-- [[Guides – Summer Car Care Guide|09_Guides/091-Summer-Car-Care-Guide]]
+- [[Guides – Summer Car Care Guide|091-Summer-Car-Care-Guide]]
 - [[Guides – Glossary: A-E (Agency, Chassis, Export)]]
 - [[Buying – Inspecting a Used Car]]
 

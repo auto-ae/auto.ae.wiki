@@ -13,7 +13,7 @@ Every car over 3 years old in UAE must pass an annual technical inspection to re
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|09_Guides/090-Importing-Cars-to-UAE]]
+- [[Next step|090-Importing-Cars-to-UAE]]
 
 ## What this page covers
 
@@ -58,13 +58,13 @@ Centers are busy, especially at month-end.
 
 ## Related pages
 
-- [[Guides – Traffic Fines and Black Points|09_Guides/086-Traffic-Fines-and-Black-Points]]
+- [[Guides – Traffic Fines and Black Points|086-Traffic-Fines-and-Black-Points]]
 - [[Buying – Pre-Purchase Inspection Explained]]
-- [[Platform – Contact and Support|01_Platform/010-Contact-and-Support]]
+- [[Platform – Contact and Support|010-Contact-and-Support]]
 
 ## Next step
 
-- [[Guides – Importing Cars to UAE|09_Guides/090-Importing-Cars-to-UAE]]
+- [[Guides – Importing Cars to UAE|090-Importing-Cars-to-UAE]]
 
 ## Last updated
 

@@ -13,7 +13,7 @@ Even professional dealers make mistakes on their digital profiles. These errors 
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|06_Catalog/055-Catalog-Overview]]
+- [[Next step|055-Catalog-Overview]]
 
 ## What this page covers
 
@@ -54,9 +54,9 @@ A clean profile has only active, priced cars.
 
 ## Related pages
 
-- [[Showrooms – Contacting Dealerships|05_Showrooms/049-Contacting-Dealerships]]
-- [[Buying – Common Buyer Mistakes|02_Buying/021-Common-Buyer-Mistakes]]
-- [[Platform – Contact and Support|01_Platform/010-Contact-and-Support]]
+- [[Showrooms – Contacting Dealerships|049-Contacting-Dealerships]]
+- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
+- [[Platform – Contact and Support|010-Contact-and-Support]]
 
 ## Next step
 

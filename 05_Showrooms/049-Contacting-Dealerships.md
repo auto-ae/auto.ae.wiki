@@ -13,7 +13,7 @@ Unlike private sellers who prefer chat, dealerships are businesses equipped with
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|05_Showrooms/050-Dealer-Services]]
+- [[Next step|050-Dealer-Services]]
 
 ## What this page covers
 
@@ -54,9 +54,9 @@ The contact buttons are prominent on every dealer listing.
 
 ## Related pages
 
-- [[Showrooms – Showroom Profile Features|05_Showrooms/047-Showroom-Profile-Features]]
-- [[Buying – Negotiation Tips|02_Buying/017-Negotiation-Tips]]
-- [[Platform – Contact and Support|01_Platform/010-Contact-and-Support]]
+- [[Showrooms – Showroom Profile Features|047-Showroom-Profile-Features]]
+- [[Buying – Negotiation Tips|017-Negotiation-Tips]]
+- [[Platform – Contact and Support|010-Contact-and-Support]]
 
 ## Next step
 

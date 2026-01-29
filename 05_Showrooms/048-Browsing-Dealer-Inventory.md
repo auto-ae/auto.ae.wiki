@@ -13,7 +13,7 @@ When you are on a specific showroom's profile, you can search exclusively within
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|05_Showrooms/049-Contacting-Dealerships]]
+- [[Next step|049-Contacting-Dealerships]]
 
 ## What this page covers
 
@@ -53,13 +53,13 @@ The inventory list is clean and allows quick filtering.
 
 ## Related pages
 
-- [[Showrooms – Showroom Profile Features|05_Showrooms/047-Showroom-Profile-Features]]
-- [[Buying – Filters Explained|02_Buying/012-Filters-Explained]]
-- [[Showrooms – Contacting Dealerships|05_Showrooms/049-Contacting-Dealerships]]
+- [[Showrooms – Showroom Profile Features|047-Showroom-Profile-Features]]
+- [[Buying – Filters Explained|012-Filters-Explained]]
+- [[Showrooms – Contacting Dealerships|049-Contacting-Dealerships]]
 
 ## Next step
 
-- [[Showrooms – Contacting Dealerships|05_Showrooms/049-Contacting-Dealerships]]
+- [[Showrooms – Contacting Dealerships|049-Contacting-Dealerships]]
 
 ## Last updated
 

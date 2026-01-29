@@ -13,7 +13,7 @@ Your job isn't done once the ad is posted. Managing your listing actively ensure
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|07_Listings_Quality/074-Safety-for-Sellers]]
+- [[Next step|074-Safety-for-Sellers]]
 
 ## What this page covers
 
@@ -53,13 +53,13 @@ The dashboard gives you full control.
 
 ## Related pages
 
-- [[Listings Quality – Turbo Sale Options|07_Listings_Quality/072-Turbo-Sale-Options]]
+- [[Listings Quality – Turbo Sale Options|072-Turbo-Sale-Options]]
 - [[Listings Quality – Common Rejection Reasons (Moderation)]]
 - [[Safety – Safety for Buyers]]
 
 ## Next step
 
-- [[Safety – Safety for Sellers|07_Listings_Quality/074-Safety-for-Sellers]]
+- [[Safety – Safety for Sellers|074-Safety-for-Sellers]]
 
 ## Last updated
 

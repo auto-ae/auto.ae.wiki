@@ -13,7 +13,7 @@ Each registered dealership on AUTO.AE has a dedicated profile page. This page ac
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|05_Showrooms/048-Browsing-Dealer-Inventory]]
+- [[Next step|048-Browsing-Dealer-Inventory]]
 
 ## What this page covers
 
@@ -56,13 +56,13 @@ The profile header displays the dealer's logo and quick contact buttons.
 
 ## Related pages
 
-- [[Showrooms – Browsing Dealer Inventory|05_Showrooms/048-Browsing-Dealer-Inventory]]
-- [[Showrooms – Contacting Dealerships|05_Showrooms/049-Contacting-Dealerships]]
-- [[Showrooms – Finding Dealers|05_Showrooms/046-Finding-Dealers]]
+- [[Showrooms – Browsing Dealer Inventory|048-Browsing-Dealer-Inventory]]
+- [[Showrooms – Contacting Dealerships|049-Contacting-Dealerships]]
+- [[Showrooms – Finding Dealers|046-Finding-Dealers]]
 
 ## Next step
 
-- [[Showrooms – Browsing Dealer Inventory|05_Showrooms/048-Browsing-Dealer-Inventory]]
+- [[Showrooms – Browsing Dealer Inventory|048-Browsing-Dealer-Inventory]]
 
 ## Last updated
 

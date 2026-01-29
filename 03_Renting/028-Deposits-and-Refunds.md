@@ -13,7 +13,7 @@ The security deposit is a standard part of the rental process in the UAE. It pro
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|03_Renting/029-Driving-in-other-Emirates]]
+- [[Next step|029-Driving-in-other-Emirates]]
 
 ## What this page covers
 
@@ -56,13 +56,13 @@ The blocked amount varies by car class (Economy vs Luxury).
 
 ## Related pages
 
-- [[Renting – How Car Rentals Work|03_Renting/023-How-Car-Rentals-Work]]
-- [[Renting – Rental Listing Page|03_Renting/025-Rental-Listing-Page]]
-- [[Renting – Common Rental Mistakes|03_Renting/033-Common-Rental-Mistakes]]
+- [[Renting – How Car Rentals Work|023-How-Car-Rentals-Work]]
+- [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
+- [[Renting – Common Rental Mistakes|033-Common-Rental-Mistakes]]
 
 ## Next step
 
-- [[Renting – Driving in other Emirates|03_Renting/029-Driving-in-other-Emirates]]
+- [[Renting – Driving in other Emirates|029-Driving-in-other-Emirates]]
 
 ## Last updated
 

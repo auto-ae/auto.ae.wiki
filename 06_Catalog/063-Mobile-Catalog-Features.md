@@ -13,7 +13,7 @@ The AUTO.AE mobile app puts the entire car encyclopedia in your pocket. The mobi
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|06_Catalog/064-Sharing-Car-Specs]]
+- [[Next step|064-Sharing-Car-Specs]]
 
 ## What this page covers
 
@@ -55,11 +55,11 @@ Mobile interface is streamlined for one-handed use.
 
 - [[Platform – AUTO.AE Mobile Apps Overview]]
 - [[Catalog – Comparing Multiple Cars]]
-- [[Platform – Website vs Mobile App|01_Platform/008-Website-vs-Mobile-App]]
+- [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
 
 ## Next step
 
-- [[Catalog – Sharing Car Specs|06_Catalog/064-Sharing-Car-Specs]]
+- [[Catalog – Sharing Car Specs|064-Sharing-Car-Specs]]
 
 ## Last updated
 

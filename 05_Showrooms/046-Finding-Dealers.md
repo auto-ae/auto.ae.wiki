@@ -13,7 +13,7 @@ If you prefer to browse cars physically, the best way is to visit a showroom hub
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|05_Showrooms/047-Showroom-Profile-Features]]
+- [[Next step|047-Showroom-Profile-Features]]
 
 ## What this page covers
 
@@ -56,13 +56,13 @@ Filters help you narrow down the hundreds of available showrooms.
 
 ## Related pages
 
-- [[Showrooms – Showroom Profile Features|05_Showrooms/047-Showroom-Profile-Features]]
-- [[Showrooms – Dealer Locations Map|05_Showrooms/051-Dealer-Locations-Map]]
+- [[Showrooms – Showroom Profile Features|047-Showroom-Profile-Features]]
+- [[Showrooms – Dealer Locations Map|051-Dealer-Locations-Map]]
 - [[Platform – Supported GCC Countries]]
 
 ## Next step
 
-- [[Showrooms – Showroom Profile Features|05_Showrooms/047-Showroom-Profile-Features]]
+- [[Showrooms – Showroom Profile Features|047-Showroom-Profile-Features]]
 
 ## Last updated
 

@@ -13,7 +13,7 @@ Community reporting is the fastest way to remove scammers. If you see a fake ad 
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|08_Safety/078-Account-Security-Basics]]
+- [[Next step|078-Account-Security-Basics]]
 
 ## What this page covers
 
@@ -54,13 +54,13 @@ Reporting tools are usually located near the contact buttons and in legal footer
 
 ## Related pages
 
-- [[Safety – General Safety Guidelines|08_Safety/075-General-Safety-Guidelines]]
-- [[Safety – Cybercrime Laws in UAE|08_Safety/084-Cybercrime-Laws-in-UAE]]
+- [[Safety – General Safety Guidelines|075-General-Safety-Guidelines]]
+- [[Safety – Cybercrime Laws in UAE|084-Cybercrime-Laws-in-UAE]]
 - [[Listings Quality – Common Rejection Reasons (Moderation)]]
 
 ## Next step
 
-- [[Safety – Account Security Basics|08_Safety/078-Account-Security-Basics]]
+- [[Safety – Account Security Basics|078-Account-Security-Basics]]
 
 ## Last updated
 

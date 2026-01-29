@@ -13,7 +13,7 @@ A rental listing on AUTO.AE is different from a sale listing. It focuses on the 
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|03_Renting/026-Daily-vs-Monthly-Rentals]]
+- [[Next step|026-Daily-vs-Monthly-Rentals]]
 
 ## What this page covers
 
@@ -60,13 +60,13 @@ The listing explicitly states the deposit and mileage terms.
 
 ## Related pages
 
-- [[Renting – Daily vs Monthly Rentals|03_Renting/026-Daily-vs-Monthly-Rentals]]
-- [[Renting – Insurance for Rentals|03_Renting/027-Insurance-for-Rentals]]
-- [[Renting – Deposits and Refunds|03_Renting/028-Deposits-and-Refunds]]
+- [[Renting – Daily vs Monthly Rentals|026-Daily-vs-Monthly-Rentals]]
+- [[Renting – Insurance for Rentals|027-Insurance-for-Rentals]]
+- [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
 
 ## Next step
 
-- [[Renting – Daily vs Monthly Rentals|03_Renting/026-Daily-vs-Monthly-Rentals]]
+- [[Renting – Daily vs Monthly Rentals|026-Daily-vs-Monthly-Rentals]]
 
 ## Last updated
 

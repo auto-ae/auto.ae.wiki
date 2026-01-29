@@ -13,7 +13,7 @@ UAE summers reach 50°C. This extreme heat kills batteries, cracks dashboards, a
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|09_Guides/092-Desert-Driving-and-Off-roading]]
+- [[Next step|092-Desert-Driving-and-Off-roading]]
 
 ## What this page covers
 
@@ -54,7 +54,7 @@ Heat haze is real.
 ## Related pages
 
 - [[Guides – Desert Driving and Off-roading]]
-- [[Guides – Vehicle Testing Centers|09_Guides/089-Vehicle-Testing-Centers]]
+- [[Guides – Vehicle Testing Centers|089-Vehicle-Testing-Centers]]
 - [[Buying – Pre-Purchase Inspection Explained]]
 
 ## Next step

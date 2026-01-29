@@ -13,7 +13,7 @@ While both the AUTO.AE website and mobile app allow you to buy and sell, they ar
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|01_Platform/009-Notifications-and-Alerts]]
+- [[Next step|009-Notifications-and-Alerts]]
 
 ## What this page covers
 
@@ -59,12 +59,12 @@ The App offers a streamlined interface for on-the-go usage.
 ## Related pages
 
 - [[Platform – AUTO.AE Mobile Apps Overview]]
-- [[Platform – Notifications and Alerts|01_Platform/009-Notifications-and-Alerts]]
+- [[Platform – Notifications and Alerts|009-Notifications-and-Alerts]]
 - [[Listing – Photo Guidelines]]
 
 ## Next step
 
-- [[Platform – Notifications and Alerts|01_Platform/009-Notifications-and-Alerts]]
+- [[Platform – Notifications and Alerts|009-Notifications-and-Alerts]]
 
 ## Last updated
 

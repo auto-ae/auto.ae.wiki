@@ -13,7 +13,7 @@ Fuel policy determines how much petrol the car should have when you pick it up a
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|03_Renting/032-Mileage-Limits-Explained]]
+- [[Next step|032-Mileage-Limits-Explained]]
 
 ## What this page covers
 
@@ -55,13 +55,13 @@ The car's description often mentions the fuel efficiency or engine type.
 
 ## Related pages
 
-- [[Renting – Returning the Car|03_Renting/034-Returning-the-Car]]
-- [[Renting – Common Rental Mistakes|03_Renting/033-Common-Rental-Mistakes]]
-- [[Renting – How Car Rentals Work|03_Renting/023-How-Car-Rentals-Work]]
+- [[Renting – Returning the Car|034-Returning-the-Car]]
+- [[Renting – Common Rental Mistakes|033-Common-Rental-Mistakes]]
+- [[Renting – How Car Rentals Work|023-How-Car-Rentals-Work]]
 
 ## Next step
 
-- [[Renting – Mileage Limits Explained|03_Renting/032-Mileage-Limits-Explained]]
+- [[Renting – Mileage Limits Explained|032-Mileage-Limits-Explained]]
 
 ## Last updated
 

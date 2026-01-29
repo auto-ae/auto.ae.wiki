@@ -13,7 +13,7 @@ Buying a VIP plate is slightly different from buying a car because the asset is 
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|04_VIP/040-Selling-Your-Plate]]
+- [[Next step|040-Selling-Your-Plate]]
 
 ## What this page covers
 
@@ -55,13 +55,13 @@ The listing shows the exact price and sellers contact info.
 
 ## Related pages
 
-- [[VIP – Transfer Procedure|04_VIP/041-Transfer-Procedure]]
-- [[VIP – Selling Your Plate|04_VIP/040-Selling-Your-Plate]]
+- [[VIP – Transfer Procedure|041-Transfer-Procedure]]
+- [[VIP – Selling Your Plate|040-Selling-Your-Plate]]
 - [[VIP – Understanding Car Plates]]
 
 ## Next step
 
-- [[VIP – Selling Your Plate|04_VIP/040-Selling-Your-Plate]]
+- [[VIP – Selling Your Plate|040-Selling-Your-Plate]]
 
 ## Last updated
 

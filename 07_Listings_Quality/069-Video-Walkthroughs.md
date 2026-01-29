@@ -13,7 +13,7 @@ A video is worth a thousand photos. While the primary listing format is image-ba
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|07_Listings_Quality/070-Common-Rejection-Reasons-Moderation]]
+- [[Next step|070-Common-Rejection-Reasons-Moderation]]
 
 ## What this page covers
 
@@ -55,8 +55,8 @@ Mentioning "Video Available" in the title attracts serious buyers.
 
 ## Related pages
 
-- [[Listings Quality – Taking the Perfect Photo|07_Listings_Quality/066-Taking-the-Perfect-Photo]]
-- [[Listings Quality – Writing a Selling Description|07_Listings_Quality/067-Writing-a-Selling-Description]]
+- [[Listings Quality – Taking the Perfect Photo|066-Taking-the-Perfect-Photo]]
+- [[Listings Quality – Writing a Selling Description|067-Writing-a-Selling-Description]]
 - [[Safety – Avoiding Scams]]
 
 ## Next step
