@@ -1,8 +1,8 @@
-# 📖 Catalog – Sharing Car Specs
+# 📖 [Catalog](https://auto.ae/catalog/) – Sharing Car Specs
 
 ## Overview
 
-Found the perfect car description? You can share specifications directly from the catalog to your friends or family via WhatsApp or Social Media.
+Found the perfect car description? You can share specifications directly from the [catalog](https://auto.ae/catalog/) to your friends or family via WhatsApp or Social Media.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -38,11 +38,11 @@ Found the perfect car description? You can share specifications directly from th
 
 Share buttons are located in the top header.
 
-![AUTO.AE Catalog Share](images/catalog_model_page.png)
+![AUTO.AE [Catalog](https://auto.ae/catalog/) Share](images/[catalog](https://auto.ae/catalog/)_model_page.png)
 
 ## Important tips
 
-- **Convincing Parents/Spouse**: Sending a clean catalog page is much more professional than sending a random photo when trying to convince family to buy a car.
+- **Convincing Parents/Spouse**: Sending a clean [catalog](https://auto.ae/catalog/) page is much more professional than sending a random photo when trying to convince family to [buy a car](https://auto.ae/sale/car/all/).
 - **Saving**: You can "Share" to your own "Notes" app to save a list of potential cars.
 
 ## Common mistakes
@@ -51,7 +51,7 @@ Share buttons are located in the top header.
 
 ## Useful links
 
-- [Catalog Home](https://auto.ae/catalog/)
+- [Catalog Home](https://auto.ae/[catalog](https://auto.ae/catalog/)/)
 
 ## Related pages
 

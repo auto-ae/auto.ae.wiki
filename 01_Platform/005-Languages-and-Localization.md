@@ -13,7 +13,7 @@ AUTO.AE is a fully bilingual platform, offering native support for both English 
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|006-Currencies-and-Price-Display]]
+- [[Next step|006-[[Currencies|006-Currencies-and-Price-Display]]-and-Price-Display]]
 
 ## What this page covers
 
@@ -65,7 +65,7 @@ The language toggle is located prominently in the header.
 
 ## Next step
 
-- [[Platform – Currencies and Price Display|006-Currencies-and-Price-Display]]
+- [[Platform – [[Currencies|006-Currencies-and-Price-Display]] and Price Display|006-[[Currencies|006-Currencies-and-Price-Display]]-and-Price-Display]]
 
 ## Last updated
 

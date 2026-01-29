@@ -1,8 +1,8 @@
-# 📖 Catalog – Browsing Brands and Models
+# 📖 [Catalog](https://auto.ae/catalog/) – Browsing Brands and Models
 
 ## Overview
 
-Navigating the catalog is intuitive. You drill down from Brand -> Model -> Generation -> Modification to find exact specifications.
+Navigating the [catalog](https://auto.ae/catalog/) is intuitive. You drill down from Brand -> Model -> Generation -> Modification to find exact specifications.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -37,20 +37,20 @@ Navigating the catalog is intuitive. You drill down from Brand -> Model -> Gener
 
 Brands are listed alphabetically or by popularity.
 
-![AUTO.AE Catalog Brands](images/catalog_main_page.png)
+![AUTO.AE [Catalog](https://auto.ae/catalog/) Brands](images/[catalog](https://auto.ae/catalog/)_main_page.png)
 
 ## Important tips
 
 - **Regional Names**: Some cars have different names. For example, the "Nissan Tiida" might be listed under its global equivalents if not specific to UAE.
-- **Concept Cars**: The catalog sometimes includes concept cars or upcoming releases marked as "Future".
+- **Concept Cars**: The [catalog](https://auto.ae/catalog/) sometimes includes concept cars or upcoming releases marked as "Future".
 
 ## Common mistakes
 
-- **Confusing Model Year**: A "2024" model might be sold in late 2023. The catalog groups them by manufacturing generation to avoid this confusion.
+- **Confusing Model Year**: A "2024" model might be sold in late 2023. The [catalog](https://auto.ae/catalog/) groups them by manufacturing generation to avoid this confusion.
 
 ## Useful links
 
-- [Toyota Catalog](https://auto.ae/catalog/toyota/)
+- [Toyota Catalog](https://auto.ae/[catalog](https://auto.ae/catalog/)/toyota/)
 
 ## Related pages
 

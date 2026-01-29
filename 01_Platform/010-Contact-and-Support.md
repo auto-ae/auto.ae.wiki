@@ -62,7 +62,7 @@ The "Report" feature allows users to flag issues directly to the moderation team
 
 ## Common mistakes
 
-- **Contacting Support to buy a car**: Support staff cannot sell you the cars listed; you must contact the seller directly via the buttons on the listing.
+- **Contacting Support to [buy a car](https://auto.ae/sale/car/all/)**: Support staff cannot sell you the cars listed; you must contact the seller directly via the buttons on the listing.
 - **Sharing passwords**: Support will never ask for your password.
 
 ## Useful links

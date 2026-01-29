@@ -1,4 +1,4 @@
-# 🏗️ Platform – Website vs Mobile App
+# 🏗️ Platform – Website vs [[Mobile App|007-AUTO-AE-Mobile-Apps-Overview]]
 
 ## Overview
 
@@ -32,7 +32,7 @@ While both the AUTO.AE website and mobile app allow you to buy and sell, they ar
 
 ## When to use the Website
 1. **Complicated Searching**: When you want to compare 10 different tabs of cars side-by-side.
-2. **Dealer Management**: For showrooms managing huge inventories, the desktop dashboard is often faster.
+2. **Dealer Management**: For [showrooms](https://auto.ae/showroom/) managing huge inventories, the desktop dashboard is often faster.
 
 #
 

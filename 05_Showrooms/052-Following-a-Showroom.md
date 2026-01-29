@@ -1,4 +1,4 @@
-# 🏢 Showrooms – Following a Showroom
+# 🏢 [Showrooms](https://auto.ae/showroom/) – Following a Showroom
 
 ## Overview
 
@@ -25,7 +25,7 @@ If you are hunting for a specific type of car (e.g., JDM imports or Supercars), 
 | Term | Definition |
 | :--- | :--- |
 | **Follower** | You subscribe to the Dealer's feed. |
-| **Push Notification** | An alert on your phone when they post a new car (requires the Mobile App). |
+| **Push Notification** | An alert on your phone when they post a new car (requires the [[Mobile App|007-AUTO-AE-Mobile-Apps-Overview]]). |
 
 ## Step-by-step guide
 

@@ -1,8 +1,8 @@
-# 📖 Catalog – Interpreting Specs (Hp, Torque)
+# 📖 [Catalog](https://auto.ae/catalog/) – Interpreting Specs (Hp, Torque)
 
 ## Overview
 
-Car specifications can be confusing if you aren't an engineer. This page breaks down the most important numbers you'll see in the AUTO.AE Catalog and what they mean for your driving experience.
+Car specifications can be confusing if you aren't an engineer. This page breaks down the most important numbers you'll see in the AUTO.AE [Catalog](https://auto.ae/catalog/) and what they mean for your driving experience.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -38,7 +38,7 @@ Car specifications can be confusing if you aren't an engineer. This page breaks 
 
 The Specs table lists these acronyms clearly.
 
-![AUTO.AE Specs](images/catalog_specs_engine.png)
+![AUTO.AE Specs](images/[catalog](https://auto.ae/catalog/)_specs_engine.png)
 
 ## Important tips
 

@@ -1,8 +1,8 @@
-# 📖 Catalog – Catalog vs "For Sale"
+# 📖 [Catalog](https://auto.ae/catalog/) – [Catalog](https://auto.ae/catalog/) vs "For Sale"
 
 ## Overview
 
-A common confusion for new users is the difference between the "Catalog" and the "Marketplace". This page clarifies why you can't "buy" a car directly from the Catalog page.
+A common confusion for new users is the difference between the "[Catalog](https://auto.ae/catalog/)" and the "Marketplace". This page clarifies why you can't "buy" a car directly from the [Catalog](https://auto.ae/catalog/) page.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,36 +17,36 @@ A common confusion for new users is the difference between the "Catalog" and the
 
 ## What this page covers
 
-- Purpose of the Catalog (Info only)
+- Purpose of the [Catalog](https://auto.ae/catalog/) (Info only)
 - Purpose of the Marketplace (Sales)
 - How to switch between them
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Catalog** | A library of facts. It lists *every* car made, even if no one is selling one right now. |
-| **Marketplace** | A list of *current* ads. If no one is selling a 1995 Supra, it won't appear here, but it will be in the Catalog. |
+| **[Catalog](https://auto.ae/catalog/)** | A library of facts. It lists *every* car made, even if no one is selling one right now. |
+| **Marketplace** | A list of *current* ads. If no one is selling a 1995 Supra, it won't appear here, but it will be in the [Catalog](https://auto.ae/catalog/). |
 
 ## Step-by-step guide
 
-1. **Research**: Use **Catalog** to decide you want a "Honda Civic 2020".
-2. **Switch**: Click the "Buy a Car" tab.
+1. **Research**: Use **[Catalog](https://auto.ae/catalog/)** to decide you want a "Honda Civic 2020".
+2. **Switch**: Click the "[Buy a Car](https://auto.ae/sale/car/all/)" tab.
 3. **Search**: Enter "Honda Civic 2020" to see active listings.
 
 ## Visual example
 
-The Catalog has "Reviews" and "Specs". The Marketplace has "Contact Seller".
+The [Catalog](https://auto.ae/catalog/) has "Reviews" and "Specs". The Marketplace has "Contact Seller".
 
-![AUTO.AE Navigation](images/catalog_main_page.png)
+![AUTO.AE Navigation](images/[catalog](https://auto.ae/catalog/)_main_page.png)
 
 ## Important tips
 
-- **Price**: The Catalog shows the "Manufacturer Suggested Retail Price" (MSRP) when new. The Marketplace shows the actual "Market Value" used.
-- **Link**: Catalog pages often have a "See Used Cars" button that shortcuts you to the relevant marketplace search.
+- **Price**: The [Catalog](https://auto.ae/catalog/) shows the "Manufacturer Suggested Retail Price" (MSRP) when new. The Marketplace shows the actual "Market Value" used.
+- **Link**: [Catalog](https://auto.ae/catalog/) pages often have a "See Used Cars" button that shortcuts you to the relevant marketplace search.
 
 ## Common mistakes
 
-- **Asking for a test drive in Catalog**: There is no seller to ask. You are looking at a database entry.
+- **Asking for a test drive in [Catalog](https://auto.ae/catalog/)**: There is no seller to ask. You are looking at a database entry.
 
 ## Useful links
 

@@ -42,7 +42,7 @@ Maintain a clean "My Ads" dashboard to avoid issues.
 ## Important tips
 
 - **Price**: Putting "1 AED" as the price to appear first in "Low to High" sort is strictly prohibited. Put the real price.
-- **Stock Photos**: Use real photos. Official manufacturer images are reserved for the Catalog.
+- **Stock Photos**: Use real photos. Official manufacturer images are reserved for the [Catalog](https://auto.ae/catalog/).
 
 ## Common mistakes
 

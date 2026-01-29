@@ -1,4 +1,4 @@
-# 🏢 Showrooms – Showroom Profile Features
+# 🏢 [Showrooms](https://auto.ae/showroom/) – Showroom Profile Features
 
 ## Overview
 
@@ -20,7 +20,7 @@ Each registered dealership on AUTO.AE has a dedicated profile page. This page ac
 - General Info (Location Map, Working Hours)
 - Communication methods (Call, Chat, Callback)
 - Dealer Reviews (Star Rating & Comments)
-- Inventory Tabs (Buy a Car / License Plate)
+- Inventory Tabs ([Buy a Car](https://auto.ae/sale/car/all/) / License Plate)
 
 ## Key concepts explained
 | Term | Definition |
@@ -48,7 +48,7 @@ The profile header displays the dealer's logo and quick contact buttons.
 
 ## Common mistakes
 
-- **Visiting without calling**: Showrooms might move or be renovating. Always call the number on the profile first.
+- **Visiting without calling**: [Showrooms](https://auto.ae/showroom/) might move or be renovating. Always call the number on the profile first.
 - **Assuming stock is 100% accurate**: Popular cars sell fast. The list might have a 24-hour delay.
 
 ## Useful links

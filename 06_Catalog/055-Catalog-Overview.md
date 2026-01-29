@@ -1,8 +1,8 @@
-# Catalog – Catalog ℹ️ Overview
+# [Catalog](https://auto.ae/catalog/) – [Catalog](https://auto.ae/catalog/) ℹ️ Overview
 
 ## Overview
 
-The AUTO.AE Catalog is a comprehensive encyclopedia of cars available in the UAE. Unlike the "Buy a Car" section which lists specific vehicles for sale, the Catalog provides technical data, history, and official specs for every make and model.
+The AUTO.AE [Catalog](https://auto.ae/catalog/) is a comprehensive encyclopedia of cars available in the UAE. Unlike the "[Buy a Car](https://auto.ae/sale/car/all/)" section which lists specific vehicles for sale, the [Catalog](https://auto.ae/catalog/) provides technical data, history, and official specs for every make and model.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,7 +17,7 @@ The AUTO.AE Catalog is a comprehensive encyclopedia of cars available in the UAE
 
 ## What this page covers
 
-- Distinction between Catalog and Marketplace
+- Distinction between [Catalog](https://auto.ae/catalog/) and Marketplace
 - Data available (Trims, Engines, Years)
 - Search functionality
 
@@ -29,28 +29,28 @@ The AUTO.AE Catalog is a comprehensive encyclopedia of cars available in the UAE
 
 ## Step-by-step guide
 
-1. **Access**: Click "Catalog" in the top navigation bar.
+1. **Access**: Click "[Catalog](https://auto.ae/catalog/)" in the top navigation bar.
 2. **Search**: Use the "Find Make" search bar for a quick lookup (e.g., "Nissan").
 3. **Browse**: Scroll down to see brands grid (Toyota, Mercedes, etc.) or "Models by popularity".
 
 ## Visual example
 
-The Catalog home page presents a clean grid of car manufacturers and popular models.
+The [Catalog](https://auto.ae/catalog/) home page presents a clean grid of car manufacturers and popular models.
 
-![AUTO.AE Car Catalog](images/catalog_main_page.png)
+![AUTO.AE Car Catalog](images/[catalog](https://auto.ae/catalog/)_main_page.png)
 
 ## Important tips
 
-- **Research First**: Use the Catalog to decide *what* to buy before you look at *who* is selling it.
-- **GCC Specs**: The catalog primarily highlights GCC-spec configurations, but some imports might have different specs.
+- **Research First**: Use the [Catalog](https://auto.ae/catalog/) to decide *what* to buy before you look at *who* is selling it.
+- **GCC Specs**: The [catalog](https://auto.ae/catalog/) primarily highlights GCC-spec configurations, but some imports might have different specs.
 
 ## Common mistakes
 
-- **Trying to buy from here**: You cannot "buy" a car from the catalog page. It is for information only. You must go to the "Buy a Car" section to find listings.
+- **Trying to buy from here**: You cannot "buy" a car from the [catalog](https://auto.ae/catalog/) page. It is for information only. You must go to the "[Buy a Car](https://auto.ae/sale/car/all/)" section to find listings.
 
 ## Useful links
 
-- [Open Catalog](https://auto.ae/catalog/)
+- [Open Catalog](https://auto.ae/[catalog](https://auto.ae/catalog/)/)
 
 ## Related pages
 

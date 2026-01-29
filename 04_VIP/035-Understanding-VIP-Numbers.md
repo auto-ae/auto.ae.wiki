@@ -1,4 +1,4 @@
-# 💎 VIP – Understanding VIP Numbers
+# 💎 VIP – Understanding [[VIP Numbers|035-Understanding-VIP-Numbers]]
 
 ## Overview
 

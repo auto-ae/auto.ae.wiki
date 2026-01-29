@@ -30,7 +30,7 @@ Searching for a rental car on AUTO.AE is similar to buying. You can find cars ba
 
 ## Step-by-step guide
 
-1. **Go to Rent**: Click the "Rent a Car" tab.
+1. **Go to Rent**: Click the "[Rent a Car](https://auto.ae/rent/car/)" tab.
 2. **Select Dates**: specific the "Rental Dates" (Start and End) to see available cars.
 3. **Filter by Class**: Check the boxes for **Economy**, **Standard**, **Business**, **Sport**, **Luxury**, or **Electric**.
 3. **Set Budget**: Filter by "Price per day". Note: There is currently no "Price per Month" filter, but you can sort results to find the best deal.

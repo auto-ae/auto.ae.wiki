@@ -1,4 +1,4 @@
-# 🏢 Showrooms – Dealer Locations Map
+# 🏢 [Showrooms](https://auto.ae/showroom/) – Dealer Locations Map
 
 ## Overview
 
@@ -51,7 +51,7 @@ The map integration is seamless on both mobile and desktop.
 
 ## Useful links
 
-- [Dealer Map](https://auto.ae/showrooms/)
+- [Dealer Map](https://auto.ae/[showrooms](https://auto.ae/showroom/)/)
 
 ## Related pages
 

@@ -19,7 +19,7 @@ AUTO.AE is a comprehensive digital automotive marketplace serving the UAE and GC
 
 This page introduces the core ecosystem of AUTO.AE:
 - Main services offered (Sale, Rent, Plates)
-- Research tools (Catalog, Blog)
+- Research tools ([Catalog](https://auto.ae/catalog/), Blog)
 - Platform accessibility (Web & App)
 - Key user roles (Buyer, Seller, Renter)
 
@@ -29,14 +29,14 @@ This page introduces the core ecosystem of AUTO.AE:
 | **Marketplace** | The central hub where users can list and search for vehicles and items. |
 | **Showroom** | A dedicated profile for professional car dealers to display their inventory. |
 | **Car Plates (VRP)** | A unique section for trading prestigious car license plates. |
-| **Catalog** | A detailed database of car specifications and models for research. |
+| **[Catalog](https://auto.ae/catalog/)** | A detailed database of car specifications and models for research. |
 
 ## Step-by-step guide
 
 To start using AUTO.AE:
 
 1. **Choose your platform**: Visit [https://auto.ae](https://auto.ae) on a browser or download the mobile app for iOS/Android/Huawei.
-2. **Select a service**: On the homepage, choose between "Buy a Car", "Rent a Car", "Buy a License Plate", "Showrooms", "Catalog", or "Blog".
+2. **Select a service**: On the homepage, choose between "[Buy a Car](https://auto.ae/sale/car/all/)", "[Rent a Car](https://auto.ae/rent/car/)", "Buy a License Plate", "[Showrooms](https://auto.ae/showroom/)", "[Catalog](https://auto.ae/catalog/)", or "Blog".
 3. **Browse or Search**: Use the search bar or category icons to find specific makes like Toyota, Mercedes-Benz, or Nissan.
 4. **Connect**: Click on a listing to view details and contact the seller via Call, WhatsApp, or in-app Chat.
 
@@ -50,7 +50,7 @@ The homepage provides immediate access to all core sections.
 
 - **Download the App**: For the best experience with notifications and chat, use the mobile app.
 - **Region specific**: The platform is tailored for the GCC market (UAE, Saudi Arabia, etc.), ensuring relevant listings.
-- **Check the Catalog**: Before buying, use the Catalog section to research car specs and generations.
+- **Check the [Catalog](https://auto.ae/catalog/)**: Before buying, use the [Catalog](https://auto.ae/catalog/) section to research car specs and generations.
 
 ## Common mistakes
 
@@ -62,8 +62,8 @@ The homepage provides immediate access to all core sections.
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Rent a Car](https://auto.ae/rent/car/)
 - [Buy a License Plate](https://auto.ae/sale/vrp/)
-- [Showrooms](https://auto.ae/showrooms/)
-- [Catalog](https://auto.ae/catalog/)
+- [Showrooms](https://auto.ae/[showrooms](https://auto.ae/showroom/)/)
+- [Catalog](https://auto.ae/[catalog](https://auto.ae/catalog/)/)
 - [Blog](https://auto.ae/blog/car/)
 
 ## Related pages

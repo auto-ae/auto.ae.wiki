@@ -18,7 +18,7 @@ The listing page contains all the critical information about a specific car. It 
 ## What this page covers
 
 - Breakdown of the listing interface
-- Price History and Currency display
+- Price History and [[Currencies|006-[[Currencies|006-Currencies-and-Price-Display]]-and-Price-Display]] display
 - Seller notes and description
 
 ## Key concepts explained

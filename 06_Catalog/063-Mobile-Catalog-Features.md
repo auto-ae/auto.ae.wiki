@@ -1,8 +1,8 @@
-# 📖 Catalog – Mobile Catalog Features
+# 📖 [Catalog](https://auto.ae/catalog/) – Mobile [Catalog](https://auto.ae/catalog/) Features
 
 ## Overview
 
-The AUTO.AE mobile app puts the entire car encyclopedia in your pocket. The mobile catalog is optimized for quick lookups while you are standing next to a car at a dealership.
+The AUTO.AE mobile app puts the entire car encyclopedia in your pocket. The mobile [catalog](https://auto.ae/catalog/) is optimized for quick lookups while you are standing next to a car at a dealership.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -29,7 +29,7 @@ The AUTO.AE mobile app puts the entire car encyclopedia in your pocket. The mobi
 
 ## Step-by-step guide
 
-1. **Open App**: Tap the "Catalog" icon in the bottom bar.
+1. **Open App**: Tap the "[Catalog](https://auto.ae/catalog/)" icon in the bottom bar.
 2. **Search**: Type the model name.
 3. **Compare**: Tap the "+" icon to add it to your mobile comparison list.
 
@@ -41,8 +41,8 @@ Mobile interface is streamlined for one-handed use.
 
 ## Important tips
 
-- ** VIN Scanner**: Some versions of the app allow scanning a VIN to jump straight to the correct catalog model.
-- **Dark Mode**: The catalog supports system-wide dark mode for easier night reading.
+- ** VIN Scanner**: Some versions of the app allow scanning a VIN to jump straight to the correct [catalog](https://auto.ae/catalog/) model.
+- **Dark Mode**: The [catalog](https://auto.ae/catalog/) supports system-wide dark mode for easier night reading.
 
 ## Common mistakes
 

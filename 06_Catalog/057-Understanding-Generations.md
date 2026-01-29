@@ -1,8 +1,8 @@
-# 📖 Catalog – Understanding Generations
+# 📖 [Catalog](https://auto.ae/catalog/) – Understanding Generations
 
 ## Overview
 
-Cars rarely change drastically every year. Instead, they go through "Generations" (a major redesign every 5-7 years) and "Facelifts" (minor updates in between). The Catalog organizes cars by these generations.
+Cars rarely change drastically every year. Instead, they go through "Generations" (a major redesign every 5-7 years) and "Facelifts" (minor updates in between). The [Catalog](https://auto.ae/catalog/) organizes cars by these generations.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -37,7 +37,7 @@ Cars rarely change drastically every year. Instead, they go through "Generations
 
 The timeline clearly shows how the car evolved over decades.
 
-![AUTO.AE Car Generations](images/catalog_model_page.png)
+![AUTO.AE Car Generations](images/[catalog](https://auto.ae/catalog/)_model_page.png)
 
 ## Important tips
 
@@ -50,7 +50,7 @@ The timeline clearly shows how the car evolved over decades.
 
 ## Useful links
 
-- [Camry Generations](https://auto.ae/catalog/toyota/camry/)
+- [Camry Generations](https://auto.ae/[catalog](https://auto.ae/catalog/)/toyota/camry/)
 
 ## Related pages
 

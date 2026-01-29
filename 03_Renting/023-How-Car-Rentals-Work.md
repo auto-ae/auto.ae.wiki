@@ -30,14 +30,14 @@ AUTO.AE offers a wide range of rental vehicles classified into clear categories:
 
 ## Step-by-step guide
 
-1. **Search**: Select "Rent a Car" and your desired dates.
+1. **Search**: Select "[Rent a Car](https://auto.ae/rent/car/)" and your desired dates.
 2. **Book**: Use the **"Book Now"** button or contact the company via WhatsApp to reserve.
 3. **Documents**: Send your driving license and ID via WhatsApp.
 4. **Delivery**: Arrange for the car to be delivered to your hotel or pick it up from the office.
 
 ## Visual example
 
-The "Rent a Car" section is distinct from the buying section.
+The "[Rent a Car](https://auto.ae/rent/car/)" section is distinct from the buying section.
 
 ![AUTO.AE Rental Search](images/rental_search_page.png)
 

@@ -1,4 +1,4 @@
-# 📖 Catalog – Comparing Cars
+# 📖 [Catalog](https://auto.ae/catalog/) – Comparing Cars
 
 ## Overview
 
@@ -10,7 +10,7 @@ Making the right choice often comes down to comparing the fine details. While AU
 - **Dimensions**: Length and Width (Parking fit).
 - **Consumption**: Fuel economy (L/100km).
 
-![AUTO.AE Car Comparison](images/catalog_comparison_page.png)
+![AUTO.AE Car Comparison](images/[catalog](https://auto.ae/catalog/)_comparison_page.png)
 
 1. **Use the Tool**: Look for the "Comparisons" icon (scales) in the top header.
 2. **Add Cars**: While browsing, click the compare icon on any listing to add it to your bucket.
@@ -19,7 +19,7 @@ Making the right choice often comes down to comparing the fine details. While AU
 
 ## Useful links
 
-- [Catalog Search](https://auto.ae/catalog/)
+- [Catalog Search](https://auto.ae/[catalog](https://auto.ae/catalog/)/)
 
 ## Last updated
 

@@ -1,8 +1,8 @@
-[[Home]]
+[[🏠 Home|Home]]
 
 #
 
-## Platform
+### 📱 Platform
 - [[What is AUTO.AE|001_What-is-AUTO-AE]]
 - [[How It Works|002_How-AUTO-AE-Works]]
 - [[Marketplace Overview|003_Marketplace-Overview]]
@@ -16,7 +16,7 @@
 
 #
 
-## Buying
+### 🛒 Buying
 - [[Search Cars|011-How-to-Search-Cars-for-Sale]]
 - [[Filters Explained|012-Filters-Explained]]
 - [[Listing Overview|013-Car-Listing-Page-Overview]]
@@ -32,7 +32,7 @@
 
 #
 
-## Renting
+### 🔑 Renting
 - [[How Leasing Works|023-How-Car-Rentals-Work]]
 - [[Search Rentals|024-Searching-Rental-Cars]]
 - [[Listing Page|025-Rental-Listing-Page]]
@@ -48,7 +48,7 @@
 
 #
 
-## VIP
+### 💎 VIP Plates
 - [[Understanding Plates|035-Understanding-VIP-Numbers]]
 - [[Searching Plates|036-Searching-for-VIP-Plates]]
 - [[Listing Details|037-Plate-Listing-Details]]
@@ -62,7 +62,7 @@
 
 #
 
-## Showrooms
+### 🏢 [Showrooms](https://auto.ae/showroom/)
 - [[Overview|045-Showroom-Overview]]
 - [[Finding Dealers|046-Finding-Dealers]]
 - [[Profile Features|047-Showroom-Profile-Features]]
@@ -76,7 +76,7 @@
 
 #
 
-## Catalog
+### 📖 [Catalog](https://auto.ae/catalog/)
 - [[Overview|055-Catalog-Overview]]
 - [[Browsing Models|056-Browsing-Brands-and-Models]]
 - [[Generations|057-Understanding-Generations]]
@@ -89,7 +89,7 @@
 
 #
 
-## Listings Quality
+### ✨ Listings Quality
 - [[Quality Ads|065-Importance-of-Quality-Ads]]
 - [[Photography|066-Taking-the-Perfect-Photo]]
 - [[Description|067-Writing-a-Selling-Description]]
@@ -103,7 +103,7 @@
 
 #
 
-## Safety
+### 🛡️ Safety
 - [[General Safety|075-General-Safety-Guidelines]]
 - [[Phishing|076-Recognizing-Phishing]]
 - [[Reporting|077-Reporting-Suspicious-Activity]]
@@ -117,7 +117,7 @@
 
 #
 
-## Guides
+### 📚 Guides
 - [[Glossary Overview|085-Guides-Glossary-Overview]]
 - [[Traffic Fines|086-Traffic-Fines-and-Black-Points]]
 - [[Salik Tolls|087-Salik-Toll-Gate-System]]

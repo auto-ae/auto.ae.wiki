@@ -1,4 +1,4 @@
-# 📖 Catalog – Car Specifications Page
+# 📖 [Catalog](https://auto.ae/catalog/) – Car Specifications Page
 
 ## Overview
 
@@ -38,12 +38,12 @@ Once you select a specific generation and modification, you reach the "Tech Spec
 
 Detailed data helps you understand what you are buying.
 
-![AUTO.AE Specs](images/catalog_specs_main.png)
+![AUTO.AE Specs](images/[catalog](https://auto.ae/catalog/)_specs_main.png)
 
 ## Important tips
 
 - **Fuel Tank**: Check the tank size if you plan long commutes. A 40L tank on a V6 engine means frequent stops.
-- **GCC vs US**: The catalog lists standard specs. US imports might have different horsepower due to emissions tuning.
+- **GCC vs US**: The [catalog](https://auto.ae/catalog/) lists standard specs. US imports might have different horsepower due to emissions tuning.
 
 ## Common mistakes
 
@@ -51,7 +51,7 @@ Detailed data helps you understand what you are buying.
 
 ## Useful links
 
-- [Catalog Search](https://auto.ae/catalog/)
+- [Catalog Search](https://auto.ae/[catalog](https://auto.ae/catalog/)/)
 
 ## Related pages
 
