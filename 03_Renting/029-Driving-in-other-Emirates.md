@@ -13,7 +13,7 @@ Driving between Emirates (e.g., Dubai to Abu Dhabi) is seamless in terms of road
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|03_Renting/030-Crossing-Borders]]
+- [[Next step|030-Crossing-Borders]]
 
 ## What this page covers
 
@@ -55,13 +55,13 @@ Check the "Mileage Limit" on the listing before planning a long trip.
 
 ## Related pages
 
-- [[Renting – Mileage Limits Explained|03_Renting/032-Mileage-Limits-Explained]]
-- [[Renting – Deposits and Refunds|03_Renting/028-Deposits-and-Refunds]]
+- [[Renting – Mileage Limits Explained|032-Mileage-Limits-Explained]]
+- [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
 - [[Guides – Speed Limits in UAE]]
 
 ## Next step
 
-- [[Renting – Crossing Borders|03_Renting/030-Crossing-Borders]]
+- [[Renting – Crossing Borders|030-Crossing-Borders]]
 
 ## Last updated
 

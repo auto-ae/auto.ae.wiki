@@ -31,5 +31,5 @@ A dictionary of common terms you will hear in the UAE car market.
 ## Related pages
 
 - [[Guides – Glossary: P-T (Pass, Salik, Tasjeel)]]
-- [[Buying – Common Buyer Mistakes|02_Buying/021-Common-Buyer-Mistakes]]
+- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
 - [[Guides – Salik (Toll Gate) System]]

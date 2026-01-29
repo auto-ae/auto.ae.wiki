@@ -13,7 +13,7 @@ Unlike many online-only platforms, AUTO.AE supports physical dealerships with in
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|05_Showrooms/052-Following-a-Showroom]]
+- [[Next step|052-Following-a-Showroom]]
 
 ## What this page covers
 
@@ -54,13 +54,13 @@ The map integration is seamless on both mobile and desktop.
 
 ## Related pages
 
-- [[Showrooms – Contacting Dealerships|05_Showrooms/049-Contacting-Dealerships]]
-- [[Showrooms – Finding Dealers|05_Showrooms/046-Finding-Dealers]]
+- [[Showrooms – Contacting Dealerships|049-Contacting-Dealerships]]
+- [[Showrooms – Finding Dealers|046-Finding-Dealers]]
 - [[Platform – AUTO.AE Mobile Apps Overview]]
 
 ## Next step
 
-- [[Showrooms – Following a Showroom|05_Showrooms/052-Following-a-Showroom]]
+- [[Showrooms – Following a Showroom|052-Following-a-Showroom]]
 
 ## Last updated
 

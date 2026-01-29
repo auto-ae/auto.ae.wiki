@@ -13,7 +13,7 @@ AUTO.AE is a marketplace that connects buyers and sellers. While we vet verified
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|08_Safety/076-Recognizing-Phishing]]
+- [[Next step|076-Recognizing-Phishing]]
 
 ## What this page covers
 
@@ -54,13 +54,13 @@ The platform emphasizes transparency in its Terms.
 
 ## Related pages
 
-- [[Safety – Recognizing Phishing|08_Safety/076-Recognizing-Phishing]]
-- [[Safety – Reporting Suspicious Activity|08_Safety/077-Reporting-Suspicious-Activity]]
-- [[Buying – Common Buyer Mistakes|02_Buying/021-Common-Buyer-Mistakes]]
+- [[Safety – Recognizing Phishing|076-Recognizing-Phishing]]
+- [[Safety – Reporting Suspicious Activity|077-Reporting-Suspicious-Activity]]
+- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
 
 ## Next step
 
-- [[Safety – Recognizing Phishing|08_Safety/076-Recognizing-Phishing]]
+- [[Safety – Recognizing Phishing|076-Recognizing-Phishing]]
 
 ## Last updated
 

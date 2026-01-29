@@ -13,7 +13,7 @@ The AUTO.AE Catalog is a comprehensive encyclopedia of cars available in the UAE
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|06_Catalog/056-Browsing-Brands-and-Models]]
+- [[Next step|056-Browsing-Brands-and-Models]]
 
 ## What this page covers
 
@@ -53,13 +53,13 @@ The Catalog home page presents a clean grid of car manufacturers and popular mod
 
 ## Related pages
 
-- [[Catalog – Browsing Brands and Models|06_Catalog/056-Browsing-Brands-and-Models]]
+- [[Catalog – Browsing Brands and Models|056-Browsing-Brands-and-Models]]
 - [[Buying – Researching Cars]]
-- [[Catalog – Car Specifications Page|06_Catalog/058-Car-Specifications-Page]]
+- [[Catalog – Car Specifications Page|058-Car-Specifications-Page]]
 
 ## Next step
 
-- [[Catalog – Browsing Brands and Models|06_Catalog/056-Browsing-Brands-and-Models]]
+- [[Catalog – Browsing Brands and Models|056-Browsing-Brands-and-Models]]
 
 ## Last updated
 

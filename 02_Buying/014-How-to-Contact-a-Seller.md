@@ -13,7 +13,7 @@ Once you find a car you like, the next step is to contact the seller. AUTO.AE fa
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|02_Buying/015-What-to-Check-Before-Buying]]
+- [[Next step|015-What-to-Check-Before-Buying]]
 
 ## What this page covers
 
@@ -59,12 +59,12 @@ Contact buttons are always prominent on the listing.
 ## Related pages
 
 - [[Safety – Payment Safety]]
-- [[Buying – Inspection Checklist|02_Buying/018-Inspection-Checklist]]
-- [[Buying – Negotiation Tips|02_Buying/017-Negotiation-Tips]]
+- [[Buying – Inspection Checklist|018-Inspection-Checklist]]
+- [[Buying – Negotiation Tips|017-Negotiation-Tips]]
 
 ## Next step
 
-- [[Buying – What to Check Before Buying|02_Buying/015-What-to-Check-Before-Buying]]
+- [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
 
 ## Last updated
 

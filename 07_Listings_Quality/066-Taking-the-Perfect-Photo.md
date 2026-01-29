@@ -13,7 +13,7 @@ Photos are the single most important part of your ad. Buyers scroll through hund
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|07_Listings_Quality/067-Writing-a-Selling-Description]]
+- [[Next step|067-Writing-a-Selling-Description]]
 
 ## What this page covers
 
@@ -61,13 +61,13 @@ The upload screen encourages you to add multiple photos.
 
 ## Related pages
 
-- [[Listings Quality – Importance of Quality Ads|07_Listings_Quality/065-Importance-of-Quality-Ads]]
-- [[Listings Quality – Writing a Selling Description|07_Listings_Quality/067-Writing-a-Selling-Description]]
-- [[Listings Quality – Video Walkthroughs|07_Listings_Quality/069-Video-Walkthroughs]]
+- [[Listings Quality – Importance of Quality Ads|065-Importance-of-Quality-Ads]]
+- [[Listings Quality – Writing a Selling Description|067-Writing-a-Selling-Description]]
+- [[Listings Quality – Video Walkthroughs|069-Video-Walkthroughs]]
 
 ## Next step
 
-- [[Listings Quality – Writing a Selling Description|07_Listings_Quality/067-Writing-a-Selling-Description]]
+- [[Listings Quality – Writing a Selling Description|067-Writing-a-Selling-Description]]
 
 ## Last updated
 

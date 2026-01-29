@@ -13,7 +13,7 @@ Importing a car from the US, Japan, or Europe is popular due to cost savings. Ho
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|09_Guides/091-Summer-Car-Care-Guide]]
+- [[Next step|091-Summer-Car-Care-Guide]]
 
 ## What this page covers
 
@@ -55,12 +55,12 @@ Imported cars usually have square license plate brackets (US Spec).
 ## Related pages
 
 - [[Buying – GCC vs Import Specs]]
-- [[Buying – VIN and History Basics|02_Buying/016-VIN-and-History-Basics]]
-- [[Guides – Vehicle Testing Centers|09_Guides/089-Vehicle-Testing-Centers]]
+- [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
+- [[Guides – Vehicle Testing Centers|089-Vehicle-Testing-Centers]]
 
 ## Next step
 
-- [[Guides – Summer Car Care Guide|09_Guides/091-Summer-Car-Care-Guide]]
+- [[Guides – Summer Car Care Guide|091-Summer-Car-Care-Guide]]
 
 ## Last updated
 
