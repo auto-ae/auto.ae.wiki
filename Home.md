@@ -90,3 +90,11 @@ Experience the full power of AUTO.AE on your phone.
 *   **[Rent a Car](https://auto.ae/rent/car/):** [https://auto.ae/rent](https://auto.ae/rent)
 *   **Car Plates:** [https://auto.ae/vrp](https://auto.ae/vrp)
 *   **Blog:** [https://auto.ae/blog](https://auto.ae/blog)
+
+<div align="center">
+
+![AUTO.AE Blog](images/blog_main.png)
+
+<p><em>Figure 1: AUTO.AE Blog</em></p>
+
+</div>

@@ -39,7 +39,7 @@ Legitimate buyers won't hesitate to show ID.
 
 <div align="center">
 
-!AUTO.AE Safety Tips
+![AUTO.AE Safety Tips](images/report_dialog.png)
 
 <p><em>Figure 1: AUTO.AE Safety Tips</em></p>
 

@@ -1,4 +1,4 @@
-# 🏗️ Platform – [[Currencies|006-Currencies-and-Price-Display]] and Price Display
+# 🏗️ Platform – Currencies and Price Display
 
 ## Overview
 
@@ -18,7 +18,7 @@ AUTO.AE displays vehicle prices in the local currency of the listing's country. 
 ## What this page covers
 
 - Primary currency used on the platform (AED)
-- Automatic [[Currencies|006-Currencies-and-Price-Display]] Conversion
+- Automatic Currency Conversion
 - Negotiability of displayed prices
 
 ## Key concepts explained
@@ -33,7 +33,7 @@ AUTO.AE displays vehicle prices in the local currency of the listing's country. 
 1. **View Listing**: Browse the search results.
 2. **Check Price Tag**: The price is displayed prominently (e.g., **125,000 AED**).
 3. **Filter**: You can use the "Price from" and "Price to" filters to set a budget in your preferred currency.
-4. **Change [[Currencies|006-Currencies-and-Price-Display]]**: In the header settings, you can toggle between **AED**, **SAR**, **KWD**, **QAR**, **BHD**, **OMR**, **EGP**, **USD**, **EUR**, **GBP**, **JPY**, **RUB**, and others to see prices in a familiar format.
+4. **Change Currencies**: In the header settings, you can toggle between **AED**, **SAR**, **KWD**, **QAR**, **BHD**, **OMR**, **EGP**, **USD**, **EUR**, **GBP**, **JPY**, **RUB**, and others to see prices in a familiar format.
 
 ## Visual example
 
@@ -41,7 +41,7 @@ Prices are clearly marked in AED on every card.
 
 <div align="center">
 
-![AUTO.AE [[Currencies|006-Currencies-and-Price-Display]] Selection Menu](images/currency_list.png)
+![AUTO.AE Currencies Selection Menu](images/currency_list.png)
 
 <p><em>Figure 1: AUTO.AE Currencies Selection Menu</em></p>
 
@@ -49,7 +49,7 @@ Prices are clearly marked in AED on every card.
 
 ## Important tips
 
-- **[[Currencies|006-Currencies-and-Price-Display]] Conversion**: Sellers can list prices in various currencies. The platform automatically converts and displays them in your preferred currency causing no confusion.
+- **Currency Conversion**: Sellers can list prices in various currencies. The platform automatically converts and displays them in your preferred currency causing no confusion.
 - **Cash vs. Finance**: The displayed price is typically the cash price. Finance options might vary.
 
 ## Common mistakes
