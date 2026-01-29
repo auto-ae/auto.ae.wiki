@@ -1,0 +1,68 @@
+# 🔑 Renting – Fuel Policies
+
+## ℹ️ Overview
+
+Fuel policy determines how much petrol the car should have when you pick it up and when you return it. Misunderstanding this simple rule is the most common reason for unexpected charges.
+
+## 📑 Table of contents
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
+- [Important tips](#important-tips)
+- [Common mistakes](#common-mistakes)
+- [Useful links](#useful-links)
+- [Related pages](#related-pages)
+- [Next step](#next-step)
+
+## 🎯 What this page covers
+
+- "Full to Full" vs "Same to Same"
+- Fuel types in UAE (Special vs Super)
+
+## 💡 Key concepts explained
+
+- **Full to Full**: You pick up the car with a full tank and must return it full. This is the fairest policy.
+- **Same to Same**: If you receive it with 1/4 tank, return it with 1/4. Harder to judge accurately.
+- **Refueling Fee**: The penalty charge if you return it with less fuel (often 20-50 AED service fee + cost of petrol).
+
+## 📝 Step-by-step guide
+
+1. **Check on Pickup**: Turn on the ignition and check the fuel gauge.
+2. **Photo**: Take a clear photo of the dashboard fuel gauge.
+3. **Ask Fuel Type**: "Super 98" or "Special 95"? Usage of E-Plus 91 is acceptable for most economy rentals.
+4. **Refuel**: Stop at a petrol station 5-10km before the drop-off point.
+
+## 🖼️ Visual example
+
+The car's description often mentions the fuel efficiency or engine type.
+
+![AUTO.AE Rental Listing](images/rental_listing_page.png)
+
+## ⚠️ Important tips
+
+- **Don't overfill**: If the policy is "Same to Same" and you got it half-empty, don't fill it to the brim. You won't get a refund for the extra gas.
+- **Save the Receipt**: Keep the fuel receipt in case the company claims you put the wrong fuel type (rare, but possible).
+
+## ❌ Common mistakes
+
+- **Using Diesel**: Almost all passenger cars in UAE are Petrol. Putting Diesel in a Corolla will destroy the engine, and you will pay for the entire engine replacement.
+- **Forgetting**: Rushing to the airport and forgetting to fill up leaves you paying a premium price for the missing fuel.
+
+## 🔗 Useful links
+
+- [Fuel Prices (External)](https://www.flotilla.ae/petrol-prices)
+
+## 📚 Related pages
+
+- [[Renting – Returning the Car]]
+- [[Renting – Common Rental Mistakes]]
+- [[Renting – How Car Rentals Work]]
+
+## ➡️ Next step
+
+- [[Renting – Mileage Limits Explained]]
+
+## 🕒 Last updated
+
+January 2026

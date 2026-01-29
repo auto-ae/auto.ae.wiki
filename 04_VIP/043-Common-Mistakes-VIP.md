@@ -1,0 +1,67 @@
+# 💎 VIP – Common Mistakes (VIP)
+
+## ℹ️ Overview
+
+The VIP plate market is high-stakes. A mistake here doesn't just mean a bad experience; it can mean losing hundreds of thousands of Dirhams. This page outlines the specific pitfalls of trading number plates.
+
+## 📑 Table of contents
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
+- [Important tips](#important-tips)
+- [Common mistakes](#common-mistakes)
+- [Useful links](#useful-links)
+- [Related pages](#related-pages)
+- [Next step](#next-step)
+
+## 🎯 What this page covers
+
+- Ownership verification errors
+- Code confusion
+- Overvaluation traps
+
+## 💡 Key concepts explained
+
+- **Certificate Validity**: Owning the physical plate means nothing. Only the RTA Ownership Certificate matters.
+- **Code Value**: "Code A" 12345 is worth significantly more than "Code S" 12345. Ignoring the code is a rookie mistake.
+
+## 📝 Step-by-step guide
+
+1. **Don't Trust Screenshots**: Sellers can Photoshop certificates. Always verify the certificate number on the RTA website or app before paying.
+2. **Don't Pay "Booking Fees"**: Scammers often ask for a 500 AED deposit to "hold" the plate. legitimate sellers meet at the RTA.
+3. **Check Transferability**: Ensure the plate doesn't have a "Block" status (e.g., from a court order).
+
+## 🖼️ Visual example
+
+Always verify the exact Code and Number on the official listing.
+
+![AUTO.AE VIP Listing](images/vip_listing_page.png)
+
+## ⚠️ Important tips
+
+- **Ignore "Future Value" Promises**: Buy a plate because you like it or because it's valuable *now*. Don't buy it solely because a seller claims it "will double next year".
+- **Meet in Person**: High-value transactions should always be done face-to-face inside a government center.
+
+## ❌ Common mistakes
+
+- **Mixing up Emirates**: Buying a Fujairah plate thinking you can put it on your Dubai-registered car (you can't, unless you re-register the car).
+- **Forgetting VAT**: If buying from a company, 5% VAT applies.
+
+## 🔗 Useful links
+
+- [RTA Fine Check](https://traffic.rta.ae/trfesrv/public_resources/revamp/common/public_request_service_info.do?entityId=-1&serviceCode=201&problemId=P501)
+
+## 📚 Related pages
+
+- [[VIP – Pricing and Valuation]]
+- [[VIP – Buying a Plate]]
+- [[Safety – Reporting Fraud]]
+
+## ➡️ Next step
+
+- [[VIP – Investment Potential]]
+
+## 🕒 Last updated
+
+January 2026

@@ -1,0 +1,68 @@
+# 🏢 Showrooms – Dealer Services (Finance/Insurance)
+
+## ℹ️ Overview
+
+One major advantage of buying from a showroom is the "One-Stop Shop" experience. Instead of running around to banks and insurance brokers yourself, the dealer can often handle it for you.
+
+## 📑 Table of contents
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
+- [Important tips](#important-tips)
+- [Common mistakes](#common-mistakes)
+- [Useful links](#useful-links)
+- [Related pages](#related-pages)
+- [Next step](#next-step)
+
+## 🎯 What this page covers
+
+- Bank Financing assistance
+- Insurance arranging
+- Registration services
+
+## 💡 Key concepts explained
+
+- **Bank Finance**: Dealers have relationships with banks (ADCB, ENBD, DIB) and can get your loan approved faster.
+- **Insurance**: They can print the insurance policy on the spot.
+- **Registration**: For a fee (e.g., 500 AED), they will take the car to RTA, pass the test, and put the plates on for you.
+
+## 📝 Step-by-step guide
+
+1. **Ask for "On the Road" price**: This includes the car, insurance, registration, and VAT.
+2. **Submit Documents**: Give them your Passport copy, Visa, and Salary Certificate for the bank loan.
+3. **Wait**: They usually complete the process in 2-3 working days.
+
+## 🖼️ Visual example
+
+Services are often listed in the "About" section of the profile.
+
+![AUTO.AE Dealer Services](images/showroom_profile_page.png)
+
+## ⚠️ Important tips
+
+- **Check Interest Rates**: Sometimes the dealer's bank rate is higher than what your own bank would offer. Compare them.
+- **Trade-In**: You can often trade in your old car as a down payment for the new one.
+
+## ❌ Common mistakes
+
+- **Signing without reading**: Ensure the "Service Fee" or "Admin Fee" is clear. Some dealers add 2000-3000 AED for "processing" which you can negotiate.
+- **Assuming Warranty**: Just because they offer finance doesn't mean the car has a warranty. Ask separately.
+
+## 🔗 Useful links
+
+- [Bank Partners](https://auto.ae/blog/car/)
+
+## 📚 Related pages
+
+- [[Showrooms – Showroom Overview]]
+- [[Buying – Deposits and Payments]]
+- [[Buying – Inspection Checklist]]
+
+## ➡️ Next step
+
+- [[Showrooms – Dealer Locations Map]]
+
+## 🕒 Last updated
+
+January 2026
