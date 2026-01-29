@@ -53,7 +53,7 @@ Mobile interface is streamlined for one-handed use.
 
 ## Related pages
 
-- [[Platform – AUTO.AE Mobile Apps Overview]]
+- [[Platform – AUTO.AE Mobile Apps Overview|007-AUTO-AE-Mobile-Apps-Overview]]
 - [[Catalog – Comparing Multiple Cars]]
 - [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
 

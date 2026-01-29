@@ -59,7 +59,7 @@ Filters allow you to find exact models available for rent.
 
 - [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
 - [[Renting – Daily vs Monthly Rentals|026-Daily-vs-Monthly-Rentals]]
-- [[Platform – AUTO.AE Mobile Apps Overview]]
+- [[Platform – AUTO.AE Mobile Apps Overview|007-AUTO-AE-Mobile-Apps-Overview]]
 
 ## Next step
 

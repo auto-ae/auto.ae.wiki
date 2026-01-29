@@ -40,4 +40,4 @@ Cars come in all shapes and sizes. In UAE, knowing the difference between an SUV
 
 - [[Guides – Glossary: P-T (Pass, Salik, Tasjeel)]]
 - [[Catalog – Browsing Brands and Models|056-Browsing-Brands-and-Models]]
-- [[Guides – Desert Driving and Off-roading]]
+- [[Guides – Desert Driving and Off-roading|092-Desert-Driving-and-Off-roading]]

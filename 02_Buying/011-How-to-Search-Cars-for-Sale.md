@@ -60,7 +60,7 @@ The search bar and filters are central to the buying experience.
 
 - [[Buying – Filters Explained|012-Filters-Explained]]
 - [[Buying – Car Listing Page Overview|013-Car-Listing-Page-Overview]]
-- [[Platform – How AUTO.AE Works]]
+- [[Platform – How AUTO.AE Works|002_How-AUTO-AE-Works]]
 
 ## Next step
 

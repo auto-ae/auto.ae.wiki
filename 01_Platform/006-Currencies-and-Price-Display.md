@@ -63,7 +63,7 @@ Prices are clearly marked in AED on every card.
 
 ## Next step
 
-- [[Platform – AUTO.AE Mobile Apps Overview]]
+- [[Platform – AUTO.AE Mobile Apps Overview|007-AUTO-AE-Mobile-Apps-Overview]]
 
 ## Last updated
 

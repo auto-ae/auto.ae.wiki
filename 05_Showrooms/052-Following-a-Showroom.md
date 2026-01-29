@@ -55,7 +55,7 @@ The button allows you to build a curated list of trusted sellers.
 ## Related pages
 
 - [[Platform – Notifications and Alerts|009-Notifications-and-Alerts]]
-- [[Platform – AUTO.AE Mobile Apps Overview]]
+- [[Platform – AUTO.AE Mobile Apps Overview|007-AUTO-AE-Mobile-Apps-Overview]]
 - [[Showrooms – Showroom Overview|045-Showroom-Overview]]
 
 ## Next step

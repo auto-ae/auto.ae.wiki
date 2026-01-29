@@ -58,7 +58,7 @@ The "Favorites" and account sections are where you manage your saved interests.
 
 ## Related pages
 
-- [[Platform – AUTO.AE Mobile Apps Overview]]
+- [[Platform – AUTO.AE Mobile Apps Overview|007-AUTO-AE-Mobile-Apps-Overview]]
 - [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
 - [[Buying – Negotiation Tips|017-Negotiation-Tips]]
 

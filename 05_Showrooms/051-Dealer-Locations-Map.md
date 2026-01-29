@@ -56,7 +56,7 @@ The map integration is seamless on both mobile and desktop.
 
 - [[Showrooms – Contacting Dealerships|049-Contacting-Dealerships]]
 - [[Showrooms – Finding Dealers|046-Finding-Dealers]]
-- [[Platform – AUTO.AE Mobile Apps Overview]]
+- [[Platform – AUTO.AE Mobile Apps Overview|007-AUTO-AE-Mobile-Apps-Overview]]
 
 ## Next step
 
