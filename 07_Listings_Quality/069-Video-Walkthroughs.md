@@ -57,11 +57,11 @@ Mentioning "Video Available" in the title attracts serious buyers.
 
 - [[Listings Quality – Taking the Perfect Photo|066-Taking-the-Perfect-Photo]]
 - [[Listings Quality – Writing a Selling Description|067-Writing-a-Selling-Description]]
-- [[Safety – Avoiding Scams]]
+- [[Safety – Avoiding Scams|074-Safety-for-Sellers]]
 
 ## Next step
 
-- [[Listings Quality – Common Rejection Reasons (Moderation)]]
+- [[Listings Quality – Common Rejection Reasons (Moderation)|070-Common-Rejection-Reasons-Moderation]]
 
 ## Last updated
 

@@ -58,7 +58,7 @@ Filters help you narrow down the hundreds of available showrooms.
 
 - [[Showrooms – Showroom Profile Features|047-Showroom-Profile-Features]]
 - [[Showrooms – Dealer Locations Map|051-Dealer-Locations-Map]]
-- [[Platform – Supported GCC Countries]]
+- [[Platform – Supported GCC Countries|004-Supported-Countries]]
 
 ## Next step
 

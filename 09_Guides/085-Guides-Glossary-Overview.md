@@ -54,8 +54,8 @@ The AUTO.AE blog regularly updates users on new regulations.
 ## Related pages
 
 - [[Guides – Traffic Fines and Black Points|086-Traffic-Fines-and-Black-Points]]
-- [[Guides – Salik (Toll Gate) System]]
-- [[Guides – Glossary: A-E (Agency, Chassis, Export)]]
+- [[Guides – Salik (Toll Gate) System|087-Salik-Toll-Gate-System]]
+- [[Guides – Glossary: A-E (Agency, Chassis, Export)|093-Glossary-A-E]]
 
 ## Next step
 

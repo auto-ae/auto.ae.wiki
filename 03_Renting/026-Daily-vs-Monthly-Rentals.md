@@ -57,7 +57,7 @@ Price per day drops significantly for longer commitments.
 
 - [[Renting – Insurance for Rentals|027-Insurance-for-Rentals]]
 - [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
-- [[Guides – Long Trip Cars]]
+- [[Guides – Long Trip Cars|085-Guides-Glossary-Overview]]
 
 ## Next step
 

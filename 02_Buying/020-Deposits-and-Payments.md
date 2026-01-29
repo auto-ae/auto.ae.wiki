@@ -56,7 +56,7 @@ Agree on the price using the chat or phone before meeting for the transfer.
 
 ## Related pages
 
-- [[Safety – Payment Safety]]
+- [[Safety – Payment Safety|074-Safety-for-Sellers]]
 - [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
 - [[Buying – Dealer vs Private Seller|022-Dealer-vs-Private-Seller]]
 

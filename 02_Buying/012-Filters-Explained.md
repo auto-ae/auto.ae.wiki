@@ -61,7 +61,7 @@ Filters allow you to target specific specs like "GCC" or "Warranty".
 
 - [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
 - [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
-- [[Catalog – Features Explained]]
+- [[Catalog – Features Explained|063-Mobile-Catalog-Features]]
 
 ## Next step
 

@@ -59,7 +59,7 @@ The platform tailors listings to the local market.
 
 - [[Platform – Languages and Localization|005-Languages-and-Localization]]
 - [[Platform – Currencies and Price Display|006-Currencies-and-Price-Display]]
-- [[Buying – Choosing a Car in GCC Climate]]
+- [[Buying – Choosing a Car in GCC Climate|039-Buying-a-Plate]]
 
 ## Next step
 

@@ -59,7 +59,7 @@ Use the in-app map to find public landmarks.
 
 ## Next step
 
-- [[Safety – Cross-Border Safety (Export)]]
+- [[Safety – Cross-Border Safety (Export)|083-Cross-Border-Safety]]
 
 ## Last updated
 

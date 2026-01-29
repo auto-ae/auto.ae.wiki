@@ -55,7 +55,7 @@ Heat haze is real.
 
 - [[Guides – Desert Driving and Off-roading|092-Desert-Driving-and-Off-roading]]
 - [[Guides – Vehicle Testing Centers|089-Vehicle-Testing-Centers]]
-- [[Buying – Pre-Purchase Inspection Explained]]
+- [[Buying – Pre-Purchase Inspection Explained|012-Filters-Explained]]
 
 ## Next step
 

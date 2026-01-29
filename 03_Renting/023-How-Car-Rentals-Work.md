@@ -58,7 +58,7 @@ The "Rent a Car" section is distinct from the buying section.
 
 - [[Renting – Searching Rental Cars|024-Searching-Rental-Cars]]
 - [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
-- [[Renting – Rental Agreement Basics]]
+- [[Renting – Rental Agreement Basics|016-VIN-and-History-Basics]]
 
 ## Next step
 

@@ -54,13 +54,13 @@ Fine payment portals often show the location and time of the offense.
 
 ## Related pages
 
-- [[Guides – Salik (Toll Gate) System]]
+- [[Guides – Salik (Toll Gate) System|087-Salik-Toll-Gate-System]]
 - [[Guides – Public Parking Guide|088-Public-Parking-Guide]]
 - [[Safety – Cybercrime Laws in UAE|084-Cybercrime-Laws-in-UAE]]
 
 ## Next step
 
-- [[Guides – Salik (Toll Gate) System]]
+- [[Guides – Salik (Toll Gate) System|087-Salik-Toll-Gate-System]]
 
 ## Last updated
 

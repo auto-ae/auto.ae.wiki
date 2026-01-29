@@ -53,8 +53,8 @@ Legitimate buyers won't hesitate to show ID.
 
 ## Related pages
 
-- [[Safety – Avoiding Scams]]
-- [[Safety – Reporting Fraud]]
+- [[Safety – Avoiding Scams|074-Safety-for-Sellers]]
+- [[Safety – Reporting Fraud|077-Reporting-Suspicious-Activity]]
 - [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
 
 ## Next step

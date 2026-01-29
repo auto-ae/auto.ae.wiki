@@ -55,12 +55,12 @@ Off-roading is a popular weekend activity.
 ## Related pages
 
 - [[Guides – Summer Car Care Guide|091-Summer-Car-Care-Guide]]
-- [[Guides – Glossary: A-E (Agency, Chassis, Export)]]
-- [[Buying – Inspecting a Used Car]]
+- [[Guides – Glossary: A-E (Agency, Chassis, Export)|093-Glossary-A-E]]
+- [[Buying – Inspecting a Used Car|039-Buying-a-Plate]]
 
 ## Next step
 
-- [[Guides – Glossary: A-E (Agency, Chassis, Export)]]
+- [[Guides – Glossary: A-E (Agency, Chassis, Export)|093-Glossary-A-E]]
 
 ## Last updated
 

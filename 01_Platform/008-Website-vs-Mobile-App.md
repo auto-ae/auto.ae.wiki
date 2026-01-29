@@ -60,7 +60,7 @@ The App offers a streamlined interface for on-the-go usage.
 
 - [[Platform – AUTO.AE Mobile Apps Overview|007-AUTO-AE-Mobile-Apps-Overview]]
 - [[Platform – Notifications and Alerts|009-Notifications-and-Alerts]]
-- [[Listing – Photo Guidelines]]
+- [[Listing – Photo Guidelines|013-Car-Listing-Page-Overview]]
 
 ## Next step
 

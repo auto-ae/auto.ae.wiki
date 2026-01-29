@@ -60,7 +60,7 @@ A clean profile has only active, priced cars.
 
 ## Next step
 
-- [[Catalog – Understanding Car Specs]]
+- [[Catalog – Understanding Car Specs|064-Sharing-Car-Specs]]
 
 ## Last updated
 

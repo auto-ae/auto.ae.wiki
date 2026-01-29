@@ -56,7 +56,7 @@ Always verify the car condition and terms on the listing page.
 
 - [[Renting – Returning the Car|034-Returning-the-Car]]
 - [[Renting – Fuel Policies|031-Fuel-Policies]]
-- [[Safety – Reporting Fraud]]
+- [[Safety – Reporting Fraud|077-Reporting-Suspicious-Activity]]
 
 ## Next step
 

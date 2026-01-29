@@ -60,7 +60,7 @@ Share buttons are located in the top header.
 
 ## Next step
 
-- [[Listings – High Quality Photos]]
+- [[Listings – High Quality Photos|065-Importance-of-Quality-Ads]]
 
 ## Last updated
 

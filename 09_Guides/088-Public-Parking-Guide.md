@@ -54,7 +54,7 @@ Always check the sign for the correct Zone Code.
 
 ## Related pages
 
-- [[Guides – Salik (Toll Gate) System]]
+- [[Guides – Salik (Toll Gate) System|087-Salik-Toll-Gate-System]]
 - [[Guides – Traffic Fines and Black Points|086-Traffic-Fines-and-Black-Points]]
 - [[Guides – Vehicle Testing Centers|089-Vehicle-Testing-Centers]]
 

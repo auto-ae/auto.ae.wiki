@@ -32,6 +32,6 @@ A dictionary of common terms you will hear in the UAE car market.
 
 ## Related pages
 
-- [[Guides – Glossary: U-Z (VIN, Warranty, Zero-Km)]]
-- [[Guides – Salik (Toll Gate) System]]
+- [[Guides – Glossary: U-Z (VIN, Warranty, Zero-Km)|097-Glossary-U-Z]]
+- [[Guides – Salik (Toll Gate) System|087-Salik-Toll-Gate-System]]
 - [[Guides – Vehicle Testing Centers|089-Vehicle-Testing-Centers]]

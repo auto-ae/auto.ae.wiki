@@ -58,7 +58,7 @@ Contact buttons are always prominent on the listing.
 
 ## Related pages
 
-- [[Safety – Payment Safety]]
+- [[Safety – Payment Safety|074-Safety-for-Sellers]]
 - [[Buying – Inspection Checklist|018-Inspection-Checklist]]
 - [[Buying – Negotiation Tips|017-Negotiation-Tips]]
 

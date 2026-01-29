@@ -62,7 +62,7 @@ Coordinate the return time via the "Messages" or WhatsApp.
 
 ## Next step
 
-- [[VIP – Understanding Car Plates]]
+- [[VIP – Understanding Car Plates|035-Understanding-VIP-Numbers]]
 
 ## Last updated
 

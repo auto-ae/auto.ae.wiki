@@ -55,7 +55,7 @@ The timeline clearly shows how the car evolved over decades.
 
 - [[Catalog – Car Specifications Page|058-Car-Specifications-Page]]
 - [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
-- [[Catalog – Interpreting Specs (Hp, Torque)]]
+- [[Catalog – Interpreting Specs (Hp, Torque)|061-Interpreting-Specs]]
 
 ## Next step
 

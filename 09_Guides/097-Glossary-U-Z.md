@@ -30,6 +30,6 @@ A dictionary of common terms you will hear in the UAE car market.
 
 ## Related pages
 
-- [[Guides – Glossary: A-E (Agency, Chassis, Export)]]
-- [[Buying – VAT on Cars]]
+- [[Guides – Glossary: A-E (Agency, Chassis, Export)|093-Glossary-A-E]]
+- [[Buying – VAT on Cars|015-What-to-Check-Before-Buying]]
 - [[Guides – Importing Cars to UAE|090-Importing-Cars-to-UAE]]

@@ -59,7 +59,7 @@ Centers are busy, especially at month-end.
 ## Related pages
 
 - [[Guides – Traffic Fines and Black Points|086-Traffic-Fines-and-Black-Points]]
-- [[Buying – Pre-Purchase Inspection Explained]]
+- [[Buying – Pre-Purchase Inspection Explained|012-Filters-Explained]]
 - [[Platform – Contact and Support|010-Contact-and-Support]]
 
 ## Next step

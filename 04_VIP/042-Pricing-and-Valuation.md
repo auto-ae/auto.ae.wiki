@@ -58,12 +58,12 @@ Compare prices of similar numbers in the search results to gauge value.
 ## Related pages
 
 - [[VIP – Investment Potential|044-Investment-Potential]]
-- [[VIP – Understanding Car Plates]]
-- [[VIP – Common Mistakes (VIP)]]
+- [[VIP – Understanding Car Plates|035-Understanding-VIP-Numbers]]
+- [[VIP – Common Mistakes (VIP)|043-Common-Mistakes-VIP]]
 
 ## Next step
 
-- [[VIP – Common Mistakes (VIP)]]
+- [[VIP – Common Mistakes (VIP)|043-Common-Mistakes-VIP]]
 
 ## Last updated
 

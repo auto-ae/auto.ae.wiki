@@ -66,13 +66,13 @@ The search interface allows precise filtering to find exactly what you need.
 
 ## Related pages
 
-- [[Platform – AUTO.AE Marketplace Overview]]
+- [[Platform – AUTO.AE Marketplace Overview|003_Marketplace-Overview]]
 - [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
-- [[Listing – Writing Listing Titles]]
+- [[Listing – Writing Listing Titles|067-Writing-a-Selling-Description]]
 
 ## Next step
 
-- [[Platform – AUTO.AE Marketplace Overview]]
+- [[Platform – AUTO.AE Marketplace Overview|003_Marketplace-Overview]]
 
 ## Last updated
 

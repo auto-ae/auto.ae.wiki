@@ -54,8 +54,8 @@ The dashboard gives you full control.
 ## Related pages
 
 - [[Listings Quality – Turbo Sale Options|072-Turbo-Sale-Options]]
-- [[Listings Quality – Common Rejection Reasons (Moderation)]]
-- [[Safety – Safety for Buyers]]
+- [[Listings Quality – Common Rejection Reasons (Moderation)|070-Common-Rejection-Reasons-Moderation]]
+- [[Safety – Safety for Buyers|074-Safety-for-Sellers]]
 
 ## Next step
 

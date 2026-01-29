@@ -59,7 +59,7 @@ The Privacy Policy references local laws.
 
 ## Next step
 
-- [[Guides – Guides & Glossary Overview]]
+- [[Guides – Guides & Glossary Overview|085-Guides-Glossary-Overview]]
 
 ## Last updated
 

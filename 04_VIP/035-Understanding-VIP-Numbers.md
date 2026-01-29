@@ -65,7 +65,7 @@ The VIP section showcases plates from all Emirates.
 
 ## Next step
 
-- [[VIP – Searching for Car Plates]]
+- [[VIP – Searching for Car Plates|036-Searching-for-VIP-Plates]]
 
 ## Last updated
 

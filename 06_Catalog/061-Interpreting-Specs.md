@@ -57,11 +57,11 @@ The Specs table lists these acronyms clearly.
 
 - [[Catalog – Car Specifications Page|058-Car-Specifications-Page]]
 - [[Buying – Test Drive Checklist|019-Test-Drive-Checklist]]
-- [[Catalog – Comparing Multiple Cars]]
+- [[Catalog – Comparing Multiple Cars|059-Comparing-Cars]]
 
 ## Next step
 
-- [[Catalog – Catalog vs "For Sale"]]
+- [[Catalog – Catalog vs "For Sale"|062-Catalog-vs-For-Sale]]
 
 ## Last updated
 

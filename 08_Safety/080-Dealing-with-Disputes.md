@@ -59,7 +59,7 @@ Keep your conversations inside the app for evidence.
 
 ## Next step
 
-- [[Safety – Digital Trust (Reviews/Badges)]]
+- [[Safety – Digital Trust (Reviews/Badges)|081-Digital-Trust]]
 
 ## Last updated
 

@@ -61,7 +61,7 @@ Registered dealers get a dedicated "My Ads" dashboard with analytics.
 
 ## Next step
 
-- [[Showrooms – Common Mistakes (Dealers)]]
+- [[Showrooms – Common Mistakes (Dealers)|021-Common-Buyer-Mistakes]]
 
 ## Last updated
 

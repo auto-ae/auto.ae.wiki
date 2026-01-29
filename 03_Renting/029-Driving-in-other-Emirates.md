@@ -57,7 +57,7 @@ Check the "Mileage Limit" on the listing before planning a long trip.
 
 - [[Renting – Mileage Limits Explained|032-Mileage-Limits-Explained]]
 - [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
-- [[Guides – Speed Limits in UAE]]
+- [[Guides – Speed Limits in UAE|084-Cybercrime-Laws-in-UAE]]
 
 ## Next step
 

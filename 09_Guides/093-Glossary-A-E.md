@@ -32,6 +32,6 @@ A dictionary of common terms you will hear in the UAE car market.
 
 ## Related pages
 
-- [[Guides – Glossary: F-J (FSH, GCC, HP)]]
+- [[Guides – Glossary: F-J (FSH, GCC, HP)|094-Glossary-F-J]]
 - [[Guides – Traffic Fines and Black Points|086-Traffic-Fines-and-Black-Points]]
 - [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]

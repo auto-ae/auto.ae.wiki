@@ -36,6 +36,6 @@ Understanding what's under the hood helps you choose the right car for your need
 
 ## Related pages
 
-- [[Guides – Glossary: F-J (FSH, GCC, HP)]]
-- [[Catalog – Interpreting Specs (Hp, Torque)]]
+- [[Guides – Glossary: F-J (FSH, GCC, HP)|094-Glossary-F-J]]
+- [[Catalog – Interpreting Specs (Hp, Torque)|061-Interpreting-Specs]]
 - [[Guides – Summer Car Care Guide|091-Summer-Car-Care-Guide]]

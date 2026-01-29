@@ -55,7 +55,7 @@ The blog often covers new toll gate announcements.
 
 - [[Guides – Public Parking Guide|088-Public-Parking-Guide]]
 - [[Guides – Traffic Fines and Black Points|086-Traffic-Fines-and-Black-Points]]
-- [[Guides – Glossary: P-T (Pass, Salik, Tasjeel)]]
+- [[Guides – Glossary: P-T (Pass, Salik, Tasjeel)|096-Glossary-P-T]]
 
 ## Next step
 

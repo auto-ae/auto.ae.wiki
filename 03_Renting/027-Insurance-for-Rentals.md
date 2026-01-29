@@ -57,7 +57,7 @@ Terms regarding insurance are often detailed in the description.
 ## Related pages
 
 - [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
-- [[Safety – Emergency Contacts]]
+- [[Safety – Emergency Contacts|074-Safety-for-Sellers]]
 - [[Renting – Common Rental Mistakes|033-Common-Rental-Mistakes]]
 
 ## Next step

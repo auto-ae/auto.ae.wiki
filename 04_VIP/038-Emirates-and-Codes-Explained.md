@@ -57,7 +57,7 @@ The color and layout of the plate immediately identify its Emirate.
 
 - [[VIP – Pricing and Valuation|042-Pricing-and-Valuation]]
 - [[VIP – Transfer Procedure|041-Transfer-Procedure]]
-- [[Platform – Supported GCC Countries]]
+- [[Platform – Supported GCC Countries|004-Supported-Countries]]
 
 ## Next step
 

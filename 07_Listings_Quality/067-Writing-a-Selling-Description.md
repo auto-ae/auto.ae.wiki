@@ -59,7 +59,7 @@ A detailed description field is available during the listing process.
 
 - [[Listings Quality – Taking the Perfect Photo|066-Taking-the-Perfect-Photo]]
 - [[Listings Quality – Setting the Right Price|068-Setting-the-Right-Price]]
-- [[Listings Quality – Common Rejection Reasons (Moderation)]]
+- [[Listings Quality – Common Rejection Reasons (Moderation)|070-Common-Rejection-Reasons-Moderation]]
 
 ## Next step
 

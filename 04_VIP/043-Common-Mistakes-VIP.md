@@ -56,7 +56,7 @@ Always verify the exact Code and Number on the official listing.
 
 - [[VIP – Pricing and Valuation|042-Pricing-and-Valuation]]
 - [[VIP – Buying a Plate|039-Buying-a-Plate]]
-- [[Safety – Reporting Fraud]]
+- [[Safety – Reporting Fraud|077-Reporting-Suspicious-Activity]]
 
 ## Next step
 

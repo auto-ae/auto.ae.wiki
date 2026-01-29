@@ -58,7 +58,7 @@ Arrange with the seller to meet in a location that allows for both city and high
 
 - [[Buying – Inspection Checklist|018-Inspection-Checklist]]
 - [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
-- [[Safety – Safe Meetings]]
+- [[Safety – Safe Meetings|074-Safety-for-Sellers]]
 
 ## Next step
 

@@ -54,8 +54,8 @@ Detailed data helps you understand what you are buying.
 
 ## Related pages
 
-- [[Catalog – Interpreting Specs (Hp, Torque)]]
-- [[Catalog – Comparison Tool Overview]]
+- [[Catalog – Interpreting Specs (Hp, Torque)|061-Interpreting-Specs]]
+- [[Catalog – Comparison Tool Overview|055-Catalog-Overview]]
 - [[Buying – Test Drive Checklist|019-Test-Drive-Checklist]]
 
 ## Next step

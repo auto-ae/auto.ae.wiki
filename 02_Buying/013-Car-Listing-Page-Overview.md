@@ -65,7 +65,7 @@ Every listing follows a standard layout for easy reading.
 
 - [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
 - [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
-- [[Listing – Photo Guidelines]]
+- [[Listing – Photo Guidelines|013-Car-Listing-Page-Overview]]
 
 ## Next step
 

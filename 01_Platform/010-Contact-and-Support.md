@@ -68,7 +68,7 @@ The "Report" feature allows users to flag issues directly to the moderation team
 
 ## Related pages
 
-- [[Safety – Reporting Fraud]]
+- [[Safety – Reporting Fraud|077-Reporting-Suspicious-Activity]]
 - [[Platform – What is AUTO.AE|001_What-is-AUTO-AE]]
 - [[Showrooms – Finding Dealers|046-Finding-Dealers]]
 

@@ -39,6 +39,6 @@ If the car passes all these checks, you are ready to negotiate. Good luck, and d
 
 ## Related pages
 
-- [[Buying – Pre-Purchase Inspection Explained]]
+- [[Buying – Pre-Purchase Inspection Explained|012-Filters-Explained]]
 - [[Buying – Negotiation Tips|017-Negotiation-Tips]]
 - [[Safety – General Safety Guidelines|075-General-Safety-Guidelines]]

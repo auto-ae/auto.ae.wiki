@@ -59,7 +59,7 @@ Trust signals appear on the listing header.
 
 ## Next step
 
-- [[Safety – Physical Safety (Meeting)]]
+- [[Safety – Physical Safety (Meeting)|082-Physical-Safety]]
 
 ## Last updated
 

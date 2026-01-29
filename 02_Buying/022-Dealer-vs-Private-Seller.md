@@ -66,7 +66,7 @@ Dealer profiles are comprehensive, showing location, reviews, and total ads.
 
 - [[Showrooms – Showroom Overview|045-Showroom-Overview]]
 - [[Buying – Negotiation Tips|017-Negotiation-Tips]]
-- [[Platform – AUTO.AE Marketplace Overview]]
+- [[Platform – AUTO.AE Marketplace Overview|003_Marketplace-Overview]]
 
 ## Next step
 
