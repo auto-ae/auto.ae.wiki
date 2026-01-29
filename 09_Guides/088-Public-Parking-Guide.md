@@ -13,7 +13,7 @@ Parking in UAE cities is paid and strictly monitored. Zones are divided by codes
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|089-Vehicle-Testing-Centers]]
+- [[Next step|09_Guides/089-Vehicle-Testing-Centers]]
 
 ## What this page covers
 
@@ -36,7 +36,7 @@ Parking in UAE cities is paid and strictly monitored. Zones are divided by codes
 
 Always check the sign for the correct Zone Code.
 
-![[AUTO.AE Blog|blog_page.png]]
+![AUTO.AE Blog](images/blog_page.png)
 
 ## Important tips
 
@@ -55,12 +55,12 @@ Always check the sign for the correct Zone Code.
 ## Related pages
 
 - [[Guides – Salik (Toll Gate) System]]
-- [[Guides – Traffic Fines and Black Points|086-Traffic-Fines-and-Black-Points]]
-- [[Guides – Vehicle Testing Centers|089-Vehicle-Testing-Centers]]
+- [[Guides – Traffic Fines and Black Points|09_Guides/086-Traffic-Fines-and-Black-Points]]
+- [[Guides – Vehicle Testing Centers|09_Guides/089-Vehicle-Testing-Centers]]
 
 ## Next step
 
-- [[Guides – Vehicle Testing Centers|089-Vehicle-Testing-Centers]]
+- [[Guides – Vehicle Testing Centers|09_Guides/089-Vehicle-Testing-Centers]]
 
 ## Last updated
 

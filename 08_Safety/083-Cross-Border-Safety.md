@@ -13,7 +13,7 @@ The UAE is a hub for car exports to Saudi Arabia, Africa, and Russia. This attra
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|084-Cybercrime-Laws-in-UAE]]
+- [[Next step|08_Safety/084-Cybercrime-Laws-in-UAE]]
 
 ## What this page covers
 
@@ -36,7 +36,7 @@ The UAE is a hub for car exports to Saudi Arabia, Africa, and Russia. This attra
 
 Export deals require extra documentation.
 
-![[AUTO.AE Privacy Policy|privacy_page.png]]
+![AUTO.AE Privacy Policy](images/privacy_page.png)
 
 ## Important tips
 
@@ -53,13 +53,13 @@ Export deals require extra documentation.
 
 ## Related pages
 
-- [[Safety – Recognizing Phishing|076-Recognizing-Phishing]]
-- [[Buying – Deposits and Payments|020-Deposits-and-Payments]]
-- [[Safety – Cybercrime Laws in UAE|084-Cybercrime-Laws-in-UAE]]
+- [[Safety – Recognizing Phishing|08_Safety/076-Recognizing-Phishing]]
+- [[Buying – Deposits and Payments|02_Buying/020-Deposits-and-Payments]]
+- [[Safety – Cybercrime Laws in UAE|08_Safety/084-Cybercrime-Laws-in-UAE]]
 
 ## Next step
 
-- [[Safety – Cybercrime Laws in UAE|084-Cybercrime-Laws-in-UAE]]
+- [[Safety – Cybercrime Laws in UAE|08_Safety/084-Cybercrime-Laws-in-UAE]]
 
 ## Last updated
 

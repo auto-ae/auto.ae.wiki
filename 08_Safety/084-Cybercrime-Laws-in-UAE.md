@@ -13,7 +13,7 @@ The UAE has strictly enforced Cybercrime laws. Understanding them protects you f
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|085-Guides-Glossary-Overview]]
+- [[Next step|09_Guides/085-Guides-Glossary-Overview]]
 
 ## What this page covers
 
@@ -36,7 +36,7 @@ The UAE has strictly enforced Cybercrime laws. Understanding them protects you f
 
 The Privacy Policy references local laws.
 
-![[AUTO.AE Privacy Policy|privacy_page.png]]
+![AUTO.AE Privacy Policy](images/privacy_page.png)
 
 ## Important tips
 
@@ -53,9 +53,9 @@ The Privacy Policy references local laws.
 
 ## Related pages
 
-- [[Safety – Dealing with Disputes|080-Dealing-with-Disputes]]
-- [[Safety – Reporting Suspicious Activity|077-Reporting-Suspicious-Activity]]
-- [[Platform – Contact and Support|010-Contact-and-Support]]
+- [[Safety – Dealing with Disputes|08_Safety/080-Dealing-with-Disputes]]
+- [[Safety – Reporting Suspicious Activity|08_Safety/077-Reporting-Suspicious-Activity]]
+- [[Platform – Contact and Support|01_Platform/010-Contact-and-Support]]
 
 ## Next step
 

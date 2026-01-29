@@ -13,7 +13,7 @@ The rental period ends when you hand back the keys and the car is inspected. A s
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|035-Understanding-VIP-Numbers]]
+- [[Next step|04_VIP/035-Understanding-VIP-Numbers]]
 
 ## What this page covers
 
@@ -38,7 +38,7 @@ The rental period ends when you hand back the keys and the car is inspected. A s
 
 Coordinate the return time via the "Messages" or WhatsApp.
 
-![[AUTO.AE Messages|rental_listing_page.png]]
+![AUTO.AE Messages](images/rental_listing_page.png)
 
 ## Important tips
 
@@ -56,9 +56,9 @@ Coordinate the return time via the "Messages" or WhatsApp.
 
 ## Related pages
 
-- [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
-- [[Renting – Common Rental Mistakes|033-Common-Rental-Mistakes]]
-- [[Platform – Contact and Support|010-Contact-and-Support]]
+- [[Renting – Deposits and Refunds|03_Renting/028-Deposits-and-Refunds]]
+- [[Renting – Common Rental Mistakes|03_Renting/033-Common-Rental-Mistakes]]
+- [[Platform – Contact and Support|01_Platform/010-Contact-and-Support]]
 
 ## Next step
 

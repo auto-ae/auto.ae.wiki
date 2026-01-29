@@ -13,7 +13,7 @@ If you own a car dealership in the UAE, listing on AUTO.AE can significantly boo
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|054-Common-Mistakes-Dealers]]
+- [[Next step|05_Showrooms/054-Common-Mistakes-Dealers]]
 
 ## What this page covers
 
@@ -37,7 +37,7 @@ If you own a car dealership in the UAE, listing on AUTO.AE can significantly boo
 
 Registered dealers get a dedicated "My Ads" dashboard with analytics.
 
-![[AUTO.AE Dealer Dashboard|showroom_profile_page.png]]
+![AUTO.AE Dealer Dashboard](images/showroom_profile_page.png)
 
 ## Important tips
 
@@ -55,9 +55,9 @@ Registered dealers get a dedicated "My Ads" dashboard with analytics.
 
 ## Related pages
 
-- [[Showrooms – Showroom Profile Features|047-Showroom-Profile-Features]]
-- [[Platform – Contact and Support|010-Contact-and-Support]]
-- [[Buying – Dealer vs Private Seller|022-Dealer-vs-Private-Seller]]
+- [[Showrooms – Showroom Profile Features|05_Showrooms/047-Showroom-Profile-Features]]
+- [[Platform – Contact and Support|01_Platform/010-Contact-and-Support]]
+- [[Buying – Dealer vs Private Seller|02_Buying/022-Dealer-vs-Private-Seller]]
 
 ## Next step
 

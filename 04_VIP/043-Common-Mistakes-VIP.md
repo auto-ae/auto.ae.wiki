@@ -13,7 +13,7 @@ The VIP plate market is high-stakes. A mistake here doesn't just mean a bad expe
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|044-Investment-Potential]]
+- [[Next step|04_VIP/044-Investment-Potential]]
 
 ## What this page covers
 
@@ -36,7 +36,7 @@ The VIP plate market is high-stakes. A mistake here doesn't just mean a bad expe
 
 Always verify the exact Code and Number on the official listing.
 
-![[AUTO.AE VIP Listing|vip_listing_page.png]]
+![AUTO.AE VIP Listing](images/vip_listing_page.png)
 
 ## Important tips
 
@@ -54,13 +54,13 @@ Always verify the exact Code and Number on the official listing.
 
 ## Related pages
 
-- [[VIP – Pricing and Valuation|042-Pricing-and-Valuation]]
-- [[VIP – Buying a Plate|039-Buying-a-Plate]]
+- [[VIP – Pricing and Valuation|04_VIP/042-Pricing-and-Valuation]]
+- [[VIP – Buying a Plate|04_VIP/039-Buying-a-Plate]]
 - [[Safety – Reporting Fraud]]
 
 ## Next step
 
-- [[VIP – Investment Potential|044-Investment-Potential]]
+- [[VIP – Investment Potential|04_VIP/044-Investment-Potential]]
 
 ## Last updated
 

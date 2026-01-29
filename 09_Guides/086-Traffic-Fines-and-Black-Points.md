@@ -13,7 +13,7 @@ UAE traffic fines can be expensive. More importantly, the "Black Points" system 
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|087-Salik-Toll-Gate-System]]
+- [[Next step|09_Guides/087-Salik-Toll-Gate-System]]
 
 ## What this page covers
 
@@ -36,7 +36,7 @@ UAE traffic fines can be expensive. More importantly, the "Black Points" system 
 
 Fine payment portals often show the location and time of the offense.
 
-![[AUTO.AE Blog|blog_page.png]]
+![AUTO.AE Blog](images/blog_page.png)
 
 ## Important tips
 
@@ -55,8 +55,8 @@ Fine payment portals often show the location and time of the offense.
 ## Related pages
 
 - [[Guides – Salik (Toll Gate) System]]
-- [[Guides – Public Parking Guide|088-Public-Parking-Guide]]
-- [[Safety – Cybercrime Laws in UAE|084-Cybercrime-Laws-in-UAE]]
+- [[Guides – Public Parking Guide|09_Guides/088-Public-Parking-Guide]]
+- [[Safety – Cybercrime Laws in UAE|08_Safety/084-Cybercrime-Laws-in-UAE]]
 
 ## Next step
 

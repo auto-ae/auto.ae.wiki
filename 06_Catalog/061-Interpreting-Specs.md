@@ -13,7 +13,7 @@ Car specifications can be confusing if you aren't an engineer. This page breaks 
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|062-Catalog-vs-For-Sale]]
+- [[Next step|06_Catalog/062-Catalog-vs-For-Sale]]
 
 ## What this page covers
 
@@ -37,7 +37,7 @@ Car specifications can be confusing if you aren't an engineer. This page breaks 
 
 The Specs table lists these acronyms clearly.
 
-![[AUTO.AE Specs|catalog_model_page.png]]
+![AUTO.AE Specs](images/catalog_model_page.png)
 
 ## Important tips
 
@@ -55,8 +55,8 @@ The Specs table lists these acronyms clearly.
 
 ## Related pages
 
-- [[Catalog – Car Specifications Page|058-Car-Specifications-Page]]
-- [[Buying – Test Drive Checklist|019-Test-Drive-Checklist]]
+- [[Catalog – Car Specifications Page|06_Catalog/058-Car-Specifications-Page]]
+- [[Buying – Test Drive Checklist|02_Buying/019-Test-Drive-Checklist]]
 - [[Catalog – Comparing Multiple Cars]]
 
 ## Next step

@@ -13,7 +13,7 @@
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|073-Managing-Active-Ads]]
+- [[Next step|07_Listings_Quality/073-Managing-Active-Ads]]
 
 ## What this page covers
 
@@ -36,7 +36,7 @@
 
 Turbo ads have special badges.
 
-![[AUTO.AE Turbo Options|add_listing_page.png]]
+![AUTO.AE Turbo Options](images/add_listing_page.png)
 
 ## Important tips
 
@@ -53,13 +53,13 @@ Turbo ads have special badges.
 
 ## Related pages
 
-- [[Listings Quality – Featured vs Standard Ads|071-Featured-vs-Standard-Ads]]
-- [[Listings Quality – Importance of Quality Ads|065-Importance-of-Quality-Ads]]
-- [[Showrooms – Becoming a Dealer|053-Becoming-a-Dealer]]
+- [[Listings Quality – Featured vs Standard Ads|07_Listings_Quality/071-Featured-vs-Standard-Ads]]
+- [[Listings Quality – Importance of Quality Ads|07_Listings_Quality/065-Importance-of-Quality-Ads]]
+- [[Showrooms – Becoming a Dealer|05_Showrooms/053-Becoming-a-Dealer]]
 
 ## Next step
 
-- [[Listings Quality – Managing Active Ads|073-Managing-Active-Ads]]
+- [[Listings Quality – Managing Active Ads|07_Listings_Quality/073-Managing-Active-Ads]]
 
 ## Last updated
 

@@ -13,7 +13,7 @@ A common confusion for new users is the difference between the "Catalog" and the
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|063-Mobile-Catalog-Features]]
+- [[Next step|06_Catalog/063-Mobile-Catalog-Features]]
 
 ## What this page covers
 
@@ -36,7 +36,7 @@ A common confusion for new users is the difference between the "Catalog" and the
 
 The Catalog has "Reviews" and "Specs". The Marketplace has "Contact Seller".
 
-![[AUTO.AE Navigation|catalog_page.png]]
+![AUTO.AE Navigation](images/catalog_page.png)
 
 ## Important tips
 
@@ -53,13 +53,13 @@ The Catalog has "Reviews" and "Specs". The Marketplace has "Contact Seller".
 
 ## Related pages
 
-- [[Catalog – Catalog Overview|055-Catalog-Overview]]
-- [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
+- [[Catalog – Catalog Overview|06_Catalog/055-Catalog-Overview]]
+- [[Buying – How to Search Cars for Sale|02_Buying/011-How-to-Search-Cars-for-Sale]]
 - [[Platform – AUTO.AE Marketplace Overview]]
 
 ## Next step
 
-- [[Catalog – Mobile Catalog Features|063-Mobile-Catalog-Features]]
+- [[Catalog – Mobile Catalog Features|06_Catalog/063-Mobile-Catalog-Features]]
 
 ## Last updated
 

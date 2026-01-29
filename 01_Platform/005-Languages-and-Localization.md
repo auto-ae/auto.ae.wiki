@@ -13,7 +13,7 @@ AUTO.AE is a fully bilingual platform, offering native support for both English 
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|006-Currencies-and-Price-Display]]
+- [[Next step|01_Platform/006-Currencies-and-Price-Display]]
 
 ## What this page covers
 
@@ -39,7 +39,7 @@ AUTO.AE is a fully bilingual platform, offering native support for both English 
 
 The language toggle is located prominently in the header.
 
-![[AUTO.AE Header showing EN Toggle|homepage.png]]
+![AUTO.AE Header showing EN Toggle](images/homepage.png)
 
 ## Important tips
 
@@ -58,13 +58,13 @@ The language toggle is located prominently in the header.
 
 ## Related pages
 
-- [[Platform – Supported Countries|004-Supported-Countries]]
-- [[Platform – Contact and Support|010-Contact-and-Support]]
-- [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
+- [[Platform – Supported Countries|01_Platform/004-Supported-Countries]]
+- [[Platform – Contact and Support|01_Platform/010-Contact-and-Support]]
+- [[Platform – Website vs Mobile App|01_Platform/008-Website-vs-Mobile-App]]
 
 ## Next step
 
-- [[Platform – Currencies and Price Display|006-Currencies-and-Price-Display]]
+- [[Platform – Currencies and Price Display|01_Platform/006-Currencies-and-Price-Display]]
 
 ## Last updated
 

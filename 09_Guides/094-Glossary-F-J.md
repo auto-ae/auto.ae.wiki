@@ -33,4 +33,4 @@ A dictionary of common terms you will hear in the UAE car market.
 
 - [[Guides – Glossary: K-O (Keyless, Mulkiya, Odometer)]]
 - [[Buying – GCC vs Import Specs]]
-- [[Guides – Vehicle Testing Centers|089-Vehicle-Testing-Centers]]
+- [[Guides – Vehicle Testing Centers|09_Guides/089-Vehicle-Testing-Centers]]

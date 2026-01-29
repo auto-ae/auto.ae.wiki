@@ -13,7 +13,7 @@ The Vehicle Identification Number (VIN) is the car's fingerprint. Checking the V
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|017-Negotiation-Tips]]
+- [[Next step|02_Buying/017-Negotiation-Tips]]
 
 ## What this page covers
 
@@ -41,7 +41,7 @@ The Vehicle Identification Number (VIN) is the car's fingerprint. Checking the V
 
 The VIN is often listed under the "Specifications" or "Details" tab. Note that on the main listing card, it might not be immediately visible; you often need to click for more details or contact the seller if it's hidden.
 
-![[AUTO.AE VIN Location|listing_page.png]]
+![AUTO.AE VIN Location](images/listing_page.png)
 
 ## Important tips
 
@@ -59,13 +59,13 @@ The VIN is often listed under the "Specifications" or "Details" tab. Note that o
 
 ## Related pages
 
-- [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
-- [[Buying – Inspection Checklist|018-Inspection-Checklist]]
-- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
+- [[Buying – What to Check Before Buying|02_Buying/015-What-to-Check-Before-Buying]]
+- [[Buying – Inspection Checklist|02_Buying/018-Inspection-Checklist]]
+- [[Buying – Common Buyer Mistakes|02_Buying/021-Common-Buyer-Mistakes]]
 
 ## Next step
 
-- [[Buying – Negotiation Tips|017-Negotiation-Tips]]
+- [[Buying – Negotiation Tips|02_Buying/017-Negotiation-Tips]]
 
 ## Last updated
 

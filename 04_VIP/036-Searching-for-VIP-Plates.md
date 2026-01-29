@@ -13,7 +13,7 @@ Finding the perfect plate requires specific filters. You can search by specific 
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|037-Plate-Listing-Details]]
+- [[Next step|04_VIP/037-Plate-Listing-Details]]
 
 ## What this page covers
 
@@ -42,7 +42,7 @@ The search interface allows quick sorting by:
    - **Price**: Low to High / High to Low.
    - **Publication Date**: New to Old / Old to New.
 
-![[AUTO.AE VIP Filters|vip_search_page.png]]
+![AUTO.AE VIP Filters](images/vip_search_page.png)
 
 ## Important tips
 
@@ -60,13 +60,13 @@ The search interface allows quick sorting by:
 
 ## Related pages
 
-- [[VIP – Emirates and Codes Explained|038-Emirates-and-Codes-Explained]]
-- [[VIP – Plate Listing Details|037-Plate-Listing-Details]]
-- [[VIP – Buying a Plate|039-Buying-a-Plate]]
+- [[VIP – Emirates and Codes Explained|04_VIP/038-Emirates-and-Codes-Explained]]
+- [[VIP – Plate Listing Details|04_VIP/037-Plate-Listing-Details]]
+- [[VIP – Buying a Plate|04_VIP/039-Buying-a-Plate]]
 
 ## Next step
 
-- [[VIP – Plate Listing Details|037-Plate-Listing-Details]]
+- [[VIP – Plate Listing Details|04_VIP/037-Plate-Listing-Details]]
 
 ## Last updated
 

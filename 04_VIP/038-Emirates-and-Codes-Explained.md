@@ -13,7 +13,7 @@ Each of the 7 Emirates has its own licensing system. A "Code A" in Dubai is tota
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|039-Buying-a-Plate]]
+- [[Next step|04_VIP/039-Buying-a-Plate]]
 
 ## What this page covers
 
@@ -37,7 +37,7 @@ Each of the 7 Emirates has its own licensing system. A "Code A" in Dubai is tota
 
 The color and layout of the plate immediately identify its Emirate.
 
-![[AUTO.AE VIP Search|vip_search_page.png]]
+![AUTO.AE VIP Search](images/vip_search_page.png)
 
 ## Important tips
 
@@ -55,13 +55,13 @@ The color and layout of the plate immediately identify its Emirate.
 
 ## Related pages
 
-- [[VIP – Pricing and Valuation|042-Pricing-and-Valuation]]
-- [[VIP – Transfer Procedure|041-Transfer-Procedure]]
+- [[VIP – Pricing and Valuation|04_VIP/042-Pricing-and-Valuation]]
+- [[VIP – Transfer Procedure|04_VIP/041-Transfer-Procedure]]
 - [[Platform – Supported GCC Countries]]
 
 ## Next step
 
-- [[VIP – Buying a Plate|039-Buying-a-Plate]]
+- [[VIP – Buying a Plate|04_VIP/039-Buying-a-Plate]]
 
 ## Last updated
 

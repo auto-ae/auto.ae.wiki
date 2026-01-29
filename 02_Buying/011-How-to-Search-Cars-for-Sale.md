@@ -13,7 +13,7 @@ Finding the right car on AUTO.AE is designed to be intuitive and fast. The platf
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|012-Filters-Explained]]
+- [[Next step|02_Buying/012-Filters-Explained]]
 
 ## What this page covers
 
@@ -39,7 +39,7 @@ Finding the right car on AUTO.AE is designed to be intuitive and fast. The platf
 
 The search bar and filters are central to the buying experience.
 
-![[AUTO.AE Search Interface|buy_search_page.png]]
+![AUTO.AE Search Interface](images/buy_search_page.png)
 
 ## Important tips
 
@@ -58,13 +58,13 @@ The search bar and filters are central to the buying experience.
 
 ## Related pages
 
-- [[Buying – Filters Explained|012-Filters-Explained]]
-- [[Buying – Car Listing Page Overview|013-Car-Listing-Page-Overview]]
+- [[Buying – Filters Explained|02_Buying/012-Filters-Explained]]
+- [[Buying – Car Listing Page Overview|02_Buying/013-Car-Listing-Page-Overview]]
 - [[Platform – How AUTO.AE Works]]
 
 ## Next step
 
-- [[Buying – Filters Explained|012-Filters-Explained]]
+- [[Buying – Filters Explained|02_Buying/012-Filters-Explained]]
 
 ## Last updated
 

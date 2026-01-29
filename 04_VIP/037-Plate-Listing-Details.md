@@ -13,7 +13,7 @@ A VIP plate listing on AUTO.AE highlights the visual appeal of the number. The l
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|038-Emirates-and-Codes-Explained]]
+- [[Next step|04_VIP/038-Emirates-and-Codes-Explained]]
 
 ## What this page covers
 
@@ -37,7 +37,7 @@ A VIP plate listing on AUTO.AE highlights the visual appeal of the number. The l
 
 Listings show a clear preview of the plate design and price.
 
-![[AUTO.AE VIP Listing|vip_listings.png]]
+![AUTO.AE VIP Listing](images/vip_listings.png)
 
 ## Important tips
 
@@ -55,13 +55,13 @@ Listings show a clear preview of the plate design and price.
 
 ## Related pages
 
-- [[VIP – Transfer Procedure|041-Transfer-Procedure]]
-- [[VIP – Selling Your Plate|040-Selling-Your-Plate]]
-- [[VIP – Pricing and Valuation|042-Pricing-and-Valuation]]
+- [[VIP – Transfer Procedure|04_VIP/041-Transfer-Procedure]]
+- [[VIP – Selling Your Plate|04_VIP/040-Selling-Your-Plate]]
+- [[VIP – Pricing and Valuation|04_VIP/042-Pricing-and-Valuation]]
 
 ## Next step
 
-- [[VIP – Emirates and Codes Explained|038-Emirates-and-Codes-Explained]]
+- [[VIP – Emirates and Codes Explained|04_VIP/038-Emirates-and-Codes-Explained]]
 
 ## Last updated
 

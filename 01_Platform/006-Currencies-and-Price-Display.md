@@ -13,7 +13,7 @@ AUTO.AE displays vehicle prices in the local currency of the listing's country. 
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|007-AUTO-AE-Mobile-Apps-Overview]]
+- [[Next step|01_Platform/007-AUTO-AE-Mobile-Apps-Overview]]
 
 ## What this page covers
 
@@ -38,7 +38,7 @@ AUTO.AE displays vehicle prices in the local currency of the listing's country. 
 
 Prices are clearly marked in AED on every card.
 
-![[AUTO.AE Listing showing AED Price|homepage.png]]
+![AUTO.AE Listing showing AED Price](images/homepage.png)
 
 ## Important tips
 
@@ -57,9 +57,9 @@ Prices are clearly marked in AED on every card.
 
 ## Related pages
 
-- [[Platform – Supported Countries|004-Supported-Countries]]
-- [[Buying – Negotiation Tips|017-Negotiation-Tips]]
-- [[Buying – Deposits and Payments|020-Deposits-and-Payments]]
+- [[Platform – Supported Countries|01_Platform/004-Supported-Countries]]
+- [[Buying – Negotiation Tips|02_Buying/017-Negotiation-Tips]]
+- [[Buying – Deposits and Payments|02_Buying/020-Deposits-and-Payments]]
 
 ## Next step
 

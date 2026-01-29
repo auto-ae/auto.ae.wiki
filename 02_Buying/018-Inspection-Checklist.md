@@ -13,7 +13,7 @@ A thorough inspection is the only way to ensure you are buying a reliable vehicl
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|019-Test-Drive-Checklist]]
+- [[Next step|02_Buying/019-Test-Drive-Checklist]]
 
 ## What this page covers
 
@@ -45,7 +45,7 @@ A thorough inspection is the only way to ensure you are buying a reliable vehicl
 
 Review the photos in the listing first to spot obvious damage before driving to inspect.
 
-![[AUTO.AE Listing Photos|listing_page.png]]
+![AUTO.AE Listing Photos](images/listing_page.png)
 
 ## Important tips
 
@@ -63,13 +63,13 @@ Review the photos in the listing first to spot obvious damage before driving to 
 
 ## Related pages
 
-- [[Buying – Test Drive Checklist|019-Test-Drive-Checklist]]
-- [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
-- [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
+- [[Buying – Test Drive Checklist|02_Buying/019-Test-Drive-Checklist]]
+- [[Buying – What to Check Before Buying|02_Buying/015-What-to-Check-Before-Buying]]
+- [[Buying – VIN and History Basics|02_Buying/016-VIN-and-History-Basics]]
 
 ## Next step
 
-- [[Buying – Test Drive Checklist|019-Test-Drive-Checklist]]
+- [[Buying – Test Drive Checklist|02_Buying/019-Test-Drive-Checklist]]
 
 ## Last updated
 

@@ -13,7 +13,7 @@ Buying from a showroom often provides more security than a private sale. AUTO.AE
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|046-Finding-Dealers]]
+- [[Next step|05_Showrooms/046-Finding-Dealers]]
 
 ## What this page covers
 
@@ -36,7 +36,7 @@ Buying from a showroom often provides more security than a private sale. AUTO.AE
 
 The list displays dealers sorted by premium status and location.
 
-![[AUTO.AE Showrooms List|showrooms_list_page.png]]
+![AUTO.AE Showrooms List](images/showrooms_list_page.png)
 
 ## Important tips
 
@@ -54,13 +54,13 @@ The list displays dealers sorted by premium status and location.
 
 ## Related pages
 
-- [[Showrooms – Finding Dealers|046-Finding-Dealers]]
+- [[Showrooms – Finding Dealers|05_Showrooms/046-Finding-Dealers]]
 - [[Showrooms – Dealer Services (Finance/Insurance)]]
-- [[Showrooms – Contacting Dealerships|049-Contacting-Dealerships]]
+- [[Showrooms – Contacting Dealerships|05_Showrooms/049-Contacting-Dealerships]]
 
 ## Next step
 
-- [[Showrooms – Finding Dealers|046-Finding-Dealers]]
+- [[Showrooms – Finding Dealers|05_Showrooms/046-Finding-Dealers]]
 
 ## Last updated
 

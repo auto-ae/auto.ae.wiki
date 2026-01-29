@@ -13,7 +13,7 @@ AUTO.AE operates across 9 countries, including the entire GCC region (UAE, KSA, 
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|005-Languages-and-Localization]]
+- [[Next step|01_Platform/005-Languages-and-Localization]]
 
 ## What this page covers
 
@@ -38,7 +38,7 @@ AUTO.AE operates across 9 countries, including the entire GCC region (UAE, KSA, 
 
 The platform tailors listings to the local market.
 
-![[AUTO.AE Country Selection|homepage.png]]
+![AUTO.AE Country Selection](images/homepage.png)
 
 ## Important tips
 
@@ -57,13 +57,13 @@ The platform tailors listings to the local market.
 
 ## Related pages
 
-- [[Platform – Languages and Localization|005-Languages-and-Localization]]
-- [[Platform – Currencies and Price Display|006-Currencies-and-Price-Display]]
+- [[Platform – Languages and Localization|01_Platform/005-Languages-and-Localization]]
+- [[Platform – Currencies and Price Display|01_Platform/006-Currencies-and-Price-Display]]
 - [[Buying – Choosing a Car in GCC Climate]]
 
 ## Next step
 
-- [[Platform – Languages and Localization|005-Languages-and-Localization]]
+- [[Platform – Languages and Localization|01_Platform/005-Languages-and-Localization]]
 
 ## Last updated
 

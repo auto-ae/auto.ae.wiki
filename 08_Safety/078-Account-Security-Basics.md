@@ -13,7 +13,7 @@ Your AUTO.AE account contains your phone number, chat history, and potentially s
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|079-Privacy-Policy-Highlights]]
+- [[Next step|08_Safety/079-Privacy-Policy-Highlights]]
 
 ## What this page covers
 
@@ -36,7 +36,7 @@ Your AUTO.AE account contains your phone number, chat history, and potentially s
 
 The Privacy Policy outlines how your data is protected.
 
-![[AUTO.AE Privacy Policy|privacy_page.png]]
+![AUTO.AE Privacy Policy](images/privacy_page.png)
 
 ## Important tips
 
@@ -53,13 +53,13 @@ The Privacy Policy outlines how your data is protected.
 
 ## Related pages
 
-- [[Safety – Privacy Policy Highlights|079-Privacy-Policy-Highlights]]
-- [[Platform – Notifications and Alerts|009-Notifications-and-Alerts]]
-- [[One – Contact and Support|010-Contact-and-Support]]
+- [[Safety – Privacy Policy Highlights|08_Safety/079-Privacy-Policy-Highlights]]
+- [[Platform – Notifications and Alerts|01_Platform/009-Notifications-and-Alerts]]
+- [[One – Contact and Support|01_Platform/010-Contact-and-Support]]
 
 ## Next step
 
-- [[Safety – Privacy Policy Highlights|079-Privacy-Policy-Highlights]]
+- [[Safety – Privacy Policy Highlights|08_Safety/079-Privacy-Policy-Highlights]]
 
 ## Last updated
 

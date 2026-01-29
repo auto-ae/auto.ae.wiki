@@ -13,7 +13,7 @@ Sometimes a deal goes wrong. Maybe the car had a hidden fault, or the buyer back
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|081-Digital-Trust]]
+- [[Next step|08_Safety/081-Digital-Trust]]
 
 ## What this page covers
 
@@ -36,7 +36,7 @@ Sometimes a deal goes wrong. Maybe the car had a hidden fault, or the buyer back
 
 Keep your conversations inside the app for evidence.
 
-![[AUTO.AE Privacy Policy|privacy_page.png]]
+![AUTO.AE Privacy Policy](images/privacy_page.png)
 
 ## Important tips
 
@@ -53,9 +53,9 @@ Keep your conversations inside the app for evidence.
 
 ## Related pages
 
-- [[Safety – Cybercrime Laws in UAE|084-Cybercrime-Laws-in-UAE]]
-- [[Safety – Reporting Suspicious Activity|077-Reporting-Suspicious-Activity]]
-- [[Buying – Deposits and Payments|020-Deposits-and-Payments]]
+- [[Safety – Cybercrime Laws in UAE|08_Safety/084-Cybercrime-Laws-in-UAE]]
+- [[Safety – Reporting Suspicious Activity|08_Safety/077-Reporting-Suspicious-Activity]]
+- [[Buying – Deposits and Payments|02_Buying/020-Deposits-and-Payments]]
 
 ## Next step
 

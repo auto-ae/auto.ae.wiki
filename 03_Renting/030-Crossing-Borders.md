@@ -13,7 +13,7 @@ Driving a rental car outside the UAE (to Oman or Saudi Arabia) is legally comple
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|031-Fuel-Policies]]
+- [[Next step|03_Renting/031-Fuel-Policies]]
 
 ## What this page covers
 
@@ -36,7 +36,7 @@ Driving a rental car outside the UAE (to Oman or Saudi Arabia) is legally comple
 
 Always use the "Message" or "WhatsApp" button to confirm border policies before booking.
 
-![[AUTO.AE Contact Options|rental_listing_page.png]]
+![AUTO.AE Contact Options](images/rental_listing_page.png)
 
 ## Important tips
 
@@ -54,13 +54,13 @@ Always use the "Message" or "WhatsApp" button to confirm border policies before 
 
 ## Related pages
 
-- [[Renting – Insurance for Rentals|027-Insurance-for-Rentals]]
-- [[Renting – How Car Rentals Work|023-How-Car-Rentals-Work]]
+- [[Renting – Insurance for Rentals|03_Renting/027-Insurance-for-Rentals]]
+- [[Renting – How Car Rentals Work|03_Renting/023-How-Car-Rentals-Work]]
 - [[Guides – Road Trip to Oman]]
 
 ## Next step
 
-- [[Renting – Fuel Policies|031-Fuel-Policies]]
+- [[Renting – Fuel Policies|03_Renting/031-Fuel-Policies]]
 
 ## Last updated
 

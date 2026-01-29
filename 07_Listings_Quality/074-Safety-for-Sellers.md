@@ -13,7 +13,7 @@ Sellers are targets for scams just as often as buyers. From fake cheques to test
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|075-General-Safety-Guidelines]]
+- [[Next step|08_Safety/075-General-Safety-Guidelines]]
 
 ## What this page covers
 
@@ -36,7 +36,7 @@ Sellers are targets for scams just as often as buyers. From fake cheques to test
 
 Legitimate buyers won't hesitate to show ID.
 
-![[AUTO.AE Safety Tips|add_listing_page.png]]
+![AUTO.AE Safety Tips](images/add_listing_page.png)
 
 ## Important tips
 
@@ -55,11 +55,11 @@ Legitimate buyers won't hesitate to show ID.
 
 - [[Safety – Avoiding Scams]]
 - [[Safety – Reporting Fraud]]
-- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
+- [[Buying – Common Buyer Mistakes|02_Buying/021-Common-Buyer-Mistakes]]
 
 ## Next step
 
-- [[Safety – General Safety Guidelines|075-General-Safety-Guidelines]]
+- [[Safety – General Safety Guidelines|08_Safety/075-General-Safety-Guidelines]]
 
 ## Last updated
 
