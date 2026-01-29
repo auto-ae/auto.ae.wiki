@@ -5,15 +5,15 @@
 Importing a car from the US, Japan, or Europe is popular due to cost savings. However, the process involves strict customs procedures and regulations.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -37,7 +37,7 @@ Importing a car from the US, Japan, or Europe is popular due to cost savings. Ho
 
 Imported cars usually have square license plate brackets (US Spec).
 
-![AUTO.AE Blog](images/blog_page.png)
+![[AUTO.AE Blog|blog_page.png]]
 
 ## ⚠️ Important tips
 
@@ -55,12 +55,12 @@ Imported cars usually have square license plate brackets (US Spec).
 ## 📚 Related pages
 
 - [[Buying – GCC vs Import Specs]]
-- [Buying – VIN and History Basics](../02_Buying/016-VIN-and-History-Basics)
-- [Guides – Vehicle Testing Centers](089-Vehicle-Testing-Centers)
+- [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
+- [[Guides – Vehicle Testing Centers|089-Vehicle-Testing-Centers]]
 
 ## ➡️ Next step
 
-- [Guides – Summer Car Care Guide](091-Summer-Car-Care-Guide)
+- [[Guides – Summer Car Care Guide|091-Summer-Car-Care-Guide]]
 
 ## 🕒 Last updated
 

@@ -5,15 +5,15 @@
 The internet is safe, but car deals happen in the real world. Meeting a stranger to test drive a valuable asset involves physical risk. This page covers best practices for safe meetups.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -36,7 +36,7 @@ The internet is safe, but car deals happen in the real world. Meeting a stranger
 
 Use the in-app map to find public landmarks.
 
-![AUTO.AE Dealer Locations](images/showroom_profile_page.png)
+![[AUTO.AE Dealer Locations|showroom_profile_page.png]]
 
 ## ⚠️ Important tips
 
@@ -53,9 +53,9 @@ Use the in-app map to find public landmarks.
 
 ## 📚 Related pages
 
-- [Buying – Test Drive Checklist](../02_Buying/019-Test-Drive-Checklist)
-- [Listings Quality – Safety for Sellers](../07_Listings_Quality/074-Safety-for-Sellers)
-- [Safety – General Safety Guidelines](075-General-Safety-Guidelines)
+- [[Buying – Test Drive Checklist|019-Test-Drive-Checklist]]
+- [[Listings Quality – Safety for Sellers|074-Safety-for-Sellers]]
+- [[Safety – General Safety Guidelines|075-General-Safety-Guidelines]]
 
 ## ➡️ Next step
 

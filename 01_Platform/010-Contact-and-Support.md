@@ -5,15 +5,15 @@
 AUTO.AE provides multiple channels for support. Whether you are a user needing help with the app, or a business looking for partnership, the platform is accessible via chat, social media, and direct inquiry channels.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -42,7 +42,7 @@ AUTO.AE provides multiple channels for support. Whether you are a user needing h
 
 The "Report" feature allows users to flag issues directly to the moderation team.
 
-![AUTO.AE Report Listing Dialog](images/report_dialog.png)
+![[AUTO.AE Report Listing Dialog|report_dialog.png]]
 
 ## ⚠️ Important tips
 
@@ -70,11 +70,11 @@ The "Report" feature allows users to flag issues directly to the moderation team
 
 - [[Safety – Reporting Fraud]]
 - [[Platform – What is AUTO.AE]]
-- [Showrooms – Finding Dealers](../05_Showrooms/046-Finding-Dealers)
+- [[Showrooms – Finding Dealers|046-Finding-Dealers]]
 
 ## ➡️ Next step
 
-- [Buying – How to Search Cars for Sale](../02_Buying/011-How-to-Search-Cars-for-Sale)
+- [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
 
 ## 🕒 Last updated
 

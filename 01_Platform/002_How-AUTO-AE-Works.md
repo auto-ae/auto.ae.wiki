@@ -5,15 +5,15 @@
 AUTO.AE operates as a direct-connection marketplace. It provides the technology and interface for buyers to find vehicles and for sellers to reach customers, but it does not own the cars itself. The platform streamlines the process of finding, comparing, and contacting sellers directly without intermediaries.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -45,7 +45,7 @@ This page explains the mechanics of the platform:
 
 The search interface allows precise filtering to find exactly what you need.
 
-![AUTO.AE Search Interface showing listings and filters](images/buy_search_page.png)
+![[AUTO.AE Search Interface showing listings and filters|buy_search_page.png]]
 
 ## ⚠️ Important tips
 
@@ -67,7 +67,7 @@ The search interface allows precise filtering to find exactly what you need.
 ## 📚 Related pages
 
 - [[Platform – AUTO.AE Marketplace Overview]]
-- [Buying – How to Search Cars for Sale](../02_Buying/011-How-to-Search-Cars-for-Sale)
+- [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
 - [[Listing – Writing Listing Titles]]
 
 ## ➡️ Next step

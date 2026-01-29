@@ -5,15 +5,15 @@
 Navigating the catalog is intuitive. You drill down from Brand -> Model -> Generation -> Modification to find exact specifications.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -36,7 +36,7 @@ Navigating the catalog is intuitive. You drill down from Brand -> Model -> Gener
 
 Brands are listed alphabetically or by popularity.
 
-![AUTO.AE Catalog Brands](images/catalog_page.png)
+![[AUTO.AE Catalog Brands|catalog_page.png]]
 
 ## ⚠️ Important tips
 
@@ -53,13 +53,13 @@ Brands are listed alphabetically or by popularity.
 
 ## 📚 Related pages
 
-- [Catalog – Understanding Generations](057-Understanding-Generations)
-- [Catalog – Car Specifications Page](058-Car-Specifications-Page)
-- [Buying – Filters Explained](../02_Buying/012-Filters-Explained)
+- [[Catalog – Understanding Generations|057-Understanding-Generations]]
+- [[Catalog – Car Specifications Page|058-Car-Specifications-Page]]
+- [[Buying – Filters Explained|012-Filters-Explained]]
 
 ## ➡️ Next step
 
-- [Catalog – Understanding Generations](057-Understanding-Generations)
+- [[Catalog – Understanding Generations|057-Understanding-Generations]]
 
 ## 🕒 Last updated
 

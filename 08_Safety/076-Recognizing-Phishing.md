@@ -5,15 +5,15 @@
 Phishing is when scammers create fake websites that look like AUTO.AE to steal your login credentials or credit card details.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -36,7 +36,7 @@ Phishing is when scammers create fake websites that look like AUTO.AE to steal y
 
 Legitimate AUTO.AE links are clean and simple.
 
-![AUTO.AE Privacy Policy](images/privacy_page.png)
+![[AUTO.AE Privacy Policy|privacy_page.png]]
 
 ## ⚠️ Important tips
 
@@ -52,13 +52,13 @@ Legitimate AUTO.AE links are clean and simple.
 
 ## 📚 Related pages
 
-- [Safety – Reporting Suspicious Activity](077-Reporting-Suspicious-Activity)
-- [Safety – Account Security Basics](078-Account-Security-Basics)
-- [Listings Quality – Safety for Sellers](../07_Listings_Quality/074-Safety-for-Sellers)
+- [[Safety – Reporting Suspicious Activity|077-Reporting-Suspicious-Activity]]
+- [[Safety – Account Security Basics|078-Account-Security-Basics]]
+- [[Listings Quality – Safety for Sellers|074-Safety-for-Sellers]]
 
 ## ➡️ Next step
 
-- [Safety – Reporting Suspicious Activity](077-Reporting-Suspicious-Activity)
+- [[Safety – Reporting Suspicious Activity|077-Reporting-Suspicious-Activity]]
 
 ## 🕒 Last updated
 

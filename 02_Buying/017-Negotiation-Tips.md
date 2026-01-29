@@ -5,15 +5,15 @@
 Negotiation is a standard part of the car buying culture in the UAE and GCC. The listed price is rarely the final selling price. Approaching the negotiation professionally can save you thousands of Dirhams while verifying the car's value.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -42,7 +42,7 @@ Negotiation is a standard part of the car buying culture in the UAE and GCC. The
 
 Use the price of similar cars in the search results to back up your offer.
 
-![AUTO.AE Search Results](images/buy_search_page.png)
+![[AUTO.AE Search Results|buy_search_page.png]]
 
 ## ⚠️ Important tips
 
@@ -60,13 +60,13 @@ Use the price of similar cars in the search results to back up your offer.
 
 ## 📚 Related pages
 
-- [Buying – Inspection Checklist](018-Inspection-Checklist)
-- [Buying – Deposits and Payments](020-Deposits-and-Payments)
-- [Buying – Common Buyer Mistakes](021-Common-Buyer-Mistakes)
+- [[Buying – Inspection Checklist|018-Inspection-Checklist]]
+- [[Buying – Deposits and Payments|020-Deposits-and-Payments]]
+- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
 
 ## ➡️ Next step
 
-- [Buying – Inspection Checklist](018-Inspection-Checklist)
+- [[Buying – Inspection Checklist|018-Inspection-Checklist]]
 
 ## 🕒 Last updated
 

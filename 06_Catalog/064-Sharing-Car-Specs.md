@@ -5,15 +5,15 @@
 Found the perfect car description? You can share specifications directly from the catalog to your friends or family via WhatsApp or Social Media.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -37,7 +37,7 @@ Found the perfect car description? You can share specifications directly from th
 
 Share buttons are located in the top header.
 
-![AUTO.AE Catalog Share](images/catalog_model_page.png)
+![[AUTO.AE Catalog Share|catalog_model_page.png]]
 
 ## ⚠️ Important tips
 
@@ -54,9 +54,9 @@ Share buttons are located in the top header.
 
 ## 📚 Related pages
 
-- [Catalog – Catalog Overview](055-Catalog-Overview)
-- [Buying – Negotiation Tips](../02_Buying/017-Negotiation-Tips)
-- [Platform – Contact and Support](../01_Platform/010-Contact-and-Support)
+- [[Catalog – Catalog Overview|055-Catalog-Overview]]
+- [[Buying – Negotiation Tips|017-Negotiation-Tips]]
+- [[Platform – Contact and Support|010-Contact-and-Support]]
 
 ## ➡️ Next step
 

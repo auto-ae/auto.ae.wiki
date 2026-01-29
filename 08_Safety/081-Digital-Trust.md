@@ -5,15 +5,15 @@
 Trust is currency. On AUTO.AE, specific signals help you identify reliable users before you even meet them. Knowing what these badges mean saves you time.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -36,7 +36,7 @@ Trust is currency. On AUTO.AE, specific signals help you identify reliable users
 
 Trust signals appear on the listing header.
 
-![AUTO.AE Showroom Profile](images/showroom_profile_page.png)
+![[AUTO.AE Showroom Profile|showroom_profile_page.png]]
 
 ## ⚠️ Important tips
 
@@ -53,9 +53,9 @@ Trust signals appear on the listing header.
 
 ## 📚 Related pages
 
-- [Showrooms – Showroom Overview](../05_Showrooms/045-Showroom-Overview)
-- [Safety – General Safety Guidelines](075-General-Safety-Guidelines)
-- [Listings Quality – Importance of Quality Ads](../07_Listings_Quality/065-Importance-of-Quality-Ads)
+- [[Showrooms – Showroom Overview|045-Showroom-Overview]]
+- [[Safety – General Safety Guidelines|075-General-Safety-Guidelines]]
+- [[Listings Quality – Importance of Quality Ads|065-Importance-of-Quality-Ads]]
 
 ## ➡️ Next step
 

@@ -5,15 +5,15 @@
 A video is worth a thousand photos. While the primary listing format is image-based, savvy sellers use video to build trust and filter out "time wasters" who ask 50 questions about the condition.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -37,7 +37,7 @@ A video is worth a thousand photos. While the primary listing format is image-ba
 
 Mentioning "Video Available" in the title attracts serious buyers.
 
-![AUTO.AE Listing Title](images/add_listing_page.png)
+![[AUTO.AE Listing Title|add_listing_page.png]]
 
 ## ⚠️ Important tips
 
@@ -55,8 +55,8 @@ Mentioning "Video Available" in the title attracts serious buyers.
 
 ## 📚 Related pages
 
-- [Listings Quality – Taking the Perfect Photo](066-Taking-the-Perfect-Photo)
-- [Listings Quality – Writing a Selling Description](067-Writing-a-Selling-Description)
+- [[Listings Quality – Taking the Perfect Photo|066-Taking-the-Perfect-Photo]]
+- [[Listings Quality – Writing a Selling Description|067-Writing-a-Selling-Description]]
 - [[Safety – Avoiding Scams]]
 
 ## ➡️ Next step

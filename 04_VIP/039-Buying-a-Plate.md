@@ -5,15 +5,15 @@
 Buying a VIP plate is slightly different from buying a car because the asset is a certificate, not a physical vehicle. The process involves verifying the ownership status and transferring the right to use the number to your "Traffic File".
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -37,7 +37,7 @@ Buying a VIP plate is slightly different from buying a car because the asset is 
 
 The listing shows the exact price and sellers contact info.
 
-![AUTO.AE VIP Listing](images/vip_listing_page.png)
+![[AUTO.AE VIP Listing|vip_listing_page.png]]
 
 ## ⚠️ Important tips
 
@@ -55,13 +55,13 @@ The listing shows the exact price and sellers contact info.
 
 ## 📚 Related pages
 
-- [VIP – Transfer Procedure](041-Transfer-Procedure)
-- [VIP – Selling Your Plate](040-Selling-Your-Plate)
+- [[VIP – Transfer Procedure|041-Transfer-Procedure]]
+- [[VIP – Selling Your Plate|040-Selling-Your-Plate]]
 - [[VIP – Understanding Car Plates]]
 
 ## ➡️ Next step
 
-- [VIP – Selling Your Plate](040-Selling-Your-Plate)
+- [[VIP – Selling Your Plate|040-Selling-Your-Plate]]
 
 ## 🕒 Last updated
 

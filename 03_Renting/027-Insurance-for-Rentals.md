@@ -5,15 +5,15 @@
 Understanding rental insurance is crucial to avoiding huge bills in case of an accident. While basic insurance is mandatory in the UAE, it often comes with a high "excess" fee.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -38,7 +38,7 @@ Understanding rental insurance is crucial to avoiding huge bills in case of an a
 
 Terms regarding insurance are often detailed in the description.
 
-![AUTO.AE Rental Listing](images/rental_listing_page.png)
+![[AUTO.AE Rental Listing|rental_listing_page.png]]
 
 ## ⚠️ Important tips
 
@@ -56,13 +56,13 @@ Terms regarding insurance are often detailed in the description.
 
 ## 📚 Related pages
 
-- [Renting – Deposits and Refunds](028-Deposits-and-Refunds)
+- [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
 - [[Safety – Emergency Contacts]]
-- [Renting – Common Rental Mistakes](033-Common-Rental-Mistakes)
+- [[Renting – Common Rental Mistakes|033-Common-Rental-Mistakes]]
 
 ## ➡️ Next step
 
-- [Renting – Deposits and Refunds](028-Deposits-and-Refunds)
+- [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
 
 ## 🕒 Last updated
 

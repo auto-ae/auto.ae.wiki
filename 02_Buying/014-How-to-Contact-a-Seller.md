@@ -5,15 +5,15 @@
 Once you find a car you like, the next step is to contact the seller. AUTO.AE facilitates direct communication without intermediaries, allowing you to ask questions, request more photos, or schedule a viewing immediately.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -40,7 +40,7 @@ Once you find a car you like, the next step is to contact the seller. AUTO.AE fa
 
 Contact buttons are always prominent on the listing.
 
-![AUTO.AE Contact Buttons](images/listing_page.png)
+![[AUTO.AE Contact Buttons|listing_page.png]]
 
 ## ⚠️ Important tips
 
@@ -59,12 +59,12 @@ Contact buttons are always prominent on the listing.
 ## 📚 Related pages
 
 - [[Safety – Payment Safety]]
-- [Buying – Inspection Checklist](018-Inspection-Checklist)
-- [Buying – Negotiation Tips](017-Negotiation-Tips)
+- [[Buying – Inspection Checklist|018-Inspection-Checklist]]
+- [[Buying – Negotiation Tips|017-Negotiation-Tips]]
 
 ## ➡️ Next step
 
-- [Buying – What to Check Before Buying](015-What-to-Check-Before-Buying)
+- [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
 
 ## 🕒 Last updated
 

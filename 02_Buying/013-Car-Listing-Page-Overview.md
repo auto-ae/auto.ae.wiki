@@ -5,15 +5,15 @@
 The listing page contains all the critical information about a specific car. It is designed to give you a complete picture of the vehicle's condition, specifications, and history before you even contact the seller.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -45,7 +45,7 @@ The listing page contains all the critical information about a specific car. It 
 
 Every listing follows a standard layout for easy reading.
 
-![AUTO.AE Car Listing Example](images/listing_page.png)
+![[AUTO.AE Car Listing Example|listing_page.png]]
 
 ## ⚠️ Important tips
 
@@ -63,13 +63,13 @@ Every listing follows a standard layout for easy reading.
 
 ## 📚 Related pages
 
-- [Buying – How to Contact a Seller](014-How-to-Contact-a-Seller)
-- [Buying – VIN and History Basics](016-VIN-and-History-Basics)
+- [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
+- [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
 - [[Listing – Photo Guidelines]]
 
 ## ➡️ Next step
 
-- [Buying – How to Contact a Seller](014-How-to-Contact-a-Seller)
+- [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
 
 ## 🕒 Last updated
 

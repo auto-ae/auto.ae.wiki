@@ -5,15 +5,15 @@
 AUTO.AE offers a feature-rich mobile application for iOS, Android, and Huawei devices. The app provides the most convenient way to buy, sell, and rent vehicles on the go, with exclusive features like push notifications and location-based search.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -41,7 +41,7 @@ AUTO.AE offers a feature-rich mobile application for iOS, Android, and Huawei de
 
 The app is available on all major app stores.
 
-![AUTO.AE on Google Play Store](images/app_download.png)
+![[AUTO.AE on Google Play Store|app_download.png]]
 
 ## ⚠️ Important tips
 
@@ -61,13 +61,13 @@ The app is available on all major app stores.
 
 ## 📚 Related pages
 
-- [Platform – Website vs Mobile App](008-Website-vs-Mobile-App)
-- [Platform – Notifications and Alerts](009-Notifications-and-Alerts)
+- [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
+- [[Platform – Notifications and Alerts|009-Notifications-and-Alerts]]
 - [[Platform – What is AUTO.AE]]
 
 ## ➡️ Next step
 
-- [Platform – Website vs Mobile App](008-Website-vs-Mobile-App)
+- [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
 
 ## 🕒 Last updated
 

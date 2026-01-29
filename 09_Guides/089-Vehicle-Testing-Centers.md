@@ -5,15 +5,15 @@
 Every car over 3 years old in UAE must pass an annual technical inspection to renew its registration. This ensures road safety.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -40,7 +40,7 @@ Every car over 3 years old in UAE must pass an annual technical inspection to re
 
 Centers are busy, especially at month-end.
 
-![AUTO.AE Blog](images/blog_page.png)
+![[AUTO.AE Blog|blog_page.png]]
 
 ## ⚠️ Important tips
 
@@ -58,13 +58,13 @@ Centers are busy, especially at month-end.
 
 ## 📚 Related pages
 
-- [Guides – Traffic Fines and Black Points](086-Traffic-Fines-and-Black-Points)
+- [[Guides – Traffic Fines and Black Points|086-Traffic-Fines-and-Black-Points]]
 - [[Buying – Pre-Purchase Inspection Explained]]
-- [Platform – Contact and Support](../01_Platform/010-Contact-and-Support)
+- [[Platform – Contact and Support|010-Contact-and-Support]]
 
 ## ➡️ Next step
 
-- [Guides – Importing Cars to UAE](090-Importing-Cars-to-UAE)
+- [[Guides – Importing Cars to UAE|090-Importing-Cars-to-UAE]]
 
 ## 🕒 Last updated
 

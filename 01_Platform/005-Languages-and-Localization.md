@@ -5,15 +5,15 @@
 AUTO.AE is a fully bilingual platform, offering native support for both English and Arabic. This ensures that users across the GCC can navigate, search, and communicate in their preferred language. The interface, including menus, filters, and notifications, fully adapts to the selected language.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -39,7 +39,7 @@ AUTO.AE is a fully bilingual platform, offering native support for both English 
 
 The language toggle is located prominently in the header.
 
-![AUTO.AE Header showing EN Toggle](images/homepage.png)
+![[AUTO.AE Header showing EN Toggle|homepage.png]]
 
 ## ⚠️ Important tips
 
@@ -58,13 +58,13 @@ The language toggle is located prominently in the header.
 
 ## 📚 Related pages
 
-- [Platform – Supported Countries](004-Supported-Countries)
-- [Platform – Contact and Support](010-Contact-and-Support)
-- [Platform – Website vs Mobile App](008-Website-vs-Mobile-App)
+- [[Platform – Supported Countries|004-Supported-Countries]]
+- [[Platform – Contact and Support|010-Contact-and-Support]]
+- [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
 
 ## ➡️ Next step
 
-- [Platform – Currencies and Price Display](006-Currencies-and-Price-Display)
+- [[Platform – Currencies and Price Display|006-Currencies-and-Price-Display]]
 
 ## 🕒 Last updated
 

@@ -10,31 +10,31 @@ Whether you are looking for a **trusted** used car, a luxury rental, or an exclu
 
 This Wiki is your comprehensive guide to using the platform.
 
-### 🏢 [Platform Overview](01_Platform/001_What-is-AUTO-AE)
+### 🏢 [[Platform Overview|001_What-is-AUTO-AE]]
 Understand the core features of AUTO.AE, supported countries, languages, and mobile apps.
 
-### 🚗 [Buying Cars](02_Buying/011-How-to-Search-Cars-for-Sale)
+### 🚗 [[Buying Cars|011-How-to-Search-Cars-for-Sale]]
 A complete guide to finding your dream car, inspecting it, and negotiating safely.
 
-### 🔑 [Renting Cars](03_Renting/023-How-Car-Rentals-Work)
+### 🔑 [[Renting Cars|023-How-Car-Rentals-Work]]
 Everything you need to know about daily and monthly rentals, insurance, and deposits.
 
-### 👑 [VIP Plates](04_VIP/035-Understanding-VIP-Numbers)
+### 👑 [[VIP Plates|035-Understanding-VIP-Numbers]]
 How to buy, sell, and transfer exclusive VIP license plates in the UAE.
 
-### 🏪 [Showrooms](05_Showrooms/045-Showroom-Overview)
+### 🏪 [[Showrooms|045-Showroom-Overview]]
 For dealers: managing your inventory, leads, and reputation on AUTO.AE.
 
-### 📖 [Catalog](06_Catalog/055-Catalog-Overview)
+### 📖 [[Catalog|055-Catalog-Overview]]
 Detailed specifications, trims, and comparisons for thousands of car models.
 
-### ✅ [Listings Quality](07_Listings_Quality/065-Importance-of-Quality-Ads)
+### ✅ [[Listings Quality|065-Importance-of-Quality-Ads]]
 Best practices for creating high-quality listings that sell faster.
 
-### 🛡️ [Safety & Trust](08_Safety/075-General-Safety-Guidelines)
+### 🛡️ [[Safety & Trust|075-General-Safety-Guidelines]]
 Essential tips to avoid scams and ensure safe transactions.
 
-### 💡 [Guides & Glossary](09_Guides/085-Guides-Glossary-Overview)
+### 💡 [[Guides & Glossary|085-Guides-Glossary-Overview]]
 Expert advice on choosing cars for the GCC climate, city driving, and more.
 
 ---
@@ -43,9 +43,9 @@ Expert advice on choosing cars for the GCC climate, city driving, and more.
 
 New to AUTO.AE? Check out these essential pages:
 
-*   **[How AUTO.AE Works](01_Platform/002_How-AUTO-AE-Works)** – A quick tour of the ecosystem.
-*   **[Avoiding Scams](08_Safety/075-General-Safety-Guidelines)** – Vital safety outcomes.
-*   **[App vs Website](01_Platform/008-Website-vs-Mobile-App)** – Choose the best tool for you.
+*   **[[How AUTO.AE Works|002_How-AUTO-AE-Works]]** – A quick tour of the ecosystem.
+*   **[[Avoiding Scams|075-General-Safety-Guidelines]]** – Vital safety outcomes.
+*   **[[App vs Website|008-Website-vs-Mobile-App]]** – Choose the best tool for you.
 
 ---
 

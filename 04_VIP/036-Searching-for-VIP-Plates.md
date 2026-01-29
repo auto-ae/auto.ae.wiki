@@ -5,15 +5,15 @@
 Finding the perfect plate requires specific filters. You can search by specific digits, price range, or Emirate. Whether you want a number that matches your birthday or a simple 4-digit plate, the tools are built for precision.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -42,7 +42,7 @@ The search interface allows quick sorting by:
    - **Price**: Low to High / High to Low.
    - **Publication Date**: New to Old / Old to New.
 
-![AUTO.AE VIP Filters](images/vip_search_page.png)
+![[AUTO.AE VIP Filters|vip_search_page.png]]
 
 ## ⚠️ Important tips
 
@@ -60,13 +60,13 @@ The search interface allows quick sorting by:
 
 ## 📚 Related pages
 
-- [VIP – Emirates and Codes Explained](038-Emirates-and-Codes-Explained)
-- [VIP – Plate Listing Details](037-Plate-Listing-Details)
-- [VIP – Buying a Plate](039-Buying-a-Plate)
+- [[VIP – Emirates and Codes Explained|038-Emirates-and-Codes-Explained]]
+- [[VIP – Plate Listing Details|037-Plate-Listing-Details]]
+- [[VIP – Buying a Plate|039-Buying-a-Plate]]
 
 ## ➡️ Next step
 
-- [VIP – Plate Listing Details](037-Plate-Listing-Details)
+- [[VIP – Plate Listing Details|037-Plate-Listing-Details]]
 
 ## 🕒 Last updated
 

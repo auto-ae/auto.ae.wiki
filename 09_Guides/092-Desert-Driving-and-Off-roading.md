@@ -5,15 +5,15 @@
 One of the best parts of living in UAE is the desert. But driving on sand requires skill and specialized equipment. Going unprepared is dangerous.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -37,7 +37,7 @@ One of the best parts of living in UAE is the desert. But driving on sand requir
 
 Off-roading is a popular weekend activity.
 
-![AUTO.AE Blog](images/blog_page.png)
+![[AUTO.AE Blog|blog_page.png]]
 
 ## ⚠️ Important tips
 
@@ -54,7 +54,7 @@ Off-roading is a popular weekend activity.
 
 ## 📚 Related pages
 
-- [Guides – Summer Car Care Guide](091-Summer-Car-Care-Guide)
+- [[Guides – Summer Car Care Guide|091-Summer-Car-Care-Guide]]
 - [[Guides – Glossary: A-E (Agency, Chassis, Export)]]
 - [[Buying – Inspecting a Used Car]]
 

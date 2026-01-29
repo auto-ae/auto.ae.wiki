@@ -5,15 +5,15 @@
 Each of the 7 Emirates has its own licensing system. A "Code A" in Dubai is totally different from a "Code A" in Sharjah. Understanding these regional differences is vital for valuation.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -37,7 +37,7 @@ Each of the 7 Emirates has its own licensing system. A "Code A" in Dubai is tota
 
 The color and layout of the plate immediately identify its Emirate.
 
-![AUTO.AE VIP Search](images/vip_search_page.png)
+![[AUTO.AE VIP Search|vip_search_page.png]]
 
 ## ⚠️ Important tips
 
@@ -55,13 +55,13 @@ The color and layout of the plate immediately identify its Emirate.
 
 ## 📚 Related pages
 
-- [VIP – Pricing and Valuation](042-Pricing-and-Valuation)
-- [VIP – Transfer Procedure](041-Transfer-Procedure)
+- [[VIP – Pricing and Valuation|042-Pricing-and-Valuation]]
+- [[VIP – Transfer Procedure|041-Transfer-Procedure]]
 - [[Platform – Supported GCC Countries]]
 
 ## ➡️ Next step
 
-- [VIP – Buying a Plate](039-Buying-a-Plate)
+- [[VIP – Buying a Plate|039-Buying-a-Plate]]
 
 ## 🕒 Last updated
 

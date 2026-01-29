@@ -5,15 +5,15 @@
 Even professional dealers make mistakes on their digital profiles. These errors can drive customers away or lead to wasted calls.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -36,7 +36,7 @@ Even professional dealers make mistakes on their digital profiles. These errors 
 
 A clean profile has only active, priced cars.
 
-![AUTO.AE Showroom Profile](images/showroom_profile_page.png)
+![[AUTO.AE Showroom Profile|showroom_profile_page.png]]
 
 ## ⚠️ Important tips
 
@@ -54,9 +54,9 @@ A clean profile has only active, priced cars.
 
 ## 📚 Related pages
 
-- [Showrooms – Contacting Dealerships](049-Contacting-Dealerships)
-- [Buying – Common Buyer Mistakes](../02_Buying/021-Common-Buyer-Mistakes)
-- [Platform – Contact and Support](../01_Platform/010-Contact-and-Support)
+- [[Showrooms – Contacting Dealerships|049-Contacting-Dealerships]]
+- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
+- [[Platform – Contact and Support|010-Contact-and-Support]]
 
 ## ➡️ Next step
 

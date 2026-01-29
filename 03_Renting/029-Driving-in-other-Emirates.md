@@ -5,15 +5,15 @@
 Driving between Emirates (e.g., Dubai to Abu Dhabi) is seamless in terms of roads but requires attention to toll gates and mileage limits. Most rentals allow UAE-wide driving, but terms vary.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -37,7 +37,7 @@ Driving between Emirates (e.g., Dubai to Abu Dhabi) is seamless in terms of road
 
 Check the "Mileage Limit" on the listing before planning a long trip.
 
-![AUTO.AE Rental Mileage](images/rental_listing_page.png)
+![[AUTO.AE Rental Mileage|rental_listing_page.png]]
 
 ## ⚠️ Important tips
 
@@ -55,13 +55,13 @@ Check the "Mileage Limit" on the listing before planning a long trip.
 
 ## 📚 Related pages
 
-- [Renting – Mileage Limits Explained](032-Mileage-Limits-Explained)
-- [Renting – Deposits and Refunds](028-Deposits-and-Refunds)
+- [[Renting – Mileage Limits Explained|032-Mileage-Limits-Explained]]
+- [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
 - [[Guides – Speed Limits in UAE]]
 
 ## ➡️ Next step
 
-- [Renting – Crossing Borders](030-Crossing-Borders)
+- [[Renting – Crossing Borders|030-Crossing-Borders]]
 
 ## 🕒 Last updated
 

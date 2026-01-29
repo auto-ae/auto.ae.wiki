@@ -5,15 +5,15 @@
 Cars rarely change drastically every year. Instead, they go through "Generations" (a major redesign every 5-7 years) and "Facelifts" (minor updates in between). The Catalog organizes cars by these generations.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -36,7 +36,7 @@ Cars rarely change drastically every year. Instead, they go through "Generations
 
 The timeline clearly shows how the car evolved over decades.
 
-![AUTO.AE Car Generations](images/catalog_model_page.png)
+![[AUTO.AE Car Generations|catalog_model_page.png]]
 
 ## ⚠️ Important tips
 
@@ -53,13 +53,13 @@ The timeline clearly shows how the car evolved over decades.
 
 ## 📚 Related pages
 
-- [Catalog – Car Specifications Page](058-Car-Specifications-Page)
-- [Buying – VIN and History Basics](../02_Buying/016-VIN-and-History-Basics)
+- [[Catalog – Car Specifications Page|058-Car-Specifications-Page]]
+- [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
 - [[Catalog – Interpreting Specs (Hp, Torque)]]
 
 ## ➡️ Next step
 
-- [Catalog – Car Specifications Page](058-Car-Specifications-Page)
+- [[Catalog – Car Specifications Page|058-Car-Specifications-Page]]
 
 ## 🕒 Last updated
 

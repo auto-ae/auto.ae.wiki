@@ -5,15 +5,15 @@
 The UAE is a hub for car exports to Saudi Arabia, Africa, and Russia. This attracts international buyers, but also complex scams.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -36,7 +36,7 @@ The UAE is a hub for car exports to Saudi Arabia, Africa, and Russia. This attra
 
 Export deals require extra documentation.
 
-![AUTO.AE Privacy Policy](images/privacy_page.png)
+![[AUTO.AE Privacy Policy|privacy_page.png]]
 
 ## ⚠️ Important tips
 
@@ -53,13 +53,13 @@ Export deals require extra documentation.
 
 ## 📚 Related pages
 
-- [Safety – Recognizing Phishing](076-Recognizing-Phishing)
-- [Buying – Deposits and Payments](../02_Buying/020-Deposits-and-Payments)
-- [Safety – Cybercrime Laws in UAE](084-Cybercrime-Laws-in-UAE)
+- [[Safety – Recognizing Phishing|076-Recognizing-Phishing]]
+- [[Buying – Deposits and Payments|020-Deposits-and-Payments]]
+- [[Safety – Cybercrime Laws in UAE|084-Cybercrime-Laws-in-UAE]]
 
 ## ➡️ Next step
 
-- [Safety – Cybercrime Laws in UAE](084-Cybercrime-Laws-in-UAE)
+- [[Safety – Cybercrime Laws in UAE|084-Cybercrime-Laws-in-UAE]]
 
 ## 🕒 Last updated
 

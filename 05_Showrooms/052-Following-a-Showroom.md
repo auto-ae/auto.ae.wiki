@@ -5,15 +5,15 @@
 If you are hunting for a specific type of car (e.g., JDM imports or Supercars), "Following" a specialized dealer gives you an edge. You get notified of their new inventory before the general public spots it.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -37,7 +37,7 @@ If you are hunting for a specific type of car (e.g., JDM imports or Supercars), 
 
 The button allows you to build a curated list of trusted sellers.
 
-![AUTO.AE Showroom Profile](images/showroom_profile_page.png)
+![[AUTO.AE Showroom Profile|showroom_profile_page.png]]
 
 ## ⚠️ Important tips
 
@@ -54,13 +54,13 @@ The button allows you to build a curated list of trusted sellers.
 
 ## 📚 Related pages
 
-- [Platform – Notifications and Alerts](../01_Platform/009-Notifications-and-Alerts)
+- [[Platform – Notifications and Alerts|009-Notifications-and-Alerts]]
 - [[Platform – AUTO.AE Mobile Apps Overview]]
-- [Showrooms – Showroom Overview](045-Showroom-Overview)
+- [[Showrooms – Showroom Overview|045-Showroom-Overview]]
 
 ## ➡️ Next step
 
-- [Showrooms – Becoming a Dealer](053-Becoming-a-Dealer)
+- [[Showrooms – Becoming a Dealer|053-Becoming-a-Dealer]]
 
 ## 🕒 Last updated
 

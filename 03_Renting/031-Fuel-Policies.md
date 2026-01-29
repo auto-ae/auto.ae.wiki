@@ -5,15 +5,15 @@
 Fuel policy determines how much petrol the car should have when you pick it up and when you return it. Misunderstanding this simple rule is the most common reason for unexpected charges.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -37,7 +37,7 @@ Fuel policy determines how much petrol the car should have when you pick it up a
 
 The car's description often mentions the fuel efficiency or engine type.
 
-![AUTO.AE Rental Listing](images/rental_listing_page.png)
+![[AUTO.AE Rental Listing|rental_listing_page.png]]
 
 ## ⚠️ Important tips
 
@@ -55,13 +55,13 @@ The car's description often mentions the fuel efficiency or engine type.
 
 ## 📚 Related pages
 
-- [Renting – Returning the Car](034-Returning-the-Car)
-- [Renting – Common Rental Mistakes](033-Common-Rental-Mistakes)
-- [Renting – How Car Rentals Work](023-How-Car-Rentals-Work)
+- [[Renting – Returning the Car|034-Returning-the-Car]]
+- [[Renting – Common Rental Mistakes|033-Common-Rental-Mistakes]]
+- [[Renting – How Car Rentals Work|023-How-Car-Rentals-Work]]
 
 ## ➡️ Next step
 
-- [Renting – Mileage Limits Explained](032-Mileage-Limits-Explained)
+- [[Renting – Mileage Limits Explained|032-Mileage-Limits-Explained]]
 
 ## 🕒 Last updated
 

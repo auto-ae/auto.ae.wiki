@@ -5,15 +5,15 @@
 One of the biggest cost-saving opportunities on AUTO.AE is choosing the right rental duration. Monthly rentals often come with strict discounts compared to the daily rate, making them a popular alternative to leasing or buying.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -37,7 +37,7 @@ One of the biggest cost-saving opportunities on AUTO.AE is choosing the right re
 
 Price per day drops significantly for longer commitments.
 
-![AUTO.AE Rental Pricing](images/rental_search_page.png)
+![[AUTO.AE Rental Pricing|rental_search_page.png]]
 
 ## ⚠️ Important tips
 
@@ -55,13 +55,13 @@ Price per day drops significantly for longer commitments.
 
 ## 📚 Related pages
 
-- [Renting – Insurance for Rentals](027-Insurance-for-Rentals)
-- [Renting – Deposits and Refunds](028-Deposits-and-Refunds)
+- [[Renting – Insurance for Rentals|027-Insurance-for-Rentals]]
+- [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
 - [[Guides – Long Trip Cars]]
 
 ## ➡️ Next step
 
-- [Renting – Insurance for Rentals](027-Insurance-for-Rentals)
+- [[Renting – Insurance for Rentals|027-Insurance-for-Rentals]]
 
 ## 🕒 Last updated
 

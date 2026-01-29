@@ -5,15 +5,15 @@
 UAE summers reach 50°C. This extreme heat kills batteries, cracks dashboards, and overheats engines. Preventive maintenance is not optional here.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -36,7 +36,7 @@ UAE summers reach 50°C. This extreme heat kills batteries, cracks dashboards, a
 
 Heat haze is real.
 
-![AUTO.AE Blog](images/blog_page.png)
+![[AUTO.AE Blog|blog_page.png]]
 
 ## ⚠️ Important tips
 
@@ -54,7 +54,7 @@ Heat haze is real.
 ## 📚 Related pages
 
 - [[Guides – Desert Driving and Off-roading]]
-- [Guides – Vehicle Testing Centers](089-Vehicle-Testing-Centers)
+- [[Guides – Vehicle Testing Centers|089-Vehicle-Testing-Centers]]
 - [[Buying – Pre-Purchase Inspection Explained]]
 
 ## ➡️ Next step

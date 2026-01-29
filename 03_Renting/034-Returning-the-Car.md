@@ -5,15 +5,15 @@
 The rental period ends when you hand back the keys and the car is inspected. A smooth handover ensures you get your deposit back quickly and avoid final charges.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -38,7 +38,7 @@ The rental period ends when you hand back the keys and the car is inspected. A s
 
 Coordinate the return time via the "Messages" or WhatsApp.
 
-![AUTO.AE Messages](images/rental_listing_page.png)
+![[AUTO.AE Messages|rental_listing_page.png]]
 
 ## ⚠️ Important tips
 
@@ -56,9 +56,9 @@ Coordinate the return time via the "Messages" or WhatsApp.
 
 ## 📚 Related pages
 
-- [Renting – Deposits and Refunds](028-Deposits-and-Refunds)
-- [Renting – Common Rental Mistakes](033-Common-Rental-Mistakes)
-- [Platform – Contact and Support](../01_Platform/010-Contact-and-Support)
+- [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
+- [[Renting – Common Rental Mistakes|033-Common-Rental-Mistakes]]
+- [[Platform – Contact and Support|010-Contact-and-Support]]
 
 ## ➡️ Next step
 

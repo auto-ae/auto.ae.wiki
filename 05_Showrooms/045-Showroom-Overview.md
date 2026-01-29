@@ -5,15 +5,15 @@
 Buying from a showroom often provides more security than a private sale. AUTO.AE hosts hundreds of registered dealerships, from official brand distributors to independent luxury car boutiques.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -36,7 +36,7 @@ Buying from a showroom often provides more security than a private sale. AUTO.AE
 
 The list displays dealers sorted by premium status and location.
 
-![AUTO.AE Showrooms List](images/showrooms_list_page.png)
+![[AUTO.AE Showrooms List|showrooms_list_page.png]]
 
 ## ⚠️ Important tips
 
@@ -54,13 +54,13 @@ The list displays dealers sorted by premium status and location.
 
 ## 📚 Related pages
 
-- [Showrooms – Finding Dealers](046-Finding-Dealers)
+- [[Showrooms – Finding Dealers|046-Finding-Dealers]]
 - [[Showrooms – Dealer Services (Finance/Insurance)]]
-- [Showrooms – Contacting Dealerships](049-Contacting-Dealerships)
+- [[Showrooms – Contacting Dealerships|049-Contacting-Dealerships]]
 
 ## ➡️ Next step
 
-- [Showrooms – Finding Dealers](046-Finding-Dealers)
+- [[Showrooms – Finding Dealers|046-Finding-Dealers]]
 
 ## 🕒 Last updated
 

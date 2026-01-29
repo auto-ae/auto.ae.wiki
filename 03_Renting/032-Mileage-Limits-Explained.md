@@ -5,15 +5,15 @@
 Unlike in some countries where "Unlimited Mileage" is standard, UAE rentals strictly define how many kilometers you can drive per day or month. Exceeding this limit results in Per-Kilometer charges.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -37,7 +37,7 @@ Unlike in some countries where "Unlimited Mileage" is standard, UAE rentals stri
 
 The mileage limit is clearly stated on the car card.
 
-![AUTO.AE Rental Mileage](images/rental_listing_page.png)
+![[AUTO.AE Rental Mileage|rental_listing_page.png]]
 
 ## ⚠️ Important tips
 
@@ -55,13 +55,13 @@ The mileage limit is clearly stated on the car card.
 
 ## 📚 Related pages
 
-- [Renting – Driving in other Emirates](029-Driving-in-other-Emirates)
-- [Renting – Daily vs Monthly Rentals](026-Daily-vs-Monthly-Rentals)
+- [[Renting – Driving in other Emirates|029-Driving-in-other-Emirates]]
+- [[Renting – Daily vs Monthly Rentals|026-Daily-vs-Monthly-Rentals]]
 - [[Guides – Road Trip to Oman]]
 
 ## ➡️ Next step
 
-- [Renting – Common Rental Mistakes](033-Common-Rental-Mistakes)
+- [[Renting – Common Rental Mistakes|033-Common-Rental-Mistakes]]
 
 ## 🕒 Last updated
 

@@ -5,15 +5,15 @@
 While both the AUTO.AE website and mobile app allow you to buy and sell, they are optimized for different use cases. The website is excellent for deep research and browsing on a large screen, while the app is essential for real-time communication and managing active listings.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -39,7 +39,7 @@ While both the AUTO.AE website and mobile app allow you to buy and sell, they ar
 
 The App offers a streamlined interface for on-the-go usage.
 
-![AUTO.AE App Interface](images/app_download.png)
+![[AUTO.AE App Interface|app_download.png]]
 
 ## ⚠️ Important tips
 
@@ -59,12 +59,12 @@ The App offers a streamlined interface for on-the-go usage.
 ## 📚 Related pages
 
 - [[Platform – AUTO.AE Mobile Apps Overview]]
-- [Platform – Notifications and Alerts](009-Notifications-and-Alerts)
+- [[Platform – Notifications and Alerts|009-Notifications-and-Alerts]]
 - [[Listing – Photo Guidelines]]
 
 ## ➡️ Next step
 
-- [Platform – Notifications and Alerts](009-Notifications-and-Alerts)
+- [[Platform – Notifications and Alerts|009-Notifications-and-Alerts]]
 
 ## 🕒 Last updated
 

@@ -5,15 +5,15 @@
 AUTO.AE provides advanced filters to help buyers sort through thousands of listings. Understanding how to use these filters is the key to finding a car that meets specific technical and financial requirements without browsing aimlessly.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -41,7 +41,7 @@ AUTO.AE provides advanced filters to help buyers sort through thousands of listi
 
 Filters allow you to target specific specs like "GCC" or "Warranty".
 
-![AUTO.AE Filters Panel](images/buy_search_page.png)
+![[AUTO.AE Filters Panel|buy_search_page.png]]
 
 ## ⚠️ Important tips
 
@@ -59,13 +59,13 @@ Filters allow you to target specific specs like "GCC" or "Warranty".
 
 ## 📚 Related pages
 
-- [Buying – How to Search Cars for Sale](011-How-to-Search-Cars-for-Sale)
-- [Buying – What to Check Before Buying](015-What-to-Check-Before-Buying)
+- [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
+- [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
 - [[Catalog – Features Explained]]
 
 ## ➡️ Next step
 
-- [Buying – Car Listing Page Overview](013-Car-Listing-Page-Overview)
+- [[Buying – Car Listing Page Overview|013-Car-Listing-Page-Overview]]
 
 ## 🕒 Last updated
 

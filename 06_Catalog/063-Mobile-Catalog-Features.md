@@ -5,15 +5,15 @@
 The AUTO.AE mobile app puts the entire car encyclopedia in your pocket. The mobile catalog is optimized for quick lookups while you are standing next to a car at a dealership.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -36,7 +36,7 @@ The AUTO.AE mobile app puts the entire car encyclopedia in your pocket. The mobi
 
 Mobile interface is streamlined for one-handed use.
 
-![AUTO.AE Mobile App](images/app_download.png)
+![[AUTO.AE Mobile App|app_download.png]]
 
 ## ⚠️ Important tips
 
@@ -55,11 +55,11 @@ Mobile interface is streamlined for one-handed use.
 
 - [[Platform – AUTO.AE Mobile Apps Overview]]
 - [[Catalog – Comparing Multiple Cars]]
-- [Platform – Website vs Mobile App](../01_Platform/008-Website-vs-Mobile-App)
+- [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
 
 ## ➡️ Next step
 
-- [Catalog – Sharing Car Specs](064-Sharing-Car-Specs)
+- [[Catalog – Sharing Car Specs|064-Sharing-Car-Specs]]
 
 ## 🕒 Last updated
 

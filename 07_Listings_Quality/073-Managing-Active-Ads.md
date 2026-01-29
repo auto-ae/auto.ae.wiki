@@ -5,15 +5,15 @@
 Your job isn't done once the ad is posted. Managing your listing actively ensures it stays fresh and relevant. A stale ad that hasn't been updated in 3 months looks suspicious.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -36,7 +36,7 @@ Your job isn't done once the ad is posted. Managing your listing actively ensure
 
 The dashboard gives you full control.
 
-![AUTO.AE My Ads](images/add_listing_page.png)
+![[AUTO.AE My Ads|add_listing_page.png]]
 
 ## ⚠️ Important tips
 
@@ -53,13 +53,13 @@ The dashboard gives you full control.
 
 ## 📚 Related pages
 
-- [Listings Quality – Turbo Sale Options](072-Turbo-Sale-Options)
+- [[Listings Quality – Turbo Sale Options|072-Turbo-Sale-Options]]
 - [[Listings Quality – Common Rejection Reasons (Moderation)]]
 - [[Safety – Safety for Buyers]]
 
 ## ➡️ Next step
 
-- [Safety – Safety for Sellers](074-Safety-for-Sellers)
+- [[Safety – Safety for Sellers|074-Safety-for-Sellers]]
 
 ## 🕒 Last updated
 

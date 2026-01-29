@@ -5,15 +5,15 @@
 In the UAE, car license plates are more than just registration identifiers; they are prestigious assets. VIP numbers (especially with fewer digits) are highly sought after and can cost millions of Dirhams.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -41,7 +41,7 @@ In the UAE, car license plates are more than just registration identifiers; they
 
 The VIP section showcases plates from all Emirates.
 
-![AUTO.AE VIP Search](images/vip_search_page.png)
+![[AUTO.AE VIP Search|vip_search_page.png]]
 
 ## ⚠️ Important tips
 
@@ -59,9 +59,9 @@ The VIP section showcases plates from all Emirates.
 
 ## 📚 Related pages
 
-- [VIP – Emirates and Codes Explained](038-Emirates-and-Codes-Explained)
-- [VIP – Pricing and Valuation](042-Pricing-and-Valuation)
-- [VIP – Buying a Plate](039-Buying-a-Plate)
+- [[VIP – Emirates and Codes Explained|038-Emirates-and-Codes-Explained]]
+- [[VIP – Pricing and Valuation|042-Pricing-and-Valuation]]
+- [[VIP – Buying a Plate|039-Buying-a-Plate]]
 
 ## ➡️ Next step
 

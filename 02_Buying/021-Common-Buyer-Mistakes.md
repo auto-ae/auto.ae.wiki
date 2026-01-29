@@ -5,15 +5,15 @@
 Even experienced car buyers can make mistakes. The GCC market has specific nuances (imports, odometer fraud) that catch many buyers off guard. This page summarizes the most frequent errors so you can avoid them.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -36,7 +36,7 @@ Even experienced car buyers can make mistakes. The GCC market has specific nuanc
 
 Use the search filters to check if the price is realistic compared to other similar cars.
 
-![AUTO.AE Search Filters](images/buy_search_page.png)
+![[AUTO.AE Search Filters|buy_search_page.png]]
 
 ## ⚠️ Important tips
 
@@ -54,13 +54,13 @@ Use the search filters to check if the price is realistic compared to other simi
 
 ## 📚 Related pages
 
-- [Buying – What to Check Before Buying](015-What-to-Check-Before-Buying)
+- [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
 - [[Safety – Common Scams]]
-- [Buying – Dealer vs Private Seller](022-Dealer-vs-Private-Seller)
+- [[Buying – Dealer vs Private Seller|022-Dealer-vs-Private-Seller]]
 
 ## ➡️ Next step
 
-- [Buying – Dealer vs Private Seller](022-Dealer-vs-Private-Seller)
+- [[Buying – Dealer vs Private Seller|022-Dealer-vs-Private-Seller]]
 
 ## 🕒 Last updated
 

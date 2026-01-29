@@ -5,15 +5,15 @@
 While the photos catch the eye, the description closes the deal. A good description answers the buyer's questions before they even ask, saving you time on phone calls.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -39,7 +39,7 @@ While the photos catch the eye, the description closes the deal. A good descript
 
 A detailed description field is available during the listing process.
 
-![AUTO.AE Description Field](images/add_listing_page.png)
+![[AUTO.AE Description Field|add_listing_page.png]]
 
 ## ⚠️ Important tips
 
@@ -57,13 +57,13 @@ A detailed description field is available during the listing process.
 
 ## 📚 Related pages
 
-- [Listings Quality – Taking the Perfect Photo](066-Taking-the-Perfect-Photo)
-- [Listings Quality – Setting the Right Price](068-Setting-the-Right-Price)
+- [[Listings Quality – Taking the Perfect Photo|066-Taking-the-Perfect-Photo]]
+- [[Listings Quality – Setting the Right Price|068-Setting-the-Right-Price]]
 - [[Listings Quality – Common Rejection Reasons (Moderation)]]
 
 ## ➡️ Next step
 
-- [Listings Quality – Setting the Right Price](068-Setting-the-Right-Price)
+- [[Listings Quality – Setting the Right Price|068-Setting-the-Right-Price]]
 
 ## 🕒 Last updated
 

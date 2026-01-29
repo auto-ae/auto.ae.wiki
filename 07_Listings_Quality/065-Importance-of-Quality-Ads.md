@@ -5,15 +5,15 @@
 The UAE car market is competitive. With thousands of cars listed on AUTO.AE, simply posting "Car for sale, 50k AED" is not enough. High-quality ads get 3x more views and sell 2x faster.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -36,7 +36,7 @@ The UAE car market is competitive. With thousands of cars listed on AUTO.AE, sim
 
 A comparison of a "Good Ad" vs "Bad Ad" concept.
 
-![AUTO.AE Add Listing](images/add_listing_page.png)
+![[AUTO.AE Add Listing|add_listing_page.png]]
 
 ## ⚠️ Important tips
 
@@ -53,13 +53,13 @@ A comparison of a "Good Ad" vs "Bad Ad" concept.
 
 ## 📚 Related pages
 
-- [Listings Quality – Taking the Perfect Photo](066-Taking-the-Perfect-Photo)
-- [Listings Quality – Writing a Selling Description](067-Writing-a-Selling-Description)
+- [[Listings Quality – Taking the Perfect Photo|066-Taking-the-Perfect-Photo]]
+- [[Listings Quality – Writing a Selling Description|067-Writing-a-Selling-Description]]
 - [[Listings Quality – Common Rejection Reasons (Moderation)]]
 
 ## ➡️ Next step
 
-- [Listings Quality – Taking the Perfect Photo](066-Taking-the-Perfect-Photo)
+- [[Listings Quality – Taking the Perfect Photo|066-Taking-the-Perfect-Photo]]
 
 ## 🕒 Last updated
 

@@ -5,15 +5,15 @@
 Community reporting is the fastest way to remove scammers. If you see a fake ad or receive an abusive message, report it immediately.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -37,7 +37,7 @@ Community reporting is the fastest way to remove scammers. If you see a fake ad 
 
 Reporting tools are usually located near the contact buttons and in legal footers.
 
-![AUTO.AE Privacy Policy](images/privacy_page.png)
+![[AUTO.AE Privacy Policy|privacy_page.png]]
 
 ## ⚠️ Important tips
 
@@ -54,13 +54,13 @@ Reporting tools are usually located near the contact buttons and in legal footer
 
 ## 📚 Related pages
 
-- [Safety – General Safety Guidelines](075-General-Safety-Guidelines)
-- [Safety – Cybercrime Laws in UAE](084-Cybercrime-Laws-in-UAE)
+- [[Safety – General Safety Guidelines|075-General-Safety-Guidelines]]
+- [[Safety – Cybercrime Laws in UAE|084-Cybercrime-Laws-in-UAE]]
 - [[Listings Quality – Common Rejection Reasons (Moderation)]]
 
 ## ➡️ Next step
 
-- [Safety – Account Security Basics](078-Account-Security-Basics)
+- [[Safety – Account Security Basics|078-Account-Security-Basics]]
 
 ## 🕒 Last updated
 

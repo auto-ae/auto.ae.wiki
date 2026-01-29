@@ -5,15 +5,15 @@
 AUTO.AE offers a wide range of rental vehicles classified into clear categories: **Economy**, **Standard**, **Business**, **Sport**, **Luxury**, and **Electric**. The platform connects you directly with rental companies for transparent daily or monthly booking.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -38,7 +38,7 @@ AUTO.AE offers a wide range of rental vehicles classified into clear categories:
 
 The "Rent a Car" section is distinct from the buying section.
 
-![AUTO.AE Rental Search](images/rental_search_page.png)
+![[AUTO.AE Rental Search|rental_search_page.png]]
 
 ## ⚠️ Important tips
 
@@ -56,13 +56,13 @@ The "Rent a Car" section is distinct from the buying section.
 
 ## 📚 Related pages
 
-- [Renting – Searching Rental Cars](024-Searching-Rental-Cars)
-- [Renting – Deposits and Refunds](028-Deposits-and-Refunds)
+- [[Renting – Searching Rental Cars|024-Searching-Rental-Cars]]
+- [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
 - [[Renting – Rental Agreement Basics]]
 
 ## ➡️ Next step
 
-- [Renting – Searching Rental Cars](024-Searching-Rental-Cars)
+- [[Renting – Searching Rental Cars|024-Searching-Rental-Cars]]
 
 ## 🕒 Last updated
 

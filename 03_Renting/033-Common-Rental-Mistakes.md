@@ -5,15 +5,15 @@
 Renting a car should be stress-free, but lack of preparation can lead to fines, disputes, and lost deposits. This page summarizes the most frequent errors made by renters on AUTO.AE.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -36,7 +36,7 @@ Renting a car should be stress-free, but lack of preparation can lead to fines, 
 
 Always verify the car condition and terms on the listing page.
 
-![AUTO.AE Rental Listing](images/rental_listing_page.png)
+![[AUTO.AE Rental Listing|rental_listing_page.png]]
 
 ## ⚠️ Important tips
 
@@ -45,7 +45,7 @@ Always verify the car condition and terms on the listing page.
 
 ## ❌ Common mistakes
 
-- **Returning empty**: See [Renting – Fuel Policies](031-Fuel-Policies).
+- **Returning empty**: See [[Renting – Fuel Policies|031-Fuel-Policies]].
 - **Thinking red light cameras don't work**: They do, and the fines are expensive.
 
 ## 🔗 Useful links
@@ -54,13 +54,13 @@ Always verify the car condition and terms on the listing page.
 
 ## 📚 Related pages
 
-- [Renting – Returning the Car](034-Returning-the-Car)
-- [Renting – Fuel Policies](031-Fuel-Policies)
+- [[Renting – Returning the Car|034-Returning-the-Car]]
+- [[Renting – Fuel Policies|031-Fuel-Policies]]
 - [[Safety – Reporting Fraud]]
 
 ## ➡️ Next step
 
-- [Renting – Returning the Car](034-Returning-the-Car)
+- [[Renting – Returning the Car|034-Returning-the-Car]]
 
 ## 🕒 Last updated
 

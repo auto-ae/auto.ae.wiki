@@ -5,15 +5,15 @@
 Photos are the single most important part of your ad. Buyers scroll through hundreds of thumbnails; they only stop for the ones that look professional and clear.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -43,7 +43,7 @@ Photos are the single most important part of your ad. Buyers scroll through hund
 
 The upload screen encourages you to add multiple photos.
 
-![AUTO.AE Add Photos](images/add_listing_page.png)
+![[AUTO.AE Add Photos|add_listing_page.png]]
 
 ## ⚠️ Important tips
 
@@ -61,13 +61,13 @@ The upload screen encourages you to add multiple photos.
 
 ## 📚 Related pages
 
-- [Listings Quality – Importance of Quality Ads](065-Importance-of-Quality-Ads)
-- [Listings Quality – Writing a Selling Description](067-Writing-a-Selling-Description)
-- [Listings Quality – Video Walkthroughs](069-Video-Walkthroughs)
+- [[Listings Quality – Importance of Quality Ads|065-Importance-of-Quality-Ads]]
+- [[Listings Quality – Writing a Selling Description|067-Writing-a-Selling-Description]]
+- [[Listings Quality – Video Walkthroughs|069-Video-Walkthroughs]]
 
 ## ➡️ Next step
 
-- [Listings Quality – Writing a Selling Description](067-Writing-a-Selling-Description)
+- [[Listings Quality – Writing a Selling Description|067-Writing-a-Selling-Description]]
 
 ## 🕒 Last updated
 

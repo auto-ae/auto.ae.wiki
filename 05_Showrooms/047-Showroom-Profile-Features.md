@@ -5,15 +5,15 @@
 Each registered dealership on AUTO.AE has a dedicated profile page. This page acts as their digital storefront, containing all their active listings, contact details, and location data.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -38,7 +38,7 @@ Each registered dealership on AUTO.AE has a dedicated profile page. This page ac
 
 The profile header displays the dealer's logo and quick contact buttons.
 
-![AUTO.AE Showroom Profile](images/showroom_profile_page.png)
+![[AUTO.AE Showroom Profile|showroom_profile_page.png]]
 
 ## ⚠️ Important tips
 
@@ -56,13 +56,13 @@ The profile header displays the dealer's logo and quick contact buttons.
 
 ## 📚 Related pages
 
-- [Showrooms – Browsing Dealer Inventory](048-Browsing-Dealer-Inventory)
-- [Showrooms – Contacting Dealerships](049-Contacting-Dealerships)
-- [Showrooms – Finding Dealers](046-Finding-Dealers)
+- [[Showrooms – Browsing Dealer Inventory|048-Browsing-Dealer-Inventory]]
+- [[Showrooms – Contacting Dealerships|049-Contacting-Dealerships]]
+- [[Showrooms – Finding Dealers|046-Finding-Dealers]]
 
 ## ➡️ Next step
 
-- [Showrooms – Browsing Dealer Inventory](048-Browsing-Dealer-Inventory)
+- [[Showrooms – Browsing Dealer Inventory|048-Browsing-Dealer-Inventory]]
 
 ## 🕒 Last updated
 

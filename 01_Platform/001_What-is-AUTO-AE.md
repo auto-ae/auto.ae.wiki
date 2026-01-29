@@ -5,15 +5,15 @@
 AUTO.AE is a comprehensive digital automotive marketplace serving the UAE and GCC region. It connects buyers, sellers, renters, and automotive dealers on a single platform available via both a website and mobile apps. The platform facilitates the [buying](https://auto.ae/sale/car/all/) and selling of new and used cars, [car rentals](https://auto.ae/rent/car/), and the trading of [Car Plates](https://auto.ae/sale/vrp/).
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -43,7 +43,7 @@ To start using AUTO.AE:
 
 The homepage provides immediate access to all core sections.
 
-![AUTO.AE Homepage Interface showing main services](images/homepage.png)
+![[AUTO.AE Homepage Interface showing main services|homepage.png]]
 
 ## ⚠️ Important tips
 
@@ -68,8 +68,8 @@ The homepage provides immediate access to all core sections.
 ## 📚 Related pages
 
 - [[Platform – How AUTO.AE Works]]
-- [Platform – Website vs Mobile App](008-Website-vs-Mobile-App)
-- [Buying – Car Listing Page Overview](../02_Buying/013-Car-Listing-Page-Overview)
+- [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
+- [[Buying – Car Listing Page Overview|013-Car-Listing-Page-Overview]]
 
 ## ➡️ Next step
 

@@ -5,15 +5,15 @@
 Sometimes a deal goes wrong. Maybe the car had a hidden fault, or the buyer backed out last minute. While AUTO.AE is a platform (not a mediator), we provide guidelines on how to handle these situations.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -36,7 +36,7 @@ Sometimes a deal goes wrong. Maybe the car had a hidden fault, or the buyer back
 
 Keep your conversations inside the app for evidence.
 
-![AUTO.AE Privacy Policy](images/privacy_page.png)
+![[AUTO.AE Privacy Policy|privacy_page.png]]
 
 ## ⚠️ Important tips
 
@@ -53,9 +53,9 @@ Keep your conversations inside the app for evidence.
 
 ## 📚 Related pages
 
-- [Safety – Cybercrime Laws in UAE](084-Cybercrime-Laws-in-UAE)
-- [Safety – Reporting Suspicious Activity](077-Reporting-Suspicious-Activity)
-- [Buying – Deposits and Payments](../02_Buying/020-Deposits-and-Payments)
+- [[Safety – Cybercrime Laws in UAE|084-Cybercrime-Laws-in-UAE]]
+- [[Safety – Reporting Suspicious Activity|077-Reporting-Suspicious-Activity]]
+- [[Buying – Deposits and Payments|020-Deposits-and-Payments]]
 
 ## ➡️ Next step
 

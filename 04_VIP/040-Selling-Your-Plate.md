@@ -5,15 +5,15 @@
 If you own a special number, you can sell it on AUTO.AE to thousand of collectors. Selling a plate is simpler than selling a car because there is no mechanical inspection required.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -37,7 +37,7 @@ If you own a special number, you can sell it on AUTO.AE to thousand of collector
 
 Sellers can upload a graphic of the plate design to attract more buyers.
 
-![AUTO.AE Sell Page](images/vip_listing_page.png)
+![[AUTO.AE Sell Page|vip_listing_page.png]]
 
 ## ⚠️ Important tips
 
@@ -55,13 +55,13 @@ Sellers can upload a graphic of the plate design to attract more buyers.
 
 ## 📚 Related pages
 
-- [VIP – Pricing and Valuation](042-Pricing-and-Valuation)
-- [VIP – Transfer Procedure](041-Transfer-Procedure)
-- [Platform – Contact and Support](../01_Platform/010-Contact-and-Support)
+- [[VIP – Pricing and Valuation|042-Pricing-and-Valuation]]
+- [[VIP – Transfer Procedure|041-Transfer-Procedure]]
+- [[Platform – Contact and Support|010-Contact-and-Support]]
 
 ## ➡️ Next step
 
-- [VIP – Transfer Procedure](041-Transfer-Procedure)
+- [[VIP – Transfer Procedure|041-Transfer-Procedure]]
 
 ## 🕒 Last updated
 

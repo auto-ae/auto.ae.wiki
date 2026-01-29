@@ -5,15 +5,15 @@
 The number one reason cars don't sell is unrealistic pricing. Sentimentality has no value in the market. This page helps you find the "Market Value" of your car.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -38,7 +38,7 @@ The number one reason cars don't sell is unrealistic pricing. Sentimentality has
 
 The listing page asks for your asking price.
 
-![AUTO.AE Price Input](images/add_listing_page.png)
+![[AUTO.AE Price Input|add_listing_page.png]]
 
 ## ⚠️ Important tips
 
@@ -56,13 +56,13 @@ The listing page asks for your asking price.
 
 ## 📚 Related pages
 
-- [Listings Quality – Importance of Quality Ads](065-Importance-of-Quality-Ads)
-- [Buying – Negotiation Tips](../02_Buying/017-Negotiation-Tips)
-- [Listings Quality – Featured vs Standard Ads](071-Featured-vs-Standard-Ads)
+- [[Listings Quality – Importance of Quality Ads|065-Importance-of-Quality-Ads]]
+- [[Buying – Negotiation Tips|017-Negotiation-Tips]]
+- [[Listings Quality – Featured vs Standard Ads|071-Featured-vs-Standard-Ads]]
 
 ## ➡️ Next step
 
-- [Listings Quality – Video Walkthroughs](069-Video-Walkthroughs)
+- [[Listings Quality – Video Walkthroughs|069-Video-Walkthroughs]]
 
 ## 🕒 Last updated
 

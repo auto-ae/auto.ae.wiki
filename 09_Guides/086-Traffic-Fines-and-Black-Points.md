@@ -5,15 +5,15 @@
 UAE traffic fines can be expensive. More importantly, the "Black Points" system can lead to your license being suspended. Understanding how to check and pay fines is essential.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -36,7 +36,7 @@ UAE traffic fines can be expensive. More importantly, the "Black Points" system 
 
 Fine payment portals often show the location and time of the offense.
 
-![AUTO.AE Blog](images/blog_page.png)
+![[AUTO.AE Blog|blog_page.png]]
 
 ## ⚠️ Important tips
 
@@ -55,8 +55,8 @@ Fine payment portals often show the location and time of the offense.
 ## 📚 Related pages
 
 - [[Guides – Salik (Toll Gate) System]]
-- [Guides – Public Parking Guide](088-Public-Parking-Guide)
-- [Safety – Cybercrime Laws in UAE](../08_Safety/084-Cybercrime-Laws-in-UAE)
+- [[Guides – Public Parking Guide|088-Public-Parking-Guide]]
+- [[Safety – Cybercrime Laws in UAE|084-Cybercrime-Laws-in-UAE]]
 
 ## ➡️ Next step
 

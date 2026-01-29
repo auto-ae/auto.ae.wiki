@@ -5,15 +5,15 @@
 The AUTO.AE Marketplace is a hybrid ecosystem that combines the inventory of professional car dealerships ("Showrooms") with listings from private individual sellers. This structure ensures users have access to the widest possible range of vehicles, from certified pre-owned dealer cars to direct-from-owner bargains.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -41,7 +41,7 @@ The AUTO.AE Marketplace is a hybrid ecosystem that combines the inventory of pro
 
 The Showrooms section gathers all professional dealers in one place.
 
-![AUTO.AE Showrooms Section](images/showrooms.png)
+![[AUTO.AE Showrooms Section|showrooms.png]]
 
 ## 🏢 1. The Sales Marketplace
 
@@ -87,13 +87,13 @@ The Showrooms section gathers all professional dealers in one place.
 
 ## 📚 Related pages
 
-- [Showrooms – Finding Dealers](../05_Showrooms/046-Finding-Dealers)
-- [Buying – Dealer vs Private Seller](../02_Buying/022-Dealer-vs-Private-Seller)
-- [Platform – Supported Countries](004-Supported-Countries)
+- [[Showrooms – Finding Dealers|046-Finding-Dealers]]
+- [[Buying – Dealer vs Private Seller|022-Dealer-vs-Private-Seller]]
+- [[Platform – Supported Countries|004-Supported-Countries]]
 
 ## ➡️ Next step
 
-- [Platform – Supported Countries](004-Supported-Countries)
+- [[Platform – Supported Countries|004-Supported-Countries]]
 
 ## 🕒 Last updated
 

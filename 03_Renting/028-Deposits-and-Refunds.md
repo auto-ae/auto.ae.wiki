@@ -5,15 +5,15 @@
 The security deposit is a standard part of the rental process in the UAE. It protects the rental company against traffic fines (Speeding, Salik, Parking) that might appear days after you return the car.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -38,7 +38,7 @@ The security deposit is a standard part of the rental process in the UAE. It pro
 
 The blocked amount varies by car class (Economy vs Luxury).
 
-![AUTO.AE Rental Terms](images/rental_listing_page.png)
+![[AUTO.AE Rental Terms|rental_listing_page.png]]
 
 ## ⚠️ Important tips
 
@@ -56,13 +56,13 @@ The blocked amount varies by car class (Economy vs Luxury).
 
 ## 📚 Related pages
 
-- [Renting – How Car Rentals Work](023-How-Car-Rentals-Work)
-- [Renting – Rental Listing Page](025-Rental-Listing-Page)
-- [Renting – Common Rental Mistakes](033-Common-Rental-Mistakes)
+- [[Renting – How Car Rentals Work|023-How-Car-Rentals-Work]]
+- [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
+- [[Renting – Common Rental Mistakes|033-Common-Rental-Mistakes]]
 
 ## ➡️ Next step
 
-- [Renting – Driving in other Emirates](029-Driving-in-other-Emirates)
+- [[Renting – Driving in other Emirates|029-Driving-in-other-Emirates]]
 
 ## 🕒 Last updated
 

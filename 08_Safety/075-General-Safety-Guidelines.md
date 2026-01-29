@@ -5,15 +5,15 @@
 AUTO.AE is a marketplace that connects buyers and sellers. While we vet verified dealers, many interactions happen between private individuals. Following these core safety rules will protect you from 99% of risks.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -37,7 +37,7 @@ AUTO.AE is a marketplace that connects buyers and sellers. While we vet verified
 
 The platform emphasizes transparency in its Terms.
 
-![AUTO.AE Privacy Policy](images/privacy_page.png)
+![[AUTO.AE Privacy Policy|privacy_page.png]]
 
 ## ⚠️ Important tips
 
@@ -54,13 +54,13 @@ The platform emphasizes transparency in its Terms.
 
 ## 📚 Related pages
 
-- [Safety – Recognizing Phishing](076-Recognizing-Phishing)
-- [Safety – Reporting Suspicious Activity](077-Reporting-Suspicious-Activity)
-- [Buying – Common Buyer Mistakes](../02_Buying/021-Common-Buyer-Mistakes)
+- [[Safety – Recognizing Phishing|076-Recognizing-Phishing]]
+- [[Safety – Reporting Suspicious Activity|077-Reporting-Suspicious-Activity]]
+- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
 
 ## ➡️ Next step
 
-- [Safety – Recognizing Phishing](076-Recognizing-Phishing)
+- [[Safety – Recognizing Phishing|076-Recognizing-Phishing]]
 
 ## 🕒 Last updated
 

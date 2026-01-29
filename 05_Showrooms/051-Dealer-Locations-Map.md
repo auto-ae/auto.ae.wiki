@@ -5,15 +5,15 @@
 Unlike many online-only platforms, AUTO.AE supports physical dealerships with integrated mapping. Each showroom profile includes a Google Maps pin, ensuring you can navigate straight to the door.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -37,7 +37,7 @@ Unlike many online-only platforms, AUTO.AE supports physical dealerships with in
 
 The map integration is seamless on both mobile and desktop.
 
-![AUTO.AE Showroom Profile](images/showroom_profile_page.png)
+![[AUTO.AE Showroom Profile|showroom_profile_page.png]]
 
 ## ⚠️ Important tips
 
@@ -54,13 +54,13 @@ The map integration is seamless on both mobile and desktop.
 
 ## 📚 Related pages
 
-- [Showrooms – Contacting Dealerships](049-Contacting-Dealerships)
-- [Showrooms – Finding Dealers](046-Finding-Dealers)
+- [[Showrooms – Contacting Dealerships|049-Contacting-Dealerships]]
+- [[Showrooms – Finding Dealers|046-Finding-Dealers]]
 - [[Platform – AUTO.AE Mobile Apps Overview]]
 
 ## ➡️ Next step
 
-- [Showrooms – Following a Showroom](052-Following-a-Showroom)
+- [[Showrooms – Following a Showroom|052-Following-a-Showroom]]
 
 ## 🕒 Last updated
 

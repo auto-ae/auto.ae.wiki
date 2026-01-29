@@ -5,15 +5,15 @@
 Valuing a number plate is an art. Unlike cars which have a "Blue Book" value, plates are worth what a buyer is willing to pay. However, there are established rules of thumb based on digits and patterns.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -37,7 +37,7 @@ Valuing a number plate is an art. Unlike cars which have a "Blue Book" value, pl
 
 Compare prices of similar numbers in the search results to gauge value.
 
-![AUTO.AE VIP Search](images/vip_search_page.png)
+![[AUTO.AE VIP Search|vip_search_page.png]]
 
 ## ⚠️ Important tips
 
@@ -57,7 +57,7 @@ Compare prices of similar numbers in the search results to gauge value.
 
 ## 📚 Related pages
 
-- [VIP – Investment Potential](044-Investment-Potential)
+- [[VIP – Investment Potential|044-Investment-Potential]]
 - [[VIP – Understanding Car Plates]]
 - [[VIP – Common Mistakes (VIP)]]
 

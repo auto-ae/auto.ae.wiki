@@ -5,15 +5,15 @@
 A thorough inspection is the only way to ensure you are buying a reliable vehicle. This checklist covers the essential visual and functional checks you should perform when meeting the seller, even before taking the car for a professional test.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -45,7 +45,7 @@ A thorough inspection is the only way to ensure you are buying a reliable vehicl
 
 Review the photos in the listing first to spot obvious damage before driving to inspect.
 
-![AUTO.AE Listing Photos](images/listing_page.png)
+![[AUTO.AE Listing Photos|listing_page.png]]
 
 ## ⚠️ Important tips
 
@@ -63,13 +63,13 @@ Review the photos in the listing first to spot obvious damage before driving to 
 
 ## 📚 Related pages
 
-- [Buying – Test Drive Checklist](019-Test-Drive-Checklist)
-- [Buying – What to Check Before Buying](015-What-to-Check-Before-Buying)
-- [Buying – VIN and History Basics](016-VIN-and-History-Basics)
+- [[Buying – Test Drive Checklist|019-Test-Drive-Checklist]]
+- [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
+- [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
 
 ## ➡️ Next step
 
-- [Buying – Test Drive Checklist](019-Test-Drive-Checklist)
+- [[Buying – Test Drive Checklist|019-Test-Drive-Checklist]]
 
 ## 🕒 Last updated
 

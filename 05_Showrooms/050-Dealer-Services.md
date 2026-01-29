@@ -5,15 +5,15 @@
 One major advantage of buying from a showroom is the "One-Stop Shop" experience. Instead of running around to banks and insurance brokers yourself, the dealer can often handle it for you.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -37,7 +37,7 @@ One major advantage of buying from a showroom is the "One-Stop Shop" experience.
 
 Services are often listed in the "About" section of the profile.
 
-![AUTO.AE Dealer Services](images/showroom_profile_page.png)
+![[AUTO.AE Dealer Services|showroom_profile_page.png]]
 
 ## ⚠️ Important tips
 
@@ -55,13 +55,13 @@ Services are often listed in the "About" section of the profile.
 
 ## 📚 Related pages
 
-- [Showrooms – Showroom Overview](045-Showroom-Overview)
-- [Buying – Deposits and Payments](../02_Buying/020-Deposits-and-Payments)
-- [Buying – Inspection Checklist](../02_Buying/018-Inspection-Checklist)
+- [[Showrooms – Showroom Overview|045-Showroom-Overview]]
+- [[Buying – Deposits and Payments|020-Deposits-and-Payments]]
+- [[Buying – Inspection Checklist|018-Inspection-Checklist]]
 
 ## ➡️ Next step
 
-- [Showrooms – Dealer Locations Map](051-Dealer-Locations-Map)
+- [[Showrooms – Dealer Locations Map|051-Dealer-Locations-Map]]
 
 ## 🕒 Last updated
 

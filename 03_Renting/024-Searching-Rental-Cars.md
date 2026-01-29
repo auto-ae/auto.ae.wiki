@@ -5,15 +5,15 @@
 Searching for a rental car on AUTO.AE is similar to buying. You can find cars based on daily price and specific features, avoiding the hassle of calling multiple agencies.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -39,7 +39,7 @@ Searching for a rental car on AUTO.AE is similar to buying. You can find cars ba
 
 Filters allow you to find exact models available for rent.
 
-![AUTO.AE Rental Filters](images/rental_search_page.png)
+![[AUTO.AE Rental Filters|rental_search_page.png]]
 
 ## ⚠️ Important tips
 
@@ -57,13 +57,13 @@ Filters allow you to find exact models available for rent.
 
 ## 📚 Related pages
 
-- [Renting – Rental Listing Page](025-Rental-Listing-Page)
-- [Renting – Daily vs Monthly Rentals](026-Daily-vs-Monthly-Rentals)
+- [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
+- [[Renting – Daily vs Monthly Rentals|026-Daily-vs-Monthly-Rentals]]
 - [[Platform – AUTO.AE Mobile Apps Overview]]
 
 ## ➡️ Next step
 
-- [Renting – Rental Listing Page](025-Rental-Listing-Page)
+- [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
 
 ## 🕒 Last updated
 

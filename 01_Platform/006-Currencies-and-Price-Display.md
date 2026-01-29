@@ -5,15 +5,15 @@
 AUTO.AE displays vehicle prices in the local currency of the listing's country. For the UAE market, all prices are shown in United Arab Emirates Dirhams (**AED**). Clear pricing transparency is a core value of the marketplace.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -38,7 +38,7 @@ AUTO.AE displays vehicle prices in the local currency of the listing's country. 
 
 Prices are clearly marked in AED on every card.
 
-![AUTO.AE Listing showing AED Price](images/homepage.png)
+![[AUTO.AE Listing showing AED Price|homepage.png]]
 
 ## ⚠️ Important tips
 
@@ -57,9 +57,9 @@ Prices are clearly marked in AED on every card.
 
 ## 📚 Related pages
 
-- [Platform – Supported Countries](004-Supported-Countries)
-- [Buying – Negotiation Tips](../02_Buying/017-Negotiation-Tips)
-- [Buying – Deposits and Payments](../02_Buying/020-Deposits-and-Payments)
+- [[Platform – Supported Countries|004-Supported-Countries]]
+- [[Buying – Negotiation Tips|017-Negotiation-Tips]]
+- [[Buying – Deposits and Payments|020-Deposits-and-Payments]]
 
 ## ➡️ Next step
 

@@ -5,15 +5,15 @@
 The transfer of a number plate is a formal government procedure. It must be done through official channels (RTA in Dubai, Police Traffic Departments in other Emirates) to be legal.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -39,7 +39,7 @@ The transfer of a number plate is a formal government procedure. It must be done
 
 The listing details often mention if the plate is "Ready for Transfer".
 
-![AUTO.AE VIP Listing](images/vip_listing_page.png)
+![[AUTO.AE VIP Listing|vip_listing_page.png]]
 
 ## ⚠️ Important tips
 
@@ -57,13 +57,13 @@ The listing details often mention if the plate is "Ready for Transfer".
 
 ## 📚 Related pages
 
-- [VIP – Buying a Plate](039-Buying-a-Plate)
-- [VIP – Selling Your Plate](040-Selling-Your-Plate)
-- [VIP – Emirates and Codes Explained](038-Emirates-and-Codes-Explained)
+- [[VIP – Buying a Plate|039-Buying-a-Plate]]
+- [[VIP – Selling Your Plate|040-Selling-Your-Plate]]
+- [[VIP – Emirates and Codes Explained|038-Emirates-and-Codes-Explained]]
 
 ## ➡️ Next step
 
-- [VIP – Pricing and Valuation](042-Pricing-and-Valuation)
+- [[VIP – Pricing and Valuation|042-Pricing-and-Valuation]]
 
 ## 🕒 Last updated
 

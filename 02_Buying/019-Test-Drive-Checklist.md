@@ -5,15 +5,15 @@
 The test drive is the moment of truth. It is not just about driving the car; it is about listening, feeling, and observing how the vehicle behaves under different conditions. A 10-minute drive can save you from buying a lemon.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -38,7 +38,7 @@ The test drive is the moment of truth. It is not just about driving the car; it 
 
 Arrange with the seller to meet in a location that allows for both city and highway driving.
 
-![AUTO.AE Contact Seller](images/listing_page.png)
+![[AUTO.AE Contact Seller|listing_page.png]]
 
 ## ⚠️ Important tips
 
@@ -56,13 +56,13 @@ Arrange with the seller to meet in a location that allows for both city and high
 
 ## 📚 Related pages
 
-- [Buying – Inspection Checklist](018-Inspection-Checklist)
-- [Buying – What to Check Before Buying](015-What-to-Check-Before-Buying)
+- [[Buying – Inspection Checklist|018-Inspection-Checklist]]
+- [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
 - [[Safety – Safe Meetings]]
 
 ## ➡️ Next step
 
-- [Buying – Deposits and Payments](020-Deposits-and-Payments)
+- [[Buying – Deposits and Payments|020-Deposits-and-Payments]]
 
 ## 🕒 Last updated
 

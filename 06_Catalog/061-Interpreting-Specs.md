@@ -5,15 +5,15 @@
 Car specifications can be confusing if you aren't an engineer. This page breaks down the most important numbers you'll see in the AUTO.AE Catalog and what they mean for your driving experience.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -37,7 +37,7 @@ Car specifications can be confusing if you aren't an engineer. This page breaks 
 
 The Specs table lists these acronyms clearly.
 
-![AUTO.AE Specs](images/catalog_model_page.png)
+![[AUTO.AE Specs|catalog_model_page.png]]
 
 ## ⚠️ Important tips
 
@@ -55,8 +55,8 @@ The Specs table lists these acronyms clearly.
 
 ## 📚 Related pages
 
-- [Catalog – Car Specifications Page](058-Car-Specifications-Page)
-- [Buying – Test Drive Checklist](../02_Buying/019-Test-Drive-Checklist)
+- [[Catalog – Car Specifications Page|058-Car-Specifications-Page]]
+- [[Buying – Test Drive Checklist|019-Test-Drive-Checklist]]
 - [[Catalog – Comparing Multiple Cars]]
 
 ## ➡️ Next step

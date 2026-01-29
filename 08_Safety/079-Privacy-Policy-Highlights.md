@@ -5,15 +5,15 @@
 Your data is valuable. AUTO.AE collects specific information to make the platform work, but we are transparent about how it is used. This page summarizes the key points of our legal Privacy Policy in simple terms.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -36,7 +36,7 @@ Your data is valuable. AUTO.AE collects specific information to make the platfor
 
 The full policy is available in the footer.
 
-![AUTO.AE Privacy Policy](images/privacy_page.png)
+![[AUTO.AE Privacy Policy|privacy_page.png]]
 
 ## ⚠️ Important tips
 
@@ -53,13 +53,13 @@ The full policy is available in the footer.
 
 ## 📚 Related pages
 
-- [Safety – Account Security Basics](078-Account-Security-Basics)
-- [Platform – Contact and Support](../01_Platform/010-Contact-and-Support)
-- [Safety – General Safety Guidelines](075-General-Safety-Guidelines)
+- [[Safety – Account Security Basics|078-Account-Security-Basics]]
+- [[Platform – Contact and Support|010-Contact-and-Support]]
+- [[Safety – General Safety Guidelines|075-General-Safety-Guidelines]]
 
 ## ➡️ Next step
 
-- [Safety – Dealing with Disputes](080-Dealing-with-Disputes)
+- [[Safety – Dealing with Disputes|080-Dealing-with-Disputes]]
 
 ## 🕒 Last updated
 

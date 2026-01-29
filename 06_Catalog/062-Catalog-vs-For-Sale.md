@@ -5,15 +5,15 @@
 A common confusion for new users is the difference between the "Catalog" and the "Marketplace". This page clarifies why you can't "buy" a car directly from the Catalog page.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -36,7 +36,7 @@ A common confusion for new users is the difference between the "Catalog" and the
 
 The Catalog has "Reviews" and "Specs". The Marketplace has "Contact Seller".
 
-![AUTO.AE Navigation](images/catalog_page.png)
+![[AUTO.AE Navigation|catalog_page.png]]
 
 ## ⚠️ Important tips
 
@@ -53,13 +53,13 @@ The Catalog has "Reviews" and "Specs". The Marketplace has "Contact Seller".
 
 ## 📚 Related pages
 
-- [Catalog – Catalog Overview](055-Catalog-Overview)
-- [Buying – How to Search Cars for Sale](../02_Buying/011-How-to-Search-Cars-for-Sale)
+- [[Catalog – Catalog Overview|055-Catalog-Overview]]
+- [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
 - [[Platform – AUTO.AE Marketplace Overview]]
 
 ## ➡️ Next step
 
-- [Catalog – Mobile Catalog Features](063-Mobile-Catalog-Features)
+- [[Catalog – Mobile Catalog Features|063-Mobile-Catalog-Features]]
 
 ## 🕒 Last updated
 

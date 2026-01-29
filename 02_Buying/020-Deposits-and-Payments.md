@@ -5,15 +5,15 @@
 The financial transaction is the riskiest part of buying a car. Understanding how deposits work and when to make the full payment is critical to protecting your money.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -38,7 +38,7 @@ The financial transaction is the riskiest part of buying a car. Understanding ho
 
 Agree on the price using the chat or phone before meeting for the transfer.
 
-![AUTO.AE Price section](images/listing_page.png)
+![[AUTO.AE Price section|listing_page.png]]
 
 ## ⚠️ Important tips
 
@@ -57,12 +57,12 @@ Agree on the price using the chat or phone before meeting for the transfer.
 ## 📚 Related pages
 
 - [[Safety – Payment Safety]]
-- [Buying – Common Buyer Mistakes](021-Common-Buyer-Mistakes)
-- [Buying – Dealer vs Private Seller](022-Dealer-vs-Private-Seller)
+- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
+- [[Buying – Dealer vs Private Seller|022-Dealer-vs-Private-Seller]]
 
 ## ➡️ Next step
 
-- [Buying – Common Buyer Mistakes](021-Common-Buyer-Mistakes)
+- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
 
 ## 🕒 Last updated
 

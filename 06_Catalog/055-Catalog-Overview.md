@@ -5,15 +5,15 @@
 The AUTO.AE Catalog is a comprehensive encyclopedia of cars available in the UAE. Unlike the "Buy a Car" section which lists specific vehicles for sale, the Catalog provides technical data, history, and official specs for every make and model.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -36,7 +36,7 @@ The AUTO.AE Catalog is a comprehensive encyclopedia of cars available in the UAE
 
 The Catalog home page presents a clean grid of car manufacturers and popular models.
 
-![AUTO.AE Catalog Home](images/catalog_page.png)
+![[AUTO.AE Catalog Home|catalog_page.png]]
 
 ## ⚠️ Important tips
 
@@ -53,13 +53,13 @@ The Catalog home page presents a clean grid of car manufacturers and popular mod
 
 ## 📚 Related pages
 
-- [Catalog – Browsing Brands and Models](056-Browsing-Brands-and-Models)
+- [[Catalog – Browsing Brands and Models|056-Browsing-Brands-and-Models]]
 - [[Buying – Researching Cars]]
-- [Catalog – Car Specifications Page](058-Car-Specifications-Page)
+- [[Catalog – Car Specifications Page|058-Car-Specifications-Page]]
 
 ## ➡️ Next step
 
-- [Catalog – Browsing Brands and Models](056-Browsing-Brands-and-Models)
+- [[Catalog – Browsing Brands and Models|056-Browsing-Brands-and-Models]]
 
 ## 🕒 Last updated
 

@@ -5,15 +5,15 @@
 Once you select a specific generation and modification, you reach the "Tech Specs" page. This is the holy grail for car enthusiasts, listing everything from ground clearance to gear ratios.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -37,7 +37,7 @@ Once you select a specific generation and modification, you reach the "Tech Spec
 
 Detailed data helps you understand what you are buying.
 
-![AUTO.AE Specs](images/catalog_model_page.png)
+![[AUTO.AE Specs|catalog_model_page.png]]
 
 ## ⚠️ Important tips
 
@@ -56,11 +56,11 @@ Detailed data helps you understand what you are buying.
 
 - [[Catalog – Interpreting Specs (Hp, Torque)]]
 - [[Catalog – Comparison Tool Overview]]
-- [Buying – Test Drive Checklist](../02_Buying/019-Test-Drive-Checklist)
+- [[Buying – Test Drive Checklist|019-Test-Drive-Checklist]]
 
 ## ➡️ Next step
 
-- [Catalog – Comparing Cars](059-Comparing-Cars)
+- [[Catalog – Comparing Cars|059-Comparing-Cars]]
 
 ## 🕒 Last updated
 

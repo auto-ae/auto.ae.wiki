@@ -5,15 +5,15 @@
 Unlike private sellers who prefer chat, dealerships are businesses equipped with landlines, WhatsApp Business accounts, and sometimes physical reception desks. Knowing the right way to contact them speeds up your inquiry.
 
 ## 📑 Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [[What this page covers|#what-this-page-covers]]
+- [[Key concepts explained|#key-concepts-explained]]
+- [[Step-by-step guide|#step-by-step-guide]]
+- [[Visual example|#visual-example]]
+- [[Important tips|#important-tips]]
+- [[Common mistakes|#common-mistakes]]
+- [[Useful links|#useful-links]]
+- [[Related pages|#related-pages]]
+- [[Next step|#next-step]]
 
 ## 🎯 What this page covers
 
@@ -36,7 +36,7 @@ Unlike private sellers who prefer chat, dealerships are businesses equipped with
 
 The contact buttons are prominent on every dealer listing.
 
-![AUTO.AE Contact Options](images/showroom_profile_page.png)
+![[AUTO.AE Contact Options|showroom_profile_page.png]]
 
 ## ⚠️ Important tips
 
@@ -54,9 +54,9 @@ The contact buttons are prominent on every dealer listing.
 
 ## 📚 Related pages
 
-- [Showrooms – Showroom Profile Features](047-Showroom-Profile-Features)
-- [Buying – Negotiation Tips](../02_Buying/017-Negotiation-Tips)
-- [Platform – Contact and Support](../01_Platform/010-Contact-and-Support)
+- [[Showrooms – Showroom Profile Features|047-Showroom-Profile-Features]]
+- [[Buying – Negotiation Tips|017-Negotiation-Tips]]
+- [[Platform – Contact and Support|010-Contact-and-Support]]
 
 ## ➡️ Next step
 
