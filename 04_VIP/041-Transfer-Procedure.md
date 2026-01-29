@@ -42,7 +42,7 @@ The listing details often mention if the plate is "Ready for Transfer".
 
 <div align="center">
 
-!AUTO.AE VIP Listing
+![AUTO.AE VIP Listing](images/vip_listing_page.png)
 
 <p><em>Figure 1: AUTO.AE VIP Listing</em></p>
 

@@ -40,7 +40,7 @@ Listings show a clear preview of the plate design and price.
 
 <div align="center">
 
-!AUTO.AE Plate Listing
+![AUTO.AE Plate Listing](images/listing_page.png)
 
 <p><em>Figure 1: AUTO.AE Plate Listing</em></p>
 

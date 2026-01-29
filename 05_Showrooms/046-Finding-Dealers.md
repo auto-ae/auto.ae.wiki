@@ -41,7 +41,7 @@ Filters help you narrow down the hundreds of available [showrooms](https://auto.
 
 <div align="center">
 
-!AUTO.AE Showrooms List_list_page.png)
+![AUTO.AE Showrooms List_list_page.png](images/showrooms_list_page.png)
 
 <p><em>Figure 1: AUTO.AE [Showrooms</em></p>
 

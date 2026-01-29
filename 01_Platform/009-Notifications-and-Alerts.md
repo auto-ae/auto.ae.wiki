@@ -46,7 +46,7 @@ The "Favorites" and account sections are where you manage your saved interests.
 
 <div align="center">
 
-!AUTO.AE Favorites and Alerts
+![AUTO.AE Favorites and Alerts](images/favorites_page.png)
 
 <p><em>Figure 1: AUTO.AE Favorites and Alerts</em></p>
 

@@ -40,7 +40,7 @@ Mentioning "Video Available" in the title attracts serious buyers.
 
 <div align="center">
 
-!AUTO.AE Listing Title
+![AUTO.AE Listing Title](images/listing_page.png)
 
 <p><em>Figure 1: AUTO.AE Listing Title</em></p>
 

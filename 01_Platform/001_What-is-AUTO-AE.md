@@ -46,7 +46,7 @@ The homepage provides immediate access to all core sections.
 
 <div align="center">
 
-!AUTO.AE Homepage Interface showing main services
+![AUTO.AE Homepage Interface showing main services](images/homepage_header.png)
 
 <p><em>Figure 1: AUTO.AE Homepage Interface showing main services</em></p>
 

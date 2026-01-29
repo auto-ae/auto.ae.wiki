@@ -39,7 +39,7 @@ The inventory list is clean and allows quick filtering.
 
 <div align="center">
 
-!AUTO.AE Showroom Inventory
+![AUTO.AE Showroom Inventory](images/showrooms_list_page.png)
 
 <p><em>Figure 1: AUTO.AE Showroom Inventory</em></p>
 

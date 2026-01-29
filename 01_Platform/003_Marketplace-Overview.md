@@ -46,7 +46,7 @@ The [Showrooms](https://auto.ae/showroom/) section gathers all professional deal
 
 <div align="center">
 
-!AUTO.AE Showrooms Section_page.png)
+![AUTO.AE Showrooms Section_page.png](images/showrooms_list_page.png)
 
 <p><em>Figure 1: AUTO.AE [Showrooms</em></p>
 

@@ -40,7 +40,7 @@ The car's description often mentions the fuel efficiency or engine type.
 
 <div align="center">
 
-!AUTO.AE Rental Listing
+![AUTO.AE Rental Listing](images/rental_listing_page.png)
 
 <p><em>Figure 1: AUTO.AE Rental Listing</em></p>
 

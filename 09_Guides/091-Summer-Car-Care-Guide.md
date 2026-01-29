@@ -39,7 +39,7 @@ Heat haze is real.
 
 <div align="center">
 
-!AUTO.AE Blog
+![AUTO.AE Blog](images/blog_main.png)
 
 <p><em>Figure 1: AUTO.AE Blog</em></p>
 

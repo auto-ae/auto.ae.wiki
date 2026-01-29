@@ -43,7 +43,7 @@ Prices are clearly marked in AED on every card.
 
 ![AUTO.AE [[Currencies|006-Currencies-and-Price-Display]] Selection Menu](images/currency_list.png)
 
-<p><em>Figure 1: AUTO.AE [[Currencies|006-Currencies-and-Price-Display]] Selection Menu</em></p>
+<p><em>Figure 1: AUTO.AE Currencies Selection Menu</em></p>
 
 </div>
 

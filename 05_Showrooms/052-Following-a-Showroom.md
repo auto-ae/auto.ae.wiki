@@ -40,7 +40,7 @@ The button allows you to build a curated list of trusted sellers.
 
 <div align="center">
 
-!AUTO.AE Showroom Profile
+![AUTO.AE Showroom Profile](images/showrooms_list_page.png)
 
 <p><em>Figure 1: AUTO.AE Showroom Profile</em></p>
 

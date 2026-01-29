@@ -41,7 +41,7 @@ Arrange with the seller to meet in a location that allows for both city and high
 
 <div align="center">
 
-!AUTO.AE Contact Seller
+![AUTO.AE Contact Seller](images/listing_contact_options.png)
 
 <p><em>Figure 1: AUTO.AE Contact Seller</em></p>
 

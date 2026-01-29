@@ -52,7 +52,7 @@ The search interface allows precise filtering to find exactly what you need.
 
 <div align="center">
 
-!AUTO.AE Search Interface showing listings and filters
+![AUTO.AE Search Interface showing listings and filters](images/rental_filter_dates.png)
 
 <p><em>Figure 1: AUTO.AE Search Interface showing listings and filters</em></p>
 

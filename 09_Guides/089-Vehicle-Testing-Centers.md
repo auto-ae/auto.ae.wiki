@@ -43,7 +43,7 @@ Centers are busy, especially at month-end.
 
 <div align="center">
 
-!AUTO.AE Blog
+![AUTO.AE Blog](images/blog_main.png)
 
 <p><em>Figure 1: AUTO.AE Blog</em></p>
 

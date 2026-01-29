@@ -45,7 +45,7 @@ The listing explicitly states the deposit and mileage terms.
 
 <div align="center">
 
-!AUTO.AE Rental Listing
+![AUTO.AE Rental Listing](images/rental_listing_page.png)
 
 <p><em>Figure 1: AUTO.AE Rental Listing</em></p>
 

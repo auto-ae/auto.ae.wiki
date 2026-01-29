@@ -45,7 +45,7 @@ The VIP section showcases plates from all Emirates.
 
 <div align="center">
 
-!AUTO.AE VIP Search
+![AUTO.AE VIP Search](images/vip_listing_page.png)
 
 <p><em>Figure 1: AUTO.AE VIP Search</em></p>
 

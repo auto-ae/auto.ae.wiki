@@ -42,7 +42,7 @@ The search bar and filters are central to the buying experience.
 
 <div align="center">
 
-!AUTO.AE Search Interface
+![AUTO.AE Search Interface](images/search_interface.png)
 
 <p><em>Figure 1: AUTO.AE Search Interface</em></p>
 

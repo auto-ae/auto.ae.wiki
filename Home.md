@@ -61,17 +61,17 @@ Experience the full power of AUTO.AE on your phone.
     <tr>
       <td align="center">
         <a href="https://apps.apple.com/app/auto-ae-buy-sell-cars/id1645549622">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/6/67/App_Store_%28iOS%29.svg" width="140" alt="Download on App Store">
+![<img src="https://upload.wikimedia.org/wikipedia/commons/6/67/App_Store_%28iOS%29.svg" width="140" alt="Download on App Store">](https://upload.wikimedia.org/wikipedia/commons/6/67/App_Store_%28iOS%29.svg)
         </a>
       </td>
       <td align="center">
         <a href="https://play.google.com/store/apps/details?id=ae.auto">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg" width="140" alt="Get it on Google Play">
+![<img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg" width="140" alt="Get it on Google Play">](https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg)
         </a>
       </td>
       <td align="center">
         <a href="https://appgallery.huawei.com/app/C112528747">
-          <img src="images/Huawei_AppGallery.svg.png" width="140" alt="Explore it on AppGallery">
+![<img src="images/Huawei_AppGallery.svg.png" width="140" alt="Explore it on AppGallery">](images/Huawei_AppGallery.svg.png)
         </a>
       </td>
     </tr>

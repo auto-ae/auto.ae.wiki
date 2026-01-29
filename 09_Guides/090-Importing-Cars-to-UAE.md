@@ -40,7 +40,7 @@ Imported cars usually have square license plate brackets (US Spec).
 
 <div align="center">
 
-!AUTO.AE Blog
+![AUTO.AE Blog](images/blog_main.png)
 
 <p><em>Figure 1: AUTO.AE Blog</em></p>
 

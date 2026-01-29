@@ -39,7 +39,7 @@ Always use the "Message" or "WhatsApp" button to confirm border policies before 
 
 <div align="center">
 
-!AUTO.AE Contact Options
+![AUTO.AE Contact Options](images/listing_contact_options.png)
 
 <p><em>Figure 1: AUTO.AE Contact Options</em></p>
 
