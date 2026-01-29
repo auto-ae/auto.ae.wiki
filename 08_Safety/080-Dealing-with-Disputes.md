@@ -53,9 +53,9 @@ Keep your conversations inside the app for evidence.
 
 ## 📚 Related pages
 
-- [[Safety – Cybercrime Laws in UAE]]
-- [[Safety – Reporting Suspicious Activity]]
-- [[Buying – Deposits and Payments]]
+- [Safety – Cybercrime Laws in UAE](084-Cybercrime-Laws-in-UAE)
+- [Safety – Reporting Suspicious Activity](077-Reporting-Suspicious-Activity)
+- [Buying – Deposits and Payments](../02_Buying/020-Deposits-and-Payments)
 
 ## ➡️ Next step
 

@@ -57,9 +57,9 @@ Prices are clearly marked in AED on every card.
 
 ## 📚 Related pages
 
-- [[Platform – Supported Countries]]
-- [[Buying – Negotiation Tips]]
-- [[Buying – Deposits and Payments]]
+- [Platform – Supported Countries](004-Supported-Countries)
+- [Buying – Negotiation Tips](../02_Buying/017-Negotiation-Tips)
+- [Buying – Deposits and Payments](../02_Buying/020-Deposits-and-Payments)
 
 ## ➡️ Next step
 

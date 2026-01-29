@@ -68,8 +68,8 @@ The homepage provides immediate access to all core sections.
 ## 📚 Related pages
 
 - [[Platform – How AUTO.AE Works]]
-- [[Platform – Website vs Mobile App]]
-- [[Buying – Car Listing Page Overview]]
+- [Platform – Website vs Mobile App](008-Website-vs-Mobile-App)
+- [Buying – Car Listing Page Overview](../02_Buying/013-Car-Listing-Page-Overview)
 
 ## ➡️ Next step
 

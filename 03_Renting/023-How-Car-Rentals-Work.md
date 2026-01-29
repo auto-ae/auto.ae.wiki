@@ -56,13 +56,13 @@ The "Rent a Car" section is distinct from the buying section.
 
 ## 📚 Related pages
 
-- [[Renting – Searching Rental Cars]]
-- [[Renting – Deposits and Refunds]]
+- [Renting – Searching Rental Cars](024-Searching-Rental-Cars)
+- [Renting – Deposits and Refunds](028-Deposits-and-Refunds)
 - [[Renting – Rental Agreement Basics]]
 
 ## ➡️ Next step
 
-- [[Renting – Searching Rental Cars]]
+- [Renting – Searching Rental Cars](024-Searching-Rental-Cars)
 
 ## 🕒 Last updated
 

@@ -53,13 +53,13 @@ The Catalog home page presents a clean grid of car manufacturers and popular mod
 
 ## 📚 Related pages
 
-- [[Catalog – Browsing Brands and Models]]
+- [Catalog – Browsing Brands and Models](056-Browsing-Brands-and-Models)
 - [[Buying – Researching Cars]]
-- [[Catalog – Car Specifications Page]]
+- [Catalog – Car Specifications Page](058-Car-Specifications-Page)
 
 ## ➡️ Next step
 
-- [[Catalog – Browsing Brands and Models]]
+- [Catalog – Browsing Brands and Models](056-Browsing-Brands-and-Models)
 
 ## 🕒 Last updated
 

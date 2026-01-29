@@ -54,9 +54,9 @@ Share buttons are located in the top header.
 
 ## 📚 Related pages
 
-- [[Catalog – Catalog Overview]]
-- [[Buying – Negotiation Tips]]
-- [[Platform – Contact and Support]]
+- [Catalog – Catalog Overview](055-Catalog-Overview)
+- [Buying – Negotiation Tips](../02_Buying/017-Negotiation-Tips)
+- [Platform – Contact and Support](../01_Platform/010-Contact-and-Support)
 
 ## ➡️ Next step
 

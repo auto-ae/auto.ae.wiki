@@ -54,13 +54,13 @@ Always verify the exact Code and Number on the official listing.
 
 ## 📚 Related pages
 
-- [[VIP – Pricing and Valuation]]
-- [[VIP – Buying a Plate]]
+- [VIP – Pricing and Valuation](042-Pricing-and-Valuation)
+- [VIP – Buying a Plate](039-Buying-a-Plate)
 - [[Safety – Reporting Fraud]]
 
 ## ➡️ Next step
 
-- [[VIP – Investment Potential]]
+- [VIP – Investment Potential](044-Investment-Potential)
 
 ## 🕒 Last updated
 

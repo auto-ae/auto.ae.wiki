@@ -54,7 +54,7 @@ Heat haze is real.
 ## 📚 Related pages
 
 - [[Guides – Desert Driving and Off-roading]]
-- [[Guides – Vehicle Testing Centers]]
+- [Guides – Vehicle Testing Centers](089-Vehicle-Testing-Centers)
 - [[Buying – Pre-Purchase Inspection Explained]]
 
 ## ➡️ Next step

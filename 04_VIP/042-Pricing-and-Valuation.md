@@ -57,7 +57,7 @@ Compare prices of similar numbers in the search results to gauge value.
 
 ## 📚 Related pages
 
-- [[VIP – Investment Potential]]
+- [VIP – Investment Potential](044-Investment-Potential)
 - [[VIP – Understanding Car Plates]]
 - [[VIP – Common Mistakes (VIP)]]
 

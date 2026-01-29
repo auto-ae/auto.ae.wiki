@@ -56,13 +56,13 @@ Filters help you narrow down the hundreds of available showrooms.
 
 ## 📚 Related pages
 
-- [[Showrooms – Showroom Profile Features]]
-- [[Showrooms – Dealer Locations Map]]
+- [Showrooms – Showroom Profile Features](047-Showroom-Profile-Features)
+- [Showrooms – Dealer Locations Map](051-Dealer-Locations-Map)
 - [[Platform – Supported GCC Countries]]
 
 ## ➡️ Next step
 
-- [[Showrooms – Showroom Profile Features]]
+- [Showrooms – Showroom Profile Features](047-Showroom-Profile-Features)
 
 ## 🕒 Last updated
 

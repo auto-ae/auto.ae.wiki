@@ -55,8 +55,8 @@ Mentioning "Video Available" in the title attracts serious buyers.
 
 ## 📚 Related pages
 
-- [[Listings Quality – Taking the Perfect Photo]]
-- [[Listings Quality – Writing a Selling Description]]
+- [Listings Quality – Taking the Perfect Photo](066-Taking-the-Perfect-Photo)
+- [Listings Quality – Writing a Selling Description](067-Writing-a-Selling-Description)
 - [[Safety – Avoiding Scams]]
 
 ## ➡️ Next step

@@ -55,13 +55,13 @@ Sellers can upload a graphic of the plate design to attract more buyers.
 
 ## 📚 Related pages
 
-- [[VIP – Pricing and Valuation]]
-- [[VIP – Transfer Procedure]]
-- [[Platform – Contact and Support]]
+- [VIP – Pricing and Valuation](042-Pricing-and-Valuation)
+- [VIP – Transfer Procedure](041-Transfer-Procedure)
+- [Platform – Contact and Support](../01_Platform/010-Contact-and-Support)
 
 ## ➡️ Next step
 
-- [[VIP – Transfer Procedure]]
+- [VIP – Transfer Procedure](041-Transfer-Procedure)
 
 ## 🕒 Last updated
 

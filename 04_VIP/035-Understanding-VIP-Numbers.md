@@ -59,9 +59,9 @@ The VIP section showcases plates from all Emirates.
 
 ## 📚 Related pages
 
-- [[VIP – Emirates and Codes Explained]]
-- [[VIP – Pricing and Valuation]]
-- [[VIP – Buying a Plate]]
+- [VIP – Emirates and Codes Explained](038-Emirates-and-Codes-Explained)
+- [VIP – Pricing and Valuation](042-Pricing-and-Valuation)
+- [VIP – Buying a Plate](039-Buying-a-Plate)
 
 ## ➡️ Next step
 

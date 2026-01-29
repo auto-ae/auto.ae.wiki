@@ -56,13 +56,13 @@ Check the "Details" section for key data points like Specs and Mileage.
 
 ## 📚 Related pages
 
-- [[Buying – Inspection Checklist]]
-- [[Buying – VIN and History Basics]]
-- [[Buying – Common Buyer Mistakes]]
+- [Buying – Inspection Checklist](018-Inspection-Checklist)
+- [Buying – VIN and History Basics](016-VIN-and-History-Basics)
+- [Buying – Common Buyer Mistakes](021-Common-Buyer-Mistakes)
 
 ## ➡️ Next step
 
-- [[Buying – VIN and History Basics]]
+- [Buying – VIN and History Basics](016-VIN-and-History-Basics)
 
 ## 🕒 Last updated
 

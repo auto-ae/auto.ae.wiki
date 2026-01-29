@@ -59,13 +59,13 @@ Filters allow you to target specific specs like "GCC" or "Warranty".
 
 ## 📚 Related pages
 
-- [[Buying – How to Search Cars for Sale]]
-- [[Buying – What to Check Before Buying]]
+- [Buying – How to Search Cars for Sale](011-How-to-Search-Cars-for-Sale)
+- [Buying – What to Check Before Buying](015-What-to-Check-Before-Buying)
 - [[Catalog – Features Explained]]
 
 ## ➡️ Next step
 
-- [[Buying – Car Listing Page Overview]]
+- [Buying – Car Listing Page Overview](013-Car-Listing-Page-Overview)
 
 ## 🕒 Last updated
 

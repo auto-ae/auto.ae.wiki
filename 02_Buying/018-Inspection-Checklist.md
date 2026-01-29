@@ -63,13 +63,13 @@ Review the photos in the listing first to spot obvious damage before driving to 
 
 ## 📚 Related pages
 
-- [[Buying – Test Drive Checklist]]
-- [[Buying – What to Check Before Buying]]
-- [[Buying – VIN and History Basics]]
+- [Buying – Test Drive Checklist](019-Test-Drive-Checklist)
+- [Buying – What to Check Before Buying](015-What-to-Check-Before-Buying)
+- [Buying – VIN and History Basics](016-VIN-and-History-Basics)
 
 ## ➡️ Next step
 
-- [[Buying – Test Drive Checklist]]
+- [Buying – Test Drive Checklist](019-Test-Drive-Checklist)
 
 ## 🕒 Last updated
 

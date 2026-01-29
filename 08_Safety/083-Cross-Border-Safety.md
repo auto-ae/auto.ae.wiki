@@ -53,13 +53,13 @@ Export deals require extra documentation.
 
 ## 📚 Related pages
 
-- [[Safety – Recognizing Phishing]]
-- [[Buying – Deposits and Payments]]
-- [[Safety – Cybercrime Laws in UAE]]
+- [Safety – Recognizing Phishing](076-Recognizing-Phishing)
+- [Buying – Deposits and Payments](../02_Buying/020-Deposits-and-Payments)
+- [Safety – Cybercrime Laws in UAE](084-Cybercrime-Laws-in-UAE)
 
 ## ➡️ Next step
 
-- [[Safety – Cybercrime Laws in UAE]]
+- [Safety – Cybercrime Laws in UAE](084-Cybercrime-Laws-in-UAE)
 
 ## 🕒 Last updated
 

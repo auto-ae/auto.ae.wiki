@@ -56,9 +56,9 @@ Coordinate the return time via the "Messages" or WhatsApp.
 
 ## 📚 Related pages
 
-- [[Renting – Deposits and Refunds]]
-- [[Renting – Common Rental Mistakes]]
-- [[Platform – Contact and Support]]
+- [Renting – Deposits and Refunds](028-Deposits-and-Refunds)
+- [Renting – Common Rental Mistakes](033-Common-Rental-Mistakes)
+- [Platform – Contact and Support](../01_Platform/010-Contact-and-Support)
 
 ## ➡️ Next step
 

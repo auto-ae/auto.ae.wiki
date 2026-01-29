@@ -56,13 +56,13 @@ The listing page asks for your asking price.
 
 ## 📚 Related pages
 
-- [[Listings Quality – Importance of Quality Ads]]
-- [[Buying – Negotiation Tips]]
-- [[Listings Quality – Featured vs Standard Ads]]
+- [Listings Quality – Importance of Quality Ads](065-Importance-of-Quality-Ads)
+- [Buying – Negotiation Tips](../02_Buying/017-Negotiation-Tips)
+- [Listings Quality – Featured vs Standard Ads](071-Featured-vs-Standard-Ads)
 
 ## ➡️ Next step
 
-- [[Listings Quality – Video Walkthroughs]]
+- [Listings Quality – Video Walkthroughs](069-Video-Walkthroughs)
 
 ## 🕒 Last updated
 

@@ -57,12 +57,12 @@ Agree on the price using the chat or phone before meeting for the transfer.
 ## 📚 Related pages
 
 - [[Safety – Payment Safety]]
-- [[Buying – Common Buyer Mistakes]]
-- [[Buying – Dealer vs Private Seller]]
+- [Buying – Common Buyer Mistakes](021-Common-Buyer-Mistakes)
+- [Buying – Dealer vs Private Seller](022-Dealer-vs-Private-Seller)
 
 ## ➡️ Next step
 
-- [[Buying – Common Buyer Mistakes]]
+- [Buying – Common Buyer Mistakes](021-Common-Buyer-Mistakes)
 
 ## 🕒 Last updated
 

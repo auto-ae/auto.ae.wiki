@@ -54,13 +54,13 @@ Reporting tools are usually located near the contact buttons and in legal footer
 
 ## 📚 Related pages
 
-- [[Safety – General Safety Guidelines]]
-- [[Safety – Cybercrime Laws in UAE]]
+- [Safety – General Safety Guidelines](075-General-Safety-Guidelines)
+- [Safety – Cybercrime Laws in UAE](084-Cybercrime-Laws-in-UAE)
 - [[Listings Quality – Common Rejection Reasons (Moderation)]]
 
 ## ➡️ Next step
 
-- [[Safety – Account Security Basics]]
+- [Safety – Account Security Basics](078-Account-Security-Basics)
 
 ## 🕒 Last updated
 

@@ -54,9 +54,9 @@ The contact buttons are prominent on every dealer listing.
 
 ## 📚 Related pages
 
-- [[Showrooms – Showroom Profile Features]]
-- [[Buying – Negotiation Tips]]
-- [[Platform – Contact and Support]]
+- [Showrooms – Showroom Profile Features](047-Showroom-Profile-Features)
+- [Buying – Negotiation Tips](../02_Buying/017-Negotiation-Tips)
+- [Platform – Contact and Support](../01_Platform/010-Contact-and-Support)
 
 ## ➡️ Next step
 

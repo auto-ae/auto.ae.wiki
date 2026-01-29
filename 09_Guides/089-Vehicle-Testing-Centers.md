@@ -58,13 +58,13 @@ Centers are busy, especially at month-end.
 
 ## 📚 Related pages
 
-- [[Guides – Traffic Fines and Black Points]]
+- [Guides – Traffic Fines and Black Points](086-Traffic-Fines-and-Black-Points)
 - [[Buying – Pre-Purchase Inspection Explained]]
-- [[Platform – Contact and Support]]
+- [Platform – Contact and Support](../01_Platform/010-Contact-and-Support)
 
 ## ➡️ Next step
 
-- [[Guides – Importing Cars to UAE]]
+- [Guides – Importing Cars to UAE](090-Importing-Cars-to-UAE)
 
 ## 🕒 Last updated
 

@@ -55,13 +55,13 @@ Check the "Mileage Limit" on the listing before planning a long trip.
 
 ## 📚 Related pages
 
-- [[Renting – Mileage Limits Explained]]
-- [[Renting – Deposits and Refunds]]
+- [Renting – Mileage Limits Explained](032-Mileage-Limits-Explained)
+- [Renting – Deposits and Refunds](028-Deposits-and-Refunds)
 - [[Guides – Speed Limits in UAE]]
 
 ## ➡️ Next step
 
-- [[Renting – Crossing Borders]]
+- [Renting – Crossing Borders](030-Crossing-Borders)
 
 ## 🕒 Last updated
 

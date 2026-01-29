@@ -87,13 +87,13 @@ The Showrooms section gathers all professional dealers in one place.
 
 ## 📚 Related pages
 
-- [[Showrooms – Finding Dealers]]
-- [[Buying – Dealer vs Private Seller]]
-- [[Platform – Supported Countries]]
+- [Showrooms – Finding Dealers](../05_Showrooms/046-Finding-Dealers)
+- [Buying – Dealer vs Private Seller](../02_Buying/022-Dealer-vs-Private-Seller)
+- [Platform – Supported Countries](004-Supported-Countries)
 
 ## ➡️ Next step
 
-- [[Platform – Supported Countries]]
+- [Platform – Supported Countries](004-Supported-Countries)
 
 ## 🕒 Last updated
 

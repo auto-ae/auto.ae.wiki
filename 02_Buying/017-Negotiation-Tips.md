@@ -60,13 +60,13 @@ Use the price of similar cars in the search results to back up your offer.
 
 ## 📚 Related pages
 
-- [[Buying – Inspection Checklist]]
-- [[Buying – Deposits and Payments]]
-- [[Buying – Common Buyer Mistakes]]
+- [Buying – Inspection Checklist](018-Inspection-Checklist)
+- [Buying – Deposits and Payments](020-Deposits-and-Payments)
+- [Buying – Common Buyer Mistakes](021-Common-Buyer-Mistakes)
 
 ## ➡️ Next step
 
-- [[Buying – Inspection Checklist]]
+- [Buying – Inspection Checklist](018-Inspection-Checklist)
 
 ## 🕒 Last updated
 

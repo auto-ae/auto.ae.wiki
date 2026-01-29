@@ -55,13 +55,13 @@ The listing shows the exact price and sellers contact info.
 
 ## 📚 Related pages
 
-- [[VIP – Transfer Procedure]]
-- [[VIP – Selling Your Plate]]
+- [VIP – Transfer Procedure](041-Transfer-Procedure)
+- [VIP – Selling Your Plate](040-Selling-Your-Plate)
 - [[VIP – Understanding Car Plates]]
 
 ## ➡️ Next step
 
-- [[VIP – Selling Your Plate]]
+- [VIP – Selling Your Plate](040-Selling-Your-Plate)
 
 ## 🕒 Last updated
 

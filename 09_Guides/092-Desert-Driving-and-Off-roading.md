@@ -54,7 +54,7 @@ Off-roading is a popular weekend activity.
 
 ## 📚 Related pages
 
-- [[Guides – Summer Car Care Guide]]
+- [Guides – Summer Car Care Guide](091-Summer-Car-Care-Guide)
 - [[Guides – Glossary: A-E (Agency, Chassis, Export)]]
 - [[Buying – Inspecting a Used Car]]
 

@@ -52,13 +52,13 @@ Legitimate AUTO.AE links are clean and simple.
 
 ## 📚 Related pages
 
-- [[Safety – Reporting Suspicious Activity]]
-- [[Safety – Account Security Basics]]
-- [[Listings Quality – Safety for Sellers]]
+- [Safety – Reporting Suspicious Activity](077-Reporting-Suspicious-Activity)
+- [Safety – Account Security Basics](078-Account-Security-Basics)
+- [Listings Quality – Safety for Sellers](../07_Listings_Quality/074-Safety-for-Sellers)
 
 ## ➡️ Next step
 
-- [[Safety – Reporting Suspicious Activity]]
+- [Safety – Reporting Suspicious Activity](077-Reporting-Suspicious-Activity)
 
 ## 🕒 Last updated
 

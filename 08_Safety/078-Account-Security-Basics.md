@@ -53,13 +53,13 @@ The Privacy Policy outlines how your data is protected.
 
 ## 📚 Related pages
 
-- [[Safety – Privacy Policy Highlights]]
-- [[Platform – Notifications and Alerts]]
-- [[One – Contact and Support]]
+- [Safety – Privacy Policy Highlights](079-Privacy-Policy-Highlights)
+- [Platform – Notifications and Alerts](../01_Platform/009-Notifications-and-Alerts)
+- [One – Contact and Support](../01_Platform/010-Contact-and-Support)
 
 ## ➡️ Next step
 
-- [[Safety – Privacy Policy Highlights]]
+- [Safety – Privacy Policy Highlights](079-Privacy-Policy-Highlights)
 
 ## 🕒 Last updated
 

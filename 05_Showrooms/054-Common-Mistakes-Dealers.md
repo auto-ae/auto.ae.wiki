@@ -54,9 +54,9 @@ A clean profile has only active, priced cars.
 
 ## 📚 Related pages
 
-- [[Showrooms – Contacting Dealerships]]
-- [[Buying – Common Buyer Mistakes]]
-- [[Platform – Contact and Support]]
+- [Showrooms – Contacting Dealerships](049-Contacting-Dealerships)
+- [Buying – Common Buyer Mistakes](../02_Buying/021-Common-Buyer-Mistakes)
+- [Platform – Contact and Support](../01_Platform/010-Contact-and-Support)
 
 ## ➡️ Next step
 

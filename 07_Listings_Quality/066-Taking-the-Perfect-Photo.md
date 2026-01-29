@@ -61,13 +61,13 @@ The upload screen encourages you to add multiple photos.
 
 ## 📚 Related pages
 
-- [[Listings Quality – Importance of Quality Ads]]
-- [[Listings Quality – Writing a Selling Description]]
-- [[Listings Quality – Video Walkthroughs]]
+- [Listings Quality – Importance of Quality Ads](065-Importance-of-Quality-Ads)
+- [Listings Quality – Writing a Selling Description](067-Writing-a-Selling-Description)
+- [Listings Quality – Video Walkthroughs](069-Video-Walkthroughs)
 
 ## ➡️ Next step
 
-- [[Listings Quality – Writing a Selling Description]]
+- [Listings Quality – Writing a Selling Description](067-Writing-a-Selling-Description)
 
 ## 🕒 Last updated
 

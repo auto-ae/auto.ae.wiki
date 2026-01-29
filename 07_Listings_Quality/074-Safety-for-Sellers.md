@@ -55,11 +55,11 @@ Legitimate buyers won't hesitate to show ID.
 
 - [[Safety – Avoiding Scams]]
 - [[Safety – Reporting Fraud]]
-- [[Buying – Common Buyer Mistakes]]
+- [Buying – Common Buyer Mistakes](../02_Buying/021-Common-Buyer-Mistakes)
 
 ## ➡️ Next step
 
-- [[Safety – General Safety Guidelines]]
+- [Safety – General Safety Guidelines](../08_Safety/075-General-Safety-Guidelines)
 
 ## 🕒 Last updated
 

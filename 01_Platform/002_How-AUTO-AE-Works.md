@@ -67,7 +67,7 @@ The search interface allows precise filtering to find exactly what you need.
 ## 📚 Related pages
 
 - [[Platform – AUTO.AE Marketplace Overview]]
-- [[Buying – How to Search Cars for Sale]]
+- [Buying – How to Search Cars for Sale](../02_Buying/011-How-to-Search-Cars-for-Sale)
 - [[Listing – Writing Listing Titles]]
 
 ## ➡️ Next step

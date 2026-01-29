@@ -56,13 +56,13 @@ Terms regarding insurance are often detailed in the description.
 
 ## 📚 Related pages
 
-- [[Renting – Deposits and Refunds]]
+- [Renting – Deposits and Refunds](028-Deposits-and-Refunds)
 - [[Safety – Emergency Contacts]]
-- [[Renting – Common Rental Mistakes]]
+- [Renting – Common Rental Mistakes](033-Common-Rental-Mistakes)
 
 ## ➡️ Next step
 
-- [[Renting – Deposits and Refunds]]
+- [Renting – Deposits and Refunds](028-Deposits-and-Refunds)
 
 ## 🕒 Last updated
 

@@ -61,13 +61,13 @@ The app is available on all major app stores.
 
 ## 📚 Related pages
 
-- [[Platform – Website vs Mobile App]]
-- [[Platform – Notifications and Alerts]]
+- [Platform – Website vs Mobile App](008-Website-vs-Mobile-App)
+- [Platform – Notifications and Alerts](009-Notifications-and-Alerts)
 - [[Platform – What is AUTO.AE]]
 
 ## ➡️ Next step
 
-- [[Platform – Website vs Mobile App]]
+- [Platform – Website vs Mobile App](008-Website-vs-Mobile-App)
 
 ## 🕒 Last updated
 

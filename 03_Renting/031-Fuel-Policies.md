@@ -55,13 +55,13 @@ The car's description often mentions the fuel efficiency or engine type.
 
 ## 📚 Related pages
 
-- [[Renting – Returning the Car]]
-- [[Renting – Common Rental Mistakes]]
-- [[Renting – How Car Rentals Work]]
+- [Renting – Returning the Car](034-Returning-the-Car)
+- [Renting – Common Rental Mistakes](033-Common-Rental-Mistakes)
+- [Renting – How Car Rentals Work](023-How-Car-Rentals-Work)
 
 ## ➡️ Next step
 
-- [[Renting – Mileage Limits Explained]]
+- [Renting – Mileage Limits Explained](032-Mileage-Limits-Explained)
 
 ## 🕒 Last updated
 

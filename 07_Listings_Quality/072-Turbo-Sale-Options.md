@@ -53,13 +53,13 @@ Turbo ads have special badges.
 
 ## 📚 Related pages
 
-- [[Listings Quality – Featured vs Standard Ads]]
-- [[Listings Quality – Importance of Quality Ads]]
-- [[Showrooms – Becoming a Dealer]]
+- [Listings Quality – Featured vs Standard Ads](071-Featured-vs-Standard-Ads)
+- [Listings Quality – Importance of Quality Ads](065-Importance-of-Quality-Ads)
+- [Showrooms – Becoming a Dealer](../05_Showrooms/053-Becoming-a-Dealer)
 
 ## ➡️ Next step
 
-- [[Listings Quality – Managing Active Ads]]
+- [Listings Quality – Managing Active Ads](073-Managing-Active-Ads)
 
 ## 🕒 Last updated
 

@@ -53,9 +53,9 @@ Use the in-app map to find public landmarks.
 
 ## 📚 Related pages
 
-- [[Buying – Test Drive Checklist]]
-- [[Listings Quality – Safety for Sellers]]
-- [[Safety – General Safety Guidelines]]
+- [Buying – Test Drive Checklist](../02_Buying/019-Test-Drive-Checklist)
+- [Listings Quality – Safety for Sellers](../07_Listings_Quality/074-Safety-for-Sellers)
+- [Safety – General Safety Guidelines](075-General-Safety-Guidelines)
 
 ## ➡️ Next step
 

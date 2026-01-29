@@ -56,13 +56,13 @@ Arrange with the seller to meet in a location that allows for both city and high
 
 ## 📚 Related pages
 
-- [[Buying – Inspection Checklist]]
-- [[Buying – What to Check Before Buying]]
+- [Buying – Inspection Checklist](018-Inspection-Checklist)
+- [Buying – What to Check Before Buying](015-What-to-Check-Before-Buying)
 - [[Safety – Safe Meetings]]
 
 ## ➡️ Next step
 
-- [[Buying – Deposits and Payments]]
+- [Buying – Deposits and Payments](020-Deposits-and-Payments)
 
 ## 🕒 Last updated
 

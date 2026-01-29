@@ -55,9 +55,9 @@ Registered dealers get a dedicated "My Ads" dashboard with analytics.
 
 ## 📚 Related pages
 
-- [[Showrooms – Showroom Profile Features]]
-- [[Platform – Contact and Support]]
-- [[Buying – Dealer vs Private Seller]]
+- [Showrooms – Showroom Profile Features](047-Showroom-Profile-Features)
+- [Platform – Contact and Support](../01_Platform/010-Contact-and-Support)
+- [Buying – Dealer vs Private Seller](../02_Buying/022-Dealer-vs-Private-Seller)
 
 ## ➡️ Next step
 

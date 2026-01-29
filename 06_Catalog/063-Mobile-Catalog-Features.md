@@ -55,11 +55,11 @@ Mobile interface is streamlined for one-handed use.
 
 - [[Platform – AUTO.AE Mobile Apps Overview]]
 - [[Catalog – Comparing Multiple Cars]]
-- [[Platform – Website vs Mobile App]]
+- [Platform – Website vs Mobile App](../01_Platform/008-Website-vs-Mobile-App)
 
 ## ➡️ Next step
 
-- [[Catalog – Sharing Car Specs]]
+- [Catalog – Sharing Car Specs](064-Sharing-Car-Specs)
 
 ## 🕒 Last updated
 

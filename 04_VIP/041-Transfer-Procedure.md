@@ -57,13 +57,13 @@ The listing details often mention if the plate is "Ready for Transfer".
 
 ## 📚 Related pages
 
-- [[VIP – Buying a Plate]]
-- [[VIP – Selling Your Plate]]
-- [[VIP – Emirates and Codes Explained]]
+- [VIP – Buying a Plate](039-Buying-a-Plate)
+- [VIP – Selling Your Plate](040-Selling-Your-Plate)
+- [VIP – Emirates and Codes Explained](038-Emirates-and-Codes-Explained)
 
 ## ➡️ Next step
 
-- [[VIP – Pricing and Valuation]]
+- [VIP – Pricing and Valuation](042-Pricing-and-Valuation)
 
 ## 🕒 Last updated
 

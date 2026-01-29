@@ -32,4 +32,4 @@ A dictionary of common terms you will hear in the UAE car market.
 
 - [[Guides – Glossary: A-E (Agency, Chassis, Export)]]
 - [[Buying – VAT on Cars]]
-- [[Guides – Importing Cars to UAE]]
+- [Guides – Importing Cars to UAE](090-Importing-Cars-to-UAE)

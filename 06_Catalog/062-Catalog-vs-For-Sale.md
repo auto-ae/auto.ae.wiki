@@ -53,13 +53,13 @@ The Catalog has "Reviews" and "Specs". The Marketplace has "Contact Seller".
 
 ## 📚 Related pages
 
-- [[Catalog – Catalog Overview]]
-- [[Buying – How to Search Cars for Sale]]
+- [Catalog – Catalog Overview](055-Catalog-Overview)
+- [Buying – How to Search Cars for Sale](../02_Buying/011-How-to-Search-Cars-for-Sale)
 - [[Platform – AUTO.AE Marketplace Overview]]
 
 ## ➡️ Next step
 
-- [[Catalog – Mobile Catalog Features]]
+- [Catalog – Mobile Catalog Features](063-Mobile-Catalog-Features)
 
 ## 🕒 Last updated
 

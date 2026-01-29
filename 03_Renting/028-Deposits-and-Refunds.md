@@ -56,13 +56,13 @@ The blocked amount varies by car class (Economy vs Luxury).
 
 ## 📚 Related pages
 
-- [[Renting – How Car Rentals Work]]
-- [[Renting – Rental Listing Page]]
-- [[Renting – Common Rental Mistakes]]
+- [Renting – How Car Rentals Work](023-How-Car-Rentals-Work)
+- [Renting – Rental Listing Page](025-Rental-Listing-Page)
+- [Renting – Common Rental Mistakes](033-Common-Rental-Mistakes)
 
 ## ➡️ Next step
 
-- [[Renting – Driving in other Emirates]]
+- [Renting – Driving in other Emirates](029-Driving-in-other-Emirates)
 
 ## 🕒 Last updated
 

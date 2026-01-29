@@ -59,12 +59,12 @@ Contact buttons are always prominent on the listing.
 ## 📚 Related pages
 
 - [[Safety – Payment Safety]]
-- [[Buying – Inspection Checklist]]
-- [[Buying – Negotiation Tips]]
+- [Buying – Inspection Checklist](018-Inspection-Checklist)
+- [Buying – Negotiation Tips](017-Negotiation-Tips)
 
 ## ➡️ Next step
 
-- [[Buying – What to Check Before Buying]]
+- [Buying – What to Check Before Buying](015-What-to-Check-Before-Buying)
 
 ## 🕒 Last updated
 

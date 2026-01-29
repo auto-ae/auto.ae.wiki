@@ -54,13 +54,13 @@ The platform emphasizes transparency in its Terms.
 
 ## 📚 Related pages
 
-- [[Safety – Recognizing Phishing]]
-- [[Safety – Reporting Suspicious Activity]]
-- [[Buying – Common Buyer Mistakes]]
+- [Safety – Recognizing Phishing](076-Recognizing-Phishing)
+- [Safety – Reporting Suspicious Activity](077-Reporting-Suspicious-Activity)
+- [Buying – Common Buyer Mistakes](../02_Buying/021-Common-Buyer-Mistakes)
 
 ## ➡️ Next step
 
-- [[Safety – Recognizing Phishing]]
+- [Safety – Recognizing Phishing](076-Recognizing-Phishing)
 
 ## 🕒 Last updated
 

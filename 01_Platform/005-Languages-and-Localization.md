@@ -58,13 +58,13 @@ The language toggle is located prominently in the header.
 
 ## 📚 Related pages
 
-- [[Platform – Supported Countries]]
-- [[Platform – Contact and Support]]
-- [[Platform – Website vs Mobile App]]
+- [Platform – Supported Countries](004-Supported-Countries)
+- [Platform – Contact and Support](010-Contact-and-Support)
+- [Platform – Website vs Mobile App](008-Website-vs-Mobile-App)
 
 ## ➡️ Next step
 
-- [[Platform – Currencies and Price Display]]
+- [Platform – Currencies and Price Display](006-Currencies-and-Price-Display)
 
 ## 🕒 Last updated
 

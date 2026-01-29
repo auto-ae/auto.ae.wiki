@@ -55,13 +55,13 @@ Listings show a clear preview of the plate design and price.
 
 ## 📚 Related pages
 
-- [[VIP – Transfer Procedure]]
-- [[VIP – Selling Your Plate]]
-- [[VIP – Pricing and Valuation]]
+- [VIP – Transfer Procedure](041-Transfer-Procedure)
+- [VIP – Selling Your Plate](040-Selling-Your-Plate)
+- [VIP – Pricing and Valuation](042-Pricing-and-Valuation)
 
 ## ➡️ Next step
 
-- [[VIP – Emirates and Codes Explained]]
+- [VIP – Emirates and Codes Explained](038-Emirates-and-Codes-Explained)
 
 ## 🕒 Last updated
 

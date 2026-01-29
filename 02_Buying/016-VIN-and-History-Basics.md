@@ -59,13 +59,13 @@ The VIN is often listed under the "Specifications" or "Details" tab. Note that o
 
 ## 📚 Related pages
 
-- [[Buying – What to Check Before Buying]]
-- [[Buying – Inspection Checklist]]
-- [[Buying – Common Buyer Mistakes]]
+- [Buying – What to Check Before Buying](015-What-to-Check-Before-Buying)
+- [Buying – Inspection Checklist](018-Inspection-Checklist)
+- [Buying – Common Buyer Mistakes](021-Common-Buyer-Mistakes)
 
 ## ➡️ Next step
 
-- [[Buying – Negotiation Tips]]
+- [Buying – Negotiation Tips](017-Negotiation-Tips)
 
 ## 🕒 Last updated
 

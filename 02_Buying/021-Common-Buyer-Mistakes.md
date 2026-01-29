@@ -54,13 +54,13 @@ Use the search filters to check if the price is realistic compared to other simi
 
 ## 📚 Related pages
 
-- [[Buying – What to Check Before Buying]]
+- [Buying – What to Check Before Buying](015-What-to-Check-Before-Buying)
 - [[Safety – Common Scams]]
-- [[Buying – Dealer vs Private Seller]]
+- [Buying – Dealer vs Private Seller](022-Dealer-vs-Private-Seller)
 
 ## ➡️ Next step
 
-- [[Buying – Dealer vs Private Seller]]
+- [Buying – Dealer vs Private Seller](022-Dealer-vs-Private-Seller)
 
 ## 🕒 Last updated
 

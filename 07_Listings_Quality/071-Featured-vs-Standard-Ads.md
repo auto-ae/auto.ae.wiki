@@ -54,13 +54,13 @@ The "Color Highlighting" option draws the eye.
 
 ## 📚 Related pages
 
-- [[Listings Quality – Turbo Sale Options]]
-- [[Listings Quality – Setting the Right Price]]
-- [[Listings Quality – Managing Active Ads]]
+- [Listings Quality – Turbo Sale Options](072-Turbo-Sale-Options)
+- [Listings Quality – Setting the Right Price](068-Setting-the-Right-Price)
+- [Listings Quality – Managing Active Ads](073-Managing-Active-Ads)
 
 ## ➡️ Next step
 
-- [[Listings Quality – Turbo Sale Options]]
+- [Listings Quality – Turbo Sale Options](072-Turbo-Sale-Options)
 
 ## 🕒 Last updated
 

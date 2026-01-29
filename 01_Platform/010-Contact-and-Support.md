@@ -70,11 +70,11 @@ The "Report" feature allows users to flag issues directly to the moderation team
 
 - [[Safety – Reporting Fraud]]
 - [[Platform – What is AUTO.AE]]
-- [[Showrooms – Finding Dealers]]
+- [Showrooms – Finding Dealers](../05_Showrooms/046-Finding-Dealers)
 
 ## ➡️ Next step
 
-- [[Buying – How to Search Cars for Sale]]
+- [Buying – How to Search Cars for Sale](../02_Buying/011-How-to-Search-Cars-for-Sale)
 
 ## 🕒 Last updated
 

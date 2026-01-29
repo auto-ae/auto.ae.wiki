@@ -53,13 +53,13 @@ The inventory list is clean and allows quick filtering.
 
 ## 📚 Related pages
 
-- [[Showrooms – Showroom Profile Features]]
-- [[Buying – Filters Explained]]
-- [[Showrooms – Contacting Dealerships]]
+- [Showrooms – Showroom Profile Features](047-Showroom-Profile-Features)
+- [Buying – Filters Explained](../02_Buying/012-Filters-Explained)
+- [Showrooms – Contacting Dealerships](049-Contacting-Dealerships)
 
 ## ➡️ Next step
 
-- [[Showrooms – Contacting Dealerships]]
+- [Showrooms – Contacting Dealerships](049-Contacting-Dealerships)
 
 ## 🕒 Last updated
 

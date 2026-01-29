@@ -54,13 +54,13 @@ Always use the "Message" or "WhatsApp" button to confirm border policies before 
 
 ## 📚 Related pages
 
-- [[Renting – Insurance for Rentals]]
-- [[Renting – How Car Rentals Work]]
+- [Renting – Insurance for Rentals](027-Insurance-for-Rentals)
+- [Renting – How Car Rentals Work](023-How-Car-Rentals-Work)
 - [[Guides – Road Trip to Oman]]
 
 ## ➡️ Next step
 
-- [[Renting – Fuel Policies]]
+- [Renting – Fuel Policies](031-Fuel-Policies)
 
 ## 🕒 Last updated
 

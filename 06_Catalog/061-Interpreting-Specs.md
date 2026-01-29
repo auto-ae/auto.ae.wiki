@@ -55,8 +55,8 @@ The Specs table lists these acronyms clearly.
 
 ## 📚 Related pages
 
-- [[Catalog – Car Specifications Page]]
-- [[Buying – Test Drive Checklist]]
+- [Catalog – Car Specifications Page](058-Car-Specifications-Page)
+- [Buying – Test Drive Checklist](../02_Buying/019-Test-Drive-Checklist)
 - [[Catalog – Comparing Multiple Cars]]
 
 ## ➡️ Next step

@@ -64,13 +64,13 @@ Dealer profiles are comprehensive, showing location, reviews, and total ads.
 
 ## 📚 Related pages
 
-- [[Showrooms – Showroom Overview]]
-- [[Buying – Negotiation Tips]]
+- [Showrooms – Showroom Overview](../05_Showrooms/045-Showroom-Overview)
+- [Buying – Negotiation Tips](017-Negotiation-Tips)
 - [[Platform – AUTO.AE Marketplace Overview]]
 
 ## ➡️ Next step
 
-- [[Renting – How Car Rentals Work]]
+- [Renting – How Car Rentals Work](../03_Renting/023-How-Car-Rentals-Work)
 
 ## 🕒 Last updated
 

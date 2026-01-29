@@ -60,13 +60,13 @@ The listing explicitly states the deposit and mileage terms.
 
 ## 📚 Related pages
 
-- [[Renting – Daily vs Monthly Rentals]]
-- [[Renting – Insurance for Rentals]]
-- [[Renting – Deposits and Refunds]]
+- [Renting – Daily vs Monthly Rentals](026-Daily-vs-Monthly-Rentals)
+- [Renting – Insurance for Rentals](027-Insurance-for-Rentals)
+- [Renting – Deposits and Refunds](028-Deposits-and-Refunds)
 
 ## ➡️ Next step
 
-- [[Renting – Daily vs Monthly Rentals]]
+- [Renting – Daily vs Monthly Rentals](026-Daily-vs-Monthly-Rentals)
 
 ## 🕒 Last updated
 

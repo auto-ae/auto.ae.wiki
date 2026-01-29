@@ -59,12 +59,12 @@ The App offers a streamlined interface for on-the-go usage.
 ## 📚 Related pages
 
 - [[Platform – AUTO.AE Mobile Apps Overview]]
-- [[Platform – Notifications and Alerts]]
+- [Platform – Notifications and Alerts](009-Notifications-and-Alerts)
 - [[Listing – Photo Guidelines]]
 
 ## ➡️ Next step
 
-- [[Platform – Notifications and Alerts]]
+- [Platform – Notifications and Alerts](009-Notifications-and-Alerts)
 
 ## 🕒 Last updated
 

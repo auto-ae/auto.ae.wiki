@@ -53,9 +53,9 @@ The Privacy Policy references local laws.
 
 ## 📚 Related pages
 
-- [[Safety – Dealing with Disputes]]
-- [[Safety – Reporting Suspicious Activity]]
-- [[Platform – Contact and Support]]
+- [Safety – Dealing with Disputes](080-Dealing-with-Disputes)
+- [Safety – Reporting Suspicious Activity](077-Reporting-Suspicious-Activity)
+- [Platform – Contact and Support](../01_Platform/010-Contact-and-Support)
 
 ## ➡️ Next step
 

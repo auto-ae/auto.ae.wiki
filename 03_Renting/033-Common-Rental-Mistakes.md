@@ -45,7 +45,7 @@ Always verify the car condition and terms on the listing page.
 
 ## ❌ Common mistakes
 
-- **Returning empty**: See [[Renting – Fuel Policies]].
+- **Returning empty**: See [Renting – Fuel Policies](031-Fuel-Policies).
 - **Thinking red light cameras don't work**: They do, and the fines are expensive.
 
 ## 🔗 Useful links
@@ -54,13 +54,13 @@ Always verify the car condition and terms on the listing page.
 
 ## 📚 Related pages
 
-- [[Renting – Returning the Car]]
-- [[Renting – Fuel Policies]]
+- [Renting – Returning the Car](034-Returning-the-Car)
+- [Renting – Fuel Policies](031-Fuel-Policies)
 - [[Safety – Reporting Fraud]]
 
 ## ➡️ Next step
 
-- [[Renting – Returning the Car]]
+- [Renting – Returning the Car](034-Returning-the-Car)
 
 ## 🕒 Last updated
 

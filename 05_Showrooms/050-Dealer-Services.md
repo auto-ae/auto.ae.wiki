@@ -55,13 +55,13 @@ Services are often listed in the "About" section of the profile.
 
 ## 📚 Related pages
 
-- [[Showrooms – Showroom Overview]]
-- [[Buying – Deposits and Payments]]
-- [[Buying – Inspection Checklist]]
+- [Showrooms – Showroom Overview](045-Showroom-Overview)
+- [Buying – Deposits and Payments](../02_Buying/020-Deposits-and-Payments)
+- [Buying – Inspection Checklist](../02_Buying/018-Inspection-Checklist)
 
 ## ➡️ Next step
 
-- [[Showrooms – Dealer Locations Map]]
+- [Showrooms – Dealer Locations Map](051-Dealer-Locations-Map)
 
 ## 🕒 Last updated
 

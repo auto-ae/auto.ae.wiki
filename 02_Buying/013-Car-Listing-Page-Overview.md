@@ -63,13 +63,13 @@ Every listing follows a standard layout for easy reading.
 
 ## 📚 Related pages
 
-- [[Buying – How to Contact a Seller]]
-- [[Buying – VIN and History Basics]]
+- [Buying – How to Contact a Seller](014-How-to-Contact-a-Seller)
+- [Buying – VIN and History Basics](016-VIN-and-History-Basics)
 - [[Listing – Photo Guidelines]]
 
 ## ➡️ Next step
 
-- [[Buying – How to Contact a Seller]]
+- [Buying – How to Contact a Seller](014-How-to-Contact-a-Seller)
 
 ## 🕒 Last updated
 

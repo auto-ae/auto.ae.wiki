@@ -56,11 +56,11 @@ Detailed data helps you understand what you are buying.
 
 - [[Catalog – Interpreting Specs (Hp, Torque)]]
 - [[Catalog – Comparison Tool Overview]]
-- [[Buying – Test Drive Checklist]]
+- [Buying – Test Drive Checklist](../02_Buying/019-Test-Drive-Checklist)
 
 ## ➡️ Next step
 
-- [[Catalog – Comparing Cars]]
+- [Catalog – Comparing Cars](059-Comparing-Cars)
 
 ## 🕒 Last updated
 

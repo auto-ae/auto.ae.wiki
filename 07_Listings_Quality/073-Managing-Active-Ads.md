@@ -53,13 +53,13 @@ The dashboard gives you full control.
 
 ## 📚 Related pages
 
-- [[Listings Quality – Turbo Sale Options]]
+- [Listings Quality – Turbo Sale Options](072-Turbo-Sale-Options)
 - [[Listings Quality – Common Rejection Reasons (Moderation)]]
 - [[Safety – Safety for Buyers]]
 
 ## ➡️ Next step
 
-- [[Safety – Safety for Sellers]]
+- [Safety – Safety for Sellers](074-Safety-for-Sellers)
 
 ## 🕒 Last updated
 

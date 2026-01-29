@@ -55,12 +55,12 @@ Imported cars usually have square license plate brackets (US Spec).
 ## 📚 Related pages
 
 - [[Buying – GCC vs Import Specs]]
-- [[Buying – VIN and History Basics]]
-- [[Guides – Vehicle Testing Centers]]
+- [Buying – VIN and History Basics](../02_Buying/016-VIN-and-History-Basics)
+- [Guides – Vehicle Testing Centers](089-Vehicle-Testing-Centers)
 
 ## ➡️ Next step
 
-- [[Guides – Summer Car Care Guide]]
+- [Guides – Summer Car Care Guide](091-Summer-Car-Care-Guide)
 
 ## 🕒 Last updated
 

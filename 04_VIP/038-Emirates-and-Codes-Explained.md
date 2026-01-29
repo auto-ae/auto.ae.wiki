@@ -55,13 +55,13 @@ The color and layout of the plate immediately identify its Emirate.
 
 ## 📚 Related pages
 
-- [[VIP – Pricing and Valuation]]
-- [[VIP – Transfer Procedure]]
+- [VIP – Pricing and Valuation](042-Pricing-and-Valuation)
+- [VIP – Transfer Procedure](041-Transfer-Procedure)
 - [[Platform – Supported GCC Countries]]
 
 ## ➡️ Next step
 
-- [[VIP – Buying a Plate]]
+- [VIP – Buying a Plate](039-Buying-a-Plate)
 
 ## 🕒 Last updated
 

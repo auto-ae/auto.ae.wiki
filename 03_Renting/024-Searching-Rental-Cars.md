@@ -57,13 +57,13 @@ Filters allow you to find exact models available for rent.
 
 ## 📚 Related pages
 
-- [[Renting – Rental Listing Page]]
-- [[Renting – Daily vs Monthly Rentals]]
+- [Renting – Rental Listing Page](025-Rental-Listing-Page)
+- [Renting – Daily vs Monthly Rentals](026-Daily-vs-Monthly-Rentals)
 - [[Platform – AUTO.AE Mobile Apps Overview]]
 
 ## ➡️ Next step
 
-- [[Renting – Rental Listing Page]]
+- [Renting – Rental Listing Page](025-Rental-Listing-Page)
 
 ## 🕒 Last updated
 

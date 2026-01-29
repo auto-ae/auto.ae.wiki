@@ -53,13 +53,13 @@ Maintain a clean "My Ads" dashboard to avoid issues.
 
 ## 📚 Related pages
 
-- [[Listings Quality – Importance of Quality Ads]]
-- [[Platform – Contact and Support]]
-- [[Listings Quality – Managing Active Ads]]
+- [Listings Quality – Importance of Quality Ads](065-Importance-of-Quality-Ads)
+- [Platform – Contact and Support](../01_Platform/010-Contact-and-Support)
+- [Listings Quality – Managing Active Ads](073-Managing-Active-Ads)
 
 ## ➡️ Next step
 
-- [[Listings Quality – Featured vs Standard Ads]]
+- [Listings Quality – Featured vs Standard Ads](071-Featured-vs-Standard-Ads)
 
 ## 🕒 Last updated
 

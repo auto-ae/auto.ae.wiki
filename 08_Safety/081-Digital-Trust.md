@@ -53,9 +53,9 @@ Trust signals appear on the listing header.
 
 ## 📚 Related pages
 
-- [[Showrooms – Showroom Overview]]
-- [[Safety – General Safety Guidelines]]
-- [[Listings Quality – Importance of Quality Ads]]
+- [Showrooms – Showroom Overview](../05_Showrooms/045-Showroom-Overview)
+- [Safety – General Safety Guidelines](075-General-Safety-Guidelines)
+- [Listings Quality – Importance of Quality Ads](../07_Listings_Quality/065-Importance-of-Quality-Ads)
 
 ## ➡️ Next step
 

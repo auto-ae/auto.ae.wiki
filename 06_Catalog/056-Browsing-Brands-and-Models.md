@@ -53,13 +53,13 @@ Brands are listed alphabetically or by popularity.
 
 ## 📚 Related pages
 
-- [[Catalog – Understanding Generations]]
-- [[Catalog – Car Specifications Page]]
-- [[Buying – Filters Explained]]
+- [Catalog – Understanding Generations](057-Understanding-Generations)
+- [Catalog – Car Specifications Page](058-Car-Specifications-Page)
+- [Buying – Filters Explained](../02_Buying/012-Filters-Explained)
 
 ## ➡️ Next step
 
-- [[Catalog – Understanding Generations]]
+- [Catalog – Understanding Generations](057-Understanding-Generations)
 
 ## 🕒 Last updated
 
