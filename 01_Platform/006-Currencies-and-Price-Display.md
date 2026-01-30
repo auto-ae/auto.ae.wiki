@@ -60,7 +60,7 @@ Prices are clearly marked in AED on every card.
 ## Useful links
 
 - [Search by Price](https://auto.ae/sale/car/all/)
-- [Car Finance Calculator](https://auto.ae/finance/) (if available)
+
 
 ## Related pages
 
