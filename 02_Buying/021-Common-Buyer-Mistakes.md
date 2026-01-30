@@ -39,7 +39,7 @@ Use the search filters to check if the price is realistic compared to other simi
 
 <div align="center">
 
-![AUTO.AE Search Filters](images/rental_filter_dates.png)
+![AUTO.AE Search Filters](images/search_results_filtered.png)
 
 <p><em>Figure 1: AUTO.AE Search Filters</em></p>
 
