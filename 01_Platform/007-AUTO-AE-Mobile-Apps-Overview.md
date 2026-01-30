@@ -44,9 +44,18 @@ The app is available on all major app stores.
 
 <div align="center">
 
-![AUTO.AE on Google Play Store](https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg)
+![AUTO.AE on Apple App Store](images/apple_app_store.png)
+<p><em>Figure 1: AUTO.AE on Apple App Store</em></p>
 
-<p><em>Figure 1: AUTO.AE on Google Play Store</em></p>
+<br>
+
+![AUTO.AE on Google Play Store](images/google_play_store.png)
+<p><em>Figure 2: AUTO.AE on Google Play Store</em></p>
+
+<br>
+
+![AUTO.AE on Huawei AppGallery](images/app_gallery_store.png)
+<p><em>Figure 3: AUTO.AE on Huawei AppGallery</em></p>
 
 </div>
 
