@@ -30,7 +30,7 @@ If you own a special number, you can sell it on AUTO.AE to thousand of collector
 ## Step-by-step guide
 
 1. **Get the Certificate**: Ensure you have the valid "Ownership Certificate" paper.
-2. **Post Ad**: specific the Code, Number, and price clearly.
+2. **Sell my car**: Click the **Sell my car** button and specify the Code, Number, and price clearly.
 3. **Negotiate**: Be prepared for offers.
 4. **Transfer**: Meet the buyer at the RTA/Tasjeel center to sign the transfer.
 

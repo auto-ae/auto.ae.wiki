@@ -39,7 +39,7 @@ This page explains the mechanics of the platform:
 
 ### For Sellers
 1. **Register**: Create an account using your mobile number.
-2. **Post Ad**: Upload photos, add details (VIN, mileage), and set a price.
+2. **Sell**: Click **Sell my car**, upload photos, add details (VIN, mileage), and set a price.
 3. **Manage**: Use the "My Ads" section to update prices or mark items as sold.
 
 ## Visual example

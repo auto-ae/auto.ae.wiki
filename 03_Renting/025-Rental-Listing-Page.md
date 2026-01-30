@@ -36,7 +36,7 @@ A rental listing on AUTO.AE is different from a sale listing. It focuses on the 
    - **Minimum Age** (e.g., 25 years old).
    - **Driving Experience** (e.g., 1 year).
    - **Payment Methods** (Cash, Debit/Credit Card).
-4. **Book**: Click the red **"Book Now"** button to request the car for your dates.
+4. **Contact**: Use the **Call** or **WhatsApp** buttons to request the car for your dates.
 5. **Read Features**: Does it have Apple CarPlay? Tinted windows?
 
 ## Visual example

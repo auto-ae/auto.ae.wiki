@@ -34,17 +34,17 @@ Finding the right car on AUTO.AE is designed to be intuitive and fast. The platf
 2. **Select Make**: Click on a brand logo (e.g., Toyota, Nissan) or use the dropdown "Make" menu.
 3. **Select Model**: Choose the specific model (e.g., Corolla).
 4. **Refine**: Add "Year from" and "Price to" to narrow down the list.
-5. **View Results**: Click "Show offers" to see the list of cars.
+5. **View Results**: Click the **Show offers** button (e.g., "Show 19,512 offers") to see the matching cars.
 
 ## Visual example
 
-High-quality listings provide all the details you need.
+High-quality search results allow you to compare prices and specs instantly.
 
 <div align="center">
 
-![AUTO.AE Listing Page](images/listing_page.png)
+![AUTO.AE Search Results](images/search_results_filtered.png)
 
-<p><em>Figure 1: Example of a Premium Listing (Pupil of Fate Motors)</em></p>
+<p><em>Figure 1: AUTO.AE Search Results Interface</em></p>
 
 </div>
 
