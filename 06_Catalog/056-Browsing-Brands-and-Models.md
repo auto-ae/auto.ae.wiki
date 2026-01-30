@@ -41,7 +41,7 @@ Brands are listed alphabetically or by popularity.
 
 ![AUTO.AE Catalog Brands_main_page.png](images/catalog_main_page.png)
 
-<p><em>Figure 1: AUTO.AE [Catalog</em></p>
+<p><em>Figure 1: AUTO.AE Catalog</em></p>
 
 </div>
 

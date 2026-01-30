@@ -42,7 +42,7 @@ Share buttons are located in the top header.
 
 ![AUTO.AE Catalog Share_model_page.png](images/catalog_main_page.png)
 
-<p><em>Figure 1: AUTO.AE [Catalog</em></p>
+<p><em>Figure 1: AUTO.AE Catalog</em></p>
 
 </div>
 
