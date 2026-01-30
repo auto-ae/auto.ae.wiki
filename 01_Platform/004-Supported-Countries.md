@@ -30,8 +30,6 @@ AUTO.AE operates across 9 countries, including the entire GCC region (UAE, KSA, 
 
 ## Step-by-step guide
 
-#
-
 ## Changing Country View
 1. **Go to Filters**: Open the search page.
 2. **Select Country**: Choose from the list (e.g., Saudi Arabia, Oman, UAE).

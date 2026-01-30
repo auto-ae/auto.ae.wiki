@@ -31,15 +31,11 @@ This page explains the mechanics of the platform:
 
 ## Step-by-step guide
 
-#
-
 ## For Buyers & Renters
 1. **Search**: Enter the parameters of the car you need (e.g., "SUV in Dubai").
 2. **Filter**: Use the side menu to select specific features like "Leather Seats" or "Sunroof".
 3. **Compare**: View multiple mockups and listing details.
 4. **Contact**: Click the "Call", "WhatsApp" or "Chat" button to speak with the owner immediately. Feature: You can also Request a Callback on showroom listings.
-
-#
 
 ## For Sellers
 1. **Register**: Create an account using your mobile number.

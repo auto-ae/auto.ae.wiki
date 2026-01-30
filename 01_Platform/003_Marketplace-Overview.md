@@ -31,8 +31,6 @@ The AUTO.AE Marketplace is a hybrid ecosystem that combines the inventory of pro
 
 ## Step-by-step guide
 
-#
-
 ## Identifying Seller Type
 1. **Browse Listings**: Open any car listing.
 2. **Check the Profile**: Look at the seller's name.
