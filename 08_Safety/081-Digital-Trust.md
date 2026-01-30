@@ -56,7 +56,7 @@ Trust signals appear on the listing header.
 
 ## Useful links
 
-- [Registered Showrooms](https://auto.ae/[showrooms](https://auto.ae/showroom/)/)
+- [Registered Showrooms](https://auto.ae/showrooms/all/)
 
 ## Related pages
 

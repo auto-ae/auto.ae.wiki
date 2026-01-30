@@ -62,7 +62,7 @@
 
 #
 
-### 🏢 [Showrooms](https://auto.ae/showroom/)
+### 🏢 [Showrooms](https://auto.ae/showrooms/all/)
 - [[Overview|045-Showroom-Overview]]
 - [[Finding Dealers|046-Finding-Dealers]]
 - [[Profile Features|047-Showroom-Profile-Features]]

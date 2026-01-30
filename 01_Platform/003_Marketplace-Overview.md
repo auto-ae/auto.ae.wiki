@@ -2,7 +2,7 @@
 
 ## Overview
 
-The AUTO.AE Marketplace is a hybrid ecosystem that combines the inventory of professional car dealerships ("[Showrooms](https://auto.ae/showroom/)") with listings from private individual sellers. This structure ensures users have access to the widest possible range of vehicles, from certified pre-owned dealer cars to direct-from-owner bargains.
+The AUTO.AE Marketplace is a hybrid ecosystem that combines the inventory of professional car dealerships ("[Showrooms](https://auto.ae/showrooms/all/)") with listings from private individual sellers. This structure ensures users have access to the widest possible range of vehicles, from certified pre-owned dealer cars to direct-from-owner bargains.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -18,7 +18,7 @@ The AUTO.AE Marketplace is a hybrid ecosystem that combines the inventory of pro
 ## What this page covers
 
 - The difference between Dealer and Private listings
-- How [Showrooms](https://auto.ae/showroom/) operate on the platform
+- How [Showrooms](https://auto.ae/showrooms/all/) operate on the platform
 - Trust markers for marketplace participants
 
 ## Key concepts explained
@@ -40,7 +40,7 @@ The AUTO.AE Marketplace is a hybrid ecosystem that combines the inventory of pro
 
 ## Visual example
 
-The [Showrooms](https://auto.ae/showroom/) section gathers all professional dealers in one place.
+The [Showrooms](https://auto.ae/showrooms/all/) section gathers all professional dealers in one place.
 
 <div align="center">
 
@@ -53,11 +53,11 @@ The [Showrooms](https://auto.ae/showroom/) section gathers all professional deal
 ## 1. The Sales Marketplace
 
 - **Price Range**: From budget cars (1,000 AED) to hypercars (35,000,000+ AED).
-- **Participants**: Private Sellers and Registered [Showrooms](https://auto.ae/showroom/).
+- **Participants**: Private Sellers and Registered [Showrooms](https://auto.ae/showrooms/all/).
 - **Key Features**:
   - Direct Chat / WhatsApp.
   - "My Ads" dashboard for managing listings.
-- **Notable [Showrooms](https://auto.ae/showroom/)**: PUPIL OF FATE MOTORS, DEIZ.
+- **Notable [Showrooms](https://auto.ae/showrooms/all/)**: PUPIL OF FATE MOTORS, DEIZ.
 
 ## 2. The Rental Marketplace
 
@@ -77,7 +77,7 @@ The [Showrooms](https://auto.ae/showroom/) section gathers all professional deal
 ## Important tips
 
 - **Compare pricing**: Dealers might be priced higher due to overhead and value-add services (polishing, warranty).
-- **Check reviews**: [Showrooms](https://auto.ae/showroom/) often have established reputations you can verify outside the platform.
+- **Check reviews**: [Showrooms](https://auto.ae/showrooms/all/) often have established reputations you can verify outside the platform.
 - **Chats**: Messages are organized by individual chats with sellers.
 - **[[Currencies|006-Currencies-and-Price-Display]]**: Sellers can create listings in SAR, OMR, or AED. The system handles display conversion.
 
@@ -88,7 +88,7 @@ The [Showrooms](https://auto.ae/showroom/) section gathers all professional deal
 
 ## Useful links
 
-- [All Showrooms](https://auto.ae/[showrooms](https://auto.ae/showroom/)/)
+- [All Showrooms](https://auto.ae/showrooms/all/)
 - [Private Listings](https://auto.ae/sale/car/all/)
 - [Safety Guide](https://auto.ae/terms_of_use/)
 

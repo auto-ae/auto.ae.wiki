@@ -25,7 +25,7 @@ Making the right choice often comes down to comparing the fine details. While AU
 
 ## Useful links
 
-- [Catalog Search](https://auto.ae/[catalog](https://auto.ae/catalog/)/)
+- [Catalog Search](https://auto.ae/catalog/)
 
 ## Last updated
 

@@ -57,7 +57,7 @@ Share buttons are located in the top header.
 
 ## Useful links
 
-- [Catalog Home](https://auto.ae/[catalog](https://auto.ae/catalog/)/)
+- [Catalog Home](https://auto.ae/catalog/)
 
 ## Related pages
 

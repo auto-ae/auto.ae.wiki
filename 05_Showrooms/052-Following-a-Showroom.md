@@ -1,4 +1,4 @@
-# 🏢 [Showrooms](https://auto.ae/showroom/) – Following a Showroom
+# 🏢 [Showrooms](https://auto.ae/showrooms/all/) – Following a Showroom
 
 ## Overview
 

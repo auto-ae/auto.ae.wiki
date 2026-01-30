@@ -36,7 +36,7 @@ This page introduces the core ecosystem of AUTO.AE:
 To start using AUTO.AE:
 
 1. **Choose your platform**: Visit [https://auto.ae](https://auto.ae) on a browser or download the mobile app for iOS/Android/Huawei.
-2. **Select a service**: On the homepage, choose between "[Buy a Car](https://auto.ae/sale/car/all/)", "[Rent a Car](https://auto.ae/rent/car/)", "Buy a License Plate", "[Showrooms](https://auto.ae/showroom/)", "[Catalog](https://auto.ae/catalog/)", or "Blog".
+2. **Select a service**: On the homepage, choose between "[Buy a Car](https://auto.ae/sale/car/all/)", "[Rent a Car](https://auto.ae/rent/car/)", "Buy a License Plate", "[Showrooms](https://auto.ae/showrooms/all/)", "[Catalog](https://auto.ae/catalog/)", or "Blog".
 3. **Browse or Search**: Use the search bar or category icons to find specific makes like Toyota, Mercedes-Benz, or Nissan.
 4. **Connect**: Click on a listing to view details and contact the seller via Call, WhatsApp, or in-app Chat.
 
@@ -68,8 +68,8 @@ The homepage provides immediate access to all core sections.
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Rent a Car](https://auto.ae/rent/car/)
 - [Buy a License Plate](https://auto.ae/sale/vrp/)
-- [Showrooms](https://auto.ae/[showrooms](https://auto.ae/showroom/)/)
-- [Catalog](https://auto.ae/[catalog](https://auto.ae/catalog/)/)
+- [Showrooms](https://auto.ae/showrooms/all/)
+- [Catalog](https://auto.ae/catalog/)
 - [Blog](https://auto.ae/blog/car/)
 
 ## Related pages

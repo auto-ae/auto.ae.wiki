@@ -1,4 +1,4 @@
-# 🏢 [Showrooms](https://auto.ae/showroom/) – Common Mistakes (Dealers)
+# 🏢 [Showrooms](https://auto.ae/showrooms/all/) – Common Mistakes (Dealers)
 
 ## Overview
 

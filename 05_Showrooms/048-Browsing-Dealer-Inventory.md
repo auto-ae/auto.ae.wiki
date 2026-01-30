@@ -1,4 +1,4 @@
-# 🏢 [Showrooms](https://auto.ae/showroom/) – Browsing Dealer Inventory
+# 🏢 [Showrooms](https://auto.ae/showrooms/all/) – Browsing Dealer Inventory
 
 ## Overview
 

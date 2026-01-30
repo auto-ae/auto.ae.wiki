@@ -56,7 +56,7 @@ The [Catalog](https://auto.ae/catalog/) home page presents a clean grid of car m
 
 ## Useful links
 
-- [Open Catalog](https://auto.ae/[catalog](https://auto.ae/catalog/)/)
+- [Open Catalog](https://auto.ae/catalog/)
 
 ## Related pages
 

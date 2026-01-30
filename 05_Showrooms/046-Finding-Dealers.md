@@ -1,4 +1,4 @@
-# 🏢 [Showrooms](https://auto.ae/showroom/) – Finding Dealers
+# 🏢 [Showrooms](https://auto.ae/showrooms/all/) – Finding Dealers
 
 ## Overview
 
@@ -37,7 +37,7 @@ If you prefer to browse cars physically, the best way is to visit a showroom hub
 
 ## Visual example
 
-Filters help you narrow down the hundreds of available [showrooms](https://auto.ae/showroom/).
+Filters help you narrow down the hundreds of available [showrooms](https://auto.ae/showrooms/all/).
 
 <div align="center">
 
@@ -50,7 +50,7 @@ Filters help you narrow down the hundreds of available [showrooms](https://auto.
 ## Important tips
 
 - **Visit in person**: Photos are great, but visiting Al Aweer allows you to see 5000+ cars in one afternoon.
-- **Check Hours**: Most [showrooms](https://auto.ae/showroom/) close from 1:00 PM to 4:00 PM for a lunch break.
+- **Check Hours**: Most [showrooms](https://auto.ae/showrooms/all/) close from 1:00 PM to 4:00 PM for a lunch break.
 
 ## Common mistakes
 
@@ -59,7 +59,7 @@ Filters help you narrow down the hundreds of available [showrooms](https://auto.
 
 ## Useful links
 
-- [Find Near Me](https://auto.ae/[showrooms](https://auto.ae/showroom/)/)
+- [Find Near Me](https://auto.ae/showrooms/all/)
 
 ## Related pages
 

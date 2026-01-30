@@ -1,4 +1,4 @@
-# 🏢 [Showrooms](https://auto.ae/showroom/) – Becoming a Dealer
+# 🏢 [Showrooms](https://auto.ae/showrooms/all/) – Becoming a Dealer
 
 ## Overview
 
@@ -30,7 +30,7 @@ If you own a car dealership in the UAE, listing on AUTO.AE can significantly boo
 ## Step-by-step guide
 
 1. **Sign Up**: Create a regular account on AUTO.AE.
-2. **Apply**: Go to "[Showrooms](https://auto.ae/showroom/)" -> "Register Your Showroom".
+2. **Apply**: Go to "[Showrooms](https://auto.ae/showrooms/all/)" -> "Register Your Showroom".
 3. **Upload**: Submit a clear photo of your Trade License and your Emirates ID.
 4. **Approve**: The team usually verifies documents within 24-48 hours.
 

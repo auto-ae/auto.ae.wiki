@@ -1,4 +1,4 @@
-# 🏢 [Showrooms](https://auto.ae/showroom/) – Showroom Overview
+# 🏢 [Showrooms](https://auto.ae/showrooms/all/) – Showroom Overview
 
 ## Overview
 
@@ -19,7 +19,7 @@ Buying from a showroom often provides more security than a private sale. AUTO.AE
 
 - The Dealer Profile
 - Benefits of buying from a dealer
-- Types of [showrooms](https://auto.ae/showroom/)
+- Types of [showrooms](https://auto.ae/showrooms/all/)
 
 ## Key concepts explained
 | Term | Definition |
@@ -29,7 +29,7 @@ Buying from a showroom often provides more security than a private sale. AUTO.AE
 
 ## Step-by-step guide
 
-1. **Browse**: Go to the "[Showrooms](https://auto.ae/showroom/)" tab.
+1. **Browse**: Go to the "[Showrooms](https://auto.ae/showrooms/all/)" tab.
 2. **Filter**: Select your city (e.g., Dubai - Al Aweer).
 3. **Check Details**: Look for the showroom logo and license info.
 
@@ -57,7 +57,7 @@ The list displays dealers sorted by premium status and location.
 
 ## Useful links
 
-- [All Showrooms](https://auto.ae/showroom/)
+- [All Showrooms](https://auto.ae/showrooms/all/)
 
 ## Related pages
 

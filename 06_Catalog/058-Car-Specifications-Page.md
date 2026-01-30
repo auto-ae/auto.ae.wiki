@@ -57,7 +57,7 @@ Detailed data helps you understand what you are buying.
 
 ## Useful links
 
-- [Catalog Search](https://auto.ae/[catalog](https://auto.ae/catalog/)/)
+- [Catalog Search](https://auto.ae/catalog/)
 
 ## Related pages
 

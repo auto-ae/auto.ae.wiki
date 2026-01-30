@@ -2,7 +2,7 @@
 
 **AUTO.AE** is the premier automotive marketplace for the **Gulf Cooperation Council (GCC)** region, designed to make buying, selling, and renting vehicles safe, transparent, and efficient.
 
-Whether you are looking for a **trusted** used car, a luxury rental, or an exclusive VIP license plate, AUTO.AE connects you with trusted sellers and [showrooms](https://auto.ae/showroom/) across the UAE and beyond.
+Whether you are looking for a **trusted** used car, a luxury rental, or an exclusive VIP license plate, AUTO.AE connects you with trusted sellers and [showrooms](https://auto.ae/showrooms/all/) across the UAE and beyond.
 
 ---
 
@@ -89,7 +89,7 @@ Experience the full power of AUTO.AE on your phone.
 *   **[Buy a Car](https://auto.ae/sale/car/all/):** [https://auto.ae/sale](https://auto.ae/sale)
 *   **[Rent a Car](https://auto.ae/rent/car/):** [https://auto.ae/rent](https://auto.ae/rent)
 *   **Car Plates:** [https://auto.ae/vrp](https://auto.ae/vrp)
-*   **Blog:** [https://auto.ae/blog](https://auto.ae/blog)
+*   **Blog:** [https://auto.ae/blog/car/](https://auto.ae/blog/car/)
 
 <div align="center">
 

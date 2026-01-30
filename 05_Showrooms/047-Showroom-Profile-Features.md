@@ -1,4 +1,4 @@
-# 🏢 [Showrooms](https://auto.ae/showroom/) – Showroom Profile Features
+# 🏢 [Showrooms](https://auto.ae/showrooms/all/) – Showroom Profile Features
 
 ## Overview
 
@@ -54,7 +54,7 @@ The profile header displays the dealer's logo and quick contact buttons.
 
 ## Common mistakes
 
-- **Visiting without calling**: [Showrooms](https://auto.ae/showroom/) might move or be renovating. Always call the number on the profile first.
+- **Visiting without calling**: [Showrooms](https://auto.ae/showrooms/all/) might move or be renovating. Always call the number on the profile first.
 - **Assuming stock is 100% accurate**: Popular cars sell fast. The list might have a 24-hour delay.
 
 ## Useful links

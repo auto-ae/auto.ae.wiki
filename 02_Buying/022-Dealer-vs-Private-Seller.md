@@ -2,7 +2,7 @@
 
 ## Overview
 
-On AUTO.AE, you can buy cars from two main types of sellers: Private Individuals and Professional Dealers ([Showrooms](https://auto.ae/showroom/)). Understanding the pros and cons of each helps you decide where to look for your next car.
+On AUTO.AE, you can buy cars from two main types of sellers: Private Individuals and Professional Dealers ([Showrooms](https://auto.ae/showrooms/all/)). Understanding the pros and cons of each helps you decide where to look for your next car.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -72,7 +72,7 @@ Dealer profiles are comprehensive, showing location and total ads, while private
 
 ## Useful links
 
-- [Browse Showrooms](https://auto.ae/[showrooms](https://auto.ae/showroom/)/)
+- [Browse Showrooms](https://auto.ae/showrooms/all/)
 - [Private Listings](https://auto.ae/sale/car/all/)
 
 ## Related pages

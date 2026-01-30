@@ -1,4 +1,4 @@
-# 🏢 [Showrooms](https://auto.ae/showroom/) – Contacting Dealerships
+# 🏢 [Showrooms](https://auto.ae/showrooms/all/) – Contacting Dealerships
 
 ## Overview
 
@@ -57,7 +57,7 @@ The contact buttons are prominent on every dealer listing.
 
 ## Useful links
 
-- [Dealer Directory](https://auto.ae/[showrooms](https://auto.ae/showroom/)/)
+- [Dealer Directory](https://auto.ae/showrooms/all/)
 
 ## Related pages
 
