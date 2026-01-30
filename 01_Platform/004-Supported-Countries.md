@@ -33,17 +33,17 @@ AUTO.AE operates across 9 countries, including the entire GCC region (UAE, KSA, 
 ### Changing Country View
 1. **Go to Filters**: Open the search page.
 2. **Select Country**: Choose from the list (e.g., Saudi Arabia, Oman, UAE).
-3. **Currencies Update**: Prices will automatically display in the local currency or your preferred currency if selected.
+3. **Check Currency**: Note that selecting a country does **not** automatically change the currency. You must manually select your preferred currency (e.g., AED, USD, SAR) from the top header near the search bar.
 
 ## Visual example
 
-The platform tailors listings to the local market.
+Select your region using the country codes (e.g., AE, SA, KW).
 
 <div align="center">
 
-![AUTO.AE Country Selection](images/country_list.png)
+![AUTO.AE Country Filter List](../images/country_filter_list.png)
 
-<p><em>Figure 1: AUTO.AE Country Selection</em></p>
+<p><em>Figure 1: Country Selection Menu showing Regional Codes</em></p>
 
 </div>
 

@@ -36,6 +36,11 @@ While both the AUTO.AE website and mobile app allow you to buy and sell, they ar
 1. **Chatting**: The instant messenger experience is far superior on the app.
 2. **Uploading**: Taking photos of your car and uploading them directly from your gallery is seamless.
 
+### Perfect Synchronization
+The App and Website work in tandem:
+- **On the go**: Scroll through the feed while in a taxi, "Favorite" interesting cars, or start a draft of your own ad.
+- **At home**: Open your laptop to see those same favorites on a big screen, compare them side-by-side in detailed tabs, or finish writing a long description for your ad.
+
 ## Visual example
 
 The App offers a streamlined interface for on-the-go usage.

@@ -27,23 +27,26 @@ AUTO.AE displays vehicle prices in the local currency of the listing's country. 
 | **AED** | The currency code for Dirhams. |
 | **Fixed vs. Negotiable** | The price displayed is the seller's asking price. It is usually open to negotiation unless stated otherwise. |
 | **VAT** | Value Added Tax. Dealers typically include VAT in the final price, while private sellers do not charge VAT. |
+| **Price on Request** | Exclusive to Showrooms. Used for high-end cars where the price is not public. |
 
 ## Step-by-step guide
 
 1. **View Listing**: Browse the search results.
-2. **Check Price Tag**: The price is displayed prominently (e.g., **125,000 AED**).
+2. **Check Price Tag**: prices are displayed as **125,000 AED** or **Ask for Price**.
 3. **Filter**: You can use the "Price from" and "Price to" filters to set a budget in your preferred currency.
-4. **Change Currencies**: In the header settings, you can toggle between **AED**, **SAR**, **KWD**, **QAR**, **BHD**, **OMR**, **EGP**, **USD**, **EUR**, **GBP**, **JPY**, **RUB**, and others to see prices in a familiar format.
+4. **Change Currencies**: In the header settings, you can toggle between **AED**, **SAR**, **KWD**, and others.
 
 ## Visual example
 
-Prices are clearly marked in AED on every card.
+Showrooms can display clear pricing or "Submit Offer" / "Ask for Price" for exclusive stock.
 
 <div align="center">
 
-![AUTO.AE Currencies Selection Menu](images/currency_list.png)
+![AUTO.AE Fixed Price Listing](../images/listing_price_fixed.png)
+<p><em>Figure 1: Standard Listing with Fixed Price (155,000 AED)</em></p>
 
-<p><em>Figure 1: AUTO.AE Currencies Selection Menu</em></p>
+![AUTO.AE Ask Price Listing](../images/listing_price_request.png)
+<p><em>Figure 2: Exclusive Listing (Ask For Price)</em></p>
 
 </div>
 

@@ -30,7 +30,7 @@ AUTO.AE offers a feature-rich mobile application for iOS, Android, and Huawei de
 
 ## Step-by-step guide
 
-13. Visit the Store:
+1. Visit the Store:
    - iOS: Click **OpenApp Store**
    - Android: Click **OpenPlay Store**
    - Huawei: Click **OpenAppGallery**
@@ -40,22 +40,12 @@ AUTO.AE offers a feature-rich mobile application for iOS, Android, and Huawei de
 
 ## Visual example
 
-The app is available on all major app stores.
+The app provides a seamless browsing experience optimized for mobile screens.
 
 <div align="center">
 
-![AUTO.AE on Apple App Store](images/apple_app_store.png)
-<p><em>Figure 1: AUTO.AE on Apple App Store</em></p>
-
-<br>
-
-![AUTO.AE on Google Play Store](images/google_play_store.png)
-<p><em>Figure 2: AUTO.AE on Google Play Store</em></p>
-
-<br>
-
-![AUTO.AE on Huawei AppGallery](images/app_gallery_store.png)
-<p><em>Figure 3: AUTO.AE on Huawei AppGallery</em></p>
+![AUTO.AE Mobile App Interface](../images/mobile_app_search.png)
+<p><em>Figure 1: AUTO.AE Mobile App Search Interface</em></p>
 
 </div>
 

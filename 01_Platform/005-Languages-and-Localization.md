@@ -2,7 +2,7 @@
 
 ## Overview
 
-AUTO.AE is a fully bilingual platform, offering native support for both English and Arabic. This ensures that users across the GCC can navigate, search, and communicate in their preferred language. The interface, including menus, filters, and notifications, fully adapts to the selected language.
+5. AUTO.AE is a multilingual platform, offering native support for **3 languages** (English, Arabic, and French) with more coming soon. This ensures that users across the GCC can navigate, search, and communicate in their preferred language. The interface, including menus, filters, and notifications, fully adapts to the selected language.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -38,13 +38,15 @@ AUTO.AE is a fully bilingual platform, offering native support for both English 
 
 ## Visual example
 
-The language toggle is located prominently in the header.
+The interface fully adapts to the selected language, including layout direction (RTL for Arabic).
 
 <div align="center">
 
-![AUTO.AE Header showing EN Toggle](images/homepage_header.png)
+![AUTO.AE English Listing Interface](../images/listing_showroom_dealer.png)
+<p><em>Figure 1: Listing in English (LTR)</em></p>
 
-<p><em>Figure 1: AUTO.AE Header showing EN Toggle</em></p>
+![AUTO.AE Arabic Listing Interface](../images/listing_price_fixed.png)
+<p><em>Figure 2: Listing in Arabic (RTL) - Note the flipped layout and translated labels</em></p>
 
 </div>
 

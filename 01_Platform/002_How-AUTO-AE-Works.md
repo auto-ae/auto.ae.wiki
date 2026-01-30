@@ -27,13 +27,13 @@ This page explains the mechanics of the platform:
 | :--- | :--- |
 | **Direct Connection** | AUTO.AE allows you to call, WhatsApp, or Chat with the seller directly; there is no middleman agent taking a commission on the connection. |
 | **Filters** | Tools to narrow down results by Make, Model, Year, Price, and Mileage. |
-| **Trust Signals** | Accounts or listings that have submitted additional documentation (e.g., dealer license) or have a solid history. |
+| **Trust Signals** | Accounts or listings that have a solid history on the platform. |
 
 ## Step-by-step guide
 
 ### For Buyers & Renters
 1. **Search**: Enter the parameters of the car you need (e.g., "SUV in Dubai").
-2. **Filter**: Use the side menu to select specific features like "Leather Seats" or "Sunroof".
+2. **Filter**: Use the filters to select specific parameters like Make, Model, or Price.
 3. **Compare**: View multiple mockups and listing details.
 4. **Contact**: Click the "Call", "WhatsApp" or "Chat" button to speak with the owner immediately. Feature: You can also Request a Callback on showroom listings.
 
@@ -48,7 +48,7 @@ The search interface allows precise filtering to find exactly what you need.
 
 <div align="center">
 
-![AUTO.AE Search Interface showing listings and filters](images/search_results_filtered.png)
+![AUTO.AE Search Interface showing listings and filters](../images/search_results_filtered.png)
 
 <p><em>Figure 1: AUTO.AE Search Interface showing listings and filters</em></p>
 
@@ -56,7 +56,7 @@ The search interface allows precise filtering to find exactly what you need.
 
 ## Important tips
 
-- **Use Advanced Filters**: You can filter by very specific criteria like "Apple CarPlay" or "GCC Specs" to save time.
+- **Use Advanced Filters**: You can filter by specific criteria like "Generation" or "Modification" to find exact car specs.
 - **Log In**: Logging in allows you to save "Favorites", add private "Notes" to listings, and use the "Compare" tool. Phone numbers are hidden until you log in.
 - **Verify details**: Always ask the seller for the VIN or history report before visiting.
 

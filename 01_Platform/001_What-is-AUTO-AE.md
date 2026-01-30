@@ -36,7 +36,7 @@ This page introduces the core ecosystem of AUTO.AE:
 To start using AUTO.AE:
 
 1. **Choose your platform**: Visit [https://auto.ae](https://auto.ae) on a browser or download the mobile app for iOS/Android/Huawei.
-2. **Select a service**: On the homepage, choose between "[Buy a Car](https://auto.ae/sale/car/all/)", "[Rent a Car](https://auto.ae/rent/car/)", "Buy a License Plate", "[Showrooms](https://auto.ae/showrooms/all/)", "[Catalog](https://auto.ae/catalog/)", or "Blog".
+2. **Select a service**: On the homepage, choose between "[Buy a Car](https://auto.ae/sale/car/all/)", "[Rent a Car](https://auto.ae/rent/car/)", "Buy a License Plate", "[Showrooms](https://auto.ae/showrooms/all/)", "[Catalog](https://auto.ae/catalog/)", or "[Blog](https://auto.ae/blog/car/)".
 3. **Browse or Search**: Use the search bar or category icons to find specific makes like Toyota, Mercedes-Benz, or Nissan.
 4. **Connect**: Click on a listing to view details and contact the seller via Call, WhatsApp, or in-app Chat.
 
@@ -46,7 +46,7 @@ The homepage provides immediate access to all core sections.
 
 <div align="center">
 
-![AUTO.AE Homepage Interface showing main services](images/homepage_header.png)
+![AUTO.AE Homepage Interface showing main services](../images/header_new.png)
 
 <p><em>Figure 1: AUTO.AE Homepage Interface showing main services</em></p>
 

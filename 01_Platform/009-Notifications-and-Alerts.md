@@ -23,7 +23,8 @@ Staying updated is critical in a fast-moving marketplace. AUTO.AE provides a not
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Push Notifications** | Alerts that appear on your phone lock screen (requires App). |
+| **Push Notifications** | Alerts on your phone for: New posts from followed users, Moderation results (Ad/Review/Post), Promotion renewal errors, Booking status changes, and Replies to comments. |
+| **Saved Search** | Get notified when new cars match your criteria. You can configure this flexibly: **Instant**, **Hourly**, or **Daily**. |
 | **Favorites** | You can "Like" specific cars to save them to your list and monitor their price. |
 
 ## Step-by-step guide

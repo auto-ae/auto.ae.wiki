@@ -34,19 +34,21 @@ The AUTO.AE Marketplace is a hybrid ecosystem that combines the inventory of pro
 ### Identifying Seller Type
 1. **Browse Listings**: Open any car listing.
 2. **Check the Profile**: Look at the seller's name.
-    - If it is a person's name (e.g., "Ahmed"), it is likely a Private Seller.
-    - If it has a logo and company name (e.g., "Elite Motors"), it is a Showroom.
+    - If it is a person's name (e.g., "Ahmed"), it is likely a Private Seller. You can click their name to see all their listings.
+    - If it has a logo and label (e.g., "Showroom"), it is a professional dealer.
 3. **Visit Showroom Page**: Click on the specific Showroom tab to see their full inventory map.
 
 ## Visual example
 
-The [Showrooms](https://auto.ae/showrooms/all/) section gathers all professional dealers in one place.
+Here is how to distinguish between a Private Seller and a Showroom.
 
 <div align="center">
 
-![AUTO.AE Showrooms Section_page.png](images/showrooms_list_page.png)
+![AUTO.AE Private Seller Listing](../images/listing_private_seller.png)
+<p><em>Figure 1: Private Seller (Name: Dimitri, No logo)</em></p>
 
-<p><em>Figure 1: AUTO.AE Showrooms</em></p>
+![AUTO.AE Showroom Listing](../images/listing_showroom_dealer.png)
+<p><em>Figure 2: Showroom Listing (Name: World Center Motors, Logo present)</em></p>
 
 </div>
 
@@ -57,12 +59,12 @@ The [Showrooms](https://auto.ae/showrooms/all/) section gathers all professional
 - **Key Features**:
   - Direct Chat / WhatsApp.
   - "My Ads" dashboard for managing listings.
-- **Notable [Showrooms](https://auto.ae/showrooms/all/)**: PUPIL OF FATE MOTORS, DEIZ.
+- **Notable [Showrooms](https://auto.ae/showrooms/all/)**: PUPIL OF FATE MOTORS.
 
 ## 2. The Rental Marketplace
 
 - **Core Metric**: Daily Rate (Primary filter). Note: Monthly filters are not available, but long-term deals exist.
-- **Participants**: Rental Dealers (Not "Agencies").
+- **Participants**: Rental Dealers.
 - **Key Features**:
   - Clear Deposit requirements.
   - Broad range: From Economy (60 AED/day) to Luxury (3000+ AED/day).
@@ -77,7 +79,7 @@ The [Showrooms](https://auto.ae/showrooms/all/) section gathers all professional
 ## Important tips
 
 - **Compare pricing**: Dealers might be priced higher due to overhead and value-add services (polishing, warranty).
-- **Check reviews**: [Showrooms](https://auto.ae/showrooms/all/) often have established reputations you can verify outside the platform.
+- **Check reviews**: Users can leave reviews for [Showrooms](https://auto.ae/showrooms/all/) directly on the platform. Check the star rating before visiting.
 - **Chats**: Messages are organized by individual chats with sellers.
 - **[[Currencies|006-Currencies-and-Price-Display]]**: Sellers can create listings in SAR, OMR, or AED. The system handles display conversion.
 
