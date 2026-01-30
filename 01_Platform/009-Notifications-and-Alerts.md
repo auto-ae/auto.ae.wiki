@@ -28,11 +28,11 @@ Staying updated is critical in a fast-moving marketplace. AUTO.AE provides a not
 
 ## Step-by-step guide
 
-## Tracking Price Drops
+### Tracking Price Drops
 1. **Favorite a Car**: Click the **Red Heart icon** on the listing photo or details page.
 2. **Monitor**: Go to the **Favorites** tab in your profile to view your saved cars and check for price changes.
 
-## Chat Notifications
+### Chat Notifications
 1. Ensure notifications are enabled in your phone settings for the AUTO.AE app.
 2. You will receive a "ping" whenever a seller or buyer replies.
 

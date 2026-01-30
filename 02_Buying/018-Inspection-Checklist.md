@@ -30,15 +30,15 @@ A thorough inspection is the only way to ensure you are buying a reliable vehicl
 
 ## Step-by-step guide
 
-## 1. Exterior
+### 1. Exterior
 - Walk around the car. Look for mismatching paint shades.
 - Check tires for uneven wear (sign of alignment issues).
 
-## 2. Interior
+### 2. Interior
 - Test every button: Windows, AC, Radio, Sunroof.
 - Check the dashboard for warning lights (Check Engine, ABS).
 
-## 3. Under the Hood
+### 3. Under the Hood
 - Look for oil leaks around the engine block.
 - Check the color of the oil (should not be milky/creamy).
 

@@ -29,12 +29,12 @@ AUTO.AE provides multiple channels for support. Whether you are a user needing h
 
 ## Step-by-step guide
 
-## For General Support
+### For General Support
 1. **Check the FAQ**: Many questions are answered in the Help section.
 2. **Contact via Chat**: Use the profile menu or "Messages" section to find support options.
 3. **Social Media**: AUTO.AE is active on platforms like Instagram and Facebook, where they can sometimes assist with general queries.
 
-## Reporting a Bad Listing
+### Reporting a Bad Listing
 1. Open the suspicious listing.
 2. Click the "Report" or "Complain" button (usually a flag icon or text link).
 3. Select the reason (e.g., "Wrong Price", "Scam").
