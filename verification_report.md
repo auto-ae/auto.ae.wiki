@@ -6,7 +6,6 @@ Auto-generated report comparing specific wiki instructions against scraped websi
 - Instruction mentions **'Choose your platform'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Select a service'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Browse or Search'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Connect'**, but this element was not found on the Home/Search pages.
 
 ### 📄 005-Languages-and-Localization.md
 - Instruction mentions **'Arabic'**, but this element was not found on the Home/Search pages.
@@ -36,10 +35,12 @@ Auto-generated report comparing specific wiki instructions against scraped websi
 ### 📄 011-How-to-Search-Cars-for-Sale.md
 - Instruction mentions **'Refine'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'View Results'**, but this element was not found on the Home/Search pages.
+- Instruction mentions **'Show offers'**, but this element was not found on the Home/Search pages.
 
 ### 📄 012-Filters-Explained.md
 - Instruction mentions **'Select Features'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Apply'**, but this element was not found on the Home/Search pages.
+- Instruction mentions **'Show Results'**, but this element was not found on the Home/Search pages.
+- Instruction mentions **'Show offers'**, but this element was not found on the Home/Search pages.
 
 ### 📄 013-Car-Listing-Page-Overview.md
 - Instruction mentions **'Title'**, but this element was not found on the Home/Search pages.
@@ -89,8 +90,7 @@ Auto-generated report comparing specific wiki instructions against scraped websi
 - Instruction mentions **'Don't buy without RTA Pass'**, but this element was not found on the Home/Search pages.
 
 ### 📄 023-How-Car-Rentals-Work.md
-- Instruction mentions **'Book'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'"Book Now"'**, but this element was not found on the Home/Search pages.
+- Instruction mentions **'Contact'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Delivery'**, but this element was not found on the Home/Search pages.
 
 ### 📄 024-Searching-Rental-Cars.md
@@ -98,9 +98,7 @@ Auto-generated report comparing specific wiki instructions against scraped websi
 - Instruction mentions **'Filter by Class'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Economy'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Standard'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Business'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Sport'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Luxury'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Set Budget'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Browse'**, but this element was not found on the Home/Search pages.
 
@@ -108,8 +106,7 @@ Auto-generated report comparing specific wiki instructions against scraped websi
 - Instruction mentions **'Check Availability'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Review Pricing'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Minimum Age'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Book'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'"Book Now"'**, but this element was not found on the Home/Search pages.
+- Instruction mentions **'Contact'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Read Features'**, but this element was not found on the Home/Search pages.
 
 ### 📄 026-Daily-vs-Monthly-Rentals.md
@@ -151,7 +148,6 @@ Auto-generated report comparing specific wiki instructions against scraped websi
 
 ### 📄 034-Returning-the-Car.md
 - Instruction mentions **'Prepare'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Clean'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Meet'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Sign'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Receipt'**, but this element was not found on the Home/Search pages.
@@ -180,7 +176,6 @@ Auto-generated report comparing specific wiki instructions against scraped websi
 
 ### 📄 040-Selling-Your-Plate.md
 - Instruction mentions **'Get the Certificate'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Post Ad'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Negotiate'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Transfer'**, but this element was not found on the Home/Search pages.
 
@@ -210,9 +205,6 @@ Auto-generated report comparing specific wiki instructions against scraped websi
 ### 📄 046-Finding-Dealers.md
 - Instruction mentions **'Select Region'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Filter by Type'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Cars for Sale'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Advanced'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Credit available'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Rating'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Number of ads'**, but this element was not found on the Home/Search pages.
 
@@ -292,9 +284,7 @@ Auto-generated report comparing specific wiki instructions against scraped websi
 - Instruction mentions **'Complete Fields'**, but this element was not found on the Home/Search pages.
 
 ### 📄 066-Taking-the-Perfect-Photo.md
-- Instruction mentions **'Clean'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Location'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Lighting'**, but this element was not found on the Home/Search pages.
 
 ### 📄 067-Writing-a-Selling-Description.md
 - Instruction mentions **'Headline'**, but this element was not found on the Home/Search pages.
@@ -310,11 +300,9 @@ Auto-generated report comparing specific wiki instructions against scraped websi
 
 ### 📄 070-Common-Rejection-Reasons-Moderation.md
 - Instruction mentions **'Check Notification'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Edit'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Resubmit'**, but this element was not found on the Home/Search pages.
 
 ### 📄 071-Featured-vs-Standard-Ads.md
-- Instruction mentions **'Create Ad'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Select Package'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Pay'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Boost'**, but this element was not found on the Home/Search pages.
@@ -325,7 +313,6 @@ Auto-generated report comparing specific wiki instructions against scraped websi
 
 ### 📄 073-Managing-Active-Ads.md
 - Instruction mentions **'Login'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Edit'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Delete/Sold'**, but this element was not found on the Home/Search pages.
 
 ### 📄 074-Safety-for-Sellers.md
@@ -353,7 +340,6 @@ Auto-generated report comparing specific wiki instructions against scraped websi
 
 ### 📄 079-Privacy-Policy-Highlights.md
 - Instruction mentions **'Access'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Review'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Delete'**, but this element was not found on the Home/Search pages.
 
 ### 📄 080-Dealing-with-Disputes.md

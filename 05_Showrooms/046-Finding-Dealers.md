@@ -30,10 +30,11 @@ If you prefer to browse cars physically, the best way is to visit a showroom hub
 
 ## Step-by-step guide
 
-1. **Select Region**: Filter by "Emirate" (e.g. Dubai, Sharjah) to see only local dealers.
-2. **Filter by Type**: Use the "Advert type" filter to choose between **Cars for Sale**, **License Plates**, or **Cars for Rent**.
-3. **Advanced**: Use "Additional" to filter for features like **Credit available**.
-4. **Sort**: Use the sort menu to organize by **Rating**, **Number of ads**, or Default.
+1. **Go to Showrooms**: Click on the "Showrooms" tab in the navigation.
+2. **Country, city**: Use this filter to find dealers near you (e.g., Dubai, Abu Dhabi).
+3. **Advert type**: Choose between "Cars for Sale", "Cars for Rent", or "License Plates".
+4. **Advanced**: Use "Additional" to filter for features like **Credit available**.
+5. **Sort**: Use the sort menu to organize by **Rating**, **Number of ads**, or Default.
 
 ## Visual example
 

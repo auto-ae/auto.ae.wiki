@@ -32,10 +32,10 @@ Finding the perfect plate requires specific filters. You can search by specific 
 
 ## Step-by-step guide
 
-1. **Go to VIP Section**: Click "Buy a License Plate" in the header.
-2. **Select Emirate**: Choose the Emirate where your car is registered (or where you plan to open a file).
-3. **Set Budget**: Prices vary wildly. Set a max price to filter out million-dirham plates.
-4. **Browse Designs**: Look at the different plate styles available.
+1. **Go to Plates**: Click "Buy a License Plate" in the menu.
+2. **Filter by Region**: Use **Country, city** to select the specific Emirate (e.g. Dubai).
+3. **Filter by Number**: Use **Number of digits** (e.g. 2-digit, 3-digit) or **Type** to find specific plates.
+4. **Browse**: Click **Show offers** to see the list of available numbers.
 
 ## Visual example
 
