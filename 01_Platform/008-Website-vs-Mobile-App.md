@@ -42,7 +42,7 @@ The App offers a streamlined interface for on-the-go usage.
 
 <div align="center">
 
-![AUTO.AE App Interface](images/app_download.png)
+![AUTO.AE App Interface](images/mobile_app_interface.png)
 
 <p><em>Figure 1: AUTO.AE App Interface</em></p>
 
