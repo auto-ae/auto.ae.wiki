@@ -29,9 +29,9 @@ Navigating the [catalog](https://auto.ae/catalog/) is intuitive. You drill down 
 
 ## Step-by-step guide
 
-1. **Select Brand**: Click on "Toyota" from the grid.
-2. **Select Model**: Choose "Land Cruiser" from the list or "Models by popularity".
-3. **Select Year**: Pick the specific generation (e.g., "300 Series (2021 - Now)").
+1. Select Brand: Click on "Toyota" from the grid.
+2. Select Model: Choose "Land Cruiser" from the list or "Models by popularity".
+3. Select Year: Pick the specific generation (e.g., "300 Series (2021 - Now)").
 
 ## Visual example
 

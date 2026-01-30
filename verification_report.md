@@ -26,31 +26,14 @@ Auto-generated report comparing specific wiki instructions against scraped websi
 - Instruction mentions **'JPY'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'RUB'**, but this element was not found on the Home/Search pages.
 
-### 📄 007-AUTO-AE-Mobile-Apps-Overview.md
-- Instruction mentions **'iOS'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Android'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Huawei'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Log In'**, but this element was not found on the Home/Search pages.
-
 ### 📄 011-How-to-Search-Cars-for-Sale.md
 - Instruction mentions **'Refine'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'View Results'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Show offers'**, but this element was not found on the Home/Search pages.
-
-### 📄 012-Filters-Explained.md
-- Instruction mentions **'Select Features'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Show Results'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Show offers'**, but this element was not found on the Home/Search pages.
 
 ### 📄 013-Car-Listing-Page-Overview.md
-- Instruction mentions **'Title'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Details'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'GCC Specs'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Import'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Mileage'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Crown Icon'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'"Ask For Price"'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Financials'**, but this element was not found on the Home/Search pages.
 
 ### 📄 014-How-to-Contact-a-Seller.md
 - Instruction mentions **'Choose Method'**, but this element was not found on the Home/Search pages.
@@ -133,7 +116,6 @@ Auto-generated report comparing specific wiki instructions against scraped websi
 
 ### 📄 031-Fuel-Policies.md
 - Instruction mentions **'Check on Pickup'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Ask Fuel Type'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Refuel'**, but this element was not found on the Home/Search pages.
 
 ### 📄 032-Mileage-Limits-Explained.md
@@ -155,11 +137,6 @@ Auto-generated report comparing specific wiki instructions against scraped websi
 ### 📄 035-Understanding-VIP-Numbers.md
 - Instruction mentions **'Check the Emirate'**, but this element was not found on the Home/Search pages.
 
-### 📄 036-Searching-for-VIP-Plates.md
-- Instruction mentions **'Select Emirate'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Set Budget'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Browse Designs'**, but this element was not found on the Home/Search pages.
-
 ### 📄 037-Plate-Listing-Details.md
 - Instruction mentions **'Check the Graphic'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Contact Options'**, but this element was not found on the Home/Search pages.
@@ -169,7 +146,6 @@ Auto-generated report comparing specific wiki instructions against scraped websi
 - Instruction mentions **'Compare'**, but this element was not found on the Home/Search pages.
 
 ### 📄 039-Buying-a-Plate.md
-- Instruction mentions **'Find a Number'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Verify'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Meet'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Transfer'**, but this element was not found on the Home/Search pages.
@@ -203,10 +179,7 @@ Auto-generated report comparing specific wiki instructions against scraped websi
 - Instruction mentions **'Check Details'**, but this element was not found on the Home/Search pages.
 
 ### 📄 046-Finding-Dealers.md
-- Instruction mentions **'Select Region'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Filter by Type'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Rating'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Number of ads'**, but this element was not found on the Home/Search pages.
 
 ### 📄 047-Showroom-Profile-Features.md
 - Instruction mentions **'Find Link'**, but this element was not found on the Home/Search pages.
@@ -244,10 +217,6 @@ Auto-generated report comparing specific wiki instructions against scraped websi
 ### 📄 055-Catalog-Overview.md
 - Instruction mentions **'Access'**, but this element was not found on the Home/Search pages.
 - Instruction mentions **'Browse'**, but this element was not found on the Home/Search pages.
-
-### 📄 056-Browsing-Brands-and-Models.md
-- Instruction mentions **'Select Brand'**, but this element was not found on the Home/Search pages.
-- Instruction mentions **'Select Year'**, but this element was not found on the Home/Search pages.
 
 ### 📄 057-Understanding-Generations.md
 - Instruction mentions **'Trims'**, but this element was not found on the Home/Search pages.
@@ -399,4 +368,4 @@ Auto-generated report comparing specific wiki instructions against scraped websi
 - Instruction mentions **'Stuck?'**, but this element was not found on the Home/Search pages.
 
 
-Found issues in 83 files.
+Found issues in 79 files.

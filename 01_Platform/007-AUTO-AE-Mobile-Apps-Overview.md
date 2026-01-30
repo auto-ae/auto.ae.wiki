@@ -30,13 +30,13 @@ AUTO.AE offers a feature-rich mobile application for iOS, Android, and Huawei de
 
 ## Step-by-step guide
 
-13. **Visit the Store**:
-   - **iOS**: Apple App Store
-   - **Android**: Google Play Store
-   - **Huawei**: AppGallery
-4. **Search**: Type "AUTO.AE" in the search bar.
-5. **Install**: Tap "Get" or "Install". The app is free.
-6. **Log In**: Use your mobile number to sync with your web account.
+13. Visit the Store:
+   - iOS: Click **OpenApp Store**
+   - Android: Click **OpenPlay Store**
+   - Huawei: Click **OpenAppGallery**
+4. Search: Type "AUTO.AE" in the search bar.
+5. Install: Tap "Get" or "Install". The app is free.
+6. Log In: Use your mobile number to sync with your web account.
 
 ## Visual example
 

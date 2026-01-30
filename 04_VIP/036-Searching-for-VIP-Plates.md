@@ -32,10 +32,10 @@ Finding the perfect plate requires specific filters. You can search by specific 
 
 ## Step-by-step guide
 
-1. **Go to Plates**: Click "Buy a License Plate" in the menu.
-2. **Filter by Region**: Use **Country, city** to select the specific Emirate (e.g. Dubai).
-3. **Filter by Number**: Use **Number of digits** (e.g. 2-digit, 3-digit) or **Type** to find specific plates.
-4. **Browse**: Click **Show offers** to see the list of available numbers.
+1. Go to Plates: Click "Buy a License Plate" in the menu.
+2. Filter by Region: Use **Country, city** to select the specific Emirate (e.g. Dubai).
+3. Filter by Number: Use **Number of digits** (e.g. 2-digit, 3-digit) or **Type** to find specific plates.
+4. Browse: Click **Show offers** to see the list of available numbers.
 
 ## Visual example
 

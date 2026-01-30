@@ -27,20 +27,20 @@ The listing page contains all the critical information about a specific car. It 
 | **Specs Breakdown** | A table showing Engine, Transmission, Color, and Trim. |
 | **VIN (Vehicle Identification Number)** | A 17-character unique code used to check the car's history. |
 | **Price History** | A green arrow or indicator showing if the price has dropped (e.g., `- 2,000 AED`). |
-| **Contact Buttons** | Direct options to **Call Now**, **WhatsApp**, or Request a **Callback**. |
-| **Location Map** | A map view showing the showroom location (e.g., "Alo Cars"). |
+| Contact Buttons | Direct options to **Call Now**, **WhatsApp**, or Request a **Callback**. |
+| Location Map | A map view showing the showroom location (e.g., "Alo Cars"). |
 
 ## Step-by-step guide
 
-1. **Title**: Check the exact Year, Make, Model, and Trim (e.g., "Toyota Land Cruiser GXR 2022").
-2. **Photos**: Scroll through the gallery. Look for interior shots and dashboard photos.
-3. **Details**:
+1. Title: Check the exact Year, Make, Model, and Trim (e.g., "Toyota Land Cruiser GXR 2022").
+2. Photos: Scroll through the gallery. Look for interior shots and dashboard photos.
+3. Details:
    - Check **GCC Specs** vs **Import**.
-   - Verify **Mileage** (in km) and look for the **Crown Icon** (indicating a promoted or premium listing).
-   - *Note*: Some high-end cars might show **"Ask For Price"** instead of a number. Click it to query the seller.
-4. **Tools**: Use the **"Add to comparison"** button to compare specs with other cars.
-5. **Financials**: Check the **Price History** arrow or Loan Calculator.
-5. **Description**: Read the seller's text for details on modifications, accidents, or service history.
+   - Verify **Mileage** (in km) and look for the Crown Icon (indicating a promoted or premium listing).
+   - *Note*: Some high-end cars might show "Ask For Price" instead of a number. Click it to query the seller.
+4. Tools: Use the **"Add to comparison"** button to compare specs with other cars.
+5. Financials: Check the **Price History** arrow or Loan Calculator.
+5. Description: Read the seller's text for details on modifications, accidents, or service history.
 
 ## Visual example
 
