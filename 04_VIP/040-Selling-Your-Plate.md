@@ -40,9 +40,13 @@ Sellers can upload a graphic of the plate design to attract more buyers.
 
 <div align="center">
 
-!AUTO.AE Sell Page
+<div align="center">
 
-<p><em>Figure 1: AUTO.AE Sell Page</em></p>
+![AUTO.AE Sell Plate Design](images/sell_plate_design_form.png)
+
+<p><em>Figure 1: Design your Plate tile (Select Emirate, Code, and Number)</em></p>
+
+</div>
 
 </div>
 
