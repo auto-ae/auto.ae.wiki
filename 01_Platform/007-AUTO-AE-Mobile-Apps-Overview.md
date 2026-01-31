@@ -44,7 +44,7 @@ The app provides a seamless browsing experience optimized for mobile screens.
 
 <div align="center">
 
-![AUTO.AE Mobile App Interface](../images/mobile_app_search.png)
+![AUTO.AE Mobile App Interface](images/mobile_app_search.png)
 <p><em>Figure 1: AUTO.AE Mobile App Search Interface</em></p>
 
 </div>

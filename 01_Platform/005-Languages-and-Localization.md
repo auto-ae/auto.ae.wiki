@@ -42,10 +42,10 @@ The interface fully adapts to the selected language, including layout direction 
 
 <div align="center">
 
-![AUTO.AE English Listing Interface](../images/listing_showroom_dealer.png)
+![AUTO.AE English Listing Interface](images/listing_showroom_dealer.png)
 <p><em>Figure 1: Listing in English (LTR)</em></p>
 
-![AUTO.AE Arabic Listing Interface](../images/listing_price_fixed.png)
+![AUTO.AE Arabic Listing Interface](images/listing_price_fixed.png)
 <p><em>Figure 2: Listing in Arabic (RTL) - Note the flipped layout and translated labels</em></p>
 
 </div>
