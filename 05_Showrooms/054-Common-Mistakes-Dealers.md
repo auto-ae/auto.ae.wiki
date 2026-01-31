@@ -39,9 +39,13 @@ A clean profile has only active, priced cars.
 
 <div align="center">
 
-![AUTO.AE Showroom Profile](images/showrooms_list_page.png)
+<div align="center">
 
-<p><em>Figure 1: AUTO.AE Showroom Profile</em></p>
+![AUTO.AE Ghost Listing Example](../images/showroom_old_listing_example.png)
+
+<p><em>Figure 1: Avoid "Ghost Listings" - remove ads for cars that were sold months ago</em></p>
+
+</div>
 
 </div>
 
