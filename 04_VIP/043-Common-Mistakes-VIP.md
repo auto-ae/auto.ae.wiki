@@ -29,7 +29,7 @@ The VIP plate market is high-stakes. A mistake here doesn't just mean a bad expe
 
 ## Step-by-step guide
 
-1. **Don't Trust Screenshots**: Sellers can Photoshop certificates. Always verify the certificate number on the RTA website or app before paying.
+1. **Request the Certificate**: The certificate is not public on the listing. Ask the seller to send a copy via Chat or WhatsApp.
 2. **Don't Pay "Booking Fees"**: Scammers often ask for a 500 AED deposit to "hold" the plate. legitimate sellers meet at the RTA.
 3. **Check Transferability**: Ensure the plate doesn't have a "Block" status (e.g., from a court order).
 
@@ -39,9 +39,9 @@ Always verify the exact Code and Number on the official listing.
 
 <div align="center">
 
-![AUTO.AE VIP Listing](images/vip_listing_page.png)
+![AUTO.AE Contact Seller](images/vip_dealer_chat.png)
 
-<p><em>Figure 1: AUTO.AE VIP Listing</em></p>
+<p><em>Figure 1: Use Chat to request the Ownership Certificate from the dealer</em></p>
 
 </div>
 

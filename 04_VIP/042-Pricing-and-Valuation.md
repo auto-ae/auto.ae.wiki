@@ -40,9 +40,13 @@ Compare prices of similar numbers in the search results to gauge value.
 
 <div align="center">
 
-![AUTO.AE VIP Search](images/vip_listing_page.png)
+<div align="center">
 
-<p><em>Figure 1: AUTO.AE VIP Search</em></p>
+![AUTO.AE Similar Ads Pricing](../images/vip_similar_ads_pricing.png)
+
+<p><em>Figure 1: Compare prices of similar plates in the "Similar Ads" section</em></p>
+
+</div>
 
 </div>
 

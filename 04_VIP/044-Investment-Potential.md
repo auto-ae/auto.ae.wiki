@@ -40,9 +40,13 @@ High-value plates listed on AUTO.AE often show stable or increasing asking price
 
 <div align="center">
 
-![AUTO.AE VIP Search](images/vip_listing_page.png)
+<div align="center">
 
-<p><em>Figure 1: AUTO.AE VIP Search</em></p>
+![AUTO.AE High Value Plate](images/vip_high_value_plate.png)
+
+<p><em>Figure 1: High-value "Blue Chip" plates (e.g., 3-digit) hold significant value</em></p>
+
+</div>
 
 </div>
 
