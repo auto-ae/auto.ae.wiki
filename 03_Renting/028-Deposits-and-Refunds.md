@@ -41,9 +41,15 @@ The blocked amount varies by car class (Economy vs Luxury).
 
 <div align="center">
 
-![AUTO.AE Rental Conditions](images/rental_listing_page.png)
+<div align="center">
 
-<p><em>Figure 1: AUTO.AE Rental Conditions</em></p>
+![AUTO.AE Booking & Deposit](images/rental_booking_deposit.png)
+<p><em>Figure 1: Security Deposit is clearly shown before booking</em></p>
+
+![AUTO.AE Rental Conditions](images/rental_conditions.png)
+<p><em>Figure 2: Payment Methods and Deposit terms</em></p>
+
+</div>
 
 </div>
 

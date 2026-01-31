@@ -41,9 +41,15 @@ Terms regarding insurance are often detailed in the description.
 
 <div align="center">
 
-![AUTO.AE Rental Listing](images/rental_listing_page.png)
+<div align="center">
 
-<p><em>Figure 1: AUTO.AE Rental Listing</em></p>
+![AUTO.AE Booking & Deposit](images/rental_booking_deposit.png)
+<p><em>Figure 1: Booking Block showing Security Deposit amount</em></p>
+
+![AUTO.AE Rental Conditions](images/rental_conditions.png)
+<p><em>Figure 2: Rental Conditions (Age, Docs, Payment Methods)</em></p>
+
+</div>
 
 </div>
 
