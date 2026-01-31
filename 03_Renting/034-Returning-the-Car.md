@@ -41,9 +41,9 @@ Coordinate the return time via the "Messages" or WhatsApp.
 
 <div align="center">
 
-!AUTO.AE Messages
+![AUTO.AE Messages](images/chat_negotiation_chips.png)
 
-<p><em>Figure 1: AUTO.AE Messages</em></p>
+<p><em>Figure 1: Coordinate the return time via Chat</em></p>
 
 </div>
 
