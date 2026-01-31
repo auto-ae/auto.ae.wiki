@@ -30,7 +30,7 @@ The Vehicle Identification Number (VIN) is the car's fingerprint. Checking the V
 
 ## Step-by-step guide
 
-1. **Find VIN on Platform**: Look at the "Details" table on the listing page.
+1. **Request VIN**: The VIN is not shown publicly on the listing. Use the **Chat** or **WhatsApp** button to ask the seller for it.
 2. **Physical Check**: Compare it with the VIN on the dashboard or driver's door sticker.
 3. **Run a Report (External)**:
    - Copy the VIN.
@@ -40,13 +40,13 @@ The Vehicle Identification Number (VIN) is the car's fingerprint. Checking the V
 
 ## Visual example
 
-The VIN is often listed under the "Specifications" or "Details" tab. Note that on the main listing card, it might not be immediately visible; you often need to click for more details or contact the seller if it's hidden.
+The VIN is generally **hidden** from the public listing for privacy. You must contact the seller.
 
 <div align="center">
 
-![AUTO.AE Specs and VIN Location](images/listing_details_specs.png)
+![AUTO.AE Contact Buttons](images/listing_contact.png)
 
-<p><em>Figure 1: AUTO.AE Specs and VIN Location</em></p>
+<p><em>Figure 1: Use Contact Buttons to Request VIN</em></p>
 
 </div>
 

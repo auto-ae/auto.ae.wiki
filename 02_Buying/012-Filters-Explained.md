@@ -53,7 +53,7 @@ Filters allow you to target specific specs like "GCC" or "Warranty".
 ## Important tips
 
 - **Check "GCC Specs"**: If you are new to the region, it is safest to filter for GCC Specs to ensure the car handles the heat.
-- **VIN Check**: Use the filter to show only listings with a provided VIN if you plan to do a history check.
+
 
 ## Common mistakes
 

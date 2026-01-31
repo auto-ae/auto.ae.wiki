@@ -43,9 +43,9 @@ Contact buttons are always prominent on the listing.
 
 <div align="center">
 
-![AUTO.AE Contact Options](images/listing_contact_options.png)
+![AUTO.AE Contact Options](../images/listing_contact.png)
 
-<p><em>Figure 1: AUTO.AE Contact Options</em></p>
+<p><em>Figure 1: AUTO.AE Contact Options (Call, WhatsApp, Chat, Callback)</em></p>
 
 </div>
 
