@@ -20,8 +20,8 @@ AUTO.AE is a comprehensive digital automotive marketplace serving the UAE and GC
 This page introduces the core ecosystem of AUTO.AE:
 - Main services offered ([Sale](https://auto.ae/sale/car/all/), [Rent](https://auto.ae/rent/car/), [Plates](https://auto.ae/sale/vrp/))
 - Research tools ([Catalog](https://auto.ae/catalog/), [Blog](https://auto.ae/blog/car/))
-- Platform accessibility (Web & App)
-- Key user roles (Buyer, Seller, Renter)
+- Platform accessibility ([Web](https://auto.ae), [App](https://auto.ae/download/))
+- Key user roles ([Buyer](https://auto.ae/sale/car/all/), [Seller](https://auto.ae/sale/params/), [Renter](https://auto.ae/rent/car/))
 
 ## Key concepts explained
 | Term | Definition |
@@ -46,7 +46,7 @@ The homepage provides immediate access to all core sections.
 
 <div align="center">
 
-![AUTO.AE Homepage Interface showing main services](../images/header_new.png)
+![AUTO.AE Homepage Interface showing main services](images/header_new.png)
 
 <p><em>Figure 1: AUTO.AE Homepage Interface showing main services</em></p>
 
