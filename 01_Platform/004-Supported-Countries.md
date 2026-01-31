@@ -41,7 +41,7 @@ Select your region using the country codes (e.g., AE, SA, KW).
 
 <div align="center">
 
-![AUTO.AE Country Filter List](../images/country_filter_list.png)
+![AUTO.AE Country Filter List](images/country_filter_list.png)
 
 <p><em>Figure 1: Country Selection Menu showing Regional Codes</em></p>
 
