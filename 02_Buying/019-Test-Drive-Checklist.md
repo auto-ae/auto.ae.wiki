@@ -41,9 +41,9 @@ Arrange with the seller to meet in a location that allows for both city and high
 
 <div align="center">
 
-![AUTO.AE Contact Seller](images/listing_contact_options.png)
+![AUTO.AE Visual Inspection](images/listing_gallery_view.png)
 
-<p><em>Figure 1: AUTO.AE Contact Seller</em></p>
+<p><em>Figure 1: Visual Inspection is the first step of a Test Drive</em></p>
 
 </div>
 

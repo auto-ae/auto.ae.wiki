@@ -50,7 +50,7 @@ Review the photos in the listing first to spot obvious damage before driving to 
 
 ![AUTO.AE Listing Photos](images/listing_gallery_view.png)
 
-<p><em>Figure 1: AUTO.AE Listing Photos</em></p>
+<p><em>Figure 1: Review all photos (Exterior, Interior) before meeting</em></p>
 
 </div>
 
