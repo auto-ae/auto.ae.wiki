@@ -1,4 +1,4 @@
-# 🏗️ Platform – Website vs [[Mobile App|007-AUTO-AE-Mobile-Apps-Overview]]
+# 🏗️ Platform – Website vs Mobile App
 
 ## Overview
 
