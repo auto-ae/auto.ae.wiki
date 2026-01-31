@@ -56,7 +56,7 @@ The homepage provides immediate access to all core sections.
 
 - **Download the App**: For the best experience with notifications and chat, use the mobile app.
 - **Region specific**: The platform is tailored for the GCC market (UAE, Saudi Arabia, etc.), ensuring relevant listings.
-- **Check the [Catalog](https://auto.ae/catalog/)**: Before buying, use the [Catalog](https://auto.ae/catalog/) section to research car specs and generations.
+- **Check the Catalog**: Before buying, use the [Catalog](https://auto.ae/catalog/) section to research car specs and generations.
 
 ## Common mistakes
 
