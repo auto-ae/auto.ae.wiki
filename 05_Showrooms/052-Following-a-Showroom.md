@@ -40,9 +40,13 @@ The button allows you to build a curated list of trusted sellers.
 
 <div align="center">
 
-![AUTO.AE Showroom Profile](images/showroom_profile_page.png)
+![AUTO.AE Follow Button](images/showroom_follow_button.png)
 
-<p><em>Figure 1: AUTO.AE Showroom Profile</em></p>
+<p><em>Figure 1: Click the "+ Follow" button on the showroom header</em></p>
+
+![AUTO.AE Following State](images/showroom_following_state.png)
+
+<p><em>Figure 2: You are now subscribed to the dealer's updates</em></p>
 
 </div>
 
