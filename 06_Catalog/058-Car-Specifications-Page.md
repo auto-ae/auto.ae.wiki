@@ -44,7 +44,7 @@ Detailed data helps you understand what you are buying.
 
 ![AUTO.AE Specs Categories](images/catalog_specs_categories.png)
 
-<p><em>Figure 1: Browse specifications by category (Dimensions, Engine, Consumption, etc.)</em></p>
+<p><em>Figure 1: Browse specifications by category (Dimensions, Engine, Drive Type, etc.)</em></p>
 
 </div>
 
