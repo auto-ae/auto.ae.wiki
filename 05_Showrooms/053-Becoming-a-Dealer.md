@@ -42,7 +42,7 @@ Registered dealers get a dedicated "My Ads" dashboard with analytics.
 
 <div align="center">
 
-![AUTO.AE Dealer Inventory](../images/showroom_inventory_grid.png)
+![AUTO.AE Dealer Inventory](images/showroom_inventory_grid.png)
 
 <p><em>Figure 1: Registered dealers manage large inventories with premium display features</em></p>
 
