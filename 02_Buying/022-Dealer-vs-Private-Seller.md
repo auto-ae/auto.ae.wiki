@@ -48,13 +48,13 @@ Dealer profiles are comprehensive, showing location and total ads, while private
 
 <div align="center">
 
-![AUTO.AE Dealer Profile](images/showroom_profile_page.png)
+![AUTO.AE Dealer Profile](images/profile_showroom.png)
 
 <p><em>Figure 1: Dealer Profile (Pupil of Fate Motors)</em></p>
 
 <br>
 
-![AUTO.AE Private Seller Profile](images/private_seller_profile.png)
+![AUTO.AE Private Seller Profile](images/profile_private_seller.png)
 
 <p><em>Figure 2: Private Seller Profile (Bulat)</em></p>
 

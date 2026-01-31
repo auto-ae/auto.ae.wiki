@@ -41,7 +41,7 @@ Use the search filters to check if the price is realistic compared to other simi
 
 ![AUTO.AE Search Filters](images/search_results_filtered.png)
 
-<p><em>Figure 1: AUTO.AE Search Filters</em></p>
+<p><em>Figure 1: AUTO.AE Search Filters (Use filters to spot price anomalies)</em></p>
 
 </div>
 
