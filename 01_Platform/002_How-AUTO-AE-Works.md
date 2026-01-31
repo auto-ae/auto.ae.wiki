@@ -39,7 +39,16 @@ This page explains the mechanics of the platform:
 
 ### For Sellers
 1. **Register**: Create an account using your mobile number.
-2. **Sell**: Click **Sell my car**, upload photos, add details (VIN, mileage), and set a price.
+2. **Sell**: Click **Sell my car** and enter your VIN.
+
+    <div align="center">
+    
+    ![AUTO.AE Sell Step 1 VIN](images/sell_step1_vin.png)
+    
+    <p><em>Figure 1b: Step 1 - Enter VIN to auto-fill specs</em></p>
+    
+    </div>
+
 3. **Manage**: Use the "My Ads" section to update prices or mark items as sold.
 
 ## Visual example

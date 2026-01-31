@@ -42,9 +42,9 @@ Select all relevant features to help buyers filter for your car.
 
 <div align="center">
 
-![AUTO.AE Listing Features Selection](images/sell_car_specs.png)
+![AUTO.AE Listing Features Selection](images/sell_step4_photos_features.png)
 
-<p><em>Figure 1: AUTO.AE Listing Features Selection</em></p>
+<p><em>Figure 1: Upload Photos and Select Regional Specs</em></p>
 
 </div>
 
