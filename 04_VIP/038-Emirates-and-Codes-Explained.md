@@ -40,9 +40,18 @@ The color and layout of the plate immediately identify its Emirate.
 
 <div align="center">
 
-![AUTO.AE VIP Search](images/vip_listing_page.png)
+<div align="center">
 
-<p><em>Figure 1: AUTO.AE VIP Search</em></p>
+![AUTO.AE Dubai Private](images/vip_plate_dubai_private.png)
+<p><em>Figure 1: Dubai Private (Code I)</em></p>
+
+![AUTO.AE Dubai Classic](images/vip_plate_dubai_classic.png)
+<p><em>Figure 2: Dubai Classic (Distinctive Yellow Design)</em></p>
+
+![AUTO.AE Abu Dhabi](images/vip_plate_abudhabi_private.png)
+<p><em>Figure 3: Abu Dhabi (Red Band / Category 5)</em></p>
+
+</div>
 
 </div>
 
