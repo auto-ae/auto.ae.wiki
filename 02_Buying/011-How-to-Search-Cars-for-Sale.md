@@ -31,7 +31,7 @@ Finding the right car on AUTO.AE is designed to be intuitive and fast. The platf
 ## Step-by-step guide
 
 1. **Start**: On the homepage, ensure the "[Buy a Car](https://auto.ae/sale/car/all/)" tab is selected.
-2. **Select Make**: Click on a brand logo (e.g., Toyota, Nissan) or use the dropdown "Make" menu.
+2. **Select Make**: Click on a Make logo (e.g., Toyota, Nissan) or use the dropdown "Make" menu.
 3. **Select Model**: Choose the specific model (e.g., Corolla).
 4. **Refine**: Add "Year from" and "Price to" to narrow down the list.
 5. **View Results**: Click the **Show offers** button (e.g., "Show 19,512 offers") to see the matching cars.

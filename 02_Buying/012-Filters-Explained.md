@@ -33,10 +33,10 @@ AUTO.AE provides advanced filters to help buyers sort through thousands of listi
 ## Step-by-step guide
 
 1. **Open Search**: Go to the listings page.
-2. **Basic Filters**: Set your Budget (Price) and Maximum Mileage first.
-3. Open Filters: Click **All filters** or the filter icon.
-4. Select Features: Choose your criteria (Leather, Sunroof, etc.). The number of results will update automatically.
-5. Show Results: Click the **Show offers** button to view the cars.
+2. **Basic Filters**: Set your Make, Model, Budget (Price) and Mileage.
+3. **Seller Type**: Use the toggle buttons to switch between **All**, **Showroom**, or **Private Person**.
+4. **More Filters**: Click **All filters** to select specific features (Regional Specs, Color, etc.).
+5. **Show Results**: Click the **Show offers** button to view the cars.
 
 ## Visual example
 

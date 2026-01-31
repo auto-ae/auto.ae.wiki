@@ -40,7 +40,7 @@ On AUTO.AE, you can buy cars from two main types of sellers: Private Individuals
 1. **Check Profile**: Click on the dealer's name to see their full profile.
 2. **Read Reviews**: Scroll down to see the **Star Rating** (e.g., 5.0) and written feedback from other buyers.
 3. **Verify Info**: Check their "Working hours" and "Address" on the map.
-4. **Browse Inventory**: Use the tabs to see "[Buy a Car](https://auto.ae/sale/car/all/)" or "License plate" listings.
+4. **Filter by Seller**: On the main search page, use the **Showroom** vs **Private Person** toggle to filter listed cars by seller type.
 
 ## Visual example
 

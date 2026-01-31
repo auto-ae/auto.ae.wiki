@@ -31,9 +31,10 @@ The financial transaction is the riskiest part of buying a car. Understanding ho
 ## Step-by-step guide
 
 1. **Agree on Price**: Finalize the amount before discussing payment.
-2. **Small Deposit**: If you need time to arrange finance or inspection, pay a small token deposit (e.g., 500-1000 AED).
-3. **Receipt**: Always get a signed receipt for the deposit (photo of ID + handwritten note).
-4. **Final Payment**: Only hand over the full amount AT the testing center (RTA/Tasjeel) right before the transfer.
+2. **Arrange Agreement**: Deposits are handled directly between you and the seller. There is no "Pay Deposit" button on the site.
+3. **Payment Method**: Discuss accepted methods (Cash, Card, or Crypto) in the chat.
+4. **Receipt**: Always get a signed receipt or written confirmation in the chat before transferring any money.
+5. **Final Payment**: Only hand over the full amount AT the testing center (RTA/Tasjeel) right before the transfer.
 
 ## Visual example
 
