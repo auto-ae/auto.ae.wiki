@@ -40,9 +40,13 @@ The map integration is seamless on both mobile and desktop.
 
 <div align="center">
 
-![AUTO.AE Showroom Profile](images/showrooms_list_page.png)
+<div align="center">
 
-<p><em>Figure 1: AUTO.AE Showroom Profile</em></p>
+![AUTO.AE Showroom Location](images/showroom_map_pin.png)
+
+<p><em>Figure 1: Click the address or map pin to navigate directly</em></p>
+
+</div>
 
 </div>
 

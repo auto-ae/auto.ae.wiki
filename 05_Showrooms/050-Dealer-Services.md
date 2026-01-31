@@ -40,9 +40,13 @@ Services are often listed in the "About" section of the profile.
 
 <div align="center">
 
-!AUTO.AE Dealer Services
+<div align="center">
 
-<p><em>Figure 1: AUTO.AE Dealer Services</em></p>
+![AUTO.AE Dealer Services](images/showroom_about_description.png)
+
+<p><em>Figure 1: Check the "About Us" section for details on services and specialties</em></p>
+
+</div>
 
 </div>
 
