@@ -40,9 +40,13 @@ Detailed data helps you understand what you are buying.
 
 <div align="center">
 
-!AUTO.AE Specs_specs_main.png)
+<div align="center">
 
-<p><em>Figure 1: AUTO.AE Specs</em></p>
+![AUTO.AE Specs Categories](images/catalog_specs_categories.png)
+
+<p><em>Figure 1: Browse specifications by category (Dimensions, Engine, Consumption, etc.)</em></p>
+
+</div>
 
 </div>
 

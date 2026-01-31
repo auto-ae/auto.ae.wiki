@@ -40,9 +40,17 @@ The Specs table lists these acronyms clearly.
 
 <div align="center">
 
-!AUTO.AE Specs_specs_engine.png)
+<div align="center">
 
-<p><em>Figure 1: AUTO.AE Specs</em></p>
+![AUTO.AE Specs Analysis](images/catalog_specs_dimensions.png)
+
+<p><em>Figure 1: Engine and Dimension specs allow for precise analysis</em></p>
+
+![AUTO.AE Engine Options](images/catalog_engine_options.png)
+
+<p><em>Figure 2: Example of engine modifications (Diesel vs Petrol, Torque figures)</em></p>
+
+</div>
 
 </div>
 

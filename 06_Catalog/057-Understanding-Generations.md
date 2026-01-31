@@ -39,9 +39,13 @@ The timeline clearly shows how the car evolved over decades.
 
 <div align="center">
 
-!AUTO.AE Car Generations_model_page.png)
+<div align="center">
 
-<p><em>Figure 1: AUTO.AE Car Generations</em></p>
+![AUTO.AE Car Generations](images/catalog_generations_timeline.png)
+
+<p><em>Figure 1: Understanding generations (e.g., 300 Series vs 70 Series) is key to valuation</em></p>
+
+</div>
 
 </div>
 

@@ -40,9 +40,13 @@ A "Full Option" model often includes distinct visual cues like larger alloy whee
 
 <div align="center">
 
-![AUTO.AE Catalog Model Page](images/catalog_model_page.png)
+<div align="center">
 
-<p><em>Figure 1: AUTO.AE Catalog Model Page showing trim options</em></p>
+![AUTO.AE Trims List](images/catalog_trims_list.png)
+
+<p><em>Figure 1: Trims comparison (e.g. GXL vs VXR) showing available offers and price ranges</em></p>
+
+</div>
 
 </div>
 
