@@ -39,9 +39,9 @@ The [Catalog](https://auto.ae/catalog/) home page presents a clean grid of car m
 
 <div align="center">
 
-![AUTO.AE Car Catalog_main_page.png](images/catalog_main_page.png)
+![AUTO.AE Catalog Brands](images/catalog_main_brands.png)
 
-<p><em>Figure 1: AUTO.AE Car Catalog</em></p>
+<p><em>Figure 1: The Catalog provides a comprehensive directory of all major car brands</em></p>
 
 </div>
 

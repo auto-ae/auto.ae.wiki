@@ -39,9 +39,7 @@ Mobile interface is streamlined for one-handed use.
 
 <div align="center">
 
-![AUTO.AE Mobile App](images/app_download.png)
-
-<p><em>Figure 1: AUTO.AE Mobile App</em></p>
+> **Note**: On the mobile app, detailed specifications are integrated directly into the "Buy a Car" listing pages. A standalone Catalog tab is primarily a web feature.
 
 </div>
 
