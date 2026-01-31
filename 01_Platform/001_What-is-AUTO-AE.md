@@ -18,8 +18,8 @@ AUTO.AE is a comprehensive digital automotive marketplace serving the UAE and GC
 ## What this page covers
 
 This page introduces the core ecosystem of AUTO.AE:
-- Main services offered (Sale, Rent, Plates)
-- Research tools ([Catalog](https://auto.ae/catalog/), Blog)
+- Main services offered ([Sale](https://auto.ae/sale/car/all/), [Rent](https://auto.ae/rent/car/), [Plates](https://auto.ae/sale/vrp/))
+- Research tools ([Catalog](https://auto.ae/catalog/), [Blog](https://auto.ae/blog/car/))
 - Platform accessibility (Web & App)
 - Key user roles (Buyer, Seller, Renter)
 
@@ -29,7 +29,7 @@ This page introduces the core ecosystem of AUTO.AE:
 | **Marketplace** | The central hub where users can list and search for vehicles and items. |
 | **Showroom** | A dedicated profile for professional car dealers to display their inventory. |
 | **Car Plates (VRP)** | A unique section for trading prestigious car license plates. |
-| **[Catalog](https://auto.ae/catalog/)** | A detailed database of car specifications and models for research. |
+| **Catalog** | A detailed database of car specifications and models for research. |
 
 ## Step-by-step guide
 
