@@ -42,9 +42,9 @@ Filters allow you to find exact models available for rent.
 
 <div align="center">
 
-![AUTO.AE Rental Filters](images/rental_filter_dates.png)
+![AUTO.AE Rental Filters](images/rental_filters_modal.png)
 
-<p><em>Figure 1: AUTO.AE Rental Filters</em></p>
+<p><em>Figure 1: Rental Filters (Type, Dates, No Deposit)</em></p>
 
 </div>
 
