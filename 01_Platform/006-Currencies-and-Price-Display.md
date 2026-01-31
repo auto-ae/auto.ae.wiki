@@ -42,7 +42,7 @@ Showrooms can display clear pricing or "Submit Offer" / "Ask for Price" for excl
 
 <div align="center">
 
-![AUTO.AE Fixed Price Listing](../images/listing_price_fixed_en.png)
+![AUTO.AE Fixed Price Listing](images/listing_price_fixed_en.png)
 <p><em>Figure 1: Standard Listing with Fixed Price (1,225,000 AED)</em></p>
 
 ![AUTO.AE Ask Price Listing](images/listing_price_request.png)
