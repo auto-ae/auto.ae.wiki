@@ -28,18 +28,23 @@ While both the AUTO.AE website and mobile app allow you to buy and sell, they ar
 
 ## Step-by-step guide
 
-### When to use the Website
-1. **Complicated Searching**: When you want to compare 10 different tabs of cars side-by-side.
-2. **Dealer Management**: For [showrooms](https://auto.ae/showrooms/all/) managing huge inventories, the desktop dashboard is often faster.
+### Why use the Mobile App? (Maximum Convenience)
+The app is designed for speed and on-the-go access.
+- **Convenience**: Scroll through the feed while commuting (e.g., in a taxi) or waiting in line.
+- **Real-time**: Receive instant push notifications for new listings or chat messages.
+- **Easy Uploads**: Snap photos of your car and upload them directly from your gallery without transferring files.
 
-### When to use the App
-1. **Chatting**: The instant messenger experience is far superior on the app.
-2. **Uploading**: Taking photos of your car and uploading them directly from your gallery is seamless.
+### Why use the Website? (Deep Research)
+The website is optimized for detailed tasks and heavy usage.
+- **Comparison**: Open multiple tabs to compare technical specs of 5-10 cars side-by-side.
+- **Content Creation**: It is much easier to type a detailed, high-quality description for your sale ad on a full keyboard.
+- **Big Screen**: View high-resolution photos in full detail to inspect car condition.
 
 ### Perfect Synchronization
-The App and Website work in tandem:
-- **On the go**: Scroll through the feed while in a taxi, "Favorite" interesting cars, or start a draft of your own ad.
-- **At home**: Open your laptop to see those same favorites on a big screen, compare them side-by-side in detailed tabs, or finish writing a long description for your ad.
+Use them together for the best experience:
+1. **Start on Mobile**: Spot a car while browsing in a taxi and hit "Favorite".
+2. **Finish on Web**: Later at home, open your laptop to analyze that favorite listing in detail.
+3. **Drafting Ads**: Create the draft on your phone to upload photos easily, then switch to your laptop to write the perfect description.
 
 ## Visual example
 
