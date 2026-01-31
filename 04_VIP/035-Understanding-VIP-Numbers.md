@@ -24,14 +24,15 @@ In the UAE, car license plates are more than just registration identifiers; they
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Digits** | The fewer digits, the higher the price. |    - 1-Digit: Royalty/Ultra Exclusive (Millions)
-    - 2-Digit: Very High Status (Millions)
-    - 3-Digit: High Status (Hundred thousands)
-    - 4-Digit: Entry Level Luxury (Ten thousands)
-    - 5-Digit: Standard (unless it's a special pattern like 10000)
-| Term | Definition |
-| :--- | :--- |
+| **Digits** | The fewer digits, the higher the price. (e.g. 1-digit is millions, 5-digit is standard). |
 | **Code** | The letter associated with the number. Older codes (like A, B in Dubai) are often more valuable. |
+
+### Digit Valuation
+- **1-Digit**: Royalty/Ultra Exclusive (Millions)
+- **2-Digit**: Very High Status (Millions)
+- **3-Digit**: High Status (Hundred thousands)
+- **4-Digit**: Entry Level Luxury (Ten thousands)
+- **5-Digit**: Standard (unless it's a special pattern like 10000)
 
 ## Step-by-step guide
 
