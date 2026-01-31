@@ -43,7 +43,7 @@ A clean profile has only active, priced cars.
 
 ![AUTO.AE Ghost Listing Example](images/showroom_old_listing_example.png)
 
-<p><em>Figure 1: Avoid "Ghost Listings" - remove ads for cars that were sold months ago</em></p>
+<p><em>Figure 1: Avoid "Ghost Listings" - this car was listed over a year ago and should be removed</em></p>
 
 </div>
 
