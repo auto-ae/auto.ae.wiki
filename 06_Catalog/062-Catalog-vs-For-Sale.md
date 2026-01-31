@@ -39,9 +39,13 @@ The [Catalog](https://auto.ae/catalog/) has "Reviews" and "Specs". The Marketpla
 
 <div align="center">
 
-!AUTO.AE Navigation_main_page.png)
+![AUTO.AE Catalog View](images/catalog_view_example.png)
 
-<p><em>Figure 1: AUTO.AE Navigation</em></p>
+<p><em>Figure 1: The Catalog shows model generations and history - no prices or sellers</em></p>
+
+![AUTO.AE Marketplace View](images/marketplace_view_example.png)
+
+<p><em>Figure 2: The Marketplace shows active listings with Prices and Contact buttons</em></p>
 
 </div>
 
