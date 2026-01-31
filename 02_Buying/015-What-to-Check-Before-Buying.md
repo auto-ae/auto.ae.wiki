@@ -41,9 +41,9 @@ Check the "Details" section for key data points like Specs and Mileage.
 
 <div align="center">
 
-![AUTO.AE Listing Details](images/listing_page.png)
+![AUTO.AE Listing Specifications](images/listing_specs.png)
 
-<p><em>Figure 1: AUTO.AE Listing Details</em></p>
+<p><em>Figure 1: Check Specifications Section carefully (Mileage, Specs, Condition)</em></p>
 
 </div>
 

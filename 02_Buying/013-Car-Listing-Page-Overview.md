@@ -48,9 +48,14 @@ Every listing follows a standard layout for easy reading.
 
 <div align="center">
 
-![AUTO.AE Car Listing Example](images/listing_page.png)
+![AUTO.AE Specifications & Ownership](images/listing_specs.png)
+<p><em>Figure 1: Specifications & Ownership (Key data: Year, Specs, Mileage)</em></p>
 
-<p><em>Figure 1: AUTO.AE Car Listing Example</em></p>
+![AUTO.AE Features & Chat](images/listing_features.png)
+<p><em>Figure 2: Individual Features & Chat Prompts</em></p>
+
+![AUTO.AE Location Map](images/listing_map.png)
+<p><em>Figure 3: Seller Location & Similar Cars</em></p>
 
 </div>
 
