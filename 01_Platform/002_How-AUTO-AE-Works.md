@@ -68,7 +68,7 @@ The search interface allows precise filtering to find exactly what you need.
 ## Useful links
 
 - [Search Cars](https://auto.ae/sale/car/all/)
-- [Post an Ad](https://auto.ae/sale/params/)
+- [Post an Ad](https://auto.ae)
 - [Safety Tips](https://auto.ae/terms_of_use/)
 
 ## Related pages
