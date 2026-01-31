@@ -45,9 +45,9 @@ Use the price of similar cars in the search results to back up your offer.
 
 <div align="center">
 
-![AUTO.AE Search Results](images/search_results_filtered.png)
+![AUTO.AE Quick Reply Chips](images/chat_negotiation_chips.png)
 
-<p><em>Figure 1: AUTO.AE Search Results</em></p>
+<p><em>Figure 1: Quick Reply Chips (Blue Buttons) to start negotiation professionally</em></p>
 
 </div>
 
