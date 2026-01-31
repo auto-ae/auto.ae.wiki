@@ -40,9 +40,9 @@ The car's description often mentions the fuel efficiency or engine type.
 
 <div align="center">
 
-![AUTO.AE Rental Listing](images/rental_listing_page.png)
+![AUTO.AE Fuel Capacity](images/listing_specs_capacity.png)
 
-<p><em>Figure 1: AUTO.AE Rental Listing</em></p>
+<p><em>Figure 1: Check Fuel Tank Capacity in Specifications</em></p>
 
 </div>
 
