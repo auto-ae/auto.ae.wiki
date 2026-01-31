@@ -44,10 +44,10 @@ Here is how to distinguish between a Private Seller and a Showroom.
 
 <div align="center">
 
-![AUTO.AE Private Seller Profile](../images/profile_private_seller.png)
+![AUTO.AE Private Seller Profile](images/profile_private_seller.png)
 <p><em>Figure 1: Private Seller Profile (Ahmad Kattan) - Simple list of ads</em></p>
 
-![AUTO.AE Showroom Profile](../images/profile_showroom.png)
+![AUTO.AE Showroom Profile](images/profile_showroom.png)
 <p><em>Figure 2: Showroom Profile (Pupil of Fate) - Includes Map, Hours, and Branding</em></p>
 
 </div>
