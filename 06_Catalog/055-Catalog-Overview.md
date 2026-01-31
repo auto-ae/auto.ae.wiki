@@ -31,7 +31,7 @@ The AUTO.AE [Catalog](https://auto.ae/catalog/) is a comprehensive encyclopedia 
 
 1. **Access**: Click "[Catalog](https://auto.ae/catalog/)" in the top navigation bar.
 2. **Search**: Use the "Find Make" search bar for a quick lookup (e.g., "Nissan").
-3. **Browse**: Scroll down to see brands grid (Toyota, Mercedes, etc.) or "Models by popularity".
+3. **Browse**: Scroll down to see the "**Models by popularity**" grid or specific brands.
 
 ## Visual example
 

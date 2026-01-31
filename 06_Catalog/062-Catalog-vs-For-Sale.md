@@ -52,7 +52,7 @@ The [Catalog](https://auto.ae/catalog/) has "Reviews" and "Specs". The Marketpla
 ## Important tips
 
 - **Price**: The [Catalog](https://auto.ae/catalog/) shows the "Manufacturer Suggested Retail Price" (MSRP) when new. The Marketplace shows the actual "Market Value" used.
-- **Link**: [Catalog](https://auto.ae/catalog/) pages often have a "See Used Cars" button that shortcuts you to the relevant marketplace search.
+- **Link**: Catalog pages provide direct buttons to **"Buy [Make]"** and **"Rent [Make]"** to jump to relevant listings.
 
 ## Common mistakes
 

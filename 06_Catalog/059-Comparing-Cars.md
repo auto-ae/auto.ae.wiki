@@ -30,10 +30,10 @@ Making the right choice often comes down to comparing the fine details. The AUTO
 
 ## Step-by-step guide
 
-1. **Add to Compare**: While browsing listings or the catalog, click the **Compare Icon** ![Compare Icon](images/catalog_compare_icon.png) on any car card.
-2. **Open List**: Click the **Comparisons** button in the top navigation bar.
-3. **Select Mode**: Choose between **Ads** (for specific listings) or **Models** (for technical specs).
-4. **Analyze**: Scroll down to see rows for Price, Mileage, Specs, and Features.
+1. **Open Comparison Tool**: Click the **Comparisons** button in the top navigation bar (scales icon).
+2. **Select Mode**: Switch the toggle between **Ads** (for listings you added) and **Models**.
+3. **Highlight Differences**: Check the box to hide identical rows and focus on what differs.
+4. **Note**: The "Add to Compare" button is found on "For Sale" listings. Catalog pages may not have a direct compare button.
 
 ## Visual example
 

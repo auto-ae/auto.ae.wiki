@@ -26,7 +26,7 @@ One major advantage of buying from a showroom is the "One-Stop Shop" experience.
 | :--- | :--- |
 | **Bank Finance** | Dealers have relationships with banks (ADCB, ENBD, DIB) and can get your loan approved faster. |
 | **Insurance** | They can print the insurance policy on the spot. |
-| **Registration** | For a fee (e.g., 500 AED), they will take the car to RTA, pass the test, and put the plates on for you. |
+| **Registration** | Some dealers can handle RTA registration for a fee, but this varies. **Always ask** if this service is provided. |
 
 ## Step-by-step guide
 

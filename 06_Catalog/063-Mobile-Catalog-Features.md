@@ -29,9 +29,9 @@ The AUTO.AE mobile app puts the entire car encyclopedia in your pocket. The mobi
 
 ## Step-by-step guide
 
-1. **Open App**: Tap the "[Catalog](https://auto.ae/catalog/)" icon in the bottom bar.
-2. **Search**: Type the model name.
-3. **Compare**: Tap the "+" icon to add it to your mobile comparison list.
+1. **Use Mobile Web**: The Mobile App does **not** currently have a Catalog section. Open **auto.ae** in your mobile browser.
+2. **Search**: Type the model name in the main search bar.
+3. **View Specs**: Specs are shown inside car listings.
 
 ## Visual example
 

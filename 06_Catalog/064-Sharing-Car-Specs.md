@@ -18,8 +18,7 @@ Found the perfect car description? You can share specifications directly from th
 ## What this page covers
 
 - The "Share" button
-- Generating PDF specs
-- Sending via WhatsApp
+- Sending links via WhatsApp
 
 ## Key concepts explained
 | Term | Definition |
@@ -31,7 +30,7 @@ Found the perfect car description? You can share specifications directly from th
 
 1. **Find Car**: Navigate to the specific model page.
 2. **Tap Share**: Look for the familiar "Share" icon (Arrow or Dots).
-3. **Choose App**: Select "WhatsApp" from the system menu.
+3. **Choose App**: Select **WhatsApp**, **Telegram**, or any other app from the system menu.
 4. **Send**: Pick the contact.
 
 ## Visual example

@@ -41,7 +41,7 @@ The contact buttons are prominent on every dealer listing.
 
 ![AUTO.AE Showroom Info Snippet](images/showroom_info_snippet.png)
 
-<p><em>Figure 1: Click "More" to expand the showroom details</em></p>
+<p><em>Figure 1: Click "More" to expand the full description, which often contains additional contact details</em></p>
 
 ![AUTO.AE Showroom Info Popup](images/showroom_info_popup.png)
 
