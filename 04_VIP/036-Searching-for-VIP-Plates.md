@@ -34,32 +34,30 @@ Finding the perfect plate requires specific filters. You can search by specific 
 
 1. Go to Plates: Click "Buy a License Plate" in the menu.
 2. Filter by Region: Use **Country, city** to select the specific Emirate (e.g. Dubai).
-3. Filter by Number: Use **Number of digits** (e.g. 2-digit, 3-digit) or **Type** to find specific plates.
+3. Filter by Number: Use **Number of digits**, **Price**, or the **Search by Number** field (e.g., type "777") to find specific combinations.
 4. Browse: Click **Show offers** to see the list of available numbers.
 
 ## Visual example
 
-The search interface allows quick sorting by:
-   - **Price**: Low to High / High to Low.
-   - **Publication Date**: New to Old / Old to New.
+The search interface allows quick sorting by Digit Count and Price.
 
 <div align="center">
 
 ![AUTO.AE VIP Filters](images/vip_search_page.png)
 
-<p><em>Figure 1: AUTO.AE VIP Filters</em></p>
+<p><em>Figure 1: AUTO.AE VIP Filters (Emirate, Digits, Price)</em></p>
 
 </div>
 
 ## Important tips
 
 - **Cross-Emirate Ownership**: You can own a Dubai plate even if you live in Sharjah, but you must open a "Traffic File" in Dubai first.
-- **Hidden Gems**: Sometimes newly listed plates appear under "Newest" before they get flagged as high-value.
+- **Check Code on Image**: Since there is no "Code" filter, check the listing image to verify if it is Code A, B, etc.
 
 ## Common mistakes
 
-- **Searching for 1-digit plates online**: These are almost exclusively sold at government auctions, rarely on open marketplaces.
-- **Ignoring the Code**: Be sure you are looking at the correct Code (Series).
+- **Searching for 1-digit plates online**: These are almost exclusively sold at government auctions.
+- **Ignoring the Code**: Be sure you are looking at the correct Code on the plate image itself.
 
 ## Useful links
 
