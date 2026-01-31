@@ -30,19 +30,19 @@ Unlike in some countries where "Unlimited Mileage" is standard, UAE rentals stri
 
 ## Step-by-step guide
 
-1. **Check Listing**: Look for "Mileage: 250 KM" in the listing details.
+1. **Ask the Seller**: Mileage limits are often hidden or negotiated. Ask explicitly: "What is the daily KM limit?" via WhatsApp.
 2. **Calculate Trip**: Use Google Maps to estimate your total trip distance.
 3. **Negotiate**: If you plan a long road trip, ask the seller for a package with higher mileage *before* booking.
 
 ## Visual example
 
-The mileage limit is clearly stated on the car card.
+Clarify the mileage terms in the chat to avoid surprise charges.
 
 <div align="center">
 
 ![AUTO.AE Rental Mileage](images/rental_listing_page.png)
 
-<p><em>Figure 1: AUTO.AE Rental Mileage</em></p>
+<p><em>Figure 1: AUTO.AE Rental Listing</em></p>
 
 </div>
 

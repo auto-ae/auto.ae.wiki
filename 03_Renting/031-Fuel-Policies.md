@@ -29,20 +29,21 @@ Fuel policy determines how much petrol the car should have when you pick it up a
 
 ## Step-by-step guide
 
-1. **Check on Pickup**: Turn on the ignition and check the fuel gauge.
-2. **Photo**: Take a clear photo of the dashboard fuel gauge.
-3. **Ask Fuel Type**: "Super 98" or "Special 95"? Usage of E-Plus 91 is acceptable for most economy rentals.
-4. **Refuel**: Stop at a petrol station 5-10km before the drop-off point.
+1. **Ask Seller**: The fuel policy ("Full to Full") is rarely displayed on the listing. Always ask via WhatsApp.
+2. **Check on Pickup**: Turn on the ignition and check the fuel gauge.
+3. **Photo**: Take a clear photo of the dashboard fuel gauge.
+4. **Ask Fuel Type**: "Super 98" or "Special 95"? Usage of E-Plus 91 is acceptable for most economy rentals.
+5. **Refuel**: Stop at a petrol station 5-10km before the drop-off point.
 
 ## Visual example
 
-The car's description often mentions the fuel efficiency or engine type.
+The car's description often mentions the fuel tank size, helping you estimate costs.
 
 <div align="center">
 
 ![AUTO.AE Fuel Capacity](images/listing_specs_capacity.png)
 
-<p><em>Figure 1: Check Fuel Tank Capacity in Specifications</em></p>
+<p><em>Figure 1: Check Fuel Tank Capacity in Specifications to estimate full tank cost.</em></p>
 
 </div>
 

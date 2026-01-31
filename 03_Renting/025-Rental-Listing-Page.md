@@ -41,7 +41,7 @@ A rental listing on AUTO.AE is different from a sale listing. It focuses on the 
 
 ## Visual example
 
-The listing explicitly states the deposit and mileage terms.
+The listing states the deposit and driver requirements.
 
 <div align="center">
 
