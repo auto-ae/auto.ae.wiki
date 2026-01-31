@@ -39,9 +39,9 @@ The inventory list is clean and allows quick filtering.
 
 <div align="center">
 
-![AUTO.AE Showroom Inventory](images/showrooms_list_page.png)
+![AUTO.AE Showroom Inventory](images/showroom_profile_full.png)
 
-<p><em>Figure 1: AUTO.AE Showroom Inventory</em></p>
+<p><em>Figure 1: Use the Showroom Profile to browse all cars from a specific dealer</em></p>
 
 </div>
 

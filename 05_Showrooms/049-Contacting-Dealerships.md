@@ -39,9 +39,13 @@ The contact buttons are prominent on every dealer listing.
 
 <div align="center">
 
-![AUTO.AE Contact Options](images/listing_contact_options.png)
+![AUTO.AE Showroom Info Snippet](images/showroom_info_snippet.png)
 
-<p><em>Figure 1: AUTO.AE Contact Options</em></p>
+<p><em>Figure 1: Click "More" to expand the showroom details</em></p>
+
+![AUTO.AE Showroom Info Popup](images/showroom_info_popup.png)
+
+<p><em>Figure 2: Full contact info including Website, Address, and Working Hours</em></p>
 
 </div>
 
