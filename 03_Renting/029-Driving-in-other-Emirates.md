@@ -30,19 +30,19 @@ Driving between Emirates (e.g., Dubai to Abu Dhabi) is seamless in terms of road
 
 ## Step-by-step guide
 
-1. **Check Mileage**: Before leaving, check your current odometer and calc the distance.
+1. **Ask about Mileage**: Daily limits (e.g., 250km) are often not shown on the listing. Confirm with the seller via chat.
 2. **Drive**: There are no physical borders between Emirates.
 3. **Pay Tolls**: You do not pay cash at gates. The rental company calculates the total tolls upon return and deducts it from your deposit.
 
 ## Visual example
 
-Check the "Mileage Limit" on the listing before planning a long trip.
+Check with the seller about the mileage limit before planning a long trip.
 
 <div align="center">
 
 ![AUTO.AE Rental Mileage](images/rental_listing_page.png)
 
-<p><em>Figure 1: AUTO.AE Rental Mileage</em></p>
+<p><em>Figure 1: Confirm the mileage policy via Chat before booking long trips.</em></p>
 
 </div>
 
