@@ -8,7 +8,6 @@ Salik is Dubai's automated toll collection system. There are no toll booths; you
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -33,17 +32,12 @@ Salik is Dubai's automated toll collection system. There are no toll booths; you
 2. **Stick**: Place it behind the rearview mirror on the windshield.
 3. **Activate**: Use the Salik App or website to link the tag number to your mobile.
 
-## Visual example
 
 The blog often covers new toll gate announcements.
 
-<div align="center">
 
-![AUTO.AE Blog](images/blog_main.png)
 
-<p><em>Figure 1: AUTO.AE Blog</em></p>
 
-</div>
 
 ## Important tips
 

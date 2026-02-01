@@ -8,7 +8,6 @@ UAE traffic fines can be expensive. More importantly, the "Black Points" system 
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -33,17 +32,12 @@ UAE traffic fines can be expensive. More importantly, the "Black Points" system 
 2. **Search**: Enter your Plate Number or License Number.
 3. **Pay**: Pay via Credit Card instantly to clear the block on your file.
 
-## Visual example
 
 Fine payment portals often show the location and time of the offense.
 
-<div align="center">
 
-![AUTO.AE Blog](images/blog_main.png)
 
-<p><em>Figure 1: AUTO.AE Blog</em></p>
 
-</div>
 
 ## Important tips
 

@@ -34,9 +34,7 @@ One of the best parts of living in UAE is the desert. But driving on sand requir
 3. **Drive**: Keep revs high. Avoid sharp turns.
 4. **Stuck?**: Don't spin wheels (it digs deeper). Dig out sand, lower pressure further.
 
-## Visual example
 
-Off-roading is a popular weekend activity.
 
 <div align="center">
 

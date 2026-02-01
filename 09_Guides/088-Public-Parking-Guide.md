@@ -8,7 +8,6 @@ Parking in UAE cities is paid and strictly monitored. Zones are divided by codes
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -33,17 +32,12 @@ Parking in UAE cities is paid and strictly monitored. Zones are divided by codes
 2. **SMS**: Send to 7275 (PARK): `[Plate] [Zone] [Hours]`. Example: `A12345 343C 1`.
 3. **Confirm**: Wait for the confirmation SMS.
 
-## Visual example
 
 Always check the sign for the correct Zone Code.
 
-<div align="center">
 
-![AUTO.AE Blog](images/blog_main.png)
 
-<p><em>Figure 1: AUTO.AE Blog</em></p>
 
-</div>
 
 ## Important tips
 

@@ -8,7 +8,6 @@ Owning a car in the UAE involves more than just buying one. You need to understa
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -33,17 +32,12 @@ Owning a car in the UAE involves more than just buying one. You need to understa
 2. **Check Terminology**: Use the Glossary pages if you don't understand a term like "GCC Specs" or "Mulkiya".
 3. **Stay Updated**: Laws change. We link to official sources for the latest fees.
 
-## Visual example
 
 The AUTO.AE blog regularly updates users on new regulations.
 
-<div align="center">
 
-![AUTO.AE Blog](images/blog_main.png)
 
-<p><em>Figure 1: AUTO.AE Blog</em></p>
 
-</div>
 
 ## Important tips
 

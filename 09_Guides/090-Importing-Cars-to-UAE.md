@@ -34,17 +34,7 @@ Importing a car from the US, Japan, or Europe is popular due to cost savings. Ho
 3. **Testing**: Take car to Tasjeel for an "Import Test" (stricter than renewal).
 4. **Register**: Once passed, register as normal.
 
-## Visual example
 
-Imported cars usually have square license plate brackets (US Spec).
-
-<div align="center">
-
-![AUTO.AE Blog](images/blog_main.png)
-
-<p><em>Figure 1: AUTO.AE Blog</em></p>
-
-</div>
 
 ## Important tips
 

@@ -33,17 +33,7 @@ UAE summers reach 50°C. This extreme heat kills batteries, cracks dashboards, a
 2. **Check Battery**: Test voltage. If weak, replace immediately. Batteries die suddenly in heat.
 3. **Park in Shade**: Use sunshades or basement parking to protect interior plastics.
 
-## Visual example
 
-Heat haze is real.
-
-<div align="center">
-
-![AUTO.AE Blog](images/blog_main.png)
-
-<p><em>Figure 1: AUTO.AE Blog</em></p>
-
-</div>
 
 ## Important tips
 

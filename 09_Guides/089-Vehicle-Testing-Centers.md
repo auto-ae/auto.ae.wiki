@@ -8,7 +8,6 @@ Every car over 3 years old in UAE must pass an annual technical inspection to re
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -37,17 +36,12 @@ Every car over 3 years old in UAE must pass an annual technical inspection to re
 4. **Result**: Receive SMS with the certificate.
 5. **Renew**: If passed, buy insurance and renew registration online.
 
-## Visual example
 
 Centers are busy, especially at month-end.
 
-<div align="center">
 
-![AUTO.AE Blog](images/blog_main.png)
 
-<p><em>Figure 1: AUTO.AE Blog</em></p>
 
-</div>
 
 ## Important tips
 
