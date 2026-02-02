@@ -28,7 +28,7 @@ Know your liability before you crash.
 
 ## Step-by-step guide
 
-1. **Ask**: "Is CDW included?"
+1. **Ask**: Insurance details are not usually shown on the site. You must ask the dealer: "Is CDW included?"
 2. **Police Report**: You ALWAYS need a police report (green or red) for any damage scratch.
 3. **Pay**: If basic insurance, you pay the excess fee.
 

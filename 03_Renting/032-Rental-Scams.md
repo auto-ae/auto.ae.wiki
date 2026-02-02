@@ -36,7 +36,7 @@ Most rental companies are honest, but bad actors exist. Being aware of common tr
 
 <div align="center">
 
-![Report button to signal suspicious listings](images/032-report.png)
+![Report Listing Button](images/032-report.png)
 
 <p><em>Figure 1: Report button to signal suspicious listings</em></p>
 

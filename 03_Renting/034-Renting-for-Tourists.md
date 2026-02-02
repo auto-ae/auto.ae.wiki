@@ -36,7 +36,7 @@ Tourists are welcome to drive in UAE. However, license requirements differ from 
 
 <div align="center">
 
-![Required Documents section showing IDP requirements](images/031-conditions.png)
+![Rental Conditions IDP](images/031-conditions.png)
 
 <p><em>Figure 1: Required Documents section showing IDP requirements</em></p>
 

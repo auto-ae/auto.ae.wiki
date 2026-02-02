@@ -35,7 +35,7 @@ Choosing the right contract saves money.
 
 <div align="center">
 
-![Price Options](images/rental_price_options.png)
+![Rental Date Selection](images/rental_filter_dates.png)
 
 <p><em>Figure 1: Monthly rates can be 40-50% cheaper than the daily equivalent.</em></p>
 

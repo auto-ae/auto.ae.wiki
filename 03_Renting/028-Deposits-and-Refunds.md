@@ -29,7 +29,7 @@ Understanding the blocked amount on your card.
 ## Step-by-step guide
 
 1. **Card Type**: Use Credit Card (blocks funds). Debit Card often requires a charge.
-2. **Timeline**: 21-30 days is standard delay to check for traffic fines.
+2. **Timeline**: Discuss the refund timeline with the seller (standard is 21-30 days).
 3. **Receipt**: Keep the deposit receipt.
 
 ## Visual example

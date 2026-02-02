@@ -28,7 +28,7 @@ Convenience is key. Many rental companies in UAE offer door-to-door delivery.
 
 ## Step-by-step guide
 
-1. **Request Delivery**: Discuss delivery location with the manager after clicking "Contact the Manager" or "Book".
+1. **Request Delivery**: Many dealers offer this. Discuss cost (if any) with the manager via chat.
 2. **Inspect**: When they deliver the car, check for scratches *before* the driver leaves.
 3. **Sign**: Sign the digital or paper agreement on the spot.
 

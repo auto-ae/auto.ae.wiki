@@ -30,7 +30,7 @@ The rental contract protects both you and the company. In the UAE, it is a legal
 
 1. **Check Requirements**: Ensure you meet the Age (e.g., 25+) and License requirements shown in "Conditions for Rent".
 2. **Check Driver**: Only the person listed on the contract is insured to drive.
-3. **Digital Copy**: Ask for a PDF of the signed agreement via WhatsApp or Email.
+3. **Sign**: Physical paper contract is signed upon delivery/pickup.
 
 ## Visual example
 

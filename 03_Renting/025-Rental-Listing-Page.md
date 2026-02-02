@@ -18,7 +18,7 @@ Understand what you are booking.
 ## What this page covers
 
 - Mileage limits
-- Deposit info
+- Deposit info (Visible directly on card)
 - Insurance type
 
 ## Key concepts explained
@@ -37,7 +37,7 @@ Understand what you are booking.
 
 <div align="center">
 
-![Rental Listing Details](images/rental_listing_page.png)
+![Ferrari Rental Listing](images/rental_listing_ferrari.png)
 
 <p><em>Figure 1: The listing clearly shows Daily Rate, Monthly Rate, and Deposit requirements.</em></p>
 

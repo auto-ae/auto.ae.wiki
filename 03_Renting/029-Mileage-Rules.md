@@ -29,7 +29,8 @@ Most rental agreements in the UAE come with a specific mileage limit (e.g., 250k
 
 ## Step-by-step guide
 
-1. **Read Description**: The mileage limit is set by the seller and written in the car's description text. It is not a search filter.
+1. **Pay per Day**: You typically pay for the time period (e.g., 24 hours).
+2. **Check Limit**: Some cars have unlimited mileage, others have a cap. Always confirm with the dealer if a limit applies.
 2. **Calculate Needs**: If driving Dubai-Abu Dhabi daily (~300km round trip), a standard 250km limit is not enough.
 3. **Negotiate**: Ask for a higher limit or "Unlimited Mileage" package via chat before booking.
 
