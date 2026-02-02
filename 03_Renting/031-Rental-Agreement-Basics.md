@@ -23,14 +23,24 @@ The rental contract protects both you and the company. In the UAE, it is a legal
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Excess (Deductible)** | The max amount you pay if you damage the car (e.g., 1500 AED). |
+| **Excess (Deductible)** | The max amount you pay if you damage the car. This detail is often in the final printed contract, not always on the booking screen. |
 | **CDW** | Collision Damage Waiver. Reduces your liability to zero. |
 
 ## Step-by-step guide
 
-1. **Read terms**: Check the "Excess" amount specifically.
+1. **Check Requirements**: Ensure you meet the Age (e.g., 25+) and License requirements shown in "Conditions for Rent".
 2. **Check Driver**: Only the person listed on the contract is insured to drive.
 3. **Digital Copy**: Ask for a PDF of the signed agreement via WhatsApp or Email.
+
+## Visual example
+
+<div align="center">
+
+![Rental conditions showing Age, Payment methods, and Required Documents](images/031-conditions.png)
+
+<p><em>Figure 1: Rental conditions showing Age, Payment methods, and Required Documents</em></p>
+
+</div>
 
 ## Important tips
 

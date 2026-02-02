@@ -2,7 +2,7 @@
 
 ## Overview
 
-Professional car dealers on AUTO.AE have dedicated Showroom Profiles. This acts as their digital storefront, displaying their inventory, location, and reviews.
+Professional car dealers on AUTO.AE have dedicated Showroom Profiles. These pages showcase their brand, inventory, and reputation.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -16,37 +16,49 @@ Professional car dealers on AUTO.AE have dedicated Showroom Profiles. This acts 
 
 ## What this page covers
 
-- Profile content
-- Contact options
-- Reputation
+- Profile layout
+- Inventory tab
+- Contact information
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Showroom Profile** | A dedicated page for the dealer (e.g., auto.ae/showroom/alba-cars). |
-| **Inventory** | All active listings from that specific dealer. |
+| **Inventory** | The list of all cars currently for sale by this dealer. |
+| **Sold Listings** | Historically sold cars (shows activity and turnover). |
 
 ## Step-by-step guide
 
-1. **Visit**: Click the dealer name on any car listing.
-2. **Explore**: See all their cars in one place.
-3. **Evaluate**: Check their "Member since" date and map location.
+1. **Visit Profile**: Click on the dealer's name from any car listing.
+2. **Follow**: Click "Follow" to get notified when they add new stock.
+3. **Contact**: Use the buttons on the header to Call or WhatsApp the main office.
+
+## Visual example
+
+A complete dealer storefront.
+
+<div align="center">
+
+![Showroom Profile Page Example](images/showroom_profile_page.png)
+
+<p><em>Figure 1: A dealer profile showing logo, description, and available cars.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Follow**: You can "Follow" a showroom to get alerts when they get new stock.
+- **Verification**: Look for the "Verified" tick. It means we have checked their trade license.
 
 ## Common mistakes
 
-- **Assuming all dealers are the same**: Some specialize in Supercars, others in Budget cars. Check their profile to see their specialty.
+- **Wrong Branch**: Large dealers have multiple locations (e.g., Al Aweer, Sheikh Zayed Road). Check the map pin on the profile.
 
 ## Useful links
-- [All Showrooms](https://auto.ae/showrooms/all/)
+- [All Showrooms](https://auto.ae/showrooms/all)
 
 ## Related pages
 
-- [[Showrooms – Finding Dealers|046-Finding-Dealers]]
 - [[Showrooms – Verified Showrooms|047-Verified-Showrooms]]
+- [[Showrooms – Contacting Showrooms|048-Contacting-Showrooms]]
 
 ## Next step
 

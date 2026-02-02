@@ -28,9 +28,19 @@ Convenience is key. Many rental companies in UAE offer door-to-door delivery.
 
 ## Step-by-step guide
 
-1. **Request Delivery**: Select this option during booking. Provide your hotel location or flight number.
+1. **Request Delivery**: Discuss delivery location with the manager after clicking "Contact the Manager" or "Book".
 2. **Inspect**: When they deliver the car, check for scratches *before* the driver leaves.
 3. **Sign**: Sign the digital or paper agreement on the spot.
+
+## Visual example
+
+<div align="center">
+
+![Booking form showing the rental dates and total price](images/030-booking.png)
+
+<p><em>Figure 1: Booking form showing the rental dates and total price</em></p>
+
+</div>
 
 ## Important tips
 

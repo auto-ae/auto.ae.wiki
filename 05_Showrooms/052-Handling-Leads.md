@@ -2,7 +2,7 @@
 
 ## Overview
 
-A lead is a potential buyer. How you handle the initial message determines if you close the sale.
+A lead is a potential buyer who has contacted you. Managing them effectively is the key to closing sales.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -16,37 +16,49 @@ A lead is a potential buyer. How you handle the initial message determines if yo
 
 ## What this page covers
 
-- WhatsApp Integration
-- Lead Qualification
-- Follow-up Strategy
+- Chat Messages
+- Identifying Serious Buyers
+- Safety in negotiation
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Lead Source** | Where the customer came from (Direct Call, WhatsApp button, or "Book Test Drive" form). |
-| **Qualification** | Asking questions to see if they are a serious buyer (e.g., "Cash or Finance?"). |
+| **In-App Chat** | The secure messaging system built into AUTO.AE. |
+| **Lowballer** | A buyer who offers an unrealistically low price (e.g., offering 50k for a 100k car). |
 
 ## Step-by-step guide
 
-1. **Respond Instantly**: The first dealer to reply usually wins.
-2. **Save Number**: Add them to your CRM or Contacts immediately.
-3. **Send Video**: Send a walk-around video of the car on WhatsApp. 80% of buyers love this.
+1. **Enable Notifications**: Ensure your App notifications are ON so you reply instantly.
+2. **Verify Request**: If they ask to meet, check their profile or ask for a phone number.
+3. **Close the Deal**: Once agreed, mark the car as "Reserved".
+
+## Visual example
+
+Chat interface.
+
+<div align="center">
+
+![Chat Negotiation with chips](images/chat_negotiation_chips.png)
+
+<p><em>Figure 1: Use Quick Replies to answer common questions faster.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Price Objections**: If they ask "Last Price" immediately, give a range or say "Come see the car, we can discuss." Don't just say "No."
+- **Move to Phone**: Chat is great for initial contact, but serious deals happen over the phone or in person.
 
 ## Common mistakes
 
-- **Not answering calls**: If you miss a call, call back within 5 minutes.
+- **Rude Replies**: Never be rude to a lowballer. Just say "No thank you". They might come back with a better offer later.
 
 ## Useful links
-- [Dealer Portal](https://auto.ae/dealer/)
+- [Dealer Tips](https://auto.ae/dealer/tips)
 
 ## Related pages
 
-- [[Showrooms – Dealer Reputation|053-Dealer-Reputation]]
-- [[Showrooms – Dealer Best Practices|049-Dealer-Best-Practices]]
+- [[Buying – Negotiation Tips|017-Negotiation-Tips]]
+- [[Safety – Common Scams|075-Common-Scams]]
 
 ## Next step
 

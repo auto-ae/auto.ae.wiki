@@ -2,7 +2,7 @@
 
 ## Overview
 
-Showrooms operate like businesses. Knowing how and when to contact them gets you better service.
+Multiple ways to get in touch: Phone, WhatsApp, or Location Map.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -16,37 +16,48 @@ Showrooms operate like businesses. Knowing how and when to contact them gets you
 
 ## What this page covers
 
-- Working Hours
-- WhatsApp vs Call
-- Booking Appointments
+- Using WhatsApp for location pins
+- Calling via the app
+- Visiting in person
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Working Hours** | Most dealers are open 9 AM - 9 PM, Saturday to Thursday. Fridays vary. |
-| **Sales Rep** | You will likely talk to a salesperson, not the owner. |
+| **Location Pin** | Sending a Google Maps location via WhatsApp. The standard way to find a car in potential confusing markets like Al Aweer. |
 
 ## Step-by-step guide
 
-1. **Check Time**: Avoid calling at prayer times or late at night.
-2. **WhatsApp First**: Send a message "Hi, is the Camry 2020 still available?"
-3. **Visit**: It's best to go in person to see the car.
+1. **WhatsApp First**: It's the most common business tool in UAE. Ask "Is this car available?" and "Send location".
+2. **Call**: If no answer on WhatsApp, call the mobile number.
+3. **Visit**: Go to the showroom to see the car.
+
+## Visual example
+
+Contact options are prominent.
+
+<div align="center">
+
+![Showroom Info Popup with map and phone](images/showroom_info_popup.png)
+
+<p><em>Figure 1: Click 'Show Number' or 'WhatsApp' to connect instantly.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Fridays**: Many showrooms open late on Friday (after 4 PM). Check Google Maps.
+- **Language**: Most dealers speak English, Arabic, and often Urdu/Hindi. English is safe for everyone.
 
 ## Common mistakes
 
-- **Spamming**: Don't send "Last Price?" as your first message. It is ignored.
+- **Messaging late at night**: Showrooms are businesses. Respect working hours (9 AM - 9 PM usually).
 
 ## Useful links
-- [Showrooms](https://auto.ae/showrooms/all/)
+- [Contact Us](https://auto.ae/contact)
 
 ## Related pages
 
-- [[Showrooms – Dealer Best Practices|049-Dealer-Best-Practices]]
 - [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
+- [[Showrooms – Finding Dealers|046-Finding-Dealers]]
 
 ## Next step
 

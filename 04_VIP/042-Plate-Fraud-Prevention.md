@@ -1,8 +1,8 @@
-# 💎 VIP – Plate Fraud Prevention
+# 👑 VIP – Plate Fraud Prevention
 
 ## Overview
 
-High-value assets attract scammers. Protect your money by verifying everything before payment.
+The VIP plate market involves large sums of cash. Stay safe by following strict protocols.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,36 +17,47 @@ High-value assets attract scammers. Protect your money by verifying everything b
 ## What this page covers
 
 - Fake Ownership Certificates
-- "Ghost" Plates
-- Safe Payment Methods
+- Advance Fee fraud
+- Safe payment methods
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Ghost Plate** | A plate listed for sale that the seller does not actually own (they just saw it on the street). |
-| **RTA App Check** | You can verify plate details via the official RTA app. |
+| **RTA App Verification** | Asking the seller to open their RTA app and show the plate under "My License Plates" in person. |
 
 ## Step-by-step guide
 
-1. **Ask for Proof**: "Send me a screenshot of the plate in your RTA app dashboard."
-2. **Meet at RTA**: Do not pay via bank transfer. Pay Manager's Cheque or Cash inside the RTA center.
-3. **Process**: Ensure the RTA officer confirms the transfer *before* you hand over the cash.
+1. **Verify Ownership**: Always ask to see the physical ownership certificate or the live entry in the RTA app. Screenshots can be faked.
+2. **Meet at RTA**: Do not meet in parking lots or homes. Meet inside the RTA center where there are cameras and police.
+3. **No Upfront Payments**: never send a "booking fee" to hold the plate.
+
+## Visual example
+
+If you suspect a scam, report it immediately.
+
+<div align="center">
+
+![Report Dialog to alert admins](images/report_dialog.png)
+
+<p><em>Figure 1: Use the 'Report' function on any suspicious listing.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Too Good To Be True**: A 3-digit plate for 10,000 AED? It's a scam. Check average market prices.
+- **Pressure Tactics**: Scammers often say "I have another buyer coming in 1 hour, send 500 AED to book it". Ignore them.
 
 ## Common mistakes
 
-- **Paying Reservation Fees**: "Pay 500 AED to reserve it." Don't. First come, first served, in person.
+- **Buying "Rights" Papers**: Only official RTA transfers are valid. Do not sign external "agreements" on paper.
 
 ## Useful links
-- [Dubai Police eCrime](https://ecrime.police.ae)
+- [Safety Center](https://auto.ae/safety)
 
 ## Related pages
 
-- [[Safety – Common Scams|075-Common-Scams]]
-- [[VIP – Required Documents|043-Required-Documents]]
+- [[Safety – Reporting Fraud|081-Reporting-Fraud]]
+- [[VIP – Contacting Plate Sellers|039-Contacting-Plate-Sellers]]
 
 ## Next step
 

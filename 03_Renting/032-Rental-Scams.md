@@ -28,9 +28,19 @@ Most rental companies are honest, but bad actors exist. Being aware of common tr
 
 ## Step-by-step guide
 
-1. **Video Inspections**: ALWAYS film the car (4K video) around the entire body before driving off.
+1. **Report Suspicious Ads**: Use the "Report" button if the price is fake or the seller is unreachable.
 2. **Read Reviews**: Check Google Maps reviews for "Deposit not returned".
 3. **Avoid Cash Deposits**: Cash deposits are harder to trace/dispute than Credit Card blocks.
+
+## Visual example
+
+<div align="center">
+
+![Report button to signal suspicious listings](images/032-report.png)
+
+<p><em>Figure 1: Report button to signal suspicious listings</em></p>
+
+</div>
 
 ## Important tips
 

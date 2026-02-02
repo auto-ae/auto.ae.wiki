@@ -8,6 +8,7 @@ Most rental agreements in the UAE come with a specific mileage limit (e.g., 250k
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -28,9 +29,21 @@ Most rental agreements in the UAE come with a specific mileage limit (e.g., 250k
 
 ## Step-by-step guide
 
-1. **Calculate Needs**: If driving Dubai-Abu Dhabi daily (~300km round trip), a standard 250km limit is not enough.
-2. **Negotiate**: Ask for a higher limit or "Unlimited Mileage" package before signing.
-3. **Track**: Reset your trip odometer when you pick up the car.
+1. **Read Description**: The mileage limit is set by the seller and written in the car's description text. It is not a search filter.
+2. **Calculate Needs**: If driving Dubai-Abu Dhabi daily (~300km round trip), a standard 250km limit is not enough.
+3. **Negotiate**: Ask for a higher limit or "Unlimited Mileage" package via chat before booking.
+
+## Visual example
+
+Use the contact options to discuss mileage packages with the manager.
+
+<div align="center">
+
+![Contact Options for Negotiation](images/listing_contact_options.png)
+
+<p><em>Figure 1: Click 'WhatsApp' or 'Call' to negotiate terms directly with the rental agency.</em></p>
+
+</div>
 
 ## Important tips
 
@@ -38,7 +51,7 @@ Most rental agreements in the UAE come with a specific mileage limit (e.g., 250k
 
 ## Common mistakes
 
-- **Ignoring the limit**: A weekend trip to Fujairah can easily exceed daily limits, adding unexpected costs to your final bill.
+- **Assuming Unlimited**: Unless explicitly stated "Unlimited Mileage", assume there is a cap.
 
 ## Useful links
 - [Rent a Car](https://auto.ae/rent/)
@@ -47,7 +60,6 @@ Most rental agreements in the UAE come with a specific mileage limit (e.g., 250k
 
 - [[Renting – Daily vs Monthly Rentals|026-Daily-vs-Monthly-Rentals]]
 - [[Renting – Rental Agreement Basics|031-Rental-Agreement-Basics]]
-- [[Renting – Fuel Policies|028-Deposits-and-Refunds]]
 
 ## Next step
 

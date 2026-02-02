@@ -1,8 +1,8 @@
-# 💎 VIP – Plate Transfer Basics
+# 👑 VIP – Plate Transfer Basics
 
 ## Overview
 
-Transferring a number plate is legally different from transferring a car. It usually requires both parties to be present at the authority (e.g., RTA).
+The transfer of ownership for a number plate is a government-regulated process that takes place at RTA centers.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -16,30 +16,42 @@ Transferring a number plate is legally different from transferring a car. It usu
 
 ## What this page covers
 
-- Official Transfer Centers
-- Fees
-- Documents
+- The "Waiver" Process
+- Direct Ownership Transfer
+- Fees involved
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Relinquishment** | The seller gives up rights to the number. |
-| **Assignment** | The number is assigned to your traffic file. |
+| **Retained Number** | A number owned by you but not currently attached to a car. |
+| **Certificate of Ownership** | The official paper proving you own the number. |
 
 ## Step-by-step guide
 
-1. **Meet**: Go to an RTA center (e.g., Al Barsha, Deira) together.
-2. **Submit**: Seller presents Emirates ID and Mulkiya of the plate.
-3. **Pay**: Buyer pays the seller, then pays RTA transfer fees.
-4. **Receive**: You get a new Ownership Certificate for the plate.
+1. **Meet at RTA**: Both buyer and seller must be present (or have Power of Attorney).
+2. **Customer Service**: Take a token for "Licensing Services".
+3. **Waiver**: Seller signs a waiver giving up the number.
+4. **Registration**: Buyer pays the fees and the number is added to their Traffic File.
+
+## Visual example
+
+You will need official documents for the transfer.
+
+<div align="center">
+
+![Documents required for transfer](images/rental_conditions.png)
+
+<p><em>Figure 1: Typically, Emirates ID and Traffic File are required (Similar to car rental requirements).</em></p>
+
+</div>
 
 ## Important tips
 
-- **Traffic File**: Ensure you have an active traffic file in that Emirate. If you have no car and no file, you might need to open one first.
+- **Traffic File**: The buyer MUST have a Traffic File (TC No) in the same Emirate. If you live in Dubai, you need a Dubai Traffic File to buy a Dubai plate.
 
 ## Common mistakes
 
-- **Thinking you can do it online**: Private plate transfers often require physical presence or UAE Pass authentication.
+- **Outstanding Fines**: The seller must clear all fines related to that number plate before it can be transferred.
 
 ## Useful links
 - [RTA Services](https://www.rta.ae)
@@ -47,7 +59,7 @@ Transferring a number plate is legally different from transferring a car. It usu
 ## Related pages
 
 - [[VIP – Required Documents|043-Required-Documents]]
-- [[VIP – Plate Fraud Prevention|042-Plate-Fraud-Prevention]]
+- [[VIP – What Are VIP Plates|035-What-Are-VIP-Plates]]
 
 ## Next step
 

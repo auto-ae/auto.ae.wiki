@@ -1,8 +1,8 @@
-# 💎 VIP – VIP Plates FAQ
+# 👑 VIP – VIP Plates FAQ
 
 ## Overview
 
-Frequent questions about buying, selling, and owning special number plates in the UAE.
+Common questions about buying, selling, and owning distinguished number plates.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -14,33 +14,37 @@ Frequent questions about buying, selling, and owning special number plates in th
 - [Related pages](#related-pages)
 - [[Next step|045-Showroom-Profiles]]
 
-## What this page covers
-
-- "Can I invest in plates?"
-- "Can I use a Dubai plate in Abu Dhabi?"
-- "How to sell?"
-
 ## Q&A
 
-### Can I treat a plate as an investment?
-Yes. Historically, 2 and 3-digit plates have appreciated in value. 4 and 5-digit plates are more volatile.
+### Is it a good investment?
+Low digit numbers (2-3 digits) historically appreciate in value. 4-5 digits are more volatile.
 
-### Can I put a Dubai plate on my car if I live in Abu Dhabi?
-Yes, you can drive anywhere. However, *registering* the car usually follows your visa. You might need to open a file in Dubai to own the plate.
+### Can I use a Dubai plate in Abu Dhabi?
+Yes, you can drive anywhere. But the plate is registered to a Dubai Traffic File. You will need to renew it via Dubai RTA.
 
-### Does the plate come with the car?
-No. In UAE, the plate and the car are separate assets. When you sell a car, you usually keep your number plate or sell it separately.
+### What fees do I pay?
+Standard transfer fee (approx 120 AED) + Innovation fee + Knowledge fee. The total is usually under 500 AED for standard plates.
+
+## Visual example
+
+<div align="center">
+
+![Searching for answers](images/vip_listing_page.png)
+
+<p><em>Figure 1: Can't find an answer? Check the listing details or contact support.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Auctions**: The best place to buy "fresh" numbers is the RTA/Emirates Auction. The secondary market (AUTO.AE) is great for specific deals.
+- **Retention**: You don't need a car to own a plate. You can keep it "On Retention" (Certificate) for a yearly fee.
 
 ## Common mistakes
 
-- **Ignoring Transfer Fees**: Selling a plate involves fees. Make sure your selling price covers them or the buyer pays.
+- **Forgetting Renewal**: Even a retained plate certificate has an expiry date. If you don't renew it, you could lose ownership.
 
 ## Useful links
-- [AUTO.AE VIP](https://auto.ae/vrp/)
+- [Help Center](https://auto.ae/help)
 
 ## Related pages
 

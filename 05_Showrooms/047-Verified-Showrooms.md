@@ -2,7 +2,7 @@
 
 ## Overview
 
-Trust is critical. "Verified Showrooms" are dealers whose trade license and physical location have been checked by AUTO.AE.
+Trust is crucial. Verified Showrooms have submitted their legal documents to AUTO.AE and have been manually vetted by our team.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -16,37 +16,49 @@ Trust is critical. "Verified Showrooms" are dealers whose trade license and phys
 
 ## What this page covers
 
-- The Verified Badge
-- Verification Criteria
-- Benefits for buyers
+- Meaning of "Verified"
+- Benefits of dealing with verified dealers
+- How to report issues
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Verified Badge** | A blue checkmark next to the showroom name. |
-| **Trade License** | Official government document allowing the sale of cars. |
+| **Trade License** | The government permit to sell cars. We check expiration dates. |
+| **Physical Location** | We verify they actually have a showroom, not just a mobile number. |
 
 ## Step-by-step guide
 
-1. **Search**: Look for the blue badge in search results.
-2. **Filter**: Use the "Verified Only" filter to hide unverified sellers.
-3. **Trust**: Verified dealers are safer for deposits and warranty claims.
+1. **Spot the Badge**: Look for the blue tick next to the showroom name.
+2. **Check Since**: The profile shows "Member since 20XX". Older accounts are generally more stable.
+3. **Reviews**: Verified dealers value their reputation.
+
+## Visual example
+
+Look for the badge.
+
+<div align="center">
+
+![Showroom Profile showing Verified Badge](images/showroom_profile_full.png)
+
+<p><em>Figure 1: The Blue Checkmark indicates a Verified Status.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Still Inspect**: Verification proves the *company* exists, not that the *car* is perfect. Always inspect the car.
+- **Not a Guarantee**: Verification means they are a legal business. It does NOT guarantee every single car is perfect. Always inspect the car.
 
 ## Common mistakes
 
-- **Trusting unverified logos**: Some users put a checkmark image in their profile picture. Only the official Badge is real.
+- **Trusting blindly**: Even with verified dealers, always read the contract before signing.
 
 ## Useful links
-- [Showrooms](https://auto.ae/showrooms/all/)
+- [Verified Dealers](https://auto.ae/showrooms/verified)
 
 ## Related pages
 
-- [[Showrooms – Dealer Reputation|053-Dealer-Reputation]]
 - [[Safety – Verifying Sellers|076-Verifying-Sellers]]
+- [[Showrooms – Dealer Reputation|053-Dealer-Reputation]]
 
 ## Next step
 

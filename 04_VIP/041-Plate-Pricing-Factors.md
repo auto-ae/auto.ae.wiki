@@ -1,8 +1,8 @@
-# 💎 VIP – Plate Pricing Factors
+# 👑 VIP – Plate Pricing Factors
 
 ## Overview
 
-Why is one plate 5,000 AED and another 50,000? It's not random. Specific factors drive the value.
+Why does one "123" plate cost 50,000 and another 500,000? It depends on the Code, Emirate, and Pattern.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -16,37 +16,50 @@ Why is one plate 5,000 AED and another 50,000? It's not random. Specific factors
 
 ## What this page covers
 
-- Digit Count (Low is better)
-- Repetition (X, XY, XYZ)
-- Zeros
+- Importance of Digits (1 vs 5)
+- The "Zero" factor
+- Codes and Series
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Sandwich** | A number like 151. The middle is sandwiched. Valuable. |
-| **Sequence** | A number like 123 or 5678. Ascending orders are premium. |
+| **Triplet** | A number with 3 repeating digits (e.g., 777xy). |
+| **Sandwich** | A number like 1001 or 5885. |
+| **Sequential** | Numbers in order (e.g., 4567). |
 
 ## Step-by-step guide
 
-1. **Count Digits**: 3 digits > 4 digits > 5 digits.
-2. **Check Zeros**: "500" is better than "503". Zeros clean up the look.
-3. **Cultural Significance**: Numbers like 786 (religious) or 1971 (UAE Union year) carry extra value for specific buyers.
+1. **Count Digits**: 2-digit plates are for VVIPs. 3-digits are high net worth. 4-digits are accessible luxury. 5-digits are entry level.
+2. **Check the Code**: Older codes (A, B, C...) command a premium over newer codes (S, T, U...).
+3. **Compare**: Don't overpay. Check other listings with the same pattern.
+
+## Visual example
+
+Reviewing similar ads helps gauge the right market price.
+
+<div align="center">
+
+![Pricing comparison tool showing similar sold plates](images/vip_similar_ads_pricing.png)
+
+<p><em>Figure 1: The 'Similar Ads' or 'Pricing History' feature helps you spot good deals.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Market Trends**: Prices fluctuate. Check recent sales on Emirates Auction to gauge market value.
+- **Future Value**: 5-digit numbers with no pattern (e.g., 82391) have almost no resale value above the government fee.
 
 ## Common mistakes
 
-- **Overvaluing Personal Dates**: Your birth year "1995" is valuable to you, but not necessarily to the general market.
+- **Overvaluing Personal Dates**: A birth year "1990" might be valuable to you, but strictly as a market asset, it is just a 4-digit number.
 
 ## Useful links
-- [Emirates Auction](https://www.emiratesauction.com)
+- [Market Trends](https://auto.ae/trends)
 
 ## Related pages
 
-- [[VIP – VIP Plates FAQ|044-VIP-Plates-FAQ]]
 - [[VIP – Browsing Plates|036-Browsing-Plates]]
+- [[VIP – What Are VIP Plates|035-What-Are-VIP-Plates]]
 
 ## Next step
 

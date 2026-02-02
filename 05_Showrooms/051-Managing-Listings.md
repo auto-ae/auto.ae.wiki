@@ -2,7 +2,7 @@
 
 ## Overview
 
-Keep your inventory fresh. Edit prices, mark cars as sold, and boost ad visibility from one dashboard.
+The Dealer Dashboard allows you to track performance, edit prices, and boost ads.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -16,37 +16,49 @@ Keep your inventory fresh. Edit prices, mark cars as sold, and boost ad visibili
 
 ## What this page covers
 
-- Bulk Edits (Prices)
-- Status Changes (Active/Reserved/Sold)
-- Analytics (Views/Calls)
+- Active vs Inactive ads
+- Refreshing listings
+- Performance Analytics
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Reserved** | Mark a car as "Reserved" if a deposit is paid. It hides it from new searches but keeps the link active. |
-| **Sold** | Permanently archives the listing. |
+| **Refresh** | Bumping your ad to the top of the "Newest" list. |
+| **Featured** | A paid upgrade to stick your ad to the top of the search results. |
 
 ## Step-by-step guide
 
-1. **Monitor Views**: Check which cars get low views. They might need a price drop or better photos.
-2. **Edit**: Use the "Quick Edit" button to change price without opening the full form.
-3. **Delete**: Don't delete. Mark as "Sold" to build your "Sold History" statistic (shows buyers you are active).
+1. **Go to Dashboard**: Click "My Ads" or "Dealer Portal".
+2. **Check Status**: See if any ads are "Rejected" or "Pending Review".
+3. **Edit**: Click the pen icon to change price or add more photos.
+
+## Visual example
+
+Your control center.
+
+<div align="center">
+
+![My Ads Dashboard](images/my_ads_dashboard.png)
+
+<p><em>Figure 1: View views, clicks, and leads for each car.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Refresh**: Use the "Bump" feature (if available in your package) to move old ads to the top.
+- **Price Drop**: If a car isn't selling after 2 weeks, try lowering the price by 2-5%. The system will alert watchers of the price drop.
 
 ## Common mistakes
 
-- **Leaving sold cars active**: This leads to angry calls and reports against your account.
+- **Deleting and Re-uploading**: Don't do this. You lose all the "Favorites" and SEO history. Use the "Refresh" button instead.
 
 ## Useful links
-- [Dealer Dashboard](https://auto.ae/dashboard)
+- [My Dashboard](https://auto.ae/dashboard)
 
 ## Related pages
 
+- [[Showrooms – Uploading Inventory|050-Uploading-Inventory]]
 - [[Showrooms – Handling Leads|052-Handling-Leads]]
-- [[Listings Quality – Editing Listings|071-Editing-Listings]]
 
 ## Next step
 

@@ -2,7 +2,7 @@
 
 ## Overview
 
-For Dealers: How to succeed on AUTO.AE. High-quality listings and good behavior attract more buyers.
+For dealers: How to maximize your success on AUTO.AE.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -16,32 +16,44 @@ For Dealers: How to succeed on AUTO.AE. High-quality listings and good behavior 
 
 ## What this page covers
 
-- Response Time
 - Photo Quality
-- Honesty
+- Response Time
+- Profile completeness
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Response Rate** | How fast you reply to WhatsApp/Calls. Buyers move on quickly. |
-| **Transparency** | Disclosing defects (e.g., "Painted fender") builds trust. |
+| **Lead Response** | How fast you answer a chat or call. Under 1 hour is ideal. |
+| **High Res Photos** | Using clear, bright images (auto.ae supports HD). |
 
 ## Step-by-step guide
 
-1. **Take Real Photos**: Use your showroom background. No Google images.
-2. **Answer Quickly**: Aim to reply within 15 minutes.
-3. **Be Polite**: Even if the customer offer is low, be professional.
+1. **Upload Daily**: Regular activity keeps your profile at the top of "Active Dealers".
+2. **Answer Reviews**: Respond to customer feedback, both positive and negative.
+3. **Update Status**: Mark sold cars as "Sold" immediately to build trust.
+
+## Visual example
+
+Engage your audience.
+
+<div align="center">
+
+![Showroom Following State](images/showroom_following_state.png)
+
+<p><em>Figure 1: Gain followers by posting high-quality, consistent inventory.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Video**: Adding a video walkthrough increases leads by 50%.
+- **Cover Image**: Your profile cover image is your digital storefront. Make it professional.
 
 ## Common mistakes
 
-- **Leaving Sold cars up**: Remove sold cars immediately. It frustrates users to call for a sold car.
+- **Ghosting**: Ignoring messages leads to bad reviews and loss of Verified status.
 
 ## Useful links
-- [Dealer Portal](https://auto.ae/dealer/)
+- [Dealer Portal](https://auto.ae/dealer)
 
 ## Related pages
 

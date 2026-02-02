@@ -2,7 +2,7 @@
 
 ## Overview
 
-Your reputation is your currency. Reviews and ratings on AUTO.AE directly impact your sales volume.
+Your reputation is your currency. Reviews and ratings directly impact your sales volume.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,36 +17,47 @@ Your reputation is your currency. Reviews and ratings on AUTO.AE directly impact
 ## What this page covers
 
 - Star Ratings
-- User Reviews
-- Dispute Resolution
+- Written Reviews
+- Disputing fake reviews
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Verified Review** | A review from a user who actually interacted with the dealer via the platform (call/chat). |
-| **Response Rate** | A metric shown on your profile (e.g., "Responds within 1 hour"). |
+| **Verified Purchase Review** | A review from a user who actually bought a car from you (marked as Sold to them). These carry more weight. |
 
 ## Step-by-step guide
 
-1. **Ask for Reviews**: After a sale, ask the happy customer to rate you on AUTO.AE.
-2. **Reply to Negative Reviews**: Always reply professionally. "We are sorry you had this experience, please visit us to resolve it."
-3. **Solve Disputes**: If a customer reports an issue, fix it before they leave a 1-star review.
+1. **Ask for Reviews**: After a successful sale, send the buyer a link to your profile and ask for 5 stars.
+2. **Monitor**: Check your profile weekly for new feedback.
+3. **Reply**: Thank positive reviewers. Professionaly address negative ones.
+
+## Visual example
+
+Reputation displayed on profile.
+
+<div align="center">
+
+![Showroom Profile showing ratings](images/showroom_profile_full.png)
+
+<p><em>Figure 1: High ratings build trust with new customers.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Fake Reviews**: Do not buy fake reviews. The system detects and bans accounts for this.
+- **One bad review**: Don't panic. If you have fifty 5-star reviews, one 1-star review won't kill your business.
 
 ## Common mistakes
 
-- **Arguing online**: Never fight with a customer in the review comments. It looks bad to everyone else.
+- **Buying Reviews**: We detect and ban fake bot reviews. Never pay for positive ratings.
 
 ## Useful links
-- [Dealer Guidelines](https://auto.ae/guidelines)
+- [Support](https://auto.ae/support)
 
 ## Related pages
 
-- [[Showrooms – Verified Showrooms|047-Verified-Showrooms]]
-- [[Safety – Reporting Fraud|081-Reporting-Fraud]]
+- [[Showrooms – Showroom Profiles|045-Showroom-Profiles]]
+- [[Showrooms – Dealer Best Practices|049-Dealer-Best-Practices]]
 
 ## Next step
 

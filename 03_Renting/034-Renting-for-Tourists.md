@@ -28,9 +28,19 @@ Tourists are welcome to drive in UAE. However, license requirements differ from 
 
 ## Step-by-step guide
 
-1. **Check License**: Confirm if your passport/license country is on the "Exempt" list.
+1. **Check Requirements**: Look at the "Documents you need" section in the listing (see screenshot above).
 2. **Bring Passport**: Rental agencies need your Passport + Visit Visa entry stamp copy.
 3. **Credit Card**: Must be in the main driver's name for the deposit.
+
+## Visual example
+
+<div align="center">
+
+![Required Documents section showing IDP requirements](images/031-conditions.png)
+
+<p><em>Figure 1: Required Documents section showing IDP requirements</em></p>
+
+</div>
 
 ## Important tips
 

@@ -1,8 +1,8 @@
-# 💎 VIP – What Are VIP Plates
+# 👑 VIP – What Are VIP Plates
 
 ## Overview
 
-In the UAE, a license plate is more than a registration number; it's a status symbol and an investment. "VIP Plates" are plates with fewer digits (1-4 digits) or special repeated patterns.
+In the UAE, license plates are more than just registration numbers; they are status symbols and investment assets. Low digits (1-3 digits) or special repeating patterns can cost millions of dirhams.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -16,37 +16,49 @@ In the UAE, a license plate is more than a registration number; it's a status sy
 
 ## What this page covers
 
-- Definition of Distinguished Plates
-- Why they are valuable
-- Market overview
+- Distinction between Private, Classic, and Sport plates
+- Why prices vary so much
+- Investment potential
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Digit Count** | The fewer the digits, the higher the value. 1-Digit (Millions), 2-Digit (Millions), 3-Digit (High Regular), 4-Digit (Accessible), 5-Digit (Standard). |
-| **Code** | The letter (e.g., A, AA, Expo). Some codes are rare (like Code 1 in Abu Dhabi). |
+| **Code** | The letter prefix of a plate (e.g., Dubai Code A). Older codes are often more valuable. |
+| **Digits** | The number itself. Fewer digits = Higher value (e.g., "1" is the most expensive). |
 
 ## Step-by-step guide
 
-1. **Understand Value**: Value comes from readability and distinctiveness. "12345" is valuable despite being 5 digits. "96472" is worthless.
-2. **Investment**: Plates often appreciate in value, unlike cars.
-3. **Ownership**: You own the plate for life and can transfer it to any car or sell it.
+1. **Visit the Section**: Select "Buy a License Plate" from the home screen.
+2. **Filter**: Choose your preferred Emirate (Dubai, Abu Dhabi, etc.).
+3. **Compare**: View prices for similar combinations.
+
+## Visual example
+
+The VIP Plates section allows users to browse exclusive numbers from all Emirates.
+
+<div align="center">
+
+![VIP Plates Search Page showing various high-value plates](images/vip_search_page.png)
+
+<p><em>Figure 1: The dedicated VIP Number Plates marketplace on AUTO.AE</em></p>
+
+</div>
 
 ## Important tips
 
-- **Plate vs Car**: The plate is a separate asset. You can put a 1,000,000 AED plate on a 50,000 AED car.
+- **Ownership**: You own the plate for life once purchased. You can transfer it to any car you own or sell it later.
 
 ## Common mistakes
 
-- **Confusing "Logo" with "VIP"**: A colored logo (like the Dubai Brand logo) is just a style, it doesn't make the number itself VIP.
+- **Confusing Emirates**: A Dubai plate cannot be transferred to an Abu Dhabi file easily. It stays under Dubai RTA authority.
 
 ## Useful links
-- [VIP Plates Market](https://auto.ae/vrp/)
+- [VIP Plates](https://auto.ae/sale/vrp/)
 
 ## Related pages
 
-- [[VIP – Browsing Plates|036-Browsing-Plates]]
 - [[VIP – Plate Formats|038-Plate-Formats]]
+- [[VIP – Plate Pricing Factors|041-Plate-Pricing-Factors]]
 
 ## Next step
 

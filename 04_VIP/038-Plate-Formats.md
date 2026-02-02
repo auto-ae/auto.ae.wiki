@@ -1,8 +1,8 @@
-# 💎 VIP – Plate Formats
+# 👑 VIP – Plate Formats
 
 ## Overview
 
-Each Emirate has its own plate style and coding system. Recognizing them is essential.
+Each Emirate has its own design and aesthetic. Dubai plates, for example, have the iconic "Burj Khalifa" logo option.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -16,29 +16,41 @@ Each Emirate has its own plate style and coding system. Recognizing them is esse
 
 ## What this page covers
 
-- Dubai (A-Z, AA-ZZ)
-- Abu Dhabi (Red Band, Categories)
-- Sharjah/Northern Emirates (Colors/Codes)
+- Long vs Short plates
+- Colored vs Black & White logos
+- Expo 2020 and other special editions
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Dubai Code AA** | The new prestige series in Dubai. Dual letter codes are modern. |
-| **Abu Dhabi Cat 1** | The red band plates. Category 1, 5, etc. |
+| **Sport Plate** | Smaller size, often used for luxury cars with small bumpers (Ferrari, Lamborghini). |
+| **Logo Fee** | Paying extra (approx 400-500 AED) to RTA for the colored logo design. |
 
 ## Step-by-step guide
 
-1. **Identify Emirate**: Look at the top label (Dubai, A.D., Shj).
-2. **Check Series**: Is it an old classic design or the new colorful design?
-3. **Logo**: Some plates have the Burj Khalifa or other logos. This is an optional aesthetic add-on.
+1. **Check Compatibility**: Does your car bumper fit a Long or Short plate?
+2. **Design Choice**: The plate number is the asset. The physical design (logo/color) can be changed by you at the RTA factory for a fee.
+3. **Buying**: You are buying the *Right to the Number*, not just the metal plate.
+
+## Visual example
+
+Different plate designs available in the market.
+
+<div align="center">
+
+![Dubai Private Plate Design](images/vip_plate_dubai_private.png)
+
+<p><em>Figure 1: Standard Dubai Design. Sellers can also offer 'Colored' logo versions.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Expo 2020 Plates**: Limited edition plates issued in Dubai. They are collector items.
+- **Physical Condition**: If the seller gives you a damaged plate, you can just print a new one at RTA for ~70 AED. Don't let a bent plate break the deal.
 
 ## Common mistakes
 
-- **Mixing Codes**: Code "I" looks like "1". Be careful reading the plate number vs the code.
+- **Thinking Design is Fixed**: You can upgrade any Dubai plate to the "Colored Logo" design after purchase.
 
 ## Useful links
 - [RTA Plate Design](https://www.rta.ae)
@@ -46,7 +58,7 @@ Each Emirate has its own plate style and coding system. Recognizing them is esse
 ## Related pages
 
 - [[VIP – What Are VIP Plates|035-What-Are-VIP-Plates]]
-- [[VIP – Plate Pricing Factors|041-Plate-Pricing-Factors]]
+- [[VIP – Plate Transfer Basics|040-Plate-Transfer-Basics]]
 
 ## Next step
 

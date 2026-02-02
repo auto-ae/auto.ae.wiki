@@ -1,8 +1,8 @@
-# 💎 VIP – Contacting Plate Sellers
+# 👑 VIP – Contacting Plate Sellers
 
 ## Overview
 
-Buying a plate is a high-value transaction. Communication should be professional and clear regarding transfer procedures.
+Negotiating for a plate is often direct and quick. Most sellers are private individuals.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -16,36 +16,49 @@ Buying a plate is a high-value transaction. Communication should be professional
 
 ## What this page covers
 
-- Asking for "Final Price"
-- Confirming Ownership
-- Arranging the Meeting
+- Making an offer
+- Scheduling the transfer meeting
+- Safety tips
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Ownership Certificate** | Proof that the seller actually owns the plate. Ask to see a photo of this (blurring sensitive info). |
+| **Last Price** | The lowest amount the seller will accept. Often the first question asked. |
+| **Transfer Center** | The agreed RTA location where the deal will happen. |
 
 ## Step-by-step guide
 
-1. **Verify Availability**: "Is the plate still available?"
-2. **Negotiate**: Plate prices are often negotiable. Make a serious offer.
-3. **Agreed Meeting**: Meet at the RTA Customer Happiness Center to complete the transfer.
+1. **Send Offer**: Use the pre-set offer buttons or type your own.
+2. **Agree on Price**: Confirm if the price includes the transfer fee or not.
+3. **Set Meeting**: Choose a main RTA center (e.g., Tasjeel Barsha or Al Manara) for the transfer.
+
+## Visual example
+
+Communication options on a listing.
+
+<div align="center">
+
+![Chat Interface with Dealer](images/vip_dealer_chat.png)
+
+<p><em>Figure 1: Use the in-app chat or WhatsApp to negotiate the final price.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Never Transfer Money Online**: For plates, always pay at the RTA counter simultaneous with the transfer of ownership.
+- **Cash vs Manager's Cheque**: For high-value plates (100k+), Manager's Cheques are preferred over carrying cash.
 
 ## Common mistakes
 
-- **Paying Deposit**: Avoid paying deposits for plates to strangers. Meet in person.
+- **Sending money online**: NEVER transfer money before meeting at the RTA. Pay ONLY when the transfer is signed in front of the RTA officer.
 
 ## Useful links
-- [RTA Centers](https://www.rta.ae)
+- [Safety Advice](https://auto.ae/safety)
 
 ## Related pages
 
+- [[VIP – Plate Fraud Prevention|042-Plate-Fraud-Prevention]]
 - [[VIP – Plate Transfer Basics|040-Plate-Transfer-Basics]]
-- [[Buying – Negotiation Tips|017-Negotiation-Tips]]
 
 ## Next step
 

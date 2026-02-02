@@ -1,8 +1,8 @@
-# 💎 VIP – Browsing Plates
+# 👑 VIP – Browsing Plates
 
 ## Overview
 
-Finding the perfect plate involves searching by Emirate, Code, and Number Pattern.
+Finding the perfect plate requires using the right filters. You can search by specific digits, codes, or price ranges.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -16,37 +16,49 @@ Finding the perfect plate involves searching by Emirate, Code, and Number Patter
 
 ## What this page covers
 
-- Using Filters (Digits, Price)
-- Sorting by Relevance
-- Spotting "Special" patterns
+- Searching by Emirate
+- Filtering by Digits (1, 2, 3, 4, 5 digits)
+- Sorting by Price
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Pattern** | X YYY X (Symmetric), XYXY (Repeated). Check the "Pattern" filter to find these. |
-| **Emirate Filter** | Dubai (RTA), Abu Dhabi, Sharjah, etc. |
+| **Exact Match** | Searching for a specific number (e.g., "999"). |
+| **Pattern Match** | Searching for types like "X00X" or "XYYX". |
 
 ## Step-by-step guide
 
-1. **Select Emirate**: Decide if you want a Dubai or Abu Dhabi plate (must match your visa/residency usually).
-2. **Set Budget**: Prices range from 2,000 AED to 20,000,000+ AED.
-3. **Filter Digits**: Select "3 Digits" or "4 Digits" to narrow it down.
+1. **Select Emirate**: Prices vary wildly between Dubai and other Emirates.
+2. **Set Budget**: Set a max price to filter out the multi-million dirham plates.
+3. **Sort**: Use "Newest First" to catch fresh listings before they are sold.
+
+## Visual example
+
+Use filters to narrow down thousands of listings.
+
+<div align="center">
+
+![VIP Search Visuals](images/vip_search_page.png)
+
+<p><em>Figure 1: Filter by Emirate, Code, and Price to find your matching plate</em></p>
+
+</div>
 
 ## Important tips
 
-- **Hidden Gems**: Look for "0" replacements. 101, 10, 100 share a similar aesthetic.
+- **Notification**: Save your search to get alerted when a specific number (e.g., your birthday) is listed.
 
 ## Common mistakes
 
-- **Buying wrong Emirate**: You generally need a traffic file in the specific Emirate to register the plate. Don't buy an Abu Dhabi plate if you only live in Dubai.
+- **Ignoring the Code**: "Code A 123" is worth much more than "Code Z 123" in some Emirates. Always check the code.
 
 ## Useful links
-- [Search Plates](https://auto.ae/sale/vrp/)
+- [Search Plates](https://auto.ae/sale/vrp/search)
 
 ## Related pages
 
-- [[VIP – Plate Listing Page|037-Plate-Listing-Page]]
 - [[VIP – Plate Pricing Factors|041-Plate-Pricing-Factors]]
+- [[VIP – Contacting Plate Sellers|039-Contacting-Plate-Sellers]]
 
 ## Next step
 

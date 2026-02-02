@@ -8,6 +8,7 @@ Accidents happen. In the UAE, the procedure is strict and must be followed exact
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -31,8 +32,18 @@ Accidents happen. In the UAE, the procedure is strict and must be followed exact
 
 1. **Stop Safely**: Do not move the car if major damage. If minor, move to shoulder.
 2. **Call Police**: Dial 999 for emergencies or use the Dubai Police App for minor accidents.
-3. **Get Report**: You CANNOT fix the car or claim insurance without a police report.
+3. **Confirm Insurance**: Since the "Insurance Type" field is not always visible on the website, ask the dealer explicitly: "Is this Comprehensive or Basic?"
 4. **Notify Agency**: Call the rental company immediately.
+
+## Visual example
+
+<div align="center">
+
+![Rental Deposit and Insurance Conditions](images/rental_deposit_conditions.png)
+
+<p><em>Figure 1: Check the Security Deposit terms. This is often the maximum amount (Excess) you risk in case of a non-covered accident.</em></p>
+
+</div>
 
 ## Important tips
 

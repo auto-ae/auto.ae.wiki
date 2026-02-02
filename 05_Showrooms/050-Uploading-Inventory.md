@@ -2,7 +2,7 @@
 
 ## Overview
 
-For Dealers: Efficiently managing your stock on the platform.
+A clean, detailed listing sells faster. The upload process is designed to be quick but requires specific details.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -16,38 +16,49 @@ For Dealers: Efficiently managing your stock on the platform.
 
 ## What this page covers
 
-- Bulk Uploads
-- Manual Entry
-- VIN Decoding
+- VIN Decoder
+- Mandatory Fields
+- Image Upload order
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Dashboard** | The dealer backend to manage all cars. |
-| **Draft** | An ad saved but not verified yet. |
+| **VIN Decoder** | Enter the 17-digit Chassis Number, and we automatically fill in the Make, Model, and Specs. |
+| **Draft** | You can save a listing halfway through and finish it later. |
 
 ## Step-by-step guide
 
-1. **Login**: Access the Dealer Dashboard.
-2. **Add Car**: Enter VIN. The system will auto-fill specs.
-3. **Photos**: Upload high-res images from your computer or phone.
-4. **Publish**: The ad goes to moderation, then live.
+1. **Enter VIN**: Start by typing the VIN. This prevents errors in Year/Make/Model.
+2. **Select Specs**: Confirm the options (GCC vs American).
+3. **Photos**: Drag and drop your high-res photos. The first photo is the "Hero" image shown in search.
+
+## Visual example
+
+The upload wizard simplifies the process.
+
+<div align="center">
+
+![Sell Car Form Step 1](images/sell_step1_vin.png)
+
+<p><em>Figure 1: Enter the VIN to auto-populate car details.</em></p>
+
+</div>
 
 ## Important tips
 
-- **VIN is Key**: Always use the correct VIN. It builds trust and auto-fills 80% of the data.
+- **Price**: You can set a fixed price or "Call for Price" (POEA). We recommend a fixed price for 3x more leads.
 
 ## Common mistakes
 
-- **Wrong Trim**: Manually selecting "Full Option" when the VIN says "Base". This is misleading.
+- **Wrong Trim**: Don't mark a "GXR" as a "VXR". Buyers verify this and will distrust you.
 
 ## Useful links
-- [Dealer Dashboard](https://auto.ae/dashboard)
+- [Add Listing](https://auto.ae/sale/add)
 
 ## Related pages
 
+- [[Listings Quality – Photo Guidelines|065-Photo-Guidelines]]
 - [[Showrooms – Managing Listings|051-Managing-Listings]]
-- [[Listings Quality – Mandatory Fields|069-Mandatory-Fields]]
 
 ## Next step
 

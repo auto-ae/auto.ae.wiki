@@ -1,8 +1,8 @@
-# 💎 VIP – Plate Listing Page
+# 👑 VIP – Plate Listing Page
 
 ## Overview
 
-The listing page for a plate is simpler than a car listing but contains crucial transfer details.
+The listing page contains all the details you need to verify the plate's authenticity and value before contacting the seller.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -16,37 +16,49 @@ The listing page for a plate is simpler than a car listing but contains crucial 
 
 ## What this page covers
 
-- Number Visualization
-- Seller Terms (Transfer ready?)
-- Price History (if available)
+- Analyzing the price
+- Seller badges
+- Transfer type availability
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Transferable** | The plate is owned by the seller and ready to transfer. |
-| **Holding** | Sometimes plates are on a car. They need to be "retained" first. |
+| **Direct Transfer** | Ready to be transferred immediately at RTA. |
+| **PUPELA** | Some listings might text "Pop up when price is low" or similar status (this is a placeholder for specific badge logic). |
 
 ## Step-by-step guide
 
-1. **Check Design**: Preview how the plate looks (Long vs Short design).
-2. **Verify Code**: Ensure it's the specific code you want (A vs AA).
-3. **Contact**: Chat with the seller to discuss the final price including transfer fees.
+1. **Verify the Image**: Does the digital render match the description?
+2. **Check Price**: Is it Fixed or Negotiable?
+3. **Contact**: Click Chat or Call to initiate the deal.
+
+## Visual example
+
+A detailed view of the plate listing.
+
+<div align="center">
+
+![VIP Plate Listing Detail](images/vip_listing_page.png)
+
+<p><em>Figure 1: Plate listing showing price, code, and seller options</em></p>
+
+</div>
 
 ## Important tips
 
-- **Price Include Fee?**: Always ask if the price includes the RTA transfer fee (usually 120 AED) or if you pay that.
+- **Hidden Costs**: Remember the RTA transfer fee (usually paid by buyer) is rarely included in the listed price.
 
 ## Common mistakes
 
-- **Assuming Short/Long**: The physical plate size (Long/Short/Luxury) is just a piece of metal. You can print any shape once you own the number.
+- **Assuming availability**: High-demand plates sell fast. Always message to confirm it's still available.
 
 ## Useful links
-- [Search Plates](https://auto.ae/sale/vrp/)
+- [VIP Plates](https://auto.ae/sale/vrp/)
 
 ## Related pages
 
+- [[VIP – Required Documents|043-Required-Documents]]
 - [[VIP – Contacting Plate Sellers|039-Contacting-Plate-Sellers]]
-- [[VIP – Plate Transfer Basics|040-Plate-Transfer-Basics]]
 
 ## Next step
 

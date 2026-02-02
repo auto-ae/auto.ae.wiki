@@ -2,7 +2,7 @@
 
 ## Overview
 
-Common questions from dealerships about packages, features, and account management.
+Common questions from our dealer partners.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -14,36 +14,37 @@ Common questions from dealerships about packages, features, and account manageme
 - [Related pages](#related-pages)
 - [[Next step|055-What-Is-the-Catalog]]
 
-## What this page covers
-
-- Pricing Packages
-- API Integration
-- "Verified" Status
-
 ## Q&A
 
-### How much does a dealer account cost?
-We have Basic (Free), Pro, and Enterprise packages. Contact sales@auto.ae for current rates.
+### How much does it cost?
+We have different packages: Starter (Free), Pro (Monthly subscription), and Enterprise (Unlimited listings).
 
-### Can I feed listings automatically from my website?
-Yes. We support XML feeds and API integration for large showrooms.
+### Can I link my own website?
+Yes, Pro dealers can add a "Visit Website" button to their profile.
 
-### How do I get the "Verified" badge?
-Submit your Trade License and TRN certificate to our support team. We will verify your physical showroom location.
+### How do I get Verified?
+Upload your Trade License in the Dashboard and wait 24-48 hours for our team to approve.
 
-### Why was my ad rejected?
-Common reasons: Low-quality photos, watermarks from other sites, or wrong price format.
+## Visual example
+
+<div align="center">
+
+![Speed Up Sale Packages](images/speed_up_sale_packages.png)
+
+<p><em>Figure 1: Various boost options available for dealers.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Support**: Use the dedicated Dealer Support WhatsApp line for faster resolution.
+- **API Access**: Large showrooms can use our API to sync inventory automatically from their own DMS.
 
 ## Common mistakes
 
-- **Sharing account passwords**: Each salesperson should have their own sub-account login (available on Pro/Enterprise).
+- **Expired License**: If your trade license expires, your Verified badge is automatically removed. Keep it updated.
 
 ## Useful links
-- [Dealer Packages](https://auto.ae/advertise)
+- [Dealer Packages](https://auto.ae/dealer/packages)
 
 ## Related pages
 
