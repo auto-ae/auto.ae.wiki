@@ -35,13 +35,13 @@ Prices are displayed according to your header settings. Showrooms have advanced 
 
 <div align="center">
 
-![Fixed Price Example](images/listing_pupela_priced.png)
+![Fixed Price Example](images/listing_price_fixed.png)
 
 <p><em>Figure 1: Fixed Price listing - Price is clearly visible.</em></p>
 
 <br>
 
-![Price on Request Example](images/listing_pupela_ask.png)
+![Price on Request Example](images/listing_price_request.png)
 
 <p><em>Figure 2: Price on Request - Contact the dealer for the price.</em></p>
 
