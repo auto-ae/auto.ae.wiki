@@ -1,72 +1,55 @@
-# ✨ Listings Quality – Safety for Sellers
+# ✨ Listings Quality – Listing Rules FAQ
 
 ## Overview
 
-Sellers are targets for scams just as often as buyers. From fake cheques to test drive thefts, you need to protect yourself and your asset.
+Clarifications on what is allowed and what gets banned on AUTO.AE.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|075-General-Safety-Guidelines]]
+- [[Next step|075-Common-Scams]]
 
 ## What this page covers
 
-- Payment Scams (Fake transfers, bounced cheques)
-- Test Drive safety
-- Document security
+- Commercial vs Private
+- Banned Items
+- Refund Policy
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Manager's Cheque** | A cheque guaranteed by the bank. Safer than a personal cheque, but verify it inside the bank branch before signing. |
-| **RTA Transfer** | The moment of truth. ownership only changes when the RTA official processes it. Never hand over the car before this. |
+## Q&A
 
-## Step-by-step guide
+### Can I list my rental car for sale?
+Yes, but you must clearly state "Ex-Rental" in the description. Hiding this history is a violation.
 
-1. **Verify Buyer**: Check their Emirates ID before the test drive. Take a photo of it.
-2. **Ride Along**: Never let the buyer test drive alone. Sit in the passenger seat.
-3. **Payment**: Accept cash inside a bank or transfer at the exchange center. Do not accept PayPal or online links.
+### How many free ads can I post?
+Private sellers get 1 free ad every 30 days. Dealers must buy a package.
 
-## Visual example
-
-If you suspect a user is attempting a scam, use the Report function immediately to alert the moderation team.
-
-<div align="center">
-
-![AUTO.AE Safety Tips](images/report_dialog.png)
-
-<p><em>Figure 1: Reporting a Suspicious User</em></p>
-
-</div>
+### Can I sell number plates here?
+No. Number plates go in the "VIP Plates" section, not the "Cars" section.
 
 ## Important tips
 
-- **The "Overpayment" Scam**: If someone sends you a "receipt" for more than the asking price and asks you to refund the difference, IT IS A SCAM.
-- **Location**: Meet in public places (Mall parking, Petrol station). Never at your home for the first meeting.
+- **Export Cars**: If the car cannot be registered in UAE (e.g., damaged/salvage), you must mark it as "Export Only".
 
 ## Common mistakes
 
-- **Leaving key in ignition**: When swapping seats for the test drive, take the key with you. Thieves watch for this moment.
+- **Selling services**: Posting an ad for "Car Detailing" in the car sales section. This will be deleted.
 
 ## Useful links
-- [Official Website](https://auto.ae)
-- [Dubai Police Cybercrime](https://www.dubaipolice.gov.ae)
+- [Terms of Use](https://auto.ae/terms)
 
 ## Related pages
 
-- [[Safety – Avoiding Scams|074-Safety-for-Sellers]]
-- [[Safety – Reporting Fraud|077-Reporting-Suspicious-Activity]]
-- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
+- [[Listings Quality – Common Listing Errors|070-Common-Listing-Errors]]
+- [[Safety – Common Scams|075-Common-Scams]]
 
 ## Next step
 
-- [[Safety – General Safety Guidelines|075-General-Safety-Guidelines]]
+- [[Safety – Common Scams|075-Common-Scams]]
 
 ## Last updated
 

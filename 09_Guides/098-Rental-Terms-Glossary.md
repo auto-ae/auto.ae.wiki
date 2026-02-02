@@ -1,53 +1,35 @@
-# 🧭 Guides – Car Body Types Explained
+# 🧭 Guides – Rental Terms Glossary
 
 ## Overview
 
-Cars come in all shapes and sizes. In UAE, knowing the difference between an SUV and a Crossover is important for off-road legality and insurance.
+Terms used in rental agreements.
 
-## Body Styles
+## Terms
 
-#
+### CDW (Collision Damage Waiver)
+Limits your financial liability for damage to the rental vehicle. It usually does not cover tires or glass.
 
-## Sedan
-- **Description**: 4 doors, separate trunk.
-- **Example**: Toyota Camry, Nissan Altima.
-- **Pros**: Good fuel economy, comfortable.
-- **Cons**: Cannot go off-road.
+### Excess (Deductible)
+The amount you must pay in case of an accident where you are at fault. If Excess is 1000 AED, and damage is 5000 AED, you pay 1000, insurance pays 4000.
 
-#
+### PAI (Personal Accident Insurance)
+Covers medical costs for driver and passengers.
 
-## SUV (Sport Utility Vehicle)
-- **Description**: High ground clearance, body-on-frame construction.
-- **Example**: Nissan Patrol, Toyota Land Cruiser.
-- **Pros**: Go-anywhere capability, safe, spacious.
-- **Cons**: High fuel consumption, hard to park.
+### Security Deposit
+Amount blocked on your credit card to cover potential fines, salik, or damages. Released after 14-30 days.
 
-#
-
-## Crossover (CUV)
-- **Description**: Looks like an SUV but built on a car chassis (Unibody).
-- **Example**: Toyota RAV4, Honda CR-V.
-- **Pros**: Efficient, easy to drive.
-- **Cons**: Not suitable for deep desert driving (no low range gear).
-
-#
-
-## Coupe
-- **Description**: 2 doors, sporty.
-- **Example**: Ford Mustang.
-- **Pros**: Style, performance.
-- **Cons**: Impractical rear seats.
-
-#
-
-## Convertible / Cabriolet
-- **Description**: Roof can be removed/folded.
-- **Example**: BMW 4 Series Convertible.
-- **Pros**: Fun in winter.
-- **Cons**: Unusable in summer (too hot).
+### Unlimited Mileage
+You can drive as much as you want without extra per-km charges.
 
 ## Related pages
 
-- [[Guides – Glossary: P-T (Pass, Salik, Tasjeel)|096-Glossary-P-T]]
-- [[Catalog – Browsing Brands and Models|056-Browsing-Brands-and-Models]]
-- [[Guides – Desert Driving and Off-roading|092-Desert-Driving-and-Off-roading]]
+- [[Renting – Rental Agreement Basics|031-Rental-Agreement-Basics]]
+- [[Guides – Listing Terms Glossary|097-Listing-Terms-Glossary]]
+
+## Next step
+
+- [[Guides – Dealer Terms Glossary|099-Dealer-Terms-Glossary]]
+
+## Last updated
+
+January 2026

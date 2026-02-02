@@ -1,45 +1,50 @@
-# 🧭 Guides – Glossary: K-O (Keyless, Mulkiya, Odometer)
+# 🧭 Guides – Renting FAQ
 
 ## Overview
 
-A dictionary of common terms you will hear in the UAE car market.
+Questions regarding car rentals.
 
-## Terms
+## Table of contents
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Step-by-step guide](#step-by-step-guide)
+- [Important tips](#important-tips)
+- [Common mistakes](#common-mistakes)
+- [Useful links](#useful-links)
+- [Related pages](#related-pages)
+- [[Next step|096-Plates-FAQ]]
 
-#
+## Q&A
 
-## K
-- **Kilometers (Km)**: Distance unit. 100,000 km is a psychological barrier for depreciation.
-- **Keyless Entry**: Ability to unlock the car while the key is in your pocket.
+### Can I drive to Oman?
+Most rentals act restrict driving to UAE only. You need special written permission (NOC) and insurance to cross the border.
 
-#
+### What happens if I get a fine?
+The rental company will charge your credit card for the fine amount + an administration fee (approx 50 AED).
 
-## L
-- **Lady Driven**: A stereotype in ads implying the car was driven gently. Often a marketing myth.
-- **Lease**: Renting a car for 1-3 years with option to buy.
-- **Liability Letter**: Document from bank stating how much loan is left on the car.
+### Do I need an International License?
+If you are a tourist, yes (unless your country is exempt). Residents MUST use a UAE license.
 
-#
+## Important tips
 
-## M
-- **Manager's Cheque**: A guaranteed cheque issued by the bank. Safest way to pay for a car.
-- **Mulkiya**: The "Gold Card". The official Vehicle Registration Card. Must be in the car at all times (or available in App).
+- **Salik**: You pay for Salik (tolls) when you return the car. The agency charges ~5 AED per crossing (4 AED toll + 1 AED admin).
 
-#
+## Common mistakes
 
-## N
-- **No Claims Certificate**: Proof from insurance that you had no accidents. Gives you a discount on renewal.
-- **Number Plate**: The license plate. Owned by the person, not the car in Dubai.
+- **Smoking**: Smoking in rental cars usually incurs a heavy cleaning fine (500+ AED).
 
-#
-
-## O
-- **Odometer**: The counter showing total distance driven. "Odo Rollback" is a common scam.
-- **Off-road**: Driving on unpaved surfaces (Sand, Gravel).
-- **Overheating**: When the engine gets too hot. A common issue in summer.
+## Useful links
+- [Rentals](https://auto.ae/rent)
 
 ## Related pages
 
-- [[Guides – Glossary: P-T (Pass, Salik, Tasjeel)|096-Glossary-P-T]]
-- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
-- [[Guides – Salik (Toll Gate) System|087-Salik-Toll-Gate-System]]
+- [[Renting – Rental Scams|032-Rental-Scams]]
+- [[Renting – Mileage Rules|029-Mileage-Rules]]
+
+## Next step
+
+- [[Guides – Plates FAQ|096-Plates-FAQ]]
+
+## Last updated
+
+January 2026

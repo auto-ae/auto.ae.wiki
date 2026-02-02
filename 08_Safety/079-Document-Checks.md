@@ -1,83 +1,56 @@
-# 🛡️ Safety & Trust – Privacy Policy Highlights
+# 🛡️ Safety – Document Checks
 
 ## Overview
 
-Your data is valuable. **AUTOAE PORTAL CO. L.L.C** collects specific information to make the platform work, but we are transparent about how it is used. This page summarizes the key points of our legal Privacy Policy in simple terms.
+Paperwork isn't just bureaucracy; it's proof of ownership.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|080-Dealing-with-Disputes]]
+- [[Next step|080-Red-Flags]]
 
 ## What this page covers
 
-- What data we collect (Name, Email, Location)
-- How we use it (Connecting buyers/sellers)
-- Cookies and Tracking Pixels (Retargeting)
-- Deleting your data (Right to be forgotten)
-- Our registered address (Office 17, Jumeirah Living Marina Gate, Dubai Marina)
+- Mulkiya Verification
+- Service History Proof
+- Outstanding Fines
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Public Data** | Your display name and ads are public. Anyone on the internet can see them. |
-| **Private Data** | Your email, password, and chat history are private and encrypted. |
-
-## Cookies & Tracking
-- **Cookies**: Small files stored on your device to keep you logged in and remember preferences.
-- **Pixels & Analytics**: We use third-party tools (like Google Analytics) and tracking pixels to analyze traffic and show you relevant ads (Retargeting) on other sites.
-We use Cookies and Third-Party Pixels (e.g., Google Analytics) to improve experience and show personalized ads (Retargeting). You can disable cookies in your browser, but some features may not work.
+| **Mulkiya** | The golden card. Check the name matches the seller's ID. |
+| **Mortgage (Rahun)** | If the Mulkiya says "Rahun" or "Mortgaged", the bank owns the car. The loan must be cleared first. |
 
 ## Step-by-step guide
 
-1. **Access**: Go to "Settings" -> "Privacy".
-2. **Review**: Check permissions (e.g., Location access for "Near Me" search).
-3. **Delete**: Request account deletion via App Settings or email **mail@auto.ae**. You can also remove the AUTO.AE integration directly from your Facebook/Instagram Apps settings.
-
-## Visual example
-
-The full policy is available in the footer.
-
-<div align="center">
-
-![AUTO.AE Privacy Policy Intro](images/privacy_policy_intro.png)
-
-<p><em>Figure 1: Privacy Policy Intro - Official Legal Entity & Contact</em></p>
-
-![AUTO.AE Cookies Policy](images/privacy_policy_cookies.png)
-
-<p><em>Figure 2: Cookies & Third-Party Analytics disclaimer</em></p>
-
-</div>
+1. **Check Fines**: Use the Dubai Police app/website with the plate number.
+2. **Check Mortgage**: Ask "Is the car under bank loan?"
+3. **Match VIN**: Check VIN on dashboard matches Mulkiya.
 
 ## Important tips
 
-- **Phone Number**: When you list a car, your phone number is often visible to registered users so they can call you. If you prefer privacy, use the "Chat Only" option in specific ad settings (if available).
-- **Data Sharing**: AUTO.AE does not sell your personal data to spam call centers.
+- **Possession Certificate**: If the car is not registered (unregistered), ask for the Possession Certificate in the seller's name.
 
 ## Common mistakes
 
-- **Posting ID publicly**: Never upload a photo of your Emirates ID as a "car photo". That makes it public to the world.
+- **Buying a "friend's" car**: Seller says "It's my friend's car". Only buy if the "friend" is present with ID.
 
 ## Useful links
-
-- [Full Policy](https://auto.ae/privacy-policy/)
+- [Dubai Police Fines](https://www.dubaipolice.gov.ae)
 
 ## Related pages
 
-- [[Safety – Account Security Basics|078-Account-Security-Basics]]
-- [[Platform – Contact and Support|010-Contact-and-Support]]
-- [[Safety – General Safety Guidelines|075-General-Safety-Guidelines]]
+- [[Buying – Required Documents|043-Required-Documents]]
+- [[Safety – Red Flags|080-Red-Flags]]
 
 ## Next step
 
-- [[Safety – Dealing with Disputes|080-Dealing-with-Disputes]]
+- [[Safety – Red Flags|080-Red-Flags]]
 
 ## Last updated
 

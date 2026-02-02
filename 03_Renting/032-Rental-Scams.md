@@ -1,74 +1,56 @@
-# 🔑 Renting – Mileage Limits Explained
+# 🚗 Renting – Rental Scams
 
 ## Overview
 
-Unlike in some countries where "Unlimited Mileage" is standard, UAE rentals strictly define how many kilometers you can drive per day or month. Exceeding this limit results in Per-Kilometer charges.
+Most rental companies are honest, but bad actors exist. Being aware of common tricks prevents financial loss.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|033-Common-Rental-Mistakes]]
+- [[Next step|033-Accidents-and-Claims]]
 
 ## What this page covers
 
-- Calculating your limit
-- Excess mileage costs
-- Unlimited options
+- "Fake Damage" scams
+- Deposit withholding
+- Hidden fees
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Standard Limit** | Usually 250 km/day or 4000-5000 km/month. |
-| **Excess KM Charge** | A fee (e.g., 0.50 AED or 5 AED for supercars) for every single km over the limit. |
-| **Cumulative** | If you rent for 3 days (250 x 3 = 750 km total), you can drive 50 km on Day 1 and 700 km on Day 2. It counts the total at the end. |
+| **Pre-existing Damage** | Scratches already on the car. If not documented, they might blame you. |
+| **Deposit Block** | Money held on your credit card. Legally must be released within ~14-30 days. |
 
 ## Step-by-step guide
 
-1. **Ask the Seller**: Mileage limits are often hidden or negotiated. Ask explicitly: "What is the daily KM limit?" via WhatsApp.
-2. **Calculate Trip**: Use Google Maps to estimate your total trip distance.
-3. **Negotiate**: If you plan a long road trip, ask the seller for a package with higher mileage *before* booking.
-
-## Visual example
-
-Clarify the mileage terms in the chat to avoid surprise charges.
-
-<div align="center">
-
-![AUTO.AE Rental Mileage](images/rental_listing_page.png)
-
-<p><em>Figure 1: AUTO.AE Rental Listing</em></p>
-
-</div>
+1. **Video Inspections**: ALWAYS film the car (4K video) around the entire body before driving off.
+2. **Read Reviews**: Check Google Maps reviews for "Deposit not returned".
+3. **Avoid Cash Deposits**: Cash deposits are harder to trace/dispute than Credit Card blocks.
 
 ## Important tips
 
-- **Long commutes**: If you rent monthly and commute Dubai-Abu Dhabi daily (250km round trip), standard limits won't be enough.
-- **Supercars**: Limits are stricter (e.g., 100-150 km/day). A drive to Jebel Jais will easily exceed this.
+- **Too Cheap?**: If a luxury car price is 50% below market, it's likely a bait-and-switch or a scam.
 
 ## Common mistakes
 
-- **Ignoring the odometer**: Not resetting the "Trip A" counter when you pick up the car makes it hard to track your usage.
-- **Assuming unlimited**: Never assume. Always check.
+- **Signing without looking**: Don't sign the "Check-out" sheet saying the car is perfect if it has scratches.
 
 ## Useful links
-- [Official Website](https://auto.ae)
-- [Calculate Distance](https://www.google.com/maps)
+- [Rent a Car](https://auto.ae/rent/)
 
 ## Related pages
 
-- [[Renting – Driving in other Emirates|029-Driving-in-other-Emirates]]
-- [[Renting – Daily vs Monthly Rentals|026-Daily-vs-Monthly-Rentals]]
-- [[Guides – Road Trip to Oman|085-Guides-Glossary-Overview]]
+- [[Renting – Accidents and Claims|033-Accidents-and-Claims]]
+- [[Safety – Reporting Suspicious Activity|077-Safe-Meetings]]
 
 ## Next step
 
-- [[Renting – Common Rental Mistakes|033-Common-Rental-Mistakes]]
+- [[Renting – Accidents and Claims|033-Accidents-and-Claims]]
 
 ## Last updated
 

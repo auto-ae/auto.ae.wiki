@@ -1,54 +1,41 @@
-# Guides – The Ultimate 🛒 Buying Checklist
+# 🧭 Guides – Automotive Terms in GCC
 
 ## Overview
 
-You made it to the end! Here is the summary checklist to use when you are finally standing in front of your dream car.
+Specific terms unique to the Gulf region car culture.
 
-## The Checklist
+## Terms
 
-#
+### Chamois (Shammy)
+The cloth used to wipe cars at petrol stations.
 
-## 1. The Basics
-- [ ] Is the seller the owner? (Check Emirates ID vs Mulkiya)
-- [ ] Is the car GCC Specs? (Check Chassis Plate)
+### Dune Bashing
+Driving off-road in sand dunes for fun. Requires a 4x4.
 
-#
+### GCC Specs
+Cars built to Gulf Standards Organization (GSO) requirements. Key features: heavy duty cooling, warning text in Arabic, speed chime at 120km/h.
 
-## 2. Exterior
-- [ ] Are all panel gaps even?
-- [ ] Is the paint color consistent across panels? (Check in sunlight)
-- [ ] Are the tires from a barely known brand? (Sign of cheap maintenance)
+### Mulkiya
+The Vehicle Registration Card. Gold colored. Must be kept in the car or on the app.
 
-#
+### Passing Paper
+The result certificate from the vehicle testing center (Tasjeel/Adnoc). "Pass" means ready to register.
 
-## 3. Interior
-- [ ] Does the AC cool down in <2 minutes?
-- [ ] Do all windows roll up/down smoothly?
-- [ ] Is the dashboard sticky/cracked? (Sun damage)
+### Salik
+The electronic toll gate system in Dubai.
 
-#
-
-## 4. Test Drive
-- [ ] Does the car pull to one side?
-- [ ] Are there vibrations at 100km/h?
-- [ ] Does the transmission shift smoothly?
-
-#
-
-## 5. Documentation
-- [ ] Does the seller have the "Passing Paper"?
-- [ ] Do they have the Service Book?
-- [ ] Are there outstanding fines? (Check App)
-
-## Conclusion
-If the car passes all these checks, you are ready to negotiate. Good luck, and drive safe!
-
-## Useful links
-- [Official Website](https://auto.ae)
-- [Calculate Fees](https://www.rta.ae)
+### Tasjeel / Enoc / Adnoc
+The official testing and registration centers.
 
 ## Related pages
 
-- [[Buying – Pre-Purchase Inspection Explained|012-Filters-Explained]]
-- [[Buying – Negotiation Tips|017-Negotiation-Tips]]
-- [[Safety – General Safety Guidelines|075-General-Safety-Guidelines]]
+- [[Guides – Listing Terms Glossary|097-Listing-Terms-Glossary]]
+- [[Platform – Supported GCC Countries|004-Supported-GCC-Countries]]
+
+## Next step
+
+- [[Platform – What is AUTO.AE|001-What-is-AUTO.AE]]
+
+## Last updated
+
+January 2026

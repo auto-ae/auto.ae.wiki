@@ -1,73 +1,58 @@
-# 🔑 Renting – Common Rental Mistakes
+# 🚗 Renting – Accidents and Claims
 
 ## Overview
 
-Renting a car should be stress-free, but lack of preparation can lead to fines, disputes, and lost deposits. This page summarizes the most frequent errors made by renters on AUTO.AE.
+Accidents happen. In the UAE, the procedure is strict and must be followed exactly to ensure insurance coverage.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|034-Returning-the-Car]]
+- [[Next step|034-Renting-for-Tourists]]
 
 ## What this page covers
 
-- Documentation errors
-- Inspection failures
-- Return time disputes
+- Calling Police (999 vs 901)
+- The Green/Red Paper
+- Reporting to Rental Agency
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Grace Period** | Most companies allow 1 hour late return. After that, they charge a full extra day. |
-| **Cleanliness** | If you return the car extremely dirty (sand, stains), you will be charged a "cleaning fee". |
+| **Green Report** | Police report stating you are NOT at fault. You pay 0. |
+| **Red Report** | Police report stating you ARE at fault. You pay the "Excess" fee. |
+| **Saeed / Enjad** | Roadside assistance patrols that handle minor accidents. |
 
 ## Step-by-step guide
 
-1. **Don't ignore the inspection**: If you don't take photos at pickup, you might pay for the previous driver's scratch.
-2. **Don't lose the key**: Modern keys cost 1000-5000 AED to replace.
-3. **Don't smoke**: Smoking in rental cars carries a heavy fine (often 500 AED).
-
-## Visual example
-
-Always verify the car condition and terms on the listing page.
-
-<div align="center">
-
-![AUTO.AE Rental Listing](images/rental_listing_page.png)
-
-<p><em>Figure 1: AUTO.AE Rental Listing</em></p>
-
-</div>
+1. **Stop Safely**: Do not move the car if major damage. If minor, move to shoulder.
+2. **Call Police**: Dial 999 for emergencies or use the Dubai Police App for minor accidents.
+3. **Get Report**: You CANNOT fix the car or claim insurance without a police report.
+4. **Notify Agency**: Call the rental company immediately.
 
 ## Important tips
 
-- **Check tires**: Rental cars often have worn tires. If they look unsafe, refuse the car.
-- **Salik checks**: Ask for a screenshot of the Salik log if the deduction seems too high.
+- **No Report = No Coverage**: If you scratch the car in a parking lot and drive away, you have no report. You will pay for repairs out of pocket.
 
 ## Common mistakes
 
-- **Returning empty**: See [[Renting – Fuel Policies|031-Fuel-Policies]].
-- **Thinking red light cameras don't work**: They do, and the fines are expensive.
+- **Apologizing**: admitting fault doesn't matter; the Police decide based on skid marks and position.
 
 ## Useful links
-
-- [Terms of Use](https://auto.ae/terms_of_use/)
+- [Dubai Police](https://www.dubaipolice.gov.ae)
 
 ## Related pages
 
-- [[Renting – Returning the Car|034-Returning-the-Car]]
-- [[Renting – Fuel Policies|031-Fuel-Policies]]
-- [[Safety – Reporting Fraud|077-Reporting-Suspicious-Activity]]
+- [[Renting – Renting for Tourists|034-Renting-for-Tourists]]
+- [[Renting – Insurance for Rentals|027-Insurance-for-Rentals]]
 
 ## Next step
 
-- [[Renting – Returning the Car|034-Returning-the-Car]]
+- [[Renting – Renting for Tourists|034-Renting-for-Tourists]]
 
 ## Last updated
 

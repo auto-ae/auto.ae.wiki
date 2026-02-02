@@ -1,55 +1,38 @@
-# 🧭 Guides – Engine and Transmission Terms
+# 🧭 Guides – Dealer Terms Glossary
 
 ## Overview
 
-Understanding what's under the hood helps you choose the right car for your needs (and wallet).
+Jargon used by showrooms and traders.
 
-## Engines
+## Terms
 
-#
+### Consignment
+Selling a car on behalf of the owner. The dealer takes a commission.
 
-## Cylinder Layout
-- **V6 / V8**: Engines with cylinders in a V-shape. Common in UAE for power.
-- **Inline-4 (I4)**: Standard economy engine. Good for city driving.
+### Curbstoner
+An illegal unlicensed dealer posing as a private seller.
 
-#
+### Floor Plan
+Financing used by dealers to buy their inventory.
 
-## Induction
-- **Naturally Aspirated (NA)**: Air enters normally. Reliable, instant throttle response.
-- **Turbocharged**: Air is forced in. More power from a smaller engine, but more complex maintenance.
+### OTR (On The Road) Price
+The final price including registration, insurance, and tinting.
 
-#
+### Trade-In
+Swapping your old car as partial payment for a new one.
 
-## Fuel Type
-- **Petrol**: 95% of cars in UAE.
-- **Diesel**: Mostly trucks and buses. Rare in passenger cars here.
-- **Hybrid**: Gas + Electric battery. (e.g., Camry Hybrid). Excellent fuel economy.
-- **EV**: Electric Vehicle. (e.g., Tesla). No engine, just battery.
-
-## Transmission
-
-#
-
-## Automatic (AT)
-- Standard gearbox. Reliable.
-
-#
-
-## CVT (Continuously Variable)
-- Smooth, no "shifts". Very efficient but feels "drone-like" when accelerating hard.
-
-#
-
-## DCT (Dual Clutch)
-- Fast shifting, sporty. Expensive to repair.
-
-#
-
-## Manual (MT)
-- Rare in UAE. Mostly found on sports cars or basic work trucks.
+### VAT (Value Added Tax)
+5% tax applied to goods and services in UAE. Applied to dealer commission or full car price depending on the sale type.
 
 ## Related pages
 
-- [[Guides – Glossary: F-J (FSH, GCC, HP)|094-Glossary-F-J]]
-- [[Catalog – Interpreting Specs (Hp, Torque)|061-Interpreting-Specs]]
-- [[Guides – Summer Car Care Guide|091-Summer-Car-Care-Guide]]
+- [[Showrooms – Dealer Best Practices|049-Dealer-Best-Practices]]
+- [[Guides – Automotive Terms in GCC|100-Automotive-Terms-in-GCC]]
+
+## Next step
+
+- [[Guides – Automotive Terms in GCC|100-Automotive-Terms-in-GCC]]
+
+## Last updated
+
+January 2026

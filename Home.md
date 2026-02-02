@@ -1,100 +1,128 @@
-# Welcome to the AUTO.AE Wiki
+# Welcome to AUTO.AE Wiki
 
-**AUTO.AE** is the premier automotive marketplace for the **Gulf Cooperation Council (GCC)** region, designed to make buying, selling, and renting vehicles safe, transparent, and efficient.
+The official documentation and guide for the AUTO.AE marketplace.
 
-Whether you are looking for a **trusted** used car, a luxury rental, or an exclusive VIP license plate, AUTO.AE connects you with trusted sellers and [showrooms](https://auto.ae/showrooms/all/) across the UAE and beyond.
+## start Here
+- [[What is AUTO.AE|001-What-is-AUTO.AE]]
+- [[How AUTO.AE Works|002-How-AUTO.AE-Works]]
+- [[Common Scams|075-Common-Scams]]
 
----
+## Sections
 
-## Wiki Sections
+### Platform
+- [[What is AUTO.AE|001-What-is-AUTO.AE]]
+- [[How AUTO.AE Works|002-How-AUTO.AE-Works]]
+- [[AUTO.AE Marketplace Overview|003-AUTO.AE-Marketplace-Overview]]
+- [[Supported GCC Countries|004-Supported-GCC-Countries]]
+- [[Languages and Localization|005-Languages-and-Localization]]
+- [[Currencies and Price Display|006-Currencies-and-Price-Display]]
+- [[AUTO.AE Mobile Apps Overview|007-AUTO.AE-Mobile-Apps-Overview]]
+- [[Website vs Mobile App|008-Website-vs-Mobile-App]]
+- [[Notifications and Alerts|009-Notifications-and-Alerts]]
+- [[Contact and Support|010-Contact-and-Support]]
 
-This Wiki is your comprehensive guide to using the platform.
+### Buying Cars
+- [[How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
+- [[Filters Explained|012-Filters-Explained]]
+- [[Car Listing Page Overview|013-Car-Listing-Page-Overview]]
+- [[How to Contact a Seller|014-How-to-Contact-a-Seller]]
+- [[What to Check Before Buying|015-What-to-Check-Before-Buying]]
+- [[VIN and History Basics|016-VIN-and-History-Basics]]
+- [[Negotiation Tips|017-Negotiation-Tips]]
+- [[Inspection Checklist|018-Inspection-Checklist]]
+- [[Test Drive Checklist|019-Test-Drive-Checklist]]
+- [[Deposits and Payments|020-Deposits-and-Payments]]
+- [[Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
+- [[Dealer vs Private Seller|022-Dealer-vs-Private-Seller]]
 
-#
+### Renting Cars
+- [[How Car Rentals Work|023-How-Car-Rentals-Work]]
+- [[Searching Rental Cars|024-Searching-Rental-Cars]]
+- [[Rental Listing Page|025-Rental-Listing-Page]]
+- [[Daily vs Monthly Rentals|026-Daily-vs-Monthly-Rentals]]
+- [[Insurance for Rentals|027-Insurance-for-Rentals]]
+- [[Deposits and Refunds|028-Deposits-and-Refunds]]
+- [[Mileage Rules|029-Mileage-Rules]]
+- [[Delivery and Pickup|030-Delivery-and-Pickup]]
+- [[Rental Agreement Basics|031-Rental-Agreement-Basics]]
+- [[Rental Scams|032-Rental-Scams]]
+- [[Accidents and Claims|033-Accidents-and-Claims]]
+- [[Renting for Tourists|034-Renting-for-Tourists]]
 
-### [[📱 Platform Overview|001_What-is-AUTO-AE]]
-Understand the core features of AUTO.AE, supported countries, languages, and mobile apps.
+### VIP Plates
+- [[What Are VIP Plates|035-What-Are-VIP-Plates]]
+- [[Browsing Plates|036-Browsing-Plates]]
+- [[Plate Listing Page|037-Plate-Listing-Page]]
+- [[Plate Formats|038-Plate-Formats]]
+- [[Contacting Plate Sellers|039-Contacting-Plate-Sellers]]
+- [[Plate Transfer Basics|040-Plate-Transfer-Basics]]
+- [[Plate Pricing Factors|041-Plate-Pricing-Factors]]
+- [[Plate Fraud Prevention|042-Plate-Fraud-Prevention]]
+- [[Required Documents|043-Required-Documents]]
+- [[VIP Plates FAQ|044-VIP-Plates-FAQ]]
 
-### [[🛒 Buying Cars|011-How-to-Search-Cars-for-Sale]]
-A complete guide to finding your dream car, inspecting it, and negotiating safely.
+### Showrooms
+- [[Showroom Profiles|045-Showroom-Profiles]]
+- [[Finding Dealers|046-Finding-Dealers]]
+- [[Verified Showrooms|047-Verified-Showrooms]]
+- [[Contacting Showrooms|048-Contacting-Showrooms]]
+- [[Dealer Best Practices|049-Dealer-Best-Practices]]
+- [[Uploading Inventory|050-Uploading-Inventory]]
+- [[Managing Listings|051-Managing-Listings]]
+- [[Handling Leads|052-Handling-Leads]]
+- [[Dealer Reputation|053-Dealer-Reputation]]
+- [[Dealer FAQ|054-Dealer-FAQ]]
 
-### [[🔑 Renting Cars|023-How-Car-Rentals-Work]]
-Everything you need to know about daily and monthly rentals, insurance, and deposits.
+### Catalog
+- [[What Is the Catalog|055-What-Is-the-Catalog]]
+- [[Brands and Models|056-Brands-and-Models]]
+- [[Generations and Trims|057-Generations-and-Trims]]
+- [[Comparing Models|058-Comparing-Models]]
+- [[Popular Models in GCC|059-Popular-Models-in-GCC]]
+- [[Body Types|060-Body-Types]]
+- [[Fuel Types|061-Fuel-Types]]
+- [[Drivetrain Types|062-Drivetrain-Types]]
+- [[Features Explained|063-Features-Explained]]
+- [[Catalog FAQ|064-Catalog-FAQ]]
 
-### [[💎 VIP Plates|035-Understanding-VIP-Numbers]]
-How to buy, sell, and transfer exclusive VIP license plates in the UAE.
+### Listings Quality
+- [[Photo Guidelines|065-Photo-Guidelines]]
+- [[Writing Listing Titles|066-Writing-Listing-Titles]]
+- [[Writing Descriptions|067-Writing-Descriptions]]
+- [[Pricing Tips|068-Pricing-Tips]]
+- [[Mandatory Fields|069-Mandatory-Fields]]
+- [[Common Listing Errors|070-Common-Listing-Errors]]
+- [[Editing Listings|071-Editing-Listings]]
+- [[Trusted Listings|072-Trusted-Listings]]
+- [[Reporting Issues|073-Reporting-Issues]]
+- [[Listing Rules FAQ|074-Listing-Rules-FAQ]]
 
-### [[🏢 Showrooms|045-Showroom-Overview]]
-For dealers: managing your inventory, leads, and reputation on AUTO.AE.
+### Safety & Trust
+- [[Common Scams|075-Common-Scams]]
+- [[Verifying Sellers|076-Verifying-Sellers]]
+- [[Safe Meetings|077-Safe-Meetings]]
+- [[Payment Safety|078-Payment-Safety]]
+- [[Document Checks|079-Document-Checks]]
+- [[Red Flags|080-Red-Flags]]
+- [[Reporting Fraud|081-Reporting-Fraud]]
+- [[Privacy Tips|082-Privacy-Tips]]
+- [[Buyer Safety|083-Buyer-Safety]]
+- [[Trust Checklist|084-Trust-Checklist]]
 
-### [[📖 Catalog|055-Catalog-Overview]]
-Detailed specifications, trims, and comparisons for thousands of car models.
-
-### [[✨ Listings Quality|065-Importance-of-Quality-Ads]]
-Best practices for creating high-quality listings that sell faster.
-
-### [[🛡️ Safety & Trust|075-General-Safety-Guidelines]]
-Essential tips to avoid scams and ensure safe transactions.
-
-### [[📚 Guides & Glossary|085-Guides-Glossary-Overview]]
-Expert advice on choosing cars for the GCC climate, city driving, and more.
-
----
-
-## Start Here
-
-New to AUTO.AE? Check out these essential pages:
-
-*   **[[How AUTO.AE Works|002_How-AUTO-AE-Works]]** – A quick tour of the ecosystem.
-*   **[[Avoiding Scams|075-General-Safety-Guidelines]]** – Vital safety outcomes.
-*   **[[App vs Website|008-Website-vs-Mobile-App]]** – Choose the best tool for you.
-
----
-
-
-## 📱 Download the AUTO.AE App
-
-Experience the full power of AUTO.AE on your phone.
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <a href="https://apps.apple.com/app/auto-ae-buy-sell-cars/id1645549622">
-![<img src="https://upload.wikimedia.org/wikipedia/commons/6/67/App_Store_%28iOS%29.svg" width="140" alt="Download on App Store">](https://upload.wikimedia.org/wikipedia/commons/6/67/App_Store_%28iOS%29.svg)
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://play.google.com/store/apps/details?id=ae.auto">
-![<img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg" width="140" alt="Get it on Google Play">](https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg)
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://appgallery.huawei.com/app/C112528747">
-![<img src="images/Huawei_AppGallery.svg.png" width="140" alt="Explore it on AppGallery">](images/Huawei_AppGallery.svg.png)
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
-<br>
-
----
-
-## Wiki Sections
-
-## Quick Shortcuts
-
-*   **Official Website:** [https://auto.ae](https://auto.ae)
-*   **[Buy a Car](https://auto.ae/sale/car/all/):** [https://auto.ae/sale](https://auto.ae/sale)
-*   **[Rent a Car](https://auto.ae/rent/car/):** [https://auto.ae/rent](https://auto.ae/rent)
-*   **Car Plates:** [https://auto.ae/vrp](https://auto.ae/vrp)
-*   **Blog:** [https://auto.ae/blog/car/](https://auto.ae/blog/car/)
-
-<div align="center">
-
-![AUTO.AE Blog](images/blog_main.png)
-
-<p><em>Figure 1: AUTO.AE Blog</em></p>
-
-</div>
+### Guides & Glossary
+- [[Choosing a Car in GCC Climate|085-Choosing-a-Car-in-GCC-Climate]]
+- [[City Cars Guide|086-City-Cars-Guide]]
+- [[Long Trip Cars|087-Long-Trip-Cars]]
+- [[Family Cars|088-Family-Cars]]
+- [[SUV vs Sedan|089-SUV-vs-Sedan]]
+- [[Electric Cars Basics|090-Electric-Cars-Basics]]
+- [[Hybrid Cars|091-Hybrid-Cars]]
+- [[Maintenance Basics|092-Maintenance-Basics]]
+- [[General FAQ|093-General-FAQ]]
+- [[Buying FAQ|094-Buying-FAQ]]
+- [[Renting FAQ|095-Renting-FAQ]]
+- [[Plates FAQ|096-Plates-FAQ]]
+- [[Listing Terms Glossary|097-Listing-Terms-Glossary]]
+- [[Rental Terms Glossary|098-Rental-Terms-Glossary]]
+- [[Dealer Terms Glossary|099-Dealer-Terms-Glossary]]
+- [[Automotive Terms in GCC|100-Automotive-Terms-in-GCC]]

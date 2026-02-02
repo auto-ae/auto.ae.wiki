@@ -1,76 +1,56 @@
-# 📖 [Catalog](https://auto.ae/catalog/) – Understanding Generations
+# 📖 Catalog – Generations and Trims
 
 ## Overview
 
-Cars rarely change drastically every year. Instead, they go through "Generations" (a major redesign every 5-7 years) and "Facelifts" (minor updates in between). The [Catalog](https://auto.ae/catalog/) organizes cars by these generations.
+Cars change over time. The Catalog groups them by "generation" (body shape) and "trim" (features).
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|058-Car-Specifications-Page]]
+- [[Next step|058-Comparing-Models]]
 
 ## What this page covers
 
-- Identifying generations
-- Chassis codes (e.g., XV70)
-- Facelift vs New Generation
+- Generation Years (e.g., 2018-2023)
+- Facelifts
+- Trim Levels (SE, LE, Platinum)
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Generation (Gen)** | A complete overhaul of the car (chassis, engine, design). |
-| **Restyling (Facelift)** | A mid-cycle refresh (new headlights, bumpers) but the same underlying car. |
+| **Generation** | The lifecycle of a design (e.g., LC300 is the current generation of Land Cruiser). |
+| **Trim** | The options package. "Base" vs "Full Option". |
 
 ## Step-by-step guide
 
-1. **View Model Page**: Use the tabs: **Generations**, **Specifications**, **Trims**.
-2. **Select Generation**: Look at the visual cards (e.g. "2021 — 2026 300 Series").
-3. **Check Details**: See the price range and active "ads for sale" count for that generation.
-
-## Visual example
-
-The timeline clearly shows how the car evolved over decades.
-
-<div align="center">
-
-<div align="center">
-
-![AUTO.AE Car Generations](images/catalog_generations_timeline.png)
-
-<p><em>Figure 1: Understanding generations (e.g., 300 Series vs 70 Series) is key to valuation</em></p>
-
-</div>
-
-</div>
+1. **Check Year**: Ensure you are looking at the correct generation for the year you are interested in.
+2. **Compare Trims**: See the difference between "Exclusive" and "Grand Touring".
+3. **Engine**: Trims often dictate engine size (V6 vs V8).
 
 ## Important tips
 
-- **Resale Value**: A car from the "New Generation" holds value much better than a "Last Year of Old Generation" car, even if they are only 1 year apart in age.
-- **Parts Compatibility**: Parts usually do not fit between generations.
+- **Facelift**: Sometimes a car gets a "facelift" mid-generation. It looks slightly different but is mechanically similar.
 
 ## Common mistakes
 
-- **Mixing up model years**: A "2018 model" sold in 2017 might be the old shape. Always check the chassis code or visual design.
+- **Assuming all 2020s are the same**: A 2020 could be the *new* shape or the *old* shape pending inventory. Check the photo.
 
 ## Useful links
-
-- [Camry Generations](https://auto.ae/[catalog](https://auto.ae/catalog/)/toyota/camry/)
+- [Catalog Search](https://auto.ae/catalog)
 
 ## Related pages
 
-- [[Catalog – Car Specifications Page|058-Car-Specifications-Page]]
-- [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
-- [[Catalog – Interpreting Specs (Hp, Torque)|061-Interpreting-Specs]]
+- [[Catalog – Body Types|060-Body-Types]]
+- [[Catalog – Features Explained|063-Features-Explained]]
 
 ## Next step
 
-- [[Catalog – Car Specifications Page|058-Car-Specifications-Page]]
+- [[Catalog – Comparing Models|058-Comparing-Models]]
 
 ## Last updated
 

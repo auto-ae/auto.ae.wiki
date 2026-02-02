@@ -1,71 +1,58 @@
-# 🧭 Guides – Desert Driving and Off-roading
+# 🧭 Guides – Maintenance Basics
 
 ## Overview
 
-One of the best parts of living in UAE is the desert. But driving on sand requires skill and specialized equipment. Going unprepared is dangerous.
+Cars in the UAE face harsh conditions: extreme heat, dust, and high speeds. Regular maintenance is the only way to prevent costly breakdowns.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|093-Glossary-A-E]]
+- [[Next step|093-General-FAQ]]
 
 ## What this page covers
 
-- Deflating tires (PSI)
-- Essential Recovery Gear
-- Driving techniques
+- Oil Change Intervals (5k vs 10k)
+- AC Servicing
+- Tire Safety
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Deflation** | Lowering tire pressure to 12-15 PSI creates a wider "footprint", allowing the car to float on sand. |
-| **Momentum** | Speed is your friend. If you stop on an incline, you get stuck. |
+| **Minor Service** | Oil and Filter change. Usually every 10,000 km. |
+| **Major Service** | Includes Spark Plugs, Belts, Transmission Fluids. Usually every 40,000 - 60,000 km. |
 
 ## Step-by-step guide
 
-1. **Prepare**: Tow rope, shovel, pressure gauge, compressor.
-2. **Deflate**: Drop pressure before entering sand.
-3. **Drive**: Keep revs high. Avoid sharp turns.
-4. **Stuck?**: Don't spin wheels (it digs deeper). Dig out sand, lower pressure further.
-
-
-
-<div align="center">
-
-![AUTO.AE Blog](images/blog_main.png)
-
-<p><em>Figure 1: AUTO.AE Blog</em></p>
-
-</div>
+1. **Follow the Schedule**: Check your owner's manual. Do not skip oil changes.
+2. **Check Fluids**: Weekly check of coolant and washer fluid.
+3. **Monitor Tires**: Check pressure monthly. Heat increases pressure.
 
 ## Important tips
 
-- **Never Go Alone**: Always go with at least 2 cars. If one gets stuck/breaks, the other can help.
-- **Flag**: Use a long safety flag so other cars can see you over the dunes.
+- **Genuine Parts**: Always insist on genuine or high-quality OEM parts. Fake parts are common in some markets and can damage your engine.
+- **AC Gas**: If the AC isn't cold, don't just "top gas". Find the leak.
 
 ## Common mistakes
 
-- **Forgetting to inflate**: Driving on tarmac with 15 PSI tires destroys them in kilometers. Inflate as soon as you exit the sand.
+- **Ignoring "Check Engine" Light**: It could be a loose gas cap or a major failure. Scan it immediately.
+- **Using Water**: Never put tap water in the radiator. It causes rust.
 
 ## Useful links
 - [Official Website](https://auto.ae)
-- [Offroad Clubs UAE](https://www.meetup.com)
 
 ## Related pages
 
 - [[Guides – Summer Car Care Guide|091-Summer-Car-Care-Guide]]
-- [[Guides – Glossary: A-E (Agency, Chassis, Export)|093-Glossary-A-E]]
-- [[Buying – Inspecting a Used Car|039-Buying-a-Plate]]
+- [[Guides – Vehicle Testing Centers|089-Vehicle-Testing-Centers]]
 
 ## Next step
 
-- [[Guides – Glossary: A-E (Agency, Chassis, Export)|093-Glossary-A-E]]
+- [[Guides – General FAQ|093-General-FAQ]]
 
 ## Last updated
 

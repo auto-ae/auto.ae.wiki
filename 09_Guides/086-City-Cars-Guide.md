@@ -1,8 +1,8 @@
-# 🧭 Guides – Traffic Fines and Black Points
+# 🧭 Guides – City Cars Guide
 
 ## Overview
 
-UAE traffic fines can be expensive. More importantly, the "Black Points" system can lead to your license being suspended. Understanding how to check and pay fines is essential.
+Navigating Dubai or Abu Dhabi traffic requires a nimble, efficient car.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -12,56 +12,45 @@ UAE traffic fines can be expensive. More importantly, the "Black Points" system 
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|087-Salik-Toll-Gate-System]]
+- [[Next step|087-Long-Trip-Cars]]
 
 ## What this page covers
 
-- Common fines (Speeding, Lane discipline)
-- Black Points system (24 points limit)
-- How to pay
+- Parking in narrow spots
+- Fuel Economy in traffic
+- Best models
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Black Points** | Penalty points added to your license. If you reach 24 points in a year, your license is suspended. |
-| **Impoundment** | Severe offenses (e.g., racing, jumping red light) require the car to be locked up in a police lot for 7-30 days. |
+| **Hatchback** | Small car with a lifting rear door (e.g., Yaris, Picanto). Perfect for city. |
+| **Start-Stop System** | Engine turns off at red lights to save fuel. |
 
 ## Step-by-step guide
 
-1. **Check Fines**: Use the Dubai Police App, RTA App, or MOI App.
-2. **Search**: Enter your Plate Number or License Number.
-3. **Pay**: Pay via Credit Card instantly to clear the block on your file.
-
-
-Fine payment portals often show the location and time of the offense.
-
-
-
-
+1. **Size Matters**: Check width. Many older parking buildings in Deira have very tight spots.
+2. **Vision**: Good visibility is needed for lane changes in heavy traffic.
+3. **CVT**: CVT transmissions are smooth for stop-and-go traffic.
 
 ## Important tips
 
-- **Grace Speed**: In most Emirates (Dubai, Sharjah, Ajman), the speed camera flashes at 20km/h *above* the posted limit. (e.g., Limit 100 -> Flash 121). **EXCEPTION**: Abu Dhabi has NO buffer. Limit 100 -> Flash 101.
-- **Discounts**: Sometimes police announce 50% discount on fines during National Day.
+- **Ground Clearance**: Even in the city, there are high speed bumps. Avoid super-low sports cars for daily commute.
 
 ## Common mistakes
 
-- **Thinking the flash didn't catch you**: Cameras are high-res. If it flashed, you likely got a fine.
-- **Not paying before registration**: You cannot renew your car registration until all fines are cleared.
+- **Ignoring Highway Safety**: A tiny 1.0L car might struggle to merge on Sheikh Zayed Road at 120km/h. Get at least 1.5L.
 
 ## Useful links
-- [Official Website](https://auto.ae)
-- [Dubai Police Fines](https://www.dubaipolice.gov.ae)
+- [City Cars for Sale](https://auto.ae/search?body=hatchback)
 
 ## Related pages
 
-- [[Guides – Salik (Toll Gate) System|087-Salik-Toll-Gate-System]]
-- [[Guides – Public Parking Guide|088-Public-Parking-Guide]]
-- [[Safety – Cybercrime Laws in UAE|084-Cybercrime-Laws-in-UAE]]
+- [[Guides – Hybrid Cars|091-Hybrid-Cars]]
+- [[Guides – Electric Cars Basics|090-Electric-Cars-Basics]]
 
 ## Next step
 
-- [[Guides – Salik (Toll Gate) System|087-Salik-Toll-Gate-System]]
+- [[Guides – Long Trip Cars|087-Long-Trip-Cars]]
 
 ## Last updated
 

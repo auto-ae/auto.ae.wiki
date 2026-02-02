@@ -1,75 +1,56 @@
-# ✨ Listings Quality – Setting the Right Price
+# ✨ Listings Quality – Pricing Tips
 
 ## Overview
 
-The number one reason cars don't sell is unrealistic pricing. Sentimentality has no value in the market. This page helps you find the "Market Value" of your car.
+Price it right, sell it fast. Overpricing is the #1 reason ads sit for months.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|069-Video-Walkthroughs]]
+- [[Next step|069-Mandatory-Fields]]
 
 ## What this page covers
 
-- Researching the market
-- The "Negotiation buffer"
-- Price drops
+- Market Voluation
+- Negotiation buffer
+- Psychological pricing
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Market Value** | The price similar cars *actually sell* for, not what they are listed for. |
-| **Buffer** | Adding 5-10% to your lowest price to allow the buyer to feel they "won" the negotiation. |
+| **Market Value** | The price similar cars are actually selling for, not just listing for. |
+| **Buffer** | The amount you add to allow for haggling (usually 5-10%). |
 
 ## Step-by-step guide
 
-1. **Search**: Search AUTO.AE for your exact car (Year, Trim, Mileage).
-2. **Filter**: Look at the cheapest and most expensive. Ignore the top 10% (dreamers) and bottom 10% (scraps).
-3. **Position**:
-    - Want to sell in 1 week? Price in the bottom 25%.
-    - Want to wait for the right buyer? Price at the average.
-
-## Visual example
-
-The listing page asks for your asking price.
-
-<div align="center">
-
-![AUTO.AE Price Input](images/listing_price_fixed.png)
-
-<p><em>Figure 1: AUTO.AE Price Input</em></p>
-
-</div>
+1. **Research**: Search AUTO.AE for your exact car (Year, Model, Mileage).
+2. **Assess**: Is yours better? (Lower KM, Warranty) -> Price higher. Is yours worse? (Accidents) -> Price lower.
+3. **Set Price**: If average is 50k, list for 52k to settle at 50k.
 
 ## Important tips
 
-- **Psychological Pricing**: 49,500 AED looks much cheaper than 50,000 AED.
-- **Cash vs Finance**: Cars that are "Bank Financeable" (under 5-7 years old) can command a higher price because the pool of buyers is larger.
+- **990 vs 000**: 49,900 looks much cheaper than 50,000. Psychological pricing works.
 
 ## Common mistakes
 
-- **"I paid 5000 for tinting"**: Modifications rarely add value. In fact, they often lower the value.
-- **Refusing to drop**: If you have 0 calls in 1 week, your price is too high. Drop it.
+- **Emotional Pricing**: "I love this car so it's worth more." The market decides the value, not your feelings.
 
 ## Useful links
-
-- [Check Market Prices](https://auto.ae/sale/car/all/)
+- [Valuation Tool](https://auto.ae/value)
 
 ## Related pages
 
-- [[Listings Quality – Importance of Quality Ads|065-Importance-of-Quality-Ads]]
+- [[Listings Quality – Writing Descriptions|067-Writing-Descriptions]]
 - [[Buying – Negotiation Tips|017-Negotiation-Tips]]
-- [[Listings Quality – Featured vs Standard Ads|071-Featured-vs-Standard-Ads]]
 
 ## Next step
 
-- [[Listings Quality – Video Walkthroughs|069-Video-Walkthroughs]]
+- [[Listings Quality – Mandatory Fields|069-Mandatory-Fields]]
 
 ## Last updated
 

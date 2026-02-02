@@ -1,137 +1,121 @@
-### [[🏠 Home|Home]]
+# Navigation
 
-#
+- [Home](Home)
 
-### [[📱 Platform|001_What-is-AUTO-AE]]
-- [[What is AUTO.AE|001_What-is-AUTO-AE]]
-- [[How It Works|002_How-AUTO-AE-Works]]
-- [[Marketplace Overview|003_Marketplace-Overview]]
-- [[Supported Countries|004-Supported-Countries]]
-- [[Languages|005-Languages-and-Localization]]
-- [[Currencies|006-Currencies-and-Price-Display]]
-- [[Mobile Apps|007-AUTO-AE-Mobile-Apps-Overview]]
-- [[App vs Website|008-Website-vs-Mobile-App]]
-- [[Notifications|009-Notifications-and-Alerts]]
-- [[Contact Support|010-Contact-and-Support]]
+### Platform
+- [What is AUTO.AE](001-What-is-AUTO.AE)
+- [How AUTO.AE Works](002-How-AUTO.AE-Works)
+- [AUTO.AE Marketplace Overview](003-AUTO.AE-Marketplace-Overview)
+- [Supported GCC Countries](004-Supported-GCC-Countries)
+- [Languages and Localization](005-Languages-and-Localization)
+- [Currencies and Price Display](006-Currencies-and-Price-Display)
+- [AUTO.AE Mobile Apps Overview](007-AUTO.AE-Mobile-Apps-Overview)
+- [Website vs Mobile App](008-Website-vs-Mobile-App)
+- [Notifications and Alerts](009-Notifications-and-Alerts)
+- [Contact and Support](010-Contact-and-Support)
 
-#
+### Buying Cars
+- [How to Search Cars for Sale](011-How-to-Search-Cars-for-Sale)
+- [Filters Explained](012-Filters-Explained)
+- [Car Listing Page Overview](013-Car-Listing-Page-Overview)
+- [How to Contact a Seller](014-How-to-Contact-a-Seller)
+- [What to Check Before Buying](015-What-to-Check-Before-Buying)
+- [VIN and History Basics](016-VIN-and-History-Basics)
+- [Negotiation Tips](017-Negotiation-Tips)
+- [Inspection Checklist](018-Inspection-Checklist)
+- [Test Drive Checklist](019-Test-Drive-Checklist)
+- [Deposits and Payments](020-Deposits-and-Payments)
+- [Common Buyer Mistakes](021-Common-Buyer-Mistakes)
+- [Dealer vs Private Seller](022-Dealer-vs-Private-Seller)
 
-### [[🛒 Buying|011-How-to-Search-Cars-for-Sale]]
-- [[Search Cars|011-How-to-Search-Cars-for-Sale]]
-- [[Filters Explained|012-Filters-Explained]]
-- [[Listing Overview|013-Car-Listing-Page-Overview]]
-- [[Contact Seller|014-How-to-Contact-a-Seller]]
-- [[Pre-Buy Check|015-What-to-Check-Before-Buying]]
-- [[VIN & History|016-VIN-and-History-Basics]]
-- [[Negotiation Tips|017-Negotiation-Tips]]
-- [[Inspection Checklist|018-Inspection-Checklist]]
-- [[Test Drive|019-Test-Drive-Checklist]]
-- [[Deposits|020-Deposits-and-Payments]]
-- [[Buyer Mistakes|021-Common-Buyer-Mistakes]]
-- [[Dealer vs Private|022-Dealer-vs-Private-Seller]]
+### Renting Cars
+- [How Car Rentals Work](023-How-Car-Rentals-Work)
+- [Searching Rental Cars](024-Searching-Rental-Cars)
+- [Rental Listing Page](025-Rental-Listing-Page)
+- [Daily vs Monthly Rentals](026-Daily-vs-Monthly-Rentals)
+- [Insurance for Rentals](027-Insurance-for-Rentals)
+- [Deposits and Refunds](028-Deposits-and-Refunds)
+- [Mileage Rules](029-Mileage-Rules)
+- [Delivery and Pickup](030-Delivery-and-Pickup)
+- [Rental Agreement Basics](031-Rental-Agreement-Basics)
+- [Rental Scams](032-Rental-Scams)
+- [Accidents and Claims](033-Accidents-and-Claims)
+- [Renting for Tourists](034-Renting-for-Tourists)
 
-#
+### VIP Plates
+- [What Are VIP Plates](035-What-Are-VIP-Plates)
+- [Browsing Plates](036-Browsing-Plates)
+- [Plate Listing Page](037-Plate-Listing-Page)
+- [Plate Formats](038-Plate-Formats)
+- [Contacting Plate Sellers](039-Contacting-Plate-Sellers)
+- [Plate Transfer Basics](040-Plate-Transfer-Basics)
+- [Plate Pricing Factors](041-Plate-Pricing-Factors)
+- [Plate Fraud Prevention](042-Plate-Fraud-Prevention)
+- [Required Documents](043-Required-Documents)
+- [VIP Plates FAQ](044-VIP-Plates-FAQ)
 
-### [[🔑 Renting|023-How-Car-Rentals-Work]]
-- [[How Leasing Works|023-How-Car-Rentals-Work]]
-- [[Search Rentals|024-Searching-Rental-Cars]]
-- [[Listing Page|025-Rental-Listing-Page]]
-- [[Daily vs Monthly|026-Daily-vs-Monthly-Rentals]]
-- [[Insurance|027-Insurance-for-Rentals]]
-- [[Deposits|028-Deposits-and-Refunds]]
-- [[Other Emirates|029-Driving-in-other-Emirates]]
-- [[Crossing Borders|030-Crossing-Borders]]
-- [[Fuel Policies|031-Fuel-Policies]]
-- [[Mileage Limits|032-Mileage-Limits-Explained]]
-- [[Rental Mistakes|033-Common-Rental-Mistakes]]
-- [[Return Process|034-Returning-the-Car]]
+### Showrooms
+- [Showroom Profiles](045-Showroom-Profiles)
+- [Finding Dealers](046-Finding-Dealers)
+- [Verified Showrooms](047-Verified-Showrooms)
+- [Contacting Showrooms](048-Contacting-Showrooms)
+- [Dealer Best Practices](049-Dealer-Best-Practices)
+- [Uploading Inventory](050-Uploading-Inventory)
+- [Managing Listings](051-Managing-Listings)
+- [Handling Leads](052-Handling-Leads)
+- [Dealer Reputation](053-Dealer-Reputation)
+- [Dealer FAQ](054-Dealer-FAQ)
 
-#
+### Catalog
+- [What Is the Catalog](055-What-Is-the-Catalog)
+- [Brands and Models](056-Brands-and-Models)
+- [Generations and Trims](057-Generations-and-Trims)
+- [Comparing Models](058-Comparing-Models)
+- [Popular Models in GCC](059-Popular-Models-in-GCC)
+- [Body Types](060-Body-Types)
+- [Fuel Types](061-Fuel-Types)
+- [Drivetrain Types](062-Drivetrain-Types)
+- [Features Explained](063-Features-Explained)
+- [Catalog FAQ](064-Catalog-FAQ)
 
-### [[💎 VIP Plates|035-Understanding-VIP-Numbers]]
-- [[Understanding Plates|035-Understanding-VIP-Numbers]]
-- [[Searching Plates|036-Searching-for-VIP-Plates]]
-- [[Listing Details|037-Plate-Listing-Details]]
-- [[Emirates Codes|038-Emirates-and-Codes-Explained]]
-- [[Buying a Plate|039-Buying-a-Plate]]
-- [[Selling a Plate|040-Selling-Your-Plate]]
-- [[Transfer|041-Transfer-Procedure]]
-- [[Valuation|042-Pricing-and-Valuation]]
-- [[Common Mistakes|043-Common-Mistakes-VIP]]
-- [[Investment|044-Investment-Potential]]
+### Listings Quality
+- [Photo Guidelines](065-Photo-Guidelines)
+- [Writing Listing Titles](066-Writing-Listing-Titles)
+- [Writing Descriptions](067-Writing-Descriptions)
+- [Pricing Tips](068-Pricing-Tips)
+- [Mandatory Fields](069-Mandatory-Fields)
+- [Common Listing Errors](070-Common-Listing-Errors)
+- [Editing Listings](071-Editing-Listings)
+- [Trusted Listings](072-Trusted-Listings)
+- [Reporting Issues](073-Reporting-Issues)
+- [Listing Rules FAQ](074-Listing-Rules-FAQ)
 
-#
+### Safety & Trust
+- [Common Scams](075-Common-Scams)
+- [Verifying Sellers](076-Verifying-Sellers)
+- [Safe Meetings](077-Safe-Meetings)
+- [Payment Safety](078-Payment-Safety)
+- [Document Checks](079-Document-Checks)
+- [Red Flags](080-Red-Flags)
+- [Reporting Fraud](081-Reporting-Fraud)
+- [Privacy Tips](082-Privacy-Tips)
+- [Buyer Safety](083-Buyer-Safety)
+- [Trust Checklist](084-Trust-Checklist)
 
-### [[🏢 Showrooms|045-Showroom-Overview]]
-- [[Overview|045-Showroom-Overview]]
-- [[Finding Dealers|046-Finding-Dealers]]
-- [[Profile Features|047-Showroom-Profile-Features]]
-- [[Browsing Inventory|048-Browsing-Dealer-Inventory]]
-- [[Contacting|049-Contacting-Dealerships]]
-- [[Dealer Services|050-Dealer-Services]]
-- [[Locations Map|051-Dealer-Locations-Map]]
-- [[Following|052-Following-a-Showroom]]
-- [[Becoming a Dealer|053-Becoming-a-Dealer]]
-- [[Mistakes|054-Common-Mistakes-Dealers]]
-
-#
-
-### [[📖 Catalog|055-Catalog-Overview]]
-- [[Overview|055-Catalog-Overview]]
-- [[Browsing Models|056-Browsing-Brands-and-Models]]
-- [[Generations|057-Understanding-Generations]]
-- [[Tech Specs|058-Car-Specifications-Page]]
-- [[Comparing|059-Comparing-Cars]]
-- [[Understanding Trims|060-Understanding-Trims]]
-- [[Interpreting Specs|061-Interpreting-Specs]]
-- [[Catalog vs Ads|062-Catalog-vs-For-Sale]]
-- [[Mobile Features|063-Mobile-Catalog-Features]]
-- [[Sharing|064-Sharing-Car-Specs]]
-
-#
-
-### [[✨ Listings Quality|065-Importance-of-Quality-Ads]]
-- [[Quality Ads|065-Importance-of-Quality-Ads]]
-- [[Photography|066-Taking-the-Perfect-Photo]]
-- [[Description|067-Writing-a-Selling-Description]]
-- [[Pricing|068-Setting-the-Right-Price]]
-- [[Videos|069-Video-Walkthroughs]]
-- [[Rejection Reasons|070-Common-Rejection-Reasons-Moderation]]
-- [[Featured Ads|071-Featured-vs-Standard-Ads]]
-- [[Turbo Sale|072-Turbo-Sale-Options]]
-- [[Managing Ads|073-Managing-Active-Ads]]
-- [[Seller Safety|074-Safety-for-Sellers]]
-
-#
-
-### [[🛡️ Safety|075-General-Safety-Guidelines]]
-- [[General Safety|075-General-Safety-Guidelines]]
-- [[Phishing|076-Recognizing-Phishing]]
-- [[Reporting|077-Reporting-Suspicious-Activity]]
-- [[Security|078-Account-Security-Basics]]
-- [[Privacy|079-Privacy-Policy-Highlights]]
-- [[Disputes|080-Dealing-with-Disputes]]
-- [[Digital Trust|081-Digital-Trust]]
-- [[Physical Safety|082-Physical-Safety]]
-- [[Cross Border|083-Cross-Border-Safety]]
-- [[Cybercrime Law|084-Cybercrime-Laws-in-UAE]]
-
-#
-
-### [[📚 Guides|085-Guides-Glossary-Overview]]
-- [[Glossary Overview|085-Guides-Glossary-Overview]]
-- [[Traffic Fines|086-Traffic-Fines-and-Black-Points]]
-- [[Salik Tolls|087-Salik-Toll-Gate-System]]
-- [[Parking|088-Public-Parking-Guide]]
-- [[Testing Centers|089-Vehicle-Testing-Centers]]
-- [[Importing|090-Importing-Cars-to-UAE]]
-- [[Summer Care|091-Summer-Car-Care-Guide]]
-- [[Desert Driving|092-Desert-Driving-and-Off-roading]]
-- [[Glossary A-E|093-Glossary-A-E]]
-- [[Glossary F-J|094-Glossary-F-J]]
-- [[Glossary K-O|095-Glossary-K-O]]
-- [[Glossary P-T|096-Glossary-P-T]]
-- [[Glossary U-Z|097-Glossary-U-Z]]
-- [[Body Types|098-Car-Body-Types-Explained]]
-- [[Engine Terms|099-Engine-and-Transmission-Terms]]
-- [[Buying Checklist|100-The-Ultimate-Buying-Checklist]]
+### Guides & Glossary
+- [Choosing a Car in GCC Climate](085-Choosing-a-Car-in-GCC-Climate)
+- [City Cars Guide](086-City-Cars-Guide)
+- [Long Trip Cars](087-Long-Trip-Cars)
+- [Family Cars](088-Family-Cars)
+- [SUV vs Sedan](089-SUV-vs-Sedan)
+- [Electric Cars Basics](090-Electric-Cars-Basics)
+- [Hybrid Cars](091-Hybrid-Cars)
+- [Maintenance Basics](092-Maintenance-Basics)
+- [General FAQ](093-General-FAQ)
+- [Buying FAQ](094-Buying-FAQ)
+- [Renting FAQ](095-Renting-FAQ)
+- [Plates FAQ](096-Plates-FAQ)
+- [Listing Terms Glossary](097-Listing-Terms-Glossary)
+- [Rental Terms Glossary](098-Rental-Terms-Glossary)
+- [Dealer Terms Glossary](099-Dealer-Terms-Glossary)
+- [Automotive Terms in GCC](100-Automotive-Terms-in-GCC)

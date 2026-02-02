@@ -1,47 +1,50 @@
-# 🧭 Guides – Glossary: A-E (Agency, Chassis, Export)
+# 🧭 Guides – General FAQ
 
 ## Overview
 
-A dictionary of common terms you will hear in the UAE car market.
+General questions about the AUTO.AE platform and usage.
 
-## Terms
+## Table of contents
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Step-by-step guide](#step-by-step-guide)
+- [Important tips](#important-tips)
+- [Common mistakes](#common-mistakes)
+- [Useful links](#useful-links)
+- [Related pages](#related-pages)
+- [[Next step|094-Buying-FAQ]]
 
-#
+## Q&A
 
-## A
-- **Agency**: The official authorized dealer (e.g., Al Futtaim for Toyota). "Agency Maintained" means the car was serviced there, not at a third-party garage.
-- **Accident Free**: A claim that the car has never had a collision. Verify this with a chassis check.
-- **AED**: Arab Emirates Dirham. The currency. Pegged to USD (3.67).
+### Is AUTO.AE free?
+Searching is free. Posting an ad is free for private sellers (1 ad). Dealers pay for listing packages.
 
-#
+### Can I trust the sellers?
+We verify dealers and many private sellers via UAE Pass. However, always inspect the car personally.
 
-## B
-- **Black Points**: Penalty points on driving licenses for traffic violations.
-- **Blind Spot**: Areas around the car that you cannot see in the mirrors.
+### Do you offer finance?
+We partner with major UAE banks. Look for the "Finance Calculator" on every listing page.
 
-#
+## Important tips
 
-## C
-- **Chassis Number**: Also known as VIN. The 17-character unique ID of the car.
-- **Comprehensive Insurance**: Covers damage to YOUR car and the OTHER car in an accident.
-- **Cylinders**: Engine size. V4 (Economy), V6 (Balanced), V8 (Power).
+- **App**: Download our app for faster browsing and push notifications.
 
-#
+## Common mistakes
 
-## D
-- **Dealer**: A registered business selling cars.
-- **Depreciation**: The value a car loses over time.
-- **Dubizzle**: A popular classifieds site, often used as a verb ("I need to Dubizzle my car").
+- **Sharing Password**: AUTO.AE support will never ask for your password.
 
-#
-
-## E
-- **Emirates ID**: The mandatory national ID card. Required for buying/selling cars.
-- **Export Plates**: Blue license plates used for shipping a car out of the country.
-- **Extended Warranty**: Extra warranty purchased after the manufacturer warranty expires.
+## Useful links
+- [Help Center](https://auto.ae/help)
 
 ## Related pages
 
-- [[Guides – Glossary: F-J (FSH, GCC, HP)|094-Glossary-F-J]]
-- [[Guides – Traffic Fines and Black Points|086-Traffic-Fines-and-Black-Points]]
-- [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
+- [[Platform – Contact and Support|010-Contact-and-Support]]
+- [[Guides – Buying FAQ|094-Buying-FAQ]]
+
+## Next step
+
+- [[Guides – Buying FAQ|094-Buying-FAQ]]
+
+## Last updated
+
+January 2026

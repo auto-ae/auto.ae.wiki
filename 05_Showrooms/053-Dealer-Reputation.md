@@ -1,79 +1,56 @@
-# 🏢 [Showrooms](https://auto.ae/showrooms/all/) – Becoming a Dealer
+# 🏢 Showrooms – Dealer Reputation
 
 ## Overview
 
-If you own a car dealership in the UAE, listing on AUTO.AE can significantly boost your leads. Registering as a "Dealer" adds credibility and unlocks special features like "Showroom Profile" and "Bulk Upload".
+Your reputation is your currency. Reviews and ratings on AUTO.AE directly impact your sales volume.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|054-Common-Mistakes-Dealers]]
+- [[Next step|054-Dealer-FAQ]]
 
 ## What this page covers
 
-- Requirements for verification
-- Trade License check
-- Benefits (Dashboard, Social Media Integration)
-- Analytics
+- Star Ratings
+- User Reviews
+- Dispute Resolution
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Trade License** | You must have a valid commercial license for "Car Trading" issued by a UAE Economic Department. |
-| **DED Code** | The specific activity code on your license (e.g., "Used Cars Trading"). |
+| **Verified Review** | A review from a user who actually interacted with the dealer via the platform (call/chat). |
+| **Response Rate** | A metric shown on your profile (e.g., "Responds within 1 hour"). |
 
 ## Step-by-step guide
 
-1. **Sign Up**: Create a regular account on AUTO.AE.
-2. **Contact Support**: Registration is often handled manually. Contact [AUTO.AE Support](https://auto.ae/support) or use the feedback form.
-3. **Submit Documents**: Prepare your Trade License and Emirates ID to email to the support team.
-4. **Approve**: Once verified, your account will be upgraded to "Dealer" status.
-
-## Visual example
-
-Registered dealers get a dedicated "My Ads" dashboard with analytics.
-
-<div align="center">
-
-<div align="center">
-
-![AUTO.AE Dealer Inventory](images/showroom_inventory_grid.png)
-
-<p><em>Figure 1: Registered dealers manage large inventories with premium display features</em></p>
-
-</div>
-
-</div>
+1. **Ask for Reviews**: After a sale, ask the happy customer to rate you on AUTO.AE.
+2. **Reply to Negative Reviews**: Always reply professionally. "We are sorry you had this experience, please visit us to resolve it."
+3. **Solve Disputes**: If a customer reports an issue, fix it before they leave a 1-star review.
 
 ## Important tips
 
-- **Logo**: Prepare a high-resolution logo (square format) for your profile.
-- **Description**: Write a compelling "About Us" section in both English and Arabic.
+- **Fake Reviews**: Do not buy fake reviews. The system detects and bans accounts for this.
 
 ## Common mistakes
 
-- **Using an expired license**: The system will reject expired documents immediately.
-- **Freelancers**: You cannot become a "Registered Showroom" without a company license. You must use a "Private Seller" account.
+- **Arguing online**: Never fight with a customer in the review comments. It looks bad to everyone else.
 
 ## Useful links
-
-- [Dealer Registration](https://auto.ae/sale/shop/create/)
+- [Dealer Guidelines](https://auto.ae/guidelines)
 
 ## Related pages
 
-- [[Showrooms – Showroom Profile Features|047-Showroom-Profile-Features]]
-- [[Platform – Contact and Support|010-Contact-and-Support]]
-- [[Buying – Dealer vs Private Seller|022-Dealer-vs-Private-Seller]]
+- [[Showrooms – Verified Showrooms|047-Verified-Showrooms]]
+- [[Safety – Reporting Fraud|081-Reporting-Fraud]]
 
 ## Next step
 
-- [[Showrooms – Common Mistakes (Dealers)|021-Common-Buyer-Mistakes]]
+- [[Showrooms – Dealer FAQ|054-Dealer-FAQ]]
 
 ## Last updated
 

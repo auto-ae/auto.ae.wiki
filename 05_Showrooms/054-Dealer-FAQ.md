@@ -1,77 +1,58 @@
-# 🏢 [Showrooms](https://auto.ae/showrooms/all/) – Common Mistakes (Dealers)
+# 🏢 Showrooms – Dealer FAQ
 
 ## Overview
 
-Even professional dealers make mistakes on their digital profiles. These errors can drive customers away or lead to wasted calls.
+Common questions from dealerships about packages, features, and account management.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|055-Catalog-Overview]]
+- [[Next step|055-What-Is-the-Catalog]]
 
 ## What this page covers
 
-- Listing etiquette
-- Location accuracy
-- Response time
+- Pricing Packages
+- API Integration
+- "Verified" Status
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Ghost Listings** | Ads for cars that were sold weeks ago but left online to "attract calls". This frustrates buyers and leads to bad reviews. |
-| **Price on Call** | Hiding the price prevents serious buyers from filtering your car. |
+## Q&A
 
-## Step-by-step guide
+### How much does a dealer account cost?
+We have Basic (Free), Pro, and Enterprise packages. Contact sales@auto.ae for current rates.
 
-1. **Audit Stock**: Every Friday, check your list and delete sold cars.
-2. **Update Prices**: If a car isn't selling, drop the price online, not just in your head.
-3. **Answer Chats**: Buyers expect a reply within 1-2 hours max.
+### Can I feed listings automatically from my website?
+Yes. We support XML feeds and API integration for large showrooms.
 
-## Visual example
+### How do I get the "Verified" badge?
+Submit your Trade License and TRN certificate to our support team. We will verify your physical showroom location.
 
-A clean profile has only active, priced cars.
-
-<div align="center">
-
-<div align="center">
-
-![AUTO.AE Ghost Listing Example](images/showroom_old_listing_example.png)
-
-<p><em>Figure 1: Avoid "Ghost Listings" - this car was listed over a year ago and should be removed</em></p>
-
-</div>
-
-</div>
+### Why was my ad rejected?
+Common reasons: Low-quality photos, watermarks from other sites, or wrong price format.
 
 ## Important tips
 
-- **Quality Photos**: Even if you have 100 cars, take real photos for each. Stock photos kill trust.
-- **Answer the Phone**: If your "Call" button goes to a mobile that is switched off, you lose sales.
+- **Support**: Use the dedicated Dealer Support WhatsApp line for faster resolution.
 
 ## Common mistakes
 
-- **Wrong Location Pin**: Putting the pin in "Downtown" when you are actually in "Industrial Area 3" confuses customers.
-- **Ignoring WhatsApp**: 80% of leads come via WhatsApp. Don't ignore it.
+- **Sharing account passwords**: Each salesperson should have their own sub-account login (available on Pro/Enterprise).
 
 ## Useful links
-
-- [Seller Guidelines](https://auto.ae/terms_of_use/)
+- [Dealer Packages](https://auto.ae/advertise)
 
 ## Related pages
 
-- [[Showrooms – Contacting Dealerships|049-Contacting-Dealerships]]
-- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
-- [[Platform – Contact and Support|010-Contact-and-Support]]
+- [[Showrooms – Uploading Inventory|050-Uploading-Inventory]]
+- [[Showrooms – Verified Showrooms|047-Verified-Showrooms]]
 
 ## Next step
 
-- [[Catalog – Understanding Car Specs|064-Sharing-Car-Specs]]
+- [[Catalog – What Is the Catalog|055-What-Is-the-Catalog]]
 
 ## Last updated
 

@@ -1,73 +1,56 @@
-# 🛡️ Safety & Trust – Dealing with Disputes
+# 🛡️ Safety – Red Flags
 
 ## Overview
 
-Sometimes a deal goes wrong. Maybe the car had a hidden fault, or the buyer backed out last minute. While AUTO.AE is a platform (not a mediator), we provide guidelines on how to handle these situations.
+Instinct is powerful. If something feels wrong, check this list of red flags.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|081-Digital-Trust]]
+- [[Next step|081-Reporting-Fraud]]
 
 ## What this page covers
 
-- Civil vs Criminal disputes
-- Role of AUTO.AE
-- Step-by-step resolution
+- Seller Behavior
+- Car Condition mismatch
+- Pressure tactics
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Sold as Seen** | Private car sales in UAE are generally "As Is". Once money changes hands and transfer is complete, it is very hard to return a car legally unless fraud was involved. |
-| **Deposit Disputes** | If a buyer pays a deposit and ghosts you, or a seller takes a deposit and sells to someone else. |
-| **Providor** | The platform is operated by **AUTOAE PORTAL CO. L.L.C**. Disputes with the platform itself are governed by UAE Law. |
+| **Pressure Selling** | "I have another buyer coming in 1 hour, transfer deposit now." |
+| **Fresh Paint** | Wavy or inconsistent paint on a "clean" car usually hides accident repair. |
 
 ## Step-by-step guide
 
-1. **Communicate**: Try to resolve it politely. 90% of issues are misunderstandings.
-2. **Document**: Save all chats and receipts.
-3. **Escalate**: If fraud occurred (e.g., fake odometer), report it to the Police, not just the App. For formal disputes with the platform, contact `mail@auto.ae`.
-
-## Visual example
-
-Keep your conversations inside the app for evidence.
-
-<div align="center">
-
-![AUTO.AE Legal Context](images/privacy_policy_intro.png)
-
-<p><em>Figure 1: Legal Entity details in Privacy Policy apply to disputes</em></p>
-
-</div>
+1. **Listen to Engine**: Ticking or knocking noises? Red flag.
+2. **Check Gaps**: Panel gaps should be even. Large gaps = accident.
+3. **Seller Story**: "I'm a diplomat leaving tomorrow" is a common scam script.
 
 ## Important tips
 
-- **Written Contracts**: For high-value deposits, write a simple "Receipt of Deposit" on paper, signed by both, stating the conditions (Refundable/Non-refundable).
-- **Police Report**: You need a Police report to file a civil case for amounts under 50k AED.
+- **Refusing Inspection**: If the seller refuses to go to a testing center, walk away immediately.
 
 ## Common mistakes
 
-- **Badmouthing online**: Posting someone's photo on social media calling them a "Scammer" is a crime (Defamation) in UAE. Deal with it legally.
+- **Falling for "Lady Driven"**: It's a marketing term. Focus on maintenance records, not the gender of the driver.
 
 ## Useful links
-- [Official Website](https://auto.ae)
-- [Dubai Consumer Rights](https://consumerrights.ae)
+- [Safety Guide](https://auto.ae/safety)
 
 ## Related pages
 
-- [[Safety – Cybercrime Laws in UAE|084-Cybercrime-Laws-in-UAE]]
-- [[Safety – Reporting Suspicious Activity|077-Reporting-Suspicious-Activity]]
-- [[Buying – Deposits and Payments|020-Deposits-and-Payments]]
+- [[Safety – Reporting Fraud|081-Reporting-Fraud]]
+- [[Buying – Inspection Checklist|018-Inspection-Checklist]]
 
 ## Next step
 
-- [[Safety – Digital Trust (Reviews/Badges)|081-Digital-Trust]]
+- [[Safety – Reporting Fraud|081-Reporting-Fraud]]
 
 ## Last updated
 

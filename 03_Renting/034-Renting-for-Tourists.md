@@ -1,75 +1,56 @@
-# 🔑 Renting – Returning the Car
+# 🚗 Renting – Renting for Tourists
 
 ## Overview
 
-The rental period ends when you hand back the keys and the car is inspected. A smooth handover ensures you get your deposit back quickly and avoid final charges.
+Tourists are welcome to drive in UAE. However, license requirements differ from residents.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|035-Understanding-VIP-Numbers]]
+- [[Next step|035-What-Are-VIP-Plates]]
 
 ## What this page covers
 
-- The inspection process
-- Final sign-off
-- Deposit release
+- IDP (International Driving Permit)
+- Accepted Countries list
+- Visa requirements
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Check-out Report** | The document signed upon return, confirming the car's condition and mileage. |
-| **Final Invoice** | A bill showing rental costs + any extras (Salik, Fuel, Delivery). |
+| **IDP** | International Driving Permit. Required for many nationalities (e.g., India, Russia) to drive a rental car. |
+| **Home License** | Tourists from UK, US, GCC, EU can often use their home license directly without an IDP. |
 
 ## Step-by-step guide
 
-1. **Prepare**: Remove all personal items (sunglasses, cables, phone mount).
-2. **Clean**: Shake out the mats if they are sandy.
-3. **Meet**: Wait for the agent to inspect the car.
-4. **Sign**: Sign the return paper ONLY if you agree with the findings (mileage, new scratches).
-5. **Receipt**: Get a copy or photo of the signed return paper.
-
-## Visual example
-
-Coordinate the return time via the "Messages" or WhatsApp.
-
-<div align="center">
-
-![AUTO.AE Messages](images/chat_negotiation_chips.png)
-
-<p><em>Figure 1: Coordinate the return time via Chat</em></p>
-
-</div>
+1. **Check License**: Confirm if your passport/license country is on the "Exempt" list.
+2. **Bring Passport**: Rental agencies need your Passport + Visit Visa entry stamp copy.
+3. **Credit Card**: Must be in the main driver's name for the deposit.
 
 ## Important tips
 
-- **Time management**: If your flight is at 6 PM, return the car by 2 PM. Don't cut it close.
-- **Night drop-off**: Avoid leaving the key at reception without an inspection. If the car gets scratched overnight, you are liable.
+- **Residents cannot drive rentals with foreign license**: Once you get your Emirates ID, you MUST get a UAE driving license. Continuing to use your UK/US license is illegal.
 
 ## Common mistakes
 
-- **Leaving the passport**: Sometimes people leave documents in the glovebox. Check it twice.
-- **Arguing about Salik**: Salik is automated. You can't argue with the system log.
+- **Debit Cards**: Many agencies only accept Credit Cards for the security block. Additional insurance might be required for Debit Card payment.
 
 ## Useful links
-
-- [Support](https://auto.ae/support/)
+- [Rent a Car](https://auto.ae/rent/)
 
 ## Related pages
 
-- [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
-- [[Renting – Common Rental Mistakes|033-Common-Rental-Mistakes]]
-- [[Platform – Contact and Support|010-Contact-and-Support]]
+- [[Renting – Searching Rental Cars|024-Searching-Rental-Cars]]
+- [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
 
 ## Next step
 
-- [[VIP – Understanding Car Plates|035-Understanding-VIP-Numbers]]
+- [[VIP – What Are VIP Plates|035-What-Are-VIP-Plates]]
 
 ## Last updated
 

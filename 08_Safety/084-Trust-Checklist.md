@@ -1,72 +1,57 @@
-# 🛡️ Safety & Trust – Cybercrime Laws in UAE
+# 🛡️ Safety – Trust Checklist
 
 ## Overview
 
-The UAE has strictly enforced Cybercrime laws. Understanding them protects you from accidentally breaking the law while using the platform, and gives you confidence that real scammers face real consequences.
+A final checkbox to review before handing over cash.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|085-Guides-Glossary-Overview]]
+- [[Next step|085-Choosing-a-Car-in-GCC-Climate]]
 
 ## What this page covers
 
-- Defamation (Badmouthing)
-- Privacy (Filming others)
-- Hacking/Unauthorized access
+- The 5-Point Safety Check
+- Final Go/No-Go decision
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Defamation** | Insulting someone or damaging their reputation on social media/WhatsApp is a serious crime punishable by fines (up to 250k AED) and jail time. |
-| **Privacy** | Recording a video of the seller without their consent is illegal. |
+## Checklist
+
+- [ ] **Seller Verified**: ID check matches Mulkiya?
+- [ ] **Car Inspected**: Chassis/Engine passed testing?
+- [ ] **Fines Cleared**: No block on the traffic file?
+- [ ] **Loan Cleared**: No mortgage on the car?
+- [ ] **Payment Safe**: Manager's Cheque or Cash at RTA?
 
 ## Step-by-step guide
 
-1. **Be Polite**: Even if you are angry, verify your language. No insults.
-2. **Report Officially**: If scammed, go to the "eCrime" portal by Dubai Police. Do not post "This guy is a thief" on Instagram.
-3. **Screen Capture**: Save evidence legally for the police, don't share it publicly.
-
-## Visual example
-
-The Privacy Policy references local laws.
-
-<div align="center">
-
-![AUTO.AE Terms of Use](images/terms_of_use.png)
-
-<p><em>Figure 1: Terms of Use outline prohibited behavior</em></p>
-
-</div>
+1. **Print/Save**: Keep this list on your phone.
+2. **Tick**: Don't skip a step because you are excited.
+3. **Buy**: If all green, proceed with confidence.
 
 ## Important tips
 
-- **Filming Scams**: You can film a scammer *for police evidence*, but you cannot *publish* it online.
-- **Threats**: Threatening someone ("I will beat you up") in chat is a crime.
+- **Walk Away**: If even one item fails (e.g., name doesn't match), pause the deal.
 
 ## Common mistakes
 
-- **Posting screenshots of chats**: Posting a private WhatsApp chat on public Facebook groups is a violation of privacy law.
+- **Rushing**: Scammers rely on urgency. Slow down.
 
 ## Useful links
-- [Official Website](https://auto.ae)
-- [eCrime Platform](https://ecrime.police.ae)
+- [Safety Center](https://auto.ae/safety)
 
 ## Related pages
 
-- [[Safety – Dealing with Disputes|080-Dealing-with-Disputes]]
-- [[Safety – Reporting Suspicious Activity|077-Reporting-Suspicious-Activity]]
-- [[Platform – Contact and Support|010-Contact-and-Support]]
+- [[Safety – Common Scams|075-Common-Scams]]
+- [[Buying – Document Checks|079-Document-Checks]]
 
 ## Next step
 
-- [[Guides – Guides & Glossary Overview|085-Guides-Glossary-Overview]]
+- [[Guides – Choosing a Car in GCC Climate|085-Choosing-a-Car-in-GCC-Climate]]
 
 ## Last updated
 

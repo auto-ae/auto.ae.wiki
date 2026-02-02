@@ -1,77 +1,56 @@
-# 📖 [Catalog](https://auto.ae/catalog/) – Car Specifications Page
+# 📖 Catalog – Comparing Models
 
 ## Overview
 
-Once you select a specific generation and modification, you reach the "Tech Specs" page. This is the holy grail for car enthusiasts, listing everything from ground clearance to gear ratios.
+Stuck between two cars? Use the Compare Tool to see them side-by-side.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|059-Comparing-Cars]]
+- [[Next step|059-Popular-Models-in-GCC]]
 
 ## What this page covers
 
-- Engine Specs (HP, Torque)
-- Dimensions (Length, Width, Curb Weight)
-- Consumption data
+- Dimensions Comparison
+- Engine Specs
+- Consumption features
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Performance** | Acceleration and Top Speed data (where available). |
-| **Dimensions** | Critical for checking if the car fits in your garage. |
-| **Clearance** | Ground clearance is vital for UAE off-roading. |
+| **Side-by-Side** | A split view showing specs for Car A and Car B. |
+| **Dimensions** | Length, Width, Wheelbase (important for parking). |
 
 ## Step-by-step guide
 
-1. **Select Body Type**: Choose from available shapes (e.g., **SUV 5 dr**, **Pickup single cab**).
-2. **Select Modification**: Use the dropdown to pick engine/trim (e.g., "204 hp (J / 2.8 AT)").
-3. **View Data**: Check the "Specifications" tab for fuel consumption, drivetrain, and dimensions.
-
-## Visual example
-
-Detailed data helps you understand what you are buying.
-
-<div align="center">
-
-<div align="center">
-
-![AUTO.AE Specs Categories](images/catalog_specs_categories.png)
-
-<p><em>Figure 1: Browse specifications by category (Dimensions, Engine, Drive Type, etc.)</em></p>
-
-</div>
-
-</div>
+1. **Add Car 1**: Go to the model page and click "Compare".
+2. **Add Car 2**: Search for the competitor (e.g., Camry vs Accord).
+3. **Analyze**: Look at Horsepower, Fuel Economy, and Trunk space.
 
 ## Important tips
 
-- **Fuel Tank**: Check the tank size if you plan long commutes. A 40L tank on a V6 engine means frequent stops.
-- **GCC vs US**: The [catalog](https://auto.ae/catalog/) lists standard specs. US imports might have different horsepower due to emissions tuning.
+- **Headroom**: Tall drivers should check headroom specs.
 
 ## Common mistakes
 
-- **Ignoring Weight**: A heavy car with 200HP is slow. A light car with 200HP is fast. Look at Power-to-Weight ratio.
+- **Comparing different years**: Comparing a 2010 Camry to a 2025 Accord is unfair. Match the years.
 
 ## Useful links
-
-- [Catalog Search](https://auto.ae/catalog/)
+- [Comparison Tool](https://auto.ae/catalog/compare)
 
 ## Related pages
 
-- [[Catalog – Interpreting Specs (Hp, Torque)|061-Interpreting-Specs]]
-- [[Catalog – Comparison Tool Overview|055-Catalog-Overview]]
-- [[Buying – Test Drive Checklist|019-Test-Drive-Checklist]]
+- [[Catalog – Popular Models in GCC|059-Popular-Models-in-GCC]]
+- [[Catalog – Fuel Types|061-Fuel-Types]]
 
 ## Next step
 
-- [[Catalog – Comparing Cars|059-Comparing-Cars]]
+- [[Catalog – Popular Models in GCC|059-Popular-Models-in-GCC]]
 
 ## Last updated
 

@@ -1,77 +1,56 @@
-# 🏢 [Showrooms](https://auto.ae/showrooms/all/) – Following a Showroom
+# 🏢 Showrooms – Handling Leads
 
 ## Overview
 
-If you are hunting for a specific type of car (e.g., JDM imports or Supercars), "Following" a specialized dealer gives you an edge. You get notified of their new inventory before the general public spots it.
+A lead is a potential buyer. How you handle the initial message determines if you close the sale.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|053-Becoming-a-Dealer]]
+- [[Next step|053-Dealer-Reputation]]
 
 ## What this page covers
 
-- The "Follow" button
-- Notification Feed
-- Maintaining your list
+- WhatsApp Integration
+- Lead Qualification
+- Follow-up Strategy
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Follower** | You subscribe to the Dealer's feed. |
-| **Push Notification** | An alert on your phone when they post a new car (requires the [[Mobile App|007-AUTO-AE-Mobile-Apps-Overview]]). |
+| **Lead Source** | Where the customer came from (Direct Call, WhatsApp button, or "Book Test Drive" form). |
+| **Qualification** | Asking questions to see if they are a serious buyer (e.g., "Cash or Finance?"). |
 
 ## Step-by-step guide
 
-1. **Sign In**: You must have an AUTO.AE account.
-2. **Find Dealer**: Go to their profile page.
-3. **Tap Follow**: Click the **"+ Follow"** button under the dealer's logo.
-4. **Check Feed**: New cars will appear in your "Favorites" or "Feed" tab.
-
-## Visual example
-
-The button allows you to build a curated list of trusted sellers.
-
-<div align="center">
-
-![AUTO.AE Follow Button](images/showroom_follow_button.png)
-
-<p><em>Figure 1: Click the "+ Follow" button on the showroom header</em></p>
-
-![AUTO.AE Following State](images/showroom_following_state.png)
-
-<p><em>Figure 2: You are now subscribed to the dealer's updates</em></p>
-
-</div>
+1. **Respond Instantly**: The first dealer to reply usually wins.
+2. **Save Number**: Add them to your CRM or Contacts immediately.
+3. **Send Video**: Send a walk-around video of the car on WhatsApp. 80% of buyers love this.
 
 ## Important tips
 
-- **Curate**: Only follow dealers who consistently post high-quality cars. If they spam, unfollow them.
-- **Notifications**: Enable push notifications for the AUTO.AE app in your phone settings.
+- **Price Objections**: If they ask "Last Price" immediately, give a range or say "Come see the car, we can discuss." Don't just say "No."
 
 ## Common mistakes
 
-- **Following too many**: If you follow 50 dealers, your feed will be noise. Stick to the top 3-5 relevant to your niche.
+- **Not answering calls**: If you miss a call, call back within 5 minutes.
 
 ## Useful links
-
-- [My Favorites](https://auto.ae/favourite/)
+- [Dealer Portal](https://auto.ae/dealer/)
 
 ## Related pages
 
-- [[Platform – Notifications and Alerts|009-Notifications-and-Alerts]]
-- [[Platform – AUTO.AE Mobile Apps Overview|007-AUTO-AE-Mobile-Apps-Overview]]
-- [[Showrooms – Showroom Overview|045-Showroom-Overview]]
+- [[Showrooms – Dealer Reputation|053-Dealer-Reputation]]
+- [[Showrooms – Dealer Best Practices|049-Dealer-Best-Practices]]
 
 ## Next step
 
-- [[Showrooms – Becoming a Dealer|053-Becoming-a-Dealer]]
+- [[Showrooms – Dealer Reputation|053-Dealer-Reputation]]
 
 ## Last updated
 

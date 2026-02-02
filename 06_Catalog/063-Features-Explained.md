@@ -1,70 +1,57 @@
-# 📖 [Catalog](https://auto.ae/catalog/) – Mobile [Catalog](https://auto.ae/catalog/) Features
+# 📖 Catalog – Features Explained
 
 ## Overview
 
-The AUTO.AE mobile app puts the entire car encyclopedia in your pocket. The mobile [catalog](https://auto.ae/catalog/) is optimized for quick lookups while you are standing next to a car at a dealership.
+Modern cars have confusing features. ACC, HUD, LDW? We explain what they actually do.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|064-Sharing-Car-Specs]]
+- [[Next step|064-Catalog-FAQ]]
 
 ## What this page covers
 
-- Visual Search (Image Recognition) *[If applicable]*
-- Quick Specs viewing
-- Offline capabilities
+- Safety Tech (ADAS)
+- Comfort Features
+- UAE Must-haves
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Quick Specs** | On mobile, key stats (HP, 0-100) are highlighted at the top for faster reading. |
-| **Swipe Navigation** | Navigate between generations by swiping left/right. |
+| **ACC (Adaptive Cruise)** | Keeps distance from the car in front automatically. Great for Sheikh Zayed Road. |
+| **HUD (Heads Up Display)** | Projects speed onto the windshield. |
+| **Ventilated Seats** | Cools your back. A blessing in UAE summer. |
 
 ## Step-by-step guide
 
-1. **Use Mobile Web**: The Mobile App does **not** currently have a Catalog section. Open **auto.ae** in your mobile browser.
-2. **Search**: Type the model name in the main search bar.
-3. **View Specs**: Specs are shown inside car listings.
-
-## Visual example
-
-Mobile interface is streamlined for one-handed use.
-
-<div align="center">
-
-> **Note**: On the mobile app, detailed specifications are integrated directly into the "Buy a Car" listing pages. A standalone Catalog tab is primarily a web feature.
-
-</div>
+1. **Prioritize Cooling**: Look for "Rear AC Vents" and "Ventilated Seats".
+2. **Safety First**: Blind Spot Monitoring is critical on wide UAE highways.
+3. **Connectivity**: Apple CarPlay / Android Auto is now standard on most new cars.
 
 ## Important tips
 
-- ** VIN Scanner**: Some versions of the app allow scanning a VIN to jump straight to the correct [catalog](https://auto.ae/catalog/) model.
-- **Dark Mode**: The [catalog](https://auto.ae/catalog/) supports system-wide dark mode for easier night reading.
+- **Remote Start**: Many GCC spec cars come with Remote Start on the key fob to cool the car before you enter.
 
 ## Common mistakes
 
-- **Using the website on mobile**: The App is significantly faster and caches data, using less data plan than the mobile site.
+- **Ignoring Tinting**: Good window tinting is a "feature" you add later, but factory privacy glass helps too.
 
 ## Useful links
-
-- [Download App](https://auto.ae/download/)
+- [Catalog Search](https://auto.ae/catalog)
 
 ## Related pages
 
-- [[Platform – AUTO.AE Mobile Apps Overview|007-AUTO-AE-Mobile-Apps-Overview]]
-- [[Catalog – Comparing Multiple Cars|059-Comparing-Cars]]
-- [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
+- [[Catalog – Comparison Tool|058-Comparing-Models]]
+- [[Guides – Choosing a Car in GCC Climate|085-Choosing-a-Car-in-GCC-Climate]]
 
 ## Next step
 
-- [[Catalog – Sharing Car Specs|064-Sharing-Car-Specs]]
+- [[Catalog – Catalog FAQ|064-Catalog-FAQ]]
 
 ## Last updated
 

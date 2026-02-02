@@ -1,8 +1,8 @@
-# 🧭 Guides – Salik (Toll Gate) System
+# 🧭 Guides – Long Trip Cars
 
 ## Overview
 
-Salik is Dubai's automated toll collection system. There are no toll booths; you just drive under the gate, and 4 AED is deducted from your prepaid account.
+For those commuting between Emirates (e.g., Sharjah to Dubai, or Abu Dhabi to Dubai).
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -12,55 +12,45 @@ Salik is Dubai's automated toll collection system. There are no toll booths; you
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|088-Public-Parking-Guide]]
+- [[Next step|088-Family-Cars]]
 
 ## What this page covers
 
-- Buying a Tag
-- Sticking it correctly
-- Recharging
+- Stability at 140km/h
+- Sound Insulation
+- Cruise Control types
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Tag** | A sticker with an RFID chip. Must be placed on your windshield. |
-| **Darb** | The toll system in Abu Dhabi (similar but uses a different account wallet). |
+| **Wheelbase** | Longer wheelbase = smoother ride on highways. |
+| **NVH** | Noise, Vibration, Harshness. You want low NVH for long drives. |
 
 ## Step-by-step guide
 
-1. **Buy Tag**: Available at petrol stations (Emarat, ENOC, ADNOC). Cost approx 100 AED (includes balance).
-2. **Stick**: Place it behind the rearview mirror on the windshield.
-3. **Activate**: Use the Salik App or website to link the tag number to your mobile.
-
-
-The blog often covers new toll gate announcements.
-
-
-
-
+1. **Check RPM**: A good highway car sits at low RPM (under 2500) at 120km/h.
+2. **Safety**: Look for Lane Keep Assist. It saves lives when you get tired.
+3. **Seat Comfort**: Test the seat for lumbar support.
 
 ## Important tips
 
-- **Insufficient Balance**: If you pass a gate without balance, you have 5 days to recharge before getting a fine (50 AED).
-- **Buying a Used Car**: The old owner must "Remove" the tag from their account so you can register a new one. You usually need to buy a new tag for a new owner.
+- **Tire Noise**: Tires make a huge difference. Buy quiet "Touring" tires.
 
 ## Common mistakes
 
-- **Thinking Salik covers Abu Dhabi**: Salik covers Dubai only. You need to register for "Darb" separately for Abu Dhabi tolls.
+- **Buying an SUV for aerodynamics**: Sedans are generally quieter and more stable at high speeds than boxy SUVs.
 
 ## Useful links
-- [Official Website](https://auto.ae)
-- [Salik Website](https://www.salik.ae)
+- [Sedans for Sale](https://auto.ae/search?body=sedan)
 
 ## Related pages
 
-- [[Guides – Public Parking Guide|088-Public-Parking-Guide]]
-- [[Guides – Traffic Fines and Black Points|086-Traffic-Fines-and-Black-Points]]
-- [[Guides – Glossary: P-T (Pass, Salik, Tasjeel)|096-Glossary-P-T]]
+- [[Catalog – Features Explained|063-Features-Explained]]
+- [[Guides – Maintenance Basics|092-Maintenance-Basics]]
 
 ## Next step
 
-- [[Guides – Public Parking Guide|088-Public-Parking-Guide]]
+- [[Guides – Family Cars|088-Family-Cars]]
 
 ## Last updated
 

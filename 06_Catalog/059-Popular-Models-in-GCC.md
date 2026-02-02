@@ -1,75 +1,56 @@
-# 📖 [Catalog](https://auto.ae/catalog/) – Comparing Cars
+# 📖 Catalog – Popular Models in GCC
 
 ## Overview
 
-Making the right choice often comes down to comparing the fine details. The AUTO.AE Comparison Tool allows you to view multiple vehicles side-by-side to analyze differences in price, mileage, features, and technical specifications.
+The Gulf region pushes cars to the limit. Some models are legendary for their reliability here.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|060-Understanding-Trims]]
+- [[Next step|060-Body-Types]]
 
 ## What this page covers
 
-- How to add cars to the comparison list
-- Analyzing differences (Ads vs Models)
-- Understanding the comparison table data
+- The "Big Three" (Nissan Patrol, Toyota Land Cruiser, Lexus LX)
+- Popular Sedans
+- Resale Kings
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Ads Comparison** | Comparing specific cars for sale (e.g., this specific used Camry vs that used Accord). Shows price, mileage, condition. |
-| **Models Comparison** | Comparing general catalog specs (e.g., Camry SE vs Accord Sport). Shows factory HP, dimensions, tank size. |
-| **Highlight Differences** | A toggle feature that hides identical rows and only shows where the cars differ. |
+| **GCC Spec** | Built with larger radiators and stronger AC for Gulf heat. |
+| **Resale Value** | How much value the car retains. Toyota/Nissan/Lexus are high. |
 
 ## Step-by-step guide
 
-1. **Open Comparison Tool**: Click the **Comparisons** button in the top navigation bar (scales icon).
-2. **Select Mode**: Switch the toggle between **Ads** (for listings you added) and **Models**.
-3. **Highlight Differences**: Check the box to hide identical rows and focus on what differs.
-4. **Note**: The "Add to Compare" button is found on "For Sale" listings. Catalog pages may not have a direct compare button.
-
-## Visual example
-
-The comparison view highlights key data points like Price, Condition, and Mileage side-by-side.
-
-<div align="center">
-
-![AUTO.AE Comparison View](images/catalog_comparison_view.png)
-
-<p><em>Figure 1: Compare multiple vehicles side-by-side to spot value differences</em></p>
-
-</div>
+1. **Consider Resale**: If you plan to leave UAE in 2 years, buy a popular model (easy to sell).
+2. **Parts Availability**: Popular cars have parts everywhere (from agency to scrapping yards).
+3. **AC Performance**: Japanese and GCC-spec cars generally have the best AC.
 
 ## Important tips
 
-- **Cross-Shopping**: You can compare completely different cars (e.g., an SUV vs a Sedan) to see which fits your budget and needs better.
-- **Limit**: Try to compare 2-3 cars at a time. More than that becomes hard to read on smaller screens.
+- **White Color**: White cars are the most popular because they reflect heat and look cleaner in dust.
 
 ## Common mistakes
 
-- **Comparing New vs Used prices**: Remember that "Models" comparison shows MSRP (New price), while "Ads" comparison shows actual asking prices.
-- **Ignoring Mileage**: A cheap car might have double the mileage of a slightly more expensive one. The comparison table makes this obvious.
+- **Buying niche european brands**: They are great to drive but can be very hard to sell later and expensive to fix.
 
 ## Useful links
-
-- [Comparison Tool](https://auto.ae/catalog/compare/)
+- [Most Searched](https://auto.ae/popular)
 
 ## Related pages
 
-- [[Catalog – Understanding Trims|060-Understanding-Trims]]
-- [[Catalog – Interpreting Specs|061-Interpreting-Specs]]
-- [[Buying – How to Search|011-How-to-Search-Cars-for-Sale]]
+- [[Catalog – Brands and Models|056-Brands-and-Models]]
+- [[Guides – Choosing a Car in GCC Climate|085-Choosing-a-Car-in-GCC-Climate]]
 
 ## Next step
 
-- [[Catalog – Understanding Trims|060-Understanding-Trims]]
+- [[Catalog – Body Types|060-Body-Types]]
 
 ## Last updated
 

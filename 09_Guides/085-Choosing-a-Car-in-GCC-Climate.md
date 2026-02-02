@@ -1,8 +1,8 @@
-# Guides – Guides & Glossary ℹ️ Overview
+# 🧭 Guides – Choosing a Car in GCC Climate
 
 ## Overview
 
-Owning a car in the UAE involves more than just buying one. You need to understand the local systems for tolls, testing, and traffic laws. This section serves as your owner's manual for driving in the Emirates.
+The Gulf climate is unique. 50°C summers and high humidity require specific car features.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -12,55 +12,45 @@ Owning a car in the UAE involves more than just buying one. You need to understa
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|086-Traffic-Fines-and-Black-Points]]
+- [[Next step|086-City-Cars-Guide]]
 
 ## What this page covers
 
-- Mandatory Government Services (Salik, Tasjeel)
-- Maintenance in Desert Climate
-- Glossary of local terms
+- AC Performance
+- Paint Color choices
+- Interior Materials
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **RTA (Roads and Transport Authority)** | The government body in Dubai managing everything related to cars. |
-| **Federal vs Local** | Some laws (like traffic fines) are federal (entire UAE), while others (like Salik tolls) are local (Dubai only). |
+| **GCC Specs** | Cars with larger radiators and stronger air conditioning compressors. |
+| **Tropicalization** | Modifications made by manufacturers to handle sustained high heat. |
 
 ## Step-by-step guide
 
-1. **Browse Topics**: Use the sidebar to find the specific guide you need.
-2. **Check Terminology**: Use the Glossary pages if you don't understand a term like "GCC Specs" or "Mulkiya".
-3. **Stay Updated**: Laws change. We link to official sources for the latest fees.
-
-
-The AUTO.AE blog regularly updates users on new regulations.
-
-
-
-
+1. **Test AC at Noon**: Don't test the AC at night. Test it at 1 PM under the sun.
+2. **Avoid Black Cars**: Dark colors absorb heat. White or Silver is 10-15°C cooler inside.
+3. **Cloth vs Leather**: Fabric seats don't burn your legs in summer. If leather, get ventilated seats.
 
 ## Important tips
 
-- **Don't Assume**: Driving rules here might differ from your home country (e.g., zero tolerance for alcohol).
-- **Digital First**: Almost all services (Fines, Salik, Parking) are paid via Apps, not cash.
+- **Tinting**: High-quality ceramic tint is an investment, not an accessory. It blocks 99% of UV.
 
 ## Common mistakes
 
-- **Ignoring SMS**: If you get an SMS from "RTA" or "Police", read it. Ignoring a fine notification leads to late fees.
+- **Buying European Specs**: They often have smaller AC compressors designed for German summers (25°C), not Dubai summers (45°C).
 
 ## Useful links
-
-- [AUTO.AE Blog](https://auto.ae/blog/car/)
+- [Catalog Search](https://auto.ae/catalog)
 
 ## Related pages
 
-- [[Guides – Traffic Fines and Black Points|086-Traffic-Fines-and-Black-Points]]
-- [[Guides – Salik (Toll Gate) System|087-Salik-Toll-Gate-System]]
-- [[Guides – Glossary: A-E (Agency, Chassis, Export)|093-Glossary-A-E]]
+- [[Catalog – Fuel Types|061-Fuel-Types]]
+- [[Guides – Maintenance Basics|092-Maintenance-Basics]]
 
 ## Next step
 
-- [[Guides – Traffic Fines and Black Points|086-Traffic-Fines-and-Black-Points]]
+- [[Guides – City Cars Guide|086-City-Cars-Guide]]
 
 ## Last updated
 

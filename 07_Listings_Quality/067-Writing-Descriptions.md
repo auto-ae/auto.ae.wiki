@@ -1,76 +1,56 @@
-# ✨ Listings Quality – Writing a Selling Description
+# ✨ Listings Quality – Writing Descriptions
 
 ## Overview
 
-While the photos catch the eye, the description closes the deal. A good description answers the buyer's questions before they even ask, saving you time on phone calls.
+The description is where you close the deal. Answer the buyer's questions before they ask.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|068-Setting-the-Right-Price]]
+- [[Next step|068-Pricing-Tips]]
 
 ## What this page covers
 
-- The "Story" of the car
-- Service history details
-- Honesty about flaws
+- Service History
+- Condition Details
+- Honest Flaws
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Service History** | "FSH" (Full Service History) is the magic acronym. State if it was "Agency maintained" (Official dealer) or "Specialist maintained". |
-| **Specs** | Mention key features that photos might miss (e.g., "Blind Spot Monitor", "Cooled Seats"). |
+| **FSH** | Full Service History. The detailed record of every oil change and repair. |
+| **Agency Maintained** | Serviced only at the official dealer (e.g., Al Futtaim, Rostamani). Adds value. |
 
 ## Step-by-step guide
 
-1. **Headline**: Write a catchy summary (e.g., "Single Owner, Agency Maintained, No Accidents").
-2. **Body**:
-    - Reason for sale (e.g., "Moving back home").
-    - Maintenance record.
-    - Warranty status.
-3. **Closing**: Call to action (e.g., "Price slightly negotiable for serious cash buyers").
-
-## Visual example
-
-Select all relevant features to help buyers filter for your car.
-
-<div align="center">
-
-![AUTO.AE Listing Features Selection](images/sell_step4_photos_features.png)
-
-<p><em>Figure 1: Upload Photos and Select Regional Specs</em></p>
-
-</div>
+1. **State History**: "Single owner, bought new from agency."
+2. **List Recent Work**: "New tires installed last month. Battery replaced 2025."
+3. **Mention Flaws**: "Small scratch on bumper." Honesty saves time during inspection.
 
 ## Important tips
 
-- **Keywords**: Use words people search for (e.g., "GCC Specs", "Lady Driven", "Low Mileage").
-- **Language**: English is mandatory for maximum reach, but adding an Arabic translation helps.
+- **Warranty**: If valid, mention the expiration date. "Warranty valid until Dec 2027".
 
 ## Common mistakes
 
-- **"Car in perfect condition"**: This is vague. Be specific: "New tires installed last month", "AC blows ice cold".
-- **ALL CAPS**: Don't shout at the buyer. It looks like spam.
+- **Empty Description**: Leaving it blank or just writing "Call me". Buyers will skip it.
 
 ## Useful links
-
-- [Create Listing](https://auto.ae/sale/car/add/)
+- [Sell My Car](https://auto.ae/sell)
 
 ## Related pages
 
-- [[Listings Quality – Taking the Perfect Photo|066-Taking-the-Perfect-Photo]]
-- [[Listings Quality – Setting the Right Price|068-Setting-the-Right-Price]]
-- [[Listings Quality – Common Rejection Reasons (Moderation)|070-Common-Rejection-Reasons-Moderation]]
+- [[Listings Quality – Writing Listing Titles|066-Writing-Listing-Titles]]
+- [[Listings Quality – Pricing Tips|068-Pricing-Tips]]
 
 ## Next step
 
-- [[Listings Quality – Setting the Right Price|068-Setting-the-Right-Price]]
+- [[Listings Quality – Pricing Tips|068-Pricing-Tips]]
 
 ## Last updated
 

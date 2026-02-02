@@ -1,71 +1,56 @@
-# 🛡️ Safety & Trust – Recognizing Phishing
+# 🛡️ Safety – Verifying Sellers
 
 ## Overview
 
-Phishing is when scammers create fake websites that look like AUTO.AE to steal your login credentials or credit card details.
+Before you drive to see a car, verify who you are dealing with.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|077-Reporting-Suspicious-Activity]]
+- [[Next step|077-Safe-Meetings]]
 
 ## What this page covers
 
-- Identifying fake links
-- "Emirates Post" scams
-- Fake payment portals
+- Check Profile Age
+- Reverse Image Search
+- Asking the right questions
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **URL Checking** | The only official domain is `auto.ae`. Anything like `auto-ae-verify.com` or `payment-auto.net` is FAKE. |
-| **Urgency** | Scammers always try to rush you ("Pay now or account will be deleted"). |
+| **Private Seller** | Selling their own car. usually 1-2 ads. |
+| **Curbstoner** | An unlicensed trader posing as a private seller. |
 
 ## Step-by-step guide
 
-1. **Check the Link**: Look at the address bar. Is it `https://auto.ae/`?
-2. **Read the Message**: Does it have bad grammar or weird formatting?
-3. **Ignore external links**: If a "buyer" sends you a weird link to "receive payment", block them.
-
-## Visual example
-
-Legitimate AUTO.AE links are clean and simple.
-
-<div align="center">
-
-![AUTO.AE Official Contact](images/privacy_policy_intro.png)
-
-<p><em>Figure 1: Check official contact details in the footer</em></p>
-
-</div>
+1. **Profile Check**: Member since yesterday? Be cautious.
+2. **Google Images**: Drag the car photo into Google Images. If it appears on a US auction site as "Salvage", run away.
+3. **Call**: Scammers prefer chat. Real sellers will pick up the phone.
 
 ## Important tips
 
-- **Delivery Scams**: AUTO.AE does NOT handle shipping or delivery payments. If someone says "AUTO.AE Delivery Service will pick up the car", it is a lie.
+- **Video Call**: Ask for a live video call to see the car. If they refuse, they might not have the car.
 
 ## Common mistakes
 
-- **Clicking SMS links**: Scammers often send SMS pretending to be "AUTO.AE Support". Always go to the app directly instead of clicking the link.
+- **Sending ID**: Never send a photo of your Emirates ID to a stranger "for security". They will use it to scam others.
 
 ## Useful links
-
-- [Contact Official Support](https://auto.ae/)
+- [Safety Center](https://auto.ae/safety)
 
 ## Related pages
 
-- [[Safety – Reporting Suspicious Activity|077-Reporting-Suspicious-Activity]]
-- [[Safety – Account Security Basics|078-Account-Security-Basics]]
-- [[Listings Quality – Safety for Sellers|074-Safety-for-Sellers]]
+- [[Safety – Common Scams|075-Common-Scams]]
+- [[Safety – Reporting Fraud|081-Reporting-Fraud]]
 
 ## Next step
 
-- [[Safety – Reporting Suspicious Activity|077-Reporting-Suspicious-Activity]]
+- [[Safety – Safe Meetings|077-Safe-Meetings]]
 
 ## Last updated
 

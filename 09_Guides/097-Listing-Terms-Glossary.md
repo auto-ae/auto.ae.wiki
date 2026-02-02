@@ -1,47 +1,41 @@
-# 🧭 Guides – Glossary: U-Z (VIN, Warranty, Zero-Km)
+# 🧭 Guides – Listing Terms Glossary
 
 ## Overview
 
-A dictionary of common terms you will hear in the UAE car market.
+Definitions of terms used in car advertisements.
 
 ## Terms
 
-#
+### A-E
+- **Accident Free**: No structural damage history.
+- **Agency Maintained**: Service history is exclusively from the official dealership.
+- **American Specs**: Imported from USA. Often salvage/repaired. Check history key.
 
-## U
-- **Under Warranty**: The manufacturer is still responsible for repairs.
-- **Used Car**: Pre-owned vehicle.
+### F-J
+- **FSH**: Full Service History.
+- **GCC Specs**: Gulf Cooperation Council specs. Built for high heat.
 
-#
+### K-O
+- **Keyless Entry**: Can unlock door with fob in pocket.
+- **Negotiable**: Seller is open to offers.
 
-## V
-- **Valuation**: Estimating the price of a car.
-- **VAT**: Value Added Tax (5%). Applied to agency fees and import customs. Private sales (person-to-person) are VAT-free.
-- **VIN**: Vehicle Identification Number.
+### P-T
+- **Panoramic Roof**: Large glass roof.
+- **Radar**: Adaptive Cruise Control sensor.
+- **Salvage**: A car that was written off by insurance (usually in US) and repaired here.
 
-#
-
-## W
-- **Write-off**: See "Total Loss".
-- **Warranty**: Guarantee of repair.
-
-#
-
-## X
-- **Xenon**: Type of bright headlight (older tech than LED).
-
-#
-
-## Y
-- **Year Model**: The model year (e.g., 2024), which might be different from the manufacturing year (e.g., built in late 2023).
-
-#
-
-## Z
-- **Zero-Km**: A brand new car that has never been registered, but is being sold by a private trader/grey market dealer, not the official agency.
+### U-Z
+- **Under Warranty**: Manufacturer warranty is still active.
 
 ## Related pages
 
-- [[Guides – Glossary: A-E (Agency, Chassis, Export)|093-Glossary-A-E]]
-- [[Buying – VAT on Cars|015-What-to-Check-Before-Buying]]
-- [[Guides – Importing Cars to UAE|090-Importing-Cars-to-UAE]]
+- [[Guides – Automotive Terms in GCC|100-Automotive-Terms-in-GCC]]
+- [[Listings Quality – Writing Descriptions|067-Writing-Descriptions]]
+
+## Next step
+
+- [[Guides – Rental Terms Glossary|098-Rental-Terms-Glossary]]
+
+## Last updated
+
+January 2026

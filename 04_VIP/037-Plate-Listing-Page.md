@@ -1,74 +1,56 @@
-# 💎 VIP – Plate Listing Details
+# 💎 VIP – Plate Listing Page
 
 ## Overview
 
-A VIP plate listing on AUTO.AE highlights the visual appeal of the number. The listing provides the exact code, the design style (Logo/Colored), and the price.
+The listing page for a plate is simpler than a car listing but contains crucial transfer details.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|038-Emirates-and-Codes-Explained]]
+- [[Next step|038-Plate-Formats]]
 
 ## What this page covers
 
-- Reading the plate graphic
-- Design attributes
-- Seller verification
+- Number Visualization
+- Seller Terms (Transfer ready?)
+- Price History (if available)
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Plate Design** | Dubai plates come in "Colored" (Rainbow) or "B&W". Abu Dhabi has "Red Band". |
-| **Size** | Long (European style) or Short (US/Japan style). The number owns the right to print *any* size. |
-| **Transfer Fees** | The listing price usually excludes the government transfer fee (approx 120 AED). |
+| **Transferable** | The plate is owned by the seller and ready to transfer. |
+| **Holding** | Sometimes plates are on a car. They need to be "retained" first. |
 
 ## Step-by-step guide
 
-1. **Check the Graphic**: The listing shows a high-quality render of the plate (e.g., Dubai Private Car).
-2. **Contact Options**: Use the buttons to **Call**, **Chat**, **WhatsApp**, or request a **Callback**.
-3. **Seller Info**: Check if the seller is a "Showroom" (indicated by a logo) or "Private".
-
-## Visual example
-
-Listings show a clear preview of the plate design and price.
-
-<div align="center">
-
-![AUTO.AE Plate Listing](images/vip_listing_page.png)
-
-<p><em>Figure 1: AUTO.AE Plate Listing</em></p>
-
-</div>
+1. **Check Design**: Preview how the plate looks (Long vs Short design).
+2. **Verify Code**: Ensure it's the specific code you want (A vs AA).
+3. **Contact**: Chat with the seller to discuss the final price including transfer fees.
 
 ## Important tips
 
-- **Certificate is Key**: You are buying the *Certificate of Ownership*. The physical piece of metal is cheap to replace.
-- **Expire Date**: Certificates technically don't expire for transfer, but it's good to key the ownership status.
+- **Price Include Fee?**: Always ask if the price includes the RTA transfer fee (usually 120 AED) or if you pay that.
 
 ## Common mistakes
 
-- **Buying the metal only**: Scammers might try to sell you a stolen physical plate. Always demand the RTA Ownership Certificate transfer.
-- **Assuming it fits**: Ensure your car bumper can hold the plate size (though you can reprint it).
+- **Assuming Short/Long**: The physical plate size (Long/Short/Luxury) is just a piece of metal. You can print any shape once you own the number.
 
 ## Useful links
-
-- [VIP Listings](https://auto.ae/vrp/)
+- [Search Plates](https://auto.ae/sale/vrp/)
 
 ## Related pages
 
-- [[VIP – Transfer Procedure|041-Transfer-Procedure]]
-- [[VIP – Selling Your Plate|040-Selling-Your-Plate]]
-- [[VIP – Pricing and Valuation|042-Pricing-and-Valuation]]
+- [[VIP – Contacting Plate Sellers|039-Contacting-Plate-Sellers]]
+- [[VIP – Plate Transfer Basics|040-Plate-Transfer-Basics]]
 
 ## Next step
 
-- [[VIP – Emirates and Codes Explained|038-Emirates-and-Codes-Explained]]
+- [[VIP – Plate Formats|038-Plate-Formats]]
 
 ## Last updated
 

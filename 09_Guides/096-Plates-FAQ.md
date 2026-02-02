@@ -1,47 +1,50 @@
-# 🧭 Guides – Glossary: P-T (Pass, Salik, Tasjeel)
+# 🧭 Guides – Plates FAQ
 
 ## Overview
 
-A dictionary of common terms you will hear in the UAE car market.
+Questions about VIP number plates.
 
-## Terms
+## Table of contents
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Step-by-step guide](#step-by-step-guide)
+- [Important tips](#important-tips)
+- [Common mistakes](#common-mistakes)
+- [Useful links](#useful-links)
+- [Related pages](#related-pages)
+- [[Next step|097-Listing-Terms-Glossary]]
 
-#
+## Q&A
 
-## P
-- **Passing**: The act of passing the annual RTA inspection. "Car has passing paper".
-- **Premium**: The cost of the insurance policy.
-- **Third Party**: Basic insurance covering only the other person.
+### Can I buy a plate now and a car later?
+Yes. You can keep the plate on your traffic file as a "Retained" number for 6-12 months (renewing retention annually).
 
-#
+### Is the price negotiable?
+Private listings are usually negotiable. Fixed price listings are usually final.
 
-## Q
-- **Quote**: An estimated price for insurance or repairs.
+### How do I install the plate?
+Most RTA centers have a "Plate Factory" attached where they print and install the plate for you (short or long size).
 
-#
+## Important tips
 
-## R
-- **Renewal**: The annual process of updating registration/insurance.
-- **Resale Value**: How much cash you can get when you sell the car. Toyota/Nissan have high resale.
-- **Roadside Assistance**: Service that comes to help if you break down (Towing/Battery).
+- **Lost Plate**: If you lose a plate, you must report it to police immediately to prevent misuse.
 
-#
+## Common mistakes
 
-## S
-- **Salik**: Dubai's automated toll gate system.
-- **Salvage**: A car that was written off by insurance (usually in USA) and repaired cheaply. Avoid.
-- **SUV**: Sport Utility Vehicle. The most popular body type in UAE.
+- **Selling the car with the plate**: Be very clear. If you sell the car, the plate usually goes with it unless you explicitly retain it beforehand.
 
-#
-
-## T
-- **Tasjeel**: Official RTA vehicle testing partner.
-- **Total Loss**: When repair cost > car value.
-- **Transfer**: Moving ownership from Seller to Buyer at the RTA.
-- **Turbo**: Engine component that adds power.
+## Useful links
+- [VIP Plates](https://auto.ae/plates)
 
 ## Related pages
 
-- [[Guides – Glossary: U-Z (VIN, Warranty, Zero-Km)|097-Glossary-U-Z]]
-- [[Guides – Salik (Toll Gate) System|087-Salik-Toll-Gate-System]]
-- [[Guides – Vehicle Testing Centers|089-Vehicle-Testing-Centers]]
+- [[VIP – VIP Plates FAQ|044-VIP-Plates-FAQ]]
+- [[VIP – Plate Transfer Basics|040-Plate-Transfer-Basics]]
+
+## Next step
+
+- [[Guides – Listing Terms Glossary|097-Listing-Terms-Glossary]]
+
+## Last updated
+
+January 2026

@@ -1,46 +1,50 @@
-    # 🧭 Guides – Glossary: F-J (FSH, GCC, HP)
+# 🧭 Guides – Buying FAQ
 
 ## Overview
 
-A dictionary of common terms you will hear in the UAE car market.
+Specific questions related to purchasing vehicles.
 
-## Terms
+## Table of contents
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Step-by-step guide](#step-by-step-guide)
+- [Important tips](#important-tips)
+- [Common mistakes](#common-mistakes)
+- [Useful links](#useful-links)
+- [Related pages](#related-pages)
+- [[Next step|095-Renting-FAQ]]
 
-#
+## Q&A
 
-## F
-- **Facelift**: A mid-life update to a car model (e.g., new headlights) without changing the entire chassis.
-- **Fine**: Financial penalty for traffic violations.
-- **FSH**: Full Service History. The gold standard for used cars.
+### Can you ship the car to me?
+AUTO.AE does not ship cars. You must arrange viewing with the seller.
 
-#
+### What is the "Export Price"?
+The price if you buy the car for export (no UAE registration). Usually lower because it excludes VAT in some cases (check with dealer).
 
-## G
-- **Garage**: A third-party repair shop. Cheaper than "Agency", but quality varies.
-- **GCC Specs**: Cars built specifically for the Gulf region (Larger radiators, stronger AC). Historically preferred, but high-quality Imports (US/Japan specs) are also very popular and widely available.
-- **Golden Visa**: A long-term residence visa. (Irrelevant for buying cars, but often mentioned in "Expat leaving" ads).
+### How long does transfer take?
+At the RTA, the process usually takes 15-30 minutes if all documents are ready.
 
-#
+## Important tips
 
-## H
-- **Horsepower (HP)**: Measure of engine power.
-- **Hardtop**: A convertible with a solid metal roof.
-- **Hatchback**: A car with a rear door that opens upwards (e.g., Golf).
+- **Testing**: You can pay RTA for a "Comprehensive Test" on the spot before buying.
 
-#
+## Common mistakes
 
-## I
-- **Import**: A car brought from outside GCC (usually USA/Japan).
-- **Inspection**: The process of checking a car (RTA Test or Pre-purchase).
-- **Insurance**: Mandatory coverage required to register a car.
+- **Forgetting Insurance**: You need to buy insurance *before* you can register the car in your name.
 
-#
-
-## J
-- **Japanese Specs**: Cars imported from Japan. Often low mileage and high quality, but might have RHD converted to LHD (illegal) or radio frequency differences.
+## Useful links
+- [Buying Guide](https://auto.ae/guide)
 
 ## Related pages
 
-- [[Guides – Glossary: K-O (Keyless, Mulkiya, Odometer)|095-Glossary-K-O]]
-- [[Buying – GCC vs Import Specs|061-Interpreting-Specs]]
-- [[Guides – Vehicle Testing Centers|089-Vehicle-Testing-Centers]]
+- [[Buying – Dealer vs Private Seller|022-Dealer-vs-Private-Seller]]
+- [[Guides – General FAQ|093-General-FAQ]]
+
+## Next step
+
+- [[Guides – Renting FAQ|095-Renting-FAQ]]
+
+## Last updated
+
+January 2026

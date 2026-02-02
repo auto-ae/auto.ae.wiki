@@ -1,63 +1,59 @@
-# 🧭 Guides – Importing Cars to UAE
+# 🧭 Guides – Electric Cars Basics
 
 ## Overview
 
-Importing a car from the US, Japan, or Europe is popular due to cost savings. However, the process involves strict customs procedures and regulations.
+Electric Vehicles (EVs) are growing in popularity in the UAE. With government incentives, free charging stations in some malls, and lower running costs, they are a great city option.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|091-Summer-Car-Care-Guide]]
+- [[Next step|091-Hybrid-Cars]]
 
 ## What this page covers
 
-- 5% Customs Duty
-- 5% VAT
-- VCC (Vehicle Clearance Certificate)
+- Charging Infrastructure (DEWA, Tesla Superchargers)
+- Range Anxiety in Summer
+- Registration Benefits in Dubai
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **VCC** | The "Birth Certificate" of the car in UAE. You cannot register an imported car without this paper from Customs. |
-| **Salvage Title** | Cars marked as "Junk" or "Flood" in the US cannot be registered in UAE. |
+| **Green Charger** | Use the DEWA Green Charger card to charge at public stations in Dubai. |
+| **Range (WLTP)** | The official estimated range. In UAE summer (AC on max), expect 20-30% less range. |
 
 ## Step-by-step guide
 
-1. **Ship**: Car arrives at Jebel Ali Port.
-2. **Clearance**: Pay 5% Duty + 5% VAT + Service Fees. Receive VCC.
-3. **Testing**: Take car to Tasjeel for an "Import Test" (stricter than renewal).
-4. **Register**: Once passed, register as normal.
-
-
+1. **Install Home Charger**: If you live in a villa, install a wall box. For apartments, check with building management.
+2. **Get Cards**: Register for DEWA Green Charger (Dubai) or similar services in Abu Dhabi.
+3. **Plan Trips**: For long trips to other Emirates, check apps like PlugShare for charging spots.
 
 ## Important tips
 
-- **10-Year Rule**: You generally cannot import cars older than 10 years for daily use unless you get special approval or Classic Plates (older than 30 years).
-- **Modifications**: Remove heavy aftermarket mods (loud exhaust) before testing.
+- **Heat Impact**: Extreme heat (50°C) reduces battery efficiency and charging speed. Park in shade whenever possible.
+- **Resale Value**: EVs depreciate differently. Battery health is the #1 factor.
 
 ## Common mistakes
 
-- **Buying a flooded car**: Always search the VIN on Google. Many "Clean" imports are actually repaired flood cars from Florida/Texas.
+- **Buying imported EVs**: US Spec EVs might have different charging ports (CCS1 vs CCS2). Ensure you have the right adapters.
 
 ## Useful links
-- [Official Website](https://auto.ae)
-- [Dubai Customs](https://www.dubaicustoms.gov.ae)
+- [DEWA Green Charger](https://www.dewa.gov.ae)
+- [Tesla UAE](https://www.tesla.com/en_ae)
 
 ## Related pages
 
-- [[Buying – GCC vs Import Specs|061-Interpreting-Specs]]
-- [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
-- [[Guides – Vehicle Testing Centers|089-Vehicle-Testing-Centers]]
+- [[Guides – Hybrid Cars|091-Hybrid-Cars]]
+- [[Guides – City Cars Guide|086-City-Cars-Guide]]
+- [[Catalog – Fuel Types|061-Fuel-Types]]
 
 ## Next step
 
-- [[Guides – Summer Car Care Guide|091-Summer-Car-Care-Guide]]
+- [[Guides – Hybrid Cars|091-Hybrid-Cars]]
 
 ## Last updated
 

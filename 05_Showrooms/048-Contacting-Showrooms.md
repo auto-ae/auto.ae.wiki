@@ -1,72 +1,56 @@
-# 🏢 [Showrooms](https://auto.ae/showrooms/all/) – Browsing Dealer Inventory
+# 🏢 Showrooms – Contacting Showrooms
 
 ## Overview
 
-When you are on a specific showroom's profile, you can search exclusively within their stock. This is useful if you trust a specific dealer and want to see what else they have.
+Showrooms operate like businesses. Knowing how and when to contact them gets you better service.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|049-Contacting-Dealerships]]
+- [[Next step|049-Dealer-Best-Practices]]
 
 ## What this page covers
 
-- Dealer-specific search
-- Sorting options
-- Category tabs
+- Working Hours
+- WhatsApp vs Call
+- Booking Appointments
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **In-Store Search** | A search bar that filters *only* the current dealer's cars, not the whole site. |
-| **Categories** | Tabs separating "Cars for Sale", "Rentals", or "Plates" if the dealer offers multiple services. |
+| **Working Hours** | Most dealers are open 9 AM - 9 PM, Saturday to Thursday. Fridays vary. |
+| **Sales Rep** | You will likely talk to a salesperson, not the owner. |
 
 ## Step-by-step guide
 
-1. **Scroll Down**: Below the header, you will see the list of ads.
-2. **Filter**: Use the "Make" or "Model" dropdowns to see if they have any "Toyota" in stock.
-3. **Sort**: Sort by "Price: Low to High" to find their budget options.
-
-## Visual example
-
-The inventory list is clean and allows quick filtering.
-
-<div align="center">
-
-![AUTO.AE Showroom Inventory](images/showroom_profile_full.png)
-
-<p><em>Figure 1: Use the Showroom Profile to browse all cars from a specific dealer</em></p>
-
-</div>
+1. **Check Time**: Avoid calling at prayer times or late at night.
+2. **WhatsApp First**: Send a message "Hi, is the Camry 2020 still available?"
+3. **Visit**: It's best to go in person to see the car.
 
 ## Important tips
 
-- **Bundle Deals**: If you buy multiple cars (e.g., for a company fleet) from one dealer, you have higher bargaining power.
-- **Incoming Stock**: If you don't see what you want, ask them. Dealers often have "incoming" stock not yet listed.
+- **Fridays**: Many showrooms open late on Friday (after 4 PM). Check Google Maps.
 
 ## Common mistakes
 
-- **Comparing apples to oranges**: Don't compare a dealer's price for a "Certified Pre-Owned" car with a private seller's "As Is" price. The dealer car includes peace of mind.
+- **Spamming**: Don't send "Last Price?" as your first message. It is ignored.
 
 ## Useful links
-
-- [Sample Inventory](https://auto.ae/onebyonecarrental/)
+- [Showrooms](https://auto.ae/showrooms/all/)
 
 ## Related pages
 
-- [[Showrooms – Showroom Profile Features|047-Showroom-Profile-Features]]
-- [[Buying – Filters Explained|012-Filters-Explained]]
-- [[Showrooms – Contacting Dealerships|049-Contacting-Dealerships]]
+- [[Showrooms – Dealer Best Practices|049-Dealer-Best-Practices]]
+- [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
 
 ## Next step
 
-- [[Showrooms – Contacting Dealerships|049-Contacting-Dealerships]]
+- [[Showrooms – Dealer Best Practices|049-Dealer-Best-Practices]]
 
 ## Last updated
 

@@ -1,72 +1,56 @@
-# 🛡️ Safety & Trust – Account Security Basics
+# 🛡️ Safety – Payment Safety
 
 ## Overview
 
-Your AUTO.AE account contains your phone number, chat history, and potentially saved card details. Securing it is minimal effort for maximum protection.
+The moment money changes hands is the highest risk. Follow the golden rules.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|079-Privacy-Policy-Highlights]]
+- [[Next step|079-Document-Checks]]
 
 ## What this page covers
 
-- Password strength
-- SMS verification
-- Recognizing login alerts
+- Cash vs Transfer
+- Manager's Cheque
+- Escrow Services
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **OTP (One-Time Password)** | A code sent to your mobile. Never share this. |
-| **Linked Accounts** | Apple/Google login is generally more secure than a weak manual password because it uses biometric security. |
+| **Manager's Cheque** | A guaranteed cheque issued by the bank. The funds are already deducted. Safest method. |
+| **Personal Cheque** | Risky. It can bounce. Avoid accepting these. |
 
 ## Step-by-step guide
 
-1. **Use Strong Passwords**: Avoid "123456". Use a mix of letters and numbers.
-2. **Enable Alerts**: Check your email for "New Login" notifications.
-3. **Log Out**: If using a public computer (e.g., Internet Cafe), always log out.
-
-## Visual example
-
-The Privacy Policy outlines how your data is protected.
-
-<div align="center">
-
-![AUTO.AE Security Settings](images/privacy_policy_cookies.png)
-
-<p><em>Figure 1: Security and Tracking settings</em></p>
-
-</div>
+1. **Inside RTA**: Only hand over cash/cheque once the RTA officer says "Ready to transfer".
+2. **Count It**: If cash, use a counting machine or count carefully.
+3. **Receipt**: Sign a simple "Sold as is" sales agreement confirming receipt of funds.
 
 ## Important tips
 
-- **Same Password**: Don't use the same password for your email and your AUTO.AE account. If your email is hacked, everything is lost.
-- **App Updates**: Keep the AUTO.AE app updated. Old versions might have security bugs.
+- **Friday Transfers**: Bank transfers on weekends might be delayed. Instant transfers are better.
 
 ## Common mistakes
 
-- **Saving passwords in browser**: On shared computers, never click "Remember Me".
+- **Accepting PayPal/Crypto**: These are reversible or high risk for local car sales. Stick to Bank or Cash.
 
 ## Useful links
-
-- [Privacy Policy](https://auto.ae/privacy-policy/)
+- [Central Bank UAE](https://www.centralbank.ae)
 
 ## Related pages
 
-- [[Safety – Privacy Policy Highlights|079-Privacy-Policy-Highlights]]
-- [[Platform – Notifications and Alerts|009-Notifications-and-Alerts]]
-- [[One – Contact and Support|010-Contact-and-Support]]
+- [[Buying – Deposits and Payments|020-Deposits-and-Payments]]
+- [[Safety – Common Scams|075-Common-Scams]]
 
 ## Next step
 
-- [[Safety – Privacy Policy Highlights|079-Privacy-Policy-Highlights]]
+- [[Safety – Document Checks|079-Document-Checks]]
 
 ## Last updated
 

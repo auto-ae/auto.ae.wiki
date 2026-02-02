@@ -1,78 +1,57 @@
-# 🏢 [Showrooms](https://auto.ae/showrooms/all/) – Dealer Services (Finance/Insurance)
+# 🏢 Showrooms – Uploading Inventory
 
 ## Overview
 
-One major advantage of buying from a showroom is the "One-Stop Shop" experience. Instead of running around to banks and insurance brokers yourself, the dealer can often handle it for you.
+For Dealers: Efficiently managing your stock on the platform.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|051-Dealer-Locations-Map]]
+- [[Next step|051-Managing-Listings]]
 
 ## What this page covers
 
-- Bank Financing assistance
-- Insurance arranging
-- Registration services
+- Bulk Uploads
+- Manual Entry
+- VIN Decoding
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Bank Finance** | Dealers have relationships with banks (ADCB, ENBD, DIB) and can get your loan approved faster. |
-| **Insurance** | They can print the insurance policy on the spot. |
-| **Registration** | Some dealers can handle RTA registration for a fee, but this varies. **Always ask** if this service is provided. |
+| **Dashboard** | The dealer backend to manage all cars. |
+| **Draft** | An ad saved but not verified yet. |
 
 ## Step-by-step guide
 
-1. **Ask for "On the Road" price**: This includes the car, insurance, registration, and VAT.
-2. **Submit Documents**: Give them your Passport copy, Visa, and Salary Certificate for the bank loan.
-3. **Wait**: They usually complete the process in 2-3 working days.
-
-## Visual example
-
-Services are often listed in the "About" section of the profile.
-
-<div align="center">
-
-<div align="center">
-
-![AUTO.AE Dealer Services](images/showroom_about_description.png)
-
-<p><em>Figure 1: Check the "About Us" section for details on services and specialties</em></p>
-
-</div>
-
-</div>
+1. **Login**: Access the Dealer Dashboard.
+2. **Add Car**: Enter VIN. The system will auto-fill specs.
+3. **Photos**: Upload high-res images from your computer or phone.
+4. **Publish**: The ad goes to moderation, then live.
 
 ## Important tips
 
-- **Check Interest Rates**: Sometimes the dealer's bank rate is higher than what your own bank would offer. Compare them.
-- **Trade-In**: You can often trade in your old car as a down payment for the new one.
+- **VIN is Key**: Always use the correct VIN. It builds trust and auto-fills 80% of the data.
 
 ## Common mistakes
 
-- **Signing without reading**: Ensure the "Service Fee" or "Admin Fee" is clear. Some dealers add 2000-3000 AED for "processing" which you can negotiate.
-- **Assuming Warranty**: Just because they offer finance doesn't mean the car has a warranty. Ask separately.
+- **Wrong Trim**: Manually selecting "Full Option" when the VIN says "Base". This is misleading.
 
 ## Useful links
-
-- [Bank Partners](https://auto.ae/blog/car/)
+- [Dealer Dashboard](https://auto.ae/dashboard)
 
 ## Related pages
 
-- [[Showrooms – Showroom Overview|045-Showroom-Overview]]
-- [[Buying – Deposits and Payments|020-Deposits-and-Payments]]
-- [[Buying – Inspection Checklist|018-Inspection-Checklist]]
+- [[Showrooms – Managing Listings|051-Managing-Listings]]
+- [[Listings Quality – Mandatory Fields|069-Mandatory-Fields]]
 
 ## Next step
 
-- [[Showrooms – Dealer Locations Map|051-Dealer-Locations-Map]]
+- [[Showrooms – Managing Listings|051-Managing-Listings]]
 
 ## Last updated
 

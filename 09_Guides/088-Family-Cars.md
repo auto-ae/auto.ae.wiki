@@ -1,8 +1,8 @@
-# 🧭 Guides – Public Parking Guide
+# 🧭 Guides – Family Cars
 
 ## Overview
 
-Parking in UAE cities is paid and strictly monitored. Zones are divided by codes (e.g., 318A), and payment is mostly digital.
+Safety and space are the priority. 7-seaters rule the market here.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -12,56 +12,45 @@ Parking in UAE cities is paid and strictly monitored. Zones are divided by codes
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|089-Vehicle-Testing-Centers]]
+- [[Next step|089-SUV-vs-Sedan]]
 
 ## What this page covers
 
-- SMS Parking (7275)
-- WhatsApp Parking
-- Free Parking timings
+- 5 Seater vs 7 Seater
+- ISOFIX points
+- Trunk space with stroller
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Zone A vs B** | In Dubai, "A" zones are premium (short-term, usually street-side). "B", "C", "D" are standard (parking lots). |
-| **M-Parking** | Paying via SMS. |
+| **ISOFIX** | Standard metal anchors for child seats. Essential for safety. |
+| **Rear AC** | Vents for the back row. Mandatory in UAE for kids. |
 
 ## Step-by-step guide
 
-1. **Check Sign**: Look for the orange/blue sign to find the Zone Code (e.g., 343C).
-2. **SMS**: Send to 7275 (PARK): `[Plate] [Zone] [Hours]`. Example: `A12345 343C 1`.
-3. **Confirm**: Wait for the confirmation SMS.
-
-
-Always check the sign for the correct Zone Code.
-
-
-
-
+1. **Bring the Car Seat**: When testing a car, install your actual child seat. Does it fit?
+2. **Check 3rd Row**: Can an adult sit there, or only small kids?
+3. **Stroller Test**: Can the stroller fit in the trunk when the 3rd row is UP? (Often the answer is no).
 
 ## Important tips
 
-- **WhatsApp**: You can now pay via WhatsApp to the RTA Chatbot, saving the 30 fils SMS fee.
-- **Fridays/Sundays**: Rules changed recently. Sunday is usually the free parking day in Dubai (check specific signs as it varies by zone).
+- **Leather seats**: Easier to wipe clean from spills than fabric.
 
 ## Common mistakes
 
-- **Wrong Format**: Typing the plate wrong in the SMS. You will pay, but the inspector will still fine you because your plate isn't in the system.
-- **Dubai Plate vs Other**: If you have an Abu Dhabi plate, you must include the code (e.g., `AUH12 12345`).
+- **Forgetting Rear AC**: Some base models don't have AC vents in the 3rd row. Those passengers will bake.
 
 ## Useful links
-- [Official Website](https://auto.ae)
-- [RTA Parking](https://www.rta.ae)
+- [Family SUVs](https://auto.ae/search?features=7-seater)
 
 ## Related pages
 
-- [[Guides – Salik (Toll Gate) System|087-Salik-Toll-Gate-System]]
-- [[Guides – Traffic Fines and Black Points|086-Traffic-Fines-and-Black-Points]]
-- [[Guides – Vehicle Testing Centers|089-Vehicle-Testing-Centers]]
+- [[Guides – SUV vs Sedan|089-SUV-vs-Sedan]]
+- [[Catalog – Body Types|060-Body-Types]]
 
 ## Next step
 
-- [[Guides – Vehicle Testing Centers|089-Vehicle-Testing-Centers]]
+- [[Guides – SUV vs Sedan|089-SUV-vs-Sedan]]
 
 ## Last updated
 

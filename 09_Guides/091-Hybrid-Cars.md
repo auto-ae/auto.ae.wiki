@@ -1,62 +1,58 @@
-# 🧭 Guides – Summer Car Care Guide
+# 🧭 Guides – Hybrid Cars
 
 ## Overview
 
-UAE summers reach 50°C. This extreme heat kills batteries, cracks dashboards, and overheats engines. Preventive maintenance is not optional here.
+Hybrid cars offer the best of both worlds: fuel efficiency for city driving and gasoline flexibility for long desert trips. They are extremely popular in the UAE for taxi fleets and families.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|092-Desert-Driving-and-Off-roading]]
+- [[Next step|092-Maintenance-Basics]]
 
 ## What this page covers
 
-- Battery Life (12-18 months)
-- Tire Bursts
-- AC Maintenance
+- Mild vs Plug-in Hybrids (PHEV)
+- Fuel Savings in UAE
+- Maintenance Myths
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Coolant** | The green/red liquid in your radiator. Use high-quality premixed coolant, never tap water. |
-| **Nitrogen** | Filling tires with Nitrogen helps keep pressure stable in heat. |
+| **Mild Hybrid** | The car charges itself while braking. You cannot plug it in. (e.g., Toyota Camry Hybrid). |
+| **PHEV** | You can plug it in for ~50km of electric range, then it switches to gas. |
 
 ## Step-by-step guide
 
-1. **Check AC**: If it takes 15 minutes to cool down, you are low on gas. Top it up in May.
-2. **Check Battery**: Test voltage. If weak, replace immediately. Batteries die suddenly in heat.
-3. **Park in Shade**: Use sunshades or basement parking to protect interior plastics.
-
-
+1. **Assess Needs**: If you drive mostly on Sheikh Zayed Road (highway), a hybrid is good. If you drive purely in the city, it's excellent.
+2. **Check Warranty**: Ensure the hybrid battery warranty is valid (usually 8-10 years).
+3. **Drive Smoothly**: Hybrids reward smooth braking (regen) to charge the battery.
 
 ## Important tips
 
-- **Don't leave items**: Lighters, Power Banks, and Sanitizers can EXPLODE inside a hot car. Never leave them.
-- **Kids/Pets**: Never, ever leave them in the car, even for 2 minutes.
+- **Battery Health**: Hybrid batteries are expensive to replace (though reliability is high). Test it before buying used.
+- **Fuel Economy**: Expect 4-5 L/100km in a hybrid sedan vs 8-10 L/100km in a petrol version.
 
 ## Common mistakes
 
-- **Using Water in Radiator**: Tap water boils at 100°C and causes rust. Proper coolant boils at ~125°C.
+- **Thinking they are slow**: Modern hybrids have instant torque from the electric motor and significantly faster acceleration than base petrol models.
 
 ## Useful links
 - [Official Website](https://auto.ae)
-- [Weather Updates](https://www.ncms.ae)
 
 ## Related pages
 
-- [[Guides – Desert Driving and Off-roading|092-Desert-Driving-and-Off-roading]]
-- [[Guides – Vehicle Testing Centers|089-Vehicle-Testing-Centers]]
-- [[Buying – Pre-Purchase Inspection Explained|012-Filters-Explained]]
+- [[Guides – Electric Cars Basics|090-Electric-Cars-Basics]]
+- [[Guides – Maintenance Basics|092-Maintenance-Basics]]
+- [[Catalog – Fuel Types|061-Fuel-Types]]
 
 ## Next step
 
-- [[Guides – Desert Driving and Off-roading|092-Desert-Driving-and-Off-roading]]
+- [[Guides – Maintenance Basics|092-Maintenance-Basics]]
 
 ## Last updated
 

@@ -1,72 +1,55 @@
-# 📖 [Catalog](https://auto.ae/catalog/) – Sharing Car Specs
+# 📖 Catalog – Catalog FAQ
 
 ## Overview
 
-Found the perfect car description? You can share specifications directly from the [catalog](https://auto.ae/catalog/) to your friends or family via WhatsApp or Social Media.
+Questions about the data, reliability, and sources of our Catalog information.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|065-Importance-of-Quality-Ads]]
+- [[Next step|065-Photo-Guidelines]]
 
 ## What this page covers
 
-- The "Share" button
-- Sending links via WhatsApp
+- Data Accuracy
+- Missing Models
+- Sources
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Deep Link** | The shared link will open the App if the recipient has it installed, or the website if they don't. |
-| **Clean Format** | The shared message usually includes the car Name, Year, and a key image. |
+## Q&A
 
-## Step-by-step guide
+### Why can't I find my car?
+We focus on cars sold in the GCC market since 2000. Very old or obscure private imports might be missing.
 
-1. **Find Car**: Navigate to the specific model page.
-2. **Tap Share**: Look for the familiar "Share" icon (Arrow or Dots).
-3. **Choose App**: Select **WhatsApp**, **Telegram**, or any other app from the system menu.
-4. **Send**: Pick the contact.
+### Are the prices listed in the Catalog?
+The Catalog shows "MSRP" (Original Sticker Price) for new cars. For used market values, check the "Valuation" tool or active listings.
 
-## Visual example
-
-Share buttons are located in the top header.
-
-<div align="center">
-
-![AUTO.AE Share Icon](images/catalog_share_icon.png)
-
-<p><em>Figure 1: Click the Share icon to send specs via WhatsApp or other apps</em></p>
-
-</div>
+### Is the fuel economy real?
+It is the official rated economy. In UAE summer with AC on, expect 10-20% higher consumption.
 
 ## Important tips
 
-- **Convincing Parents/Spouse**: Sending a clean [catalog](https://auto.ae/catalog/) page is much more professional than sending a random photo when trying to convince family to [buy a car](https://auto.ae/sale/car/all/).
-- **Saving**: You can "Share" to your own "Notes" app to save a list of potential cars.
+- **Report Data**: If you see an error (e.g., wrong horsepower), use the "Report" button on the car page.
 
 ## Common mistakes
 
-- **Screenshots vs Links**: Sending a link is better than a screenshot because the recipient can scroll down to see *all* technical details.
+- **Confusing Model Years**: A "2022" model sold in 2021 might be listed as 2022. Check the manufacturing date on the door sticker.
 
 ## Useful links
-
-- [Catalog Home](https://auto.ae/catalog/)
+- [Catalog Home](https://auto.ae/catalog)
 
 ## Related pages
 
-- [[Catalog – Catalog Overview|055-Catalog-Overview]]
-- [[Buying – Negotiation Tips|017-Negotiation-Tips]]
-- [[Platform – Contact and Support|010-Contact-and-Support]]
+- [[Catalog – What Is the Catalog|055-What-Is-the-Catalog]]
+- [[Catalog – Brands and Models|056-Brands-and-Models]]
 
 ## Next step
 
-- [[Listings – High Quality Photos|065-Importance-of-Quality-Ads]]
+- [[Listings Quality – Photo Guidelines|065-Photo-Guidelines]]
 
 ## Last updated
 

@@ -1,72 +1,56 @@
-# 🛡️ Safety & Trust – Physical Safety (Meeting)
+# 🛡️ Safety – Privacy Tips
 
 ## Overview
 
-The internet is safe, but car deals happen in the real world. Meeting a stranger to test drive a valuable asset involves physical risk. This page covers best practices for safe meetups.
+Protect your personal data while buying or selling.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|083-Cross-Border-Safety]]
+- [[Next step|083-Buyer-Safety]]
 
 ## What this page covers
 
-- Choosing a location
-- Test drive precautions
-- Carrying cash
+- Phone Number masking
+- Home Address
+- Document sharing
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Public Zone** | Malls, Petrol Stations, near Police Stations. Places with CCTV cameras. |
-| **Daylight** | Always meet during the day. Inspecting a car in the dark hides scratches, and meeting at night is less safe. |
+| **Burner Number** | A temporary SIM used for selling to avoid spam later. |
+| **Masking** | AUTO.AE connects calls without revealing your real number (if enabled). |
 
 ## Step-by-step guide
 
-1. **Share Live Location**: Send your location to a family member via WhatsApp before the meeting.
-2. **Key Control**: If you are the seller, never give the key until you are sitting in the passenger seat.
-3. **Documents**: Check their driving license before letting them drive.
-
-## Visual example
-
-Use the in-app map to find public landmarks.
-
-<div align="center">
-
-![AUTO.AE Meeting Location](images/listing_map.png)
-
-<p><em>Figure 1: Use the map to choose a safe public meeting point</em></p>
-
-</div>
+1. **Use Chat**: Stick to platform chat as long as possible.
+2. **Meet Publicly**: Don't invite strangers to your villa/apartment for the first viewing.
+3. **Blur IDs**: If sending docs, blur the ID number and sensitive info until the deal is confirmed.
 
 ## Important tips
 
-- **One vs Multiple**: If the buyer brings 4 friends, do not get in the car with all of them. Ask for only one person to accompany the test drive.
-- **Valuables**: Don't leave your phone/wallet on the dashboard while checking the engine/trunk.
+- **Remove Ad**: Once sold, delete/archive your ad immediately to stop calls.
 
 ## Common mistakes
 
-- **Meeting in remote areas**: "Come to my farm in the desert to see the car". No. Ask them to bring it to the city.
+- **Posting Home Map**: Pinning your exact home location on the map. Pin a nearby landmark instead.
 
 ## Useful links
-- [Official Website](https://auto.ae)
-- [Dubai Police Safety](https://www.dubaipolice.gov.ae)
+- [Privacy Policy](https://auto.ae/privacy)
 
 ## Related pages
 
-- [[Buying – Test Drive Checklist|019-Test-Drive-Checklist]]
-- [[Listings Quality – Safety for Sellers|074-Safety-for-Sellers]]
-- [[Safety – General Safety Guidelines|075-General-Safety-Guidelines]]
+- [[Safety – Safe Meetings|077-Safe-Meetings]]
+- [[Safety – Trust Checklist|084-Trust-Checklist]]
 
 ## Next step
 
-- [[Safety – Cross-Border Safety (Export)|083-Cross-Border-Safety]]
+- [[Safety – Buyer Safety|083-Buyer-Safety]]
 
 ## Last updated
 

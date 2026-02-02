@@ -1,73 +1,56 @@
-# 🛡️ Safety & Trust – General Safety Guidelines
+# 🛡️ Safety – Common Scams
 
 ## Overview
 
-AUTO.AE is a marketplace that connects buyers and sellers. While we vet verified dealers, many interactions happen between private individuals. Following these core safety rules will protect you from 99% of risks.
+Knowledge is your best defense. Scammers target both buyers and sellers in the UAE.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|076-Recognizing-Phishing]]
+- [[Next step|076-Verifying-Sellers]]
 
 ## What this page covers
 
-- The "Golden Rules" of trading
-- Meeting locations
-- Data privacy
+- Buyer Scams (Fake Shipping)
+- Seller Scams (Fake Cheques)
+- Phishing SMS
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **In-App Chat** | The safest way to communicate. It keeps a record of the conversation in case of disputes, unlike WhatsApp or Calls. |
-| **Physical Handover** | The principle that the item and money should change hands simultaneously at the time of official transfer. |
+| **Shipping Scam** | "I am abroad, pay the shipping agent." The agent is the scammer. |
+| **Cheque Fraud** | Paying with a cheque that bounces on Friday afternoon after taking the car. |
 
 ## Step-by-step guide
 
-1. **Chat First**: Ask all questions via the app.
-2. **Meet Publicly**: Agree on a busy location (Mall, RTA Center).
-3. **Inspect**: Check the car/item thoroughly.
-4. **Pay Securely**: Use Manager's Cheque or Cash inside a bank.
-
-## Visual example
-
-The platform emphasizes transparency in its Terms.
-
-<div align="center">
-
-![AUTO.AE Safety Tools](images/report_dialog.png)
-
-<p><em>Figure 1: Report suspicious behavior immediately</em></p>
-
-</div>
+1. **Verify Location**: If they refuse to meet face-to-face, walk away.
+2. **Verify Payment**: Cash or Manager's Cheque deposited inside the bank *before* transfer.
+3. **Verify Links**: Don't click "Emirates Post" links sent via SMS expecting payment.
 
 ## Important tips
 
-- **Trust your gut**: If a deal looks too good to be true (e.g., 2024 Land Cruiser for 50k AED), it is a scam.
-- **No Remote Payments**: Never send Western Union, Crypto, or Wire Transfers to "reserve" a car you haven't seen.
+- **Overpayment**: If they send a fake receipt for "more" than the price and ask for a refund of the difference, it's a classic scam.
 
 ## Common mistakes
 
-- **Sharing OTPs**: AUTO.AE support will NEVER ask for your SMS Login Code (OTP). If someone asks, they are stealing your account.
+- **Trusting WhatsApp Profile Pics**: Scammers use photos of doctors, pilots, or families to build false trust.
 
 ## Useful links
-
-- [Terms of Use](https://auto.ae/terms_of_use/)
+- [Dubai Police eCrime](https://ecrime.police.ae)
 
 ## Related pages
 
-- [[Safety – Recognizing Phishing|076-Recognizing-Phishing]]
-- [[Safety – Reporting Suspicious Activity|077-Reporting-Suspicious-Activity]]
-- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
+- [[Safety – Verifying Sellers|076-Verifying-Sellers]]
+- [[Safety – SAFE Meetings|077-Safe-Meetings]]
 
 ## Next step
 
-- [[Safety – Recognizing Phishing|076-Recognizing-Phishing]]
+- [[Safety – Verifying Sellers|076-Verifying-Sellers]]
 
 ## Last updated
 

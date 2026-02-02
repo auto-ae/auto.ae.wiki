@@ -1,8 +1,8 @@
-# 🧭 Guides – Vehicle Testing Centers
+# 🧭 Guides – SUV vs Sedan
 
 ## Overview
 
-Every car over 3 years old in UAE must pass an annual technical inspection to renew its registration. This ensures road safety.
+The eternal debate. SUVs are trendy, but Sedans offer better value.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -12,60 +12,45 @@ Every car over 3 years old in UAE must pass an annual technical inspection to re
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|090-Importing-Cars-to-UAE]]
+- [[Next step|090-Electric-Cars-Basics]]
 
 ## What this page covers
 
-- Tasjeel vs Shamil
-- Failed test reasons
-- Cost of testing
+- Ride Comfort
+- Fuel Economy
+- Safety perception
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Tasjeel** | The largest network of testing centers (partnership with ENOC). |
-| **Shamil** | Another major network (partnership with ADNOC/Emarat). There is no difference in the "validity" of the test certificate. |
-| **Passing** | A green certificate means you can renew. |
-| **Failing** | A red certificate lists the defects (e.g., worn tires, uneven brakes) that must be fixed. |
+| **Center of Gravity** | Sedans are lower, so they handle corners better and are less likely to roll over. |
+| **Command View** | SUVs sit higher, giving a better view of traffic ahead. |
 
 ## Step-by-step guide
 
-1. **Clean Car**: Wash it. Inspectors can refuse dirty cars.
-2. **Drive Thru**: Go to a center (e.g., Tasjeel Barsha).
-3. **Wait**: Hand over the car. Wait in the lounge (approx 15-20 mins).
-4. **Result**: Receive SMS with the certificate.
-5. **Renew**: If passed, buy insurance and renew registration online.
-
-
-Centers are busy, especially at month-end.
-
-
-
-
+1. **Budget**: You get MORE car for your money with a sedan (e.g., top spec Accord vs base clean CR-V).
+2. **Driving Style**: If you like sporty driving, get a sedan. If you like relaxed cruising, SUV.
+3. **Usage**: Do you actually go off-road? If not, a Sedan is sufficient.
 
 ## Important tips
 
-- **Tires**: Tires older than 5 years fail automatically, even if they have good tread. Check the date code (DOT).
-- **Tinting**: If your window tint is too dark (>50%), you will fail.
+- **Tires**: SUV tires are significantly more expensive to replace than Sedan tires.
 
 ## Common mistakes
 
-- **Going on Friday**: Centers operate limited hours on Fridays. Check Google Maps.
-- **Ignoring Warning Lights**: An ABS or Airbag light on the dashboard is an automatic fail.
+- **Thinking SUVs are safer**: They are heavier, but also harder to stop and easier to flip.
 
 ## Useful links
-- [Official Website](https://auto.ae)
-- [Tasjeel Locations](https://tasjeel.ae)
+- [Compare Cars](https://auto.ae/catalog/compare)
 
 ## Related pages
 
-- [[Guides – Traffic Fines and Black Points|086-Traffic-Fines-and-Black-Points]]
-- [[Buying – Pre-Purchase Inspection Explained|012-Filters-Explained]]
-- [[Platform – Contact and Support|010-Contact-and-Support]]
+- [[Catalog – Body Types|060-Body-Types]]
+- [[Guides – Choosing a Car in GCC Climate|085-Choosing-a-Car-in-GCC-Climate]]
 
 ## Next step
 
-- [[Guides – Importing Cars to UAE|090-Importing-Cars-to-UAE]]
+- [[Guides – Electric Cars Basics|090-Electric-Cars-Basics]]
 
 ## Last updated
 

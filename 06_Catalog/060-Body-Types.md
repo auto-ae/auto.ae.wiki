@@ -1,77 +1,57 @@
-# 📖 Catalog – Understanding Trims
+# 📖 Catalog – Body Types
 
 ## Overview
 
-Car models come in various "Trims" or "Grades" (e.g., SE, LE, S-Line, AMG-Line). Understanding these differences is crucial because the same model can have vastly different features and values depending on its trim.
+Understanding car shapes helps you filter for what you need.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|061-Interpreting-Specs]]
+- [[Next step|061-Fuel-Types]]
 
 ## What this page covers
 
-- Base vs. Top Option
-- Regional naming differences
-- How trim affects resale value
+- SUV vs Crossover
+- Sedan vs Coupe
+- Pickup Trucks
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Base Model** | The entry-level version. usually with cloth seats and basic engine. |
-| **Full Option** | The highest trim, featuring leather, sunroof, advanced safety tech, and larger wheels. |
-| **Packages** | Optional extras added on top of a trim (e.g., "Technology Package" or "Night Package"). |
+| **SUV (Body-on-Frame)** | Heavy, rugged, good for off-road (e.g., Patrol). |
+| **Crossover (Unibody)** | Car-based SUV, comfortable, good fuel economy (e.g., RAV4). |
+| **Coupe** | 2-door sporty car. |
 
 ## Step-by-step guide
 
-1.  **Check the Badge**: Look for badges like "VXR", "Platinum", or "Limited" on the rear of the car.
-2.  **Verify VIN**: The VIN decoder can often confirm the factory trim level.
-3.  **Compare Features**: Use the [Compare Tool](https://auto.ae/catalog/compare/) to see differences side-by-side.
-
-## Visual example
-
-A "Full Option" model often includes distinct visual cues like larger alloy wheels and LED headlights.
-
-<div align="center">
-
-<div align="center">
-
-![AUTO.AE Trims List](images/catalog_trims_list.png)
-
-<p><em>Figure 1: Trims comparison (e.g. GXL vs VXR) showing available offers and price ranges</em></p>
-
-</div>
-
-</div>
+1. **Assess Lifestyle**: Family of 5? You need a Crossover or SUV. Single? Coupe or Sedan.
+2. **Off-road?**: If you want to go to the desert, you *need* a 4x4 SUV.
+3. **Parking**: Large SUVs (Patrol, Tahoe) fit tightly in some mall parking spots.
 
 ## Important tips
 
-- **Don't trust the sticker**: Sellers sometimes stick "S-Line" or "M-Power" badges on base models. Always check the actual options.
-- **Value Impact**: A "Full Option" car can be worth 30-40% more than a "Base" model of the same year.
+- **Crossover craze**: Crossovers are the most popular segment now. They offer height + efficiency.
 
 ## Common mistakes
 
-- **Assuming "Full Option" means everything**: Sometimes even the top trim has missing features if they weren't selected as extra options.
+- **Thinking AWD is 4x4**: AWD (Crossovers) is for rain/grip. 4WD (SUVs) with Low Range is for deep sand/dunes.
 
 ## Useful links
-
-- [Catalog Home](https://auto.ae/catalog/)
+- [Search by Body Type](https://auto.ae/sale/)
 
 ## Related pages
 
-- [[Catalog – Comparing Cars|059-Comparing-Cars]]
-- [[Catalog – Interpreting Specs|061-Interpreting-Specs]]
-- [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
+- [[Guides – SUV vs Sedan|089-SUV-vs-Sedan]]
+- [[Catalog – Drivetrain Types|062-Drivetrain-Types]]
 
 ## Next step
 
-- [[Catalog – Interpreting Specs|061-Interpreting-Specs]]
+- [[Catalog – Fuel Types|061-Fuel-Types]]
 
 ## Last updated
 
