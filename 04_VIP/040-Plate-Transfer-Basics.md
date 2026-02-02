@@ -54,7 +54,7 @@ The transfer of ownership for a number plate is a government-regulated process t
 - **Outstanding Fines**: The seller must clear all fines related to that number plate before it can be transferred.
 
 ## Useful links
-- [RTA Services](https://www.rta.ae)
+- [Transfer Services](https://auto.ae/services/transfer)
 
 ## Related pages
 

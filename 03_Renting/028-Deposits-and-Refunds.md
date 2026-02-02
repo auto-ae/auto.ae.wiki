@@ -51,7 +51,7 @@ Understanding the blocked amount on your card.
 - **Spending the money mentally**: Don't rely on getting the deposit back "tomorrow" to pay rent. It takes weeks.
 
 ## Useful links
-- [Consumer Rights](https://consumerrights.ae)
+- [Rental FAQ](https://auto.ae/help/rent)
 
 ## Related pages
 

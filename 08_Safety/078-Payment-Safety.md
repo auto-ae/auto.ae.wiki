@@ -53,6 +53,7 @@ The transaction is the most critical moment. Ensure your money is safe until own
 
 ## Useful links
 - [RTA Payment Guide](https://www.rta.ae)
+- [Safe Payment Guide](https://auto.ae/safety/payment)
 
 ## Related pages
 

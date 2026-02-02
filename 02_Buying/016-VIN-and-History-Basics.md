@@ -52,7 +52,7 @@ The VIN is the car's fingerprint. It reveals the truth.
 - **13-digit VINs**: Older Japanese cars (pre-1980) have short VINs. This is normal, but harder to track online.
 
 ## Useful links
-- [MOI Open Data](https://moi.gov.ae)
+- [VIN Decoder](https://auto.ae/vin-decoder)
 
 ## Related pages
 

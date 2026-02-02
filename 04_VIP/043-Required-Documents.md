@@ -53,6 +53,7 @@ To buy or sell a plate, you need valid identification and traffic registration.
 
 ## Useful links
 - [RTA Guide](https://www.rta.ae)
+- [Document Checklist](https://auto.ae/guides/docs)
 
 ## Related pages
 

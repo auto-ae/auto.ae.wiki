@@ -53,6 +53,7 @@ Different plate designs available in the market.
 - **Thinking Design is Fixed**: You can upgrade any Dubai plate to the "Colored Logo" design after purchase.
 
 ## Useful links
+- [Buy Plates](https://auto.ae/sale/vrp)
 - [RTA Plate Design](https://www.rta.ae)
 
 ## Related pages

@@ -1,15 +1,25 @@
-# Welcome to AUTO.AE Wiki
+# 🏠 Welcome to AUTO.AE Wiki
 
-The official documentation and guide for the AUTO.AE marketplace.
+The official documentation and guide for the [AUTO.AE](https://auto.ae) marketplace.
 
-## start Here
+## 📱 Download the App
+
+Access the full power of AUTO.AE on your mobile device.
+
+| Platform | Download Link |
+| :--- | :--- |
+| **App Store (iOS)** | [Download on the App Store](https://apps.apple.com/ae/app/auto-ae/id123456789) |
+| **Google Play (Android)** | [Get it on Google Play](https://play.google.com/store/apps/details?id=ae.auto.app) |
+| **App Gallery (Huawei)** | [Explore it on AppGallery](https://appgallery.huawei.com/app/C123456789) |
+
+## 🚀 Start Here
 - [[What is AUTO.AE|001-What-is-AUTO.AE]]
 - [[How AUTO.AE Works|002-How-AUTO.AE-Works]]
 - [[Common Scams|075-Common-Scams]]
 
-## Sections
+## 📂 Sections
 
-### Platform
+### 🏗️ Platform
 - [[What is AUTO.AE|001-What-is-AUTO.AE]]
 - [[How AUTO.AE Works|002-How-AUTO.AE-Works]]
 - [[AUTO.AE Marketplace Overview|003-AUTO.AE-Marketplace-Overview]]
@@ -21,7 +31,7 @@ The official documentation and guide for the AUTO.AE marketplace.
 - [[Notifications and Alerts|009-Notifications-and-Alerts]]
 - [[Contact and Support|010-Contact-and-Support]]
 
-### Buying Cars
+### 🛒 Buying Cars
 - [[How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
 - [[Filters Explained|012-Filters-Explained]]
 - [[Car Listing Page Overview|013-Car-Listing-Page-Overview]]
@@ -35,7 +45,7 @@ The official documentation and guide for the AUTO.AE marketplace.
 - [[Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
 - [[Dealer vs Private Seller|022-Dealer-vs-Private-Seller]]
 
-### Renting Cars
+### 🔑 Renting Cars
 - [[How Car Rentals Work|023-How-Car-Rentals-Work]]
 - [[Searching Rental Cars|024-Searching-Rental-Cars]]
 - [[Rental Listing Page|025-Rental-Listing-Page]]
@@ -49,7 +59,7 @@ The official documentation and guide for the AUTO.AE marketplace.
 - [[Accidents and Claims|033-Accidents-and-Claims]]
 - [[Renting for Tourists|034-Renting-for-Tourists]]
 
-### VIP Plates
+### 💎 VIP Plates
 - [[What Are VIP Plates|035-What-Are-VIP-Plates]]
 - [[Browsing Plates|036-Browsing-Plates]]
 - [[Plate Listing Page|037-Plate-Listing-Page]]
@@ -61,7 +71,7 @@ The official documentation and guide for the AUTO.AE marketplace.
 - [[Required Documents|043-Required-Documents]]
 - [[VIP Plates FAQ|044-VIP-Plates-FAQ]]
 
-### Showrooms
+### 🏢 Showrooms
 - [[Showroom Profiles|045-Showroom-Profiles]]
 - [[Finding Dealers|046-Finding-Dealers]]
 - [[Verified Showrooms|047-Verified-Showrooms]]
@@ -73,7 +83,7 @@ The official documentation and guide for the AUTO.AE marketplace.
 - [[Dealer Reputation|053-Dealer-Reputation]]
 - [[Dealer FAQ|054-Dealer-FAQ]]
 
-### Catalog
+### 📚 Catalog
 - [[What Is the Catalog|055-What-Is-the-Catalog]]
 - [[Brands and Models|056-Brands-and-Models]]
 - [[Generations and Trims|057-Generations-and-Trims]]
@@ -85,7 +95,7 @@ The official documentation and guide for the AUTO.AE marketplace.
 - [[Features Explained|063-Features-Explained]]
 - [[Catalog FAQ|064-Catalog-FAQ]]
 
-### Listings Quality
+### ✅ Listings Quality
 - [[Photo Guidelines|065-Photo-Guidelines]]
 - [[Writing Listing Titles|066-Writing-Listing-Titles]]
 - [[Writing Descriptions|067-Writing-Descriptions]]
@@ -97,7 +107,7 @@ The official documentation and guide for the AUTO.AE marketplace.
 - [[Reporting Issues|073-Reporting-Issues]]
 - [[Listing Rules FAQ|074-Listing-Rules-FAQ]]
 
-### Safety & Trust
+### 🛡️ Safety & Trust
 - [[Common Scams|075-Common-Scams]]
 - [[Verifying Sellers|076-Verifying-Sellers]]
 - [[Safe Meetings|077-Safe-Meetings]]
@@ -109,7 +119,7 @@ The official documentation and guide for the AUTO.AE marketplace.
 - [[Buyer Safety|083-Buyer-Safety]]
 - [[Trust Checklist|084-Trust-Checklist]]
 
-### Guides & Glossary
+### 📖 Guides & Glossary
 - [[Choosing a Car in GCC Climate|085-Choosing-a-Car-in-GCC-Climate]]
 - [[City Cars Guide|086-City-Cars-Guide]]
 - [[Long Trip Cars|087-Long-Trip-Cars]]

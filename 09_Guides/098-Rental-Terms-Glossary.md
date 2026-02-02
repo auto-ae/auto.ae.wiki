@@ -34,6 +34,9 @@ Terms specifically used in rental contracts.
 
 </div>
 
+## Useful links
+- [Rent a Car](https://auto.ae/rent)
+
 ## Related pages
 
 - [[Renting – Rental Agreement Basics|031-Rental-Agreement-Basics]]

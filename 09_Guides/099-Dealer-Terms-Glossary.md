@@ -31,6 +31,9 @@ Industry terms used by showrooms.
 
 </div>
 
+## Useful links
+- [Dealer Portal](https://auto.ae/dealer)
+
 ## Related pages
 
 - [[Showrooms – Dealer Best Practices|049-Dealer-Best-Practices]]

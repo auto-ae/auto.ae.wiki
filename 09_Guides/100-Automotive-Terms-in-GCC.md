@@ -35,6 +35,9 @@ Regional slang and official terms.
 
 </div>
 
+## Useful links
+- [GCC Specs Guide](https://auto.ae/guides/gcc)
+
 ## Related pages
 
 - [[Guides – Choosing a Car in GCC Climate|085-Choosing-a-Car-in-GCC-Climate]]

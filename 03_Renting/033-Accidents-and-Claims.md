@@ -54,6 +54,7 @@ Accidents happen. In the UAE, the procedure is strict and must be followed exact
 - **Apologizing**: admitting fault doesn't matter; the Police decide based on skid marks and position.
 
 ## Useful links
+- [Accident Support](https://auto.ae/support/accidents)
 - [Dubai Police](https://www.dubaipolice.gov.ae)
 
 ## Related pages

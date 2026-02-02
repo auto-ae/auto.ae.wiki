@@ -52,7 +52,7 @@ Know your liability before you crash.
 - **Scratching the car and returning it**: You will be charged heavily. Call the police for a report even for scratches.
 
 ## Useful links
-- [Dubai Police App](https://dubaipolice.gov.ae)
+- [Rental Insurance Help](https://auto.ae/help/rent/insurance)
 
 ## Related pages
 
