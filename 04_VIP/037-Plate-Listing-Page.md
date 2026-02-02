@@ -24,7 +24,7 @@ The listing page contains all the details you need to verify the plate's authent
 | Term | Definition |
 | :--- | :--- |
 | **Direct Transfer** | Ready to be transferred immediately at RTA. |
-| **PUPELA** | Some listings might text "Pop up when price is low" or similar status (this is a placeholder for specific badge logic). |
+| **Featured** | Listings with a 'Featured' badge appear at the top of search results and attract more views. |
 
 ## Step-by-step guide
 

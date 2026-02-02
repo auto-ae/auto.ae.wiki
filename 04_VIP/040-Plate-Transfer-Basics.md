@@ -8,6 +8,7 @@ The transfer of ownership for a number plate is a government-regulated process t
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -28,20 +29,18 @@ The transfer of ownership for a number plate is a government-regulated process t
 
 ## Step-by-step guide
 
-1. **Meet at RTA**: Both buyer and seller must be present (or have Power of Attorney).
-2. **Customer Service**: Take a token for "Licensing Services".
+1. **Clarify with Seller**: Since the website does not display specific transfer documents or buttons, you **must ask the seller** directly via chat or call about the transfer readiness.
+2. **Meet at RTA**: Both buyer and seller must be present (or have Power of Attorney).
 3. **Waiver**: Seller signs a waiver giving up the number.
 4. **Registration**: Buyer pays the fees and the number is added to their Traffic File.
 
 ## Visual example
 
-You will need official documents for the transfer.
-
 <div align="center">
 
-![Documents required for transfer](images/rental_conditions.png)
+![VIP Plate Listing - Ask Seller for Details](images/vip_listing_page.png)
 
-<p><em>Figure 1: Typically, Emirates ID and Traffic File are required (Similar to car rental requirements).</em></p>
+<p><em>Figure 1: View the listing details and contact the seller to confirm transfer requirements.</em></p>
 
 </div>
 
@@ -51,6 +50,7 @@ You will need official documents for the transfer.
 
 ## Common mistakes
 
+- **Assuming Website Info**: Do not rely solely on the listing description. Always verify document requirements with the seller before meeting.
 - **Outstanding Fines**: The seller must clear all fines related to that number plate before it can be transferred.
 
 ## Useful links

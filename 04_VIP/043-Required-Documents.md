@@ -8,6 +8,7 @@ To buy or sell a plate, you need valid identification and traffic registration.
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -28,17 +29,17 @@ To buy or sell a plate, you need valid identification and traffic registration.
 
 ## Step-by-step guide
 
-1. **Residents**: Original Emirates ID (Physical or UAE Pass).
-2. **Companies**: Copy of Trade License + MOA (Memorandum of Association) + Manager's ID.
-3. **Tourists**: Generally cannot buy plates unless they open a Traffic File (which requires a residence visa usually).
+1. **Ask the Seller**: The website does not provide a dedicated section for "Required Documents". **You must contact the seller** and ask: "What documents do you need from me for the transfer?"
+2. **Residents**: Usually need Original Emirates ID (Physical or UAE Pass).
+3. **Companies**: Copy of Trade License + MOA (Memorandum of Association) + Manager's ID.
 
 ## Visual example
 
 <div align="center">
 
-![Documents required for transaction](images/rental_conditions.png)
+![VIP Plate Listing - Confirm Docs with Seller](images/vip_listing_page.png)
 
-<p><em>Figure 1: Standard ID requirements (Emirates ID) apply to plate transfers as well.</em></p>
+<p><em>Figure 1: Use the 'Chat' or 'Call' button to checklist required documents with the seller.</em></p>
 
 </div>
 
@@ -48,7 +49,7 @@ To buy or sell a plate, you need valid identification and traffic registration.
 
 ## Common mistakes
 
-- **Expired ID**: The RTA system cannot process transfers if your Emirates ID is expired. detailed.
+- **Not Asking First**: Arriving at the RTA without confirming documents with the seller can waste everyone's time.
 
 ## Useful links
 - [RTA Guide](https://www.rta.ae)
