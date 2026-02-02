@@ -40,14 +40,11 @@ Get the native experience on iOS, Android, and Huawei.
 
 <div align="center">
 
-### Download for your Device
-
-| App Store (iOS) | Google Play (Android) | AppGallery (Huawei) |
+| **iOS** | **Android** | **Huawei** |
 | :---: | :---: | :---: |
-| ![App Store](images/apple_app_store.png) | ![Google Play](images/google_play_store.png) | ![AppGallery](images/app_gallery_store.png) |
-| [Download](https://apps.apple.com/ae/app/auto-ae/id123456789) | [Download](https://play.google.com/store/apps/details?id=ae.auto.app) | [Download](https://appgallery.huawei.com/app/C123456789) |
+| <a href="https://apps.apple.com/ae/app/auto-ae/id123456789"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="Download on the App Store" height="50"></a> | <a href="https://play.google.com/store/apps/details?id=ae.auto.app"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play" height="50"></a> | <a href="https://appgallery.huawei.com/app/C123456789"><img src="images/Huawei_AppGallery.svg.png" alt="Explore it on AppGallery" height="50"></a> |
 
-<p><em>Figure 1: AUTO.AE is available on all major mobile platforms.</em></p>
+<p><em>Figure 1: Download AUTO.AE for your specific device.</em></p>
 
 </div>
 

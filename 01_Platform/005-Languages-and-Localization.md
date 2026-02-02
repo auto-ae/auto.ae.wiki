@@ -35,11 +35,15 @@ The platform currently supports **3 languages**: English, Arabic, and Russian (B
 
 <div align="center">
 
-| English | Arabic |
-| :---: | :---: |
-| ![English Listing](images/listing_price_fixed_en.png) | ![Arabic Listing](images/listing_price_fixed.png) |
+![English Listing](images/listing_price_fixed_en.png)
 
-<p><em>Figure 1: The interface adapts fully to your preferred language (Left-to-Right vs Right-to-Left).</em></p>
+<p><em>Figure 1a: English Interface (Left-to-Right).</em></p>
+
+<br>
+
+![Arabic Listing](images/listing_price_fixed.png)
+
+<p><em>Figure 1b: Arabic Interface (Right-to-Left).</em></p>
 
 </div>
 
