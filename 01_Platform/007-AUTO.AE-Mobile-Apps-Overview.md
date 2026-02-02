@@ -38,9 +38,13 @@ Get the native experience on iOS, Android, and Huawei.
 
 ## Download the App
 
+<div align="center">
+
 | App Store | Google Play | AppGallery |
 | :-------: | :---------: | :--------: |
 | <a href="https://apps.apple.com/ae/app/auto-ae/id123456789"><img src="https://upload.wikimedia.org/wikipedia/commons/6/67/App_Store_%28iOS%29.svg" alt="App Store" height="50"></a> | <a href="https://play.google.com/store/apps/details?id=ae.auto.app"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg" alt="Google Play" height="50"></a> | <a href="https://appgallery.huawei.com/app/C123456789"><img src="images/Huawei_AppGallery.svg.png" alt="AppGallery" height="50"></a> |
+
+</div>
 
 ## Important tips
 
