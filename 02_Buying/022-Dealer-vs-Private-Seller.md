@@ -29,17 +29,19 @@ Who should you buy from? Each has pros and cons.
 
 ## Step-by-step guide
 
-1. **Assess Need**: Do you need bank finance? Dealers handle this easier.
-2. **Compare Price**: Private is usually 10-15% cheaper.
+1. **Showroom**: Full profile with Header image, Location Map, Blog, and nice branding.
+2. **Dealer/Private**: Simple profile with Avatar, Reviews, and Car list only.
 3. **Warranty**: If buying an older luxury car, a dealer warranty adds value.
 
 ## Visual example
 
 <div align="center">
 
-![Dealer Listing Badge](images/listing_showroom_dealer.png)
+| Showroom | Dealer/Private |
+| :---: | :---: |
+| ![Showroom Profile](images/showroom_profile_full.png) | ![Dealer Profile](images/private_seller_profile.png) |
 
-<p><em>Figure 1: Dealers operate via 'Showroom' profiles. Private sellers are individuals.</em></p>
+<p><em>Figure 1: Showrooms (Left) are fully branded. Dealers (Right) have a simpler list view.</em></p>
 
 </div>
 

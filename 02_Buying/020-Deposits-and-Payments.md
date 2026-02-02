@@ -37,7 +37,7 @@ Protect your money. Understand when to pay.
 
 <div align="center">
 
-![Payment Terms](images/rental_deposit_conditions.png)
+![Car Deposit Chat](images/chat_negotiation_chips.png)
 
 <p><em>Figure 1: Always clarify refund conditions in writing (chat or paper) before paying.</em></p>
 

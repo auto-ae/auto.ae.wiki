@@ -30,8 +30,8 @@ Multiple ways to connect, designed for speed and convenience.
 ## Step-by-step guide
 
 1. **Button**: Click "Contact" on the listing.
-2. **Choose**: Select Call, Chat, or WhatsApp.
-3. **Login**: You must be logged in. The system often displays a temporary/masked number for privacy.
+2. **Click Option**: Tapping "Chat" opens quick replies, "WhatsApp" redirects you, and "Call" reveals the number.
+3. **Login**: required to see the seller's number.
 
 ## Visual example
 

@@ -37,7 +37,7 @@ Negotiation is an art. In the UAE car market, it is expected, but there are rule
 
 <div align="center">
 
-![Chat Negotiation](images/vip_dealer_chat.png)
+![Car Negotiation Chat](images/chat_negotiation_chips.png)
 
 <p><em>Figure 1: Keep chat professional. Agree on a meeting before final price discussions.</em></p>
 
@@ -57,7 +57,7 @@ Negotiation is an art. In the UAE car market, it is expected, but there are rule
 ## Related pages
 
 - [[Buying – Dealer vs Private Seller|022-Dealer-vs-Private-Seller]]
-- [[Buying – Closing the Deal|019-Closing-the-Deal]]
+- [[Buying – Deposits and Payments|020-Deposits-and-Payments]]
 
 ## Next step
 

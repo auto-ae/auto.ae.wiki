@@ -30,7 +30,7 @@ Mastering filters is the key to finding a hidden gem.
 ## Step-by-step guide
 
 1. **Open Filters**: Tap the filter icon on mobile or sidebar on desktop.
-2. **Set Range**: Drag the slider for Price (e.g., 20k - 40k).
+3. **Set Price**: Use the slider below the main filters to choose specific price points (e.g., up to 200,000 AED).
 3. **Apply**: See updated results count.
 
 ## Visual example
