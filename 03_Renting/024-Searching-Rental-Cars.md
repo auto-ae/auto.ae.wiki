@@ -36,7 +36,7 @@ Find the vehicle that fits your trip.
 
 <div align="center">
 
-![Rental Filters](images/rental_filter_options.png)
+![Rental Filters](images/rental_filter_modal.png)
 
 <p><em>Figure 1: Filter by 'No Deposit' or 'Unlimited Mileage' to find the best deal.</em></p>
 
