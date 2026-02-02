@@ -45,6 +45,19 @@ The marketplace is split into main verticals: Selling, Renting, and Number Plate
 
 </div>
 
+## Profile Examples
+
+<div align="center">
+
+| Showroom Profile | Private Seller Profile |
+| :---: | :---: |
+| ![Showroom Profile](images/profile_showroom.png) | ![Private Seller Profile](images/profile_private_seller.png) |
+| *Professional branding, multiple cars* | *Individual focus, personal car* |
+
+<p><em>Figure 2: Showrooms display their full inventory, while Private Sellers usually list a single vehicle.</em></p>
+
+</div>
+
 ## Important tips
 
 - **Rental Showrooms**: These are separate entities (e.g., "POF Rental"). Do not confuse a rental listing for a sales listing.
