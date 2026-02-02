@@ -39,22 +39,15 @@ The marketplace is split into main verticals: Selling, Renting, and Number Plate
 
 <div align="center">
 
-![AUTO.AE Marketplace Main](images/homepage_header.png)
+![Showroom Profile](images/profile_showroom.png)
 
-<p><em>Figure 1: The marketplace gives you direct access to Showrooms and Private Sellers.</em></p>
+<p><em>Figure 1: Showroom Profile - Professional branding and full inventory.</em></p>
 
-</div>
+<br>
 
-## Profile Examples
+![Private Seller Profile](images/profile_private_seller.png)
 
-<div align="center">
-
-| Showroom Profile | Private Seller Profile |
-| :---: | :---: |
-| ![Showroom Profile](images/profile_showroom.png) | ![Private Seller Profile](images/profile_private_seller.png) |
-| *Professional branding, multiple cars* | *Individual focus, personal car* |
-
-<p><em>Figure 2: Showrooms display their full inventory, while Private Sellers usually list a single vehicle.</em></p>
+<p><em>Figure 2: Private Seller Profile - Individual seller with personal listings.</em></p>
 
 </div>
 
