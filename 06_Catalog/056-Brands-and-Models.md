@@ -45,7 +45,15 @@ Navigate through hundreds of manufacturers and thousands of models available in 
 
 ## Important tips
 
-- **Regional Names**: Some cars have different names. A "Nissan Patrol" might be listed, but its US equivalent "Armada" is separate in our catalog if specs differ significantly.
+- **Regional Names**: WE strictly separate markets. The **Nissan Patrol** (GCC/Global) and **Nissan Armada** (US Spec) are listed as distinct models because their specs, trims, and values differ.
+
+## Visual example
+
+<div align="center">
+  <img src="images/catalog_nissan_patrol.png" width="45%" />
+  <img src="images/catalog_nissan_armada.png" width="45%" />
+  <p><em>Figure 1: Distinct entries for Patrol and Armada to ensure accurate pricing and specs.</em></p>
+</div>
 
 ## Common mistakes
 

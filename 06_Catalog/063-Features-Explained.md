@@ -30,8 +30,8 @@ Modern cars have endless features. We categorize them into Safety, Comfort, and 
 
 ## Step-by-step guide
 
-1. **Expand Categories**: In the catalog view, click "Safety" or "Interior" to see the full list.
-2. **Look for Green**: Features present are usually marked with a check or green dot.
+1. **View Specs**: The catalog lists the native specifications of that model generation (e.g., Horsepower, Torque, Dimensions).
+2. **Find Your Spec**: Use this data to search for the exact car you want (e.g., "I need a 2022 model with 400HP").
 3. **Compare Trims**: See which features are missing in the "Base" model vs "Full Option".
 
 ## Visual example

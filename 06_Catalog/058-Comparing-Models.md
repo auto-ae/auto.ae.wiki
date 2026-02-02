@@ -29,7 +29,7 @@ Can't decide between a Camry and an Accord? Use the Comparison Tool.
 
 ## Step-by-step guide
 
-1. **Add to Compare**: On any model page, click the "Scales" icon (Compare).
+1. **Add to Compare**: On any model page, click the "Split Car" icon (Comparison tool).
 2. **Select Rival**: Choose a second car to compare against.
 3. **Analyze**: Scroll down to see Engine, Size, and Features side-by-side.
 
