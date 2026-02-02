@@ -2,12 +2,13 @@
 
 ## Overview
 
-Browse or search through every car brand available in the UAE, from Toyota to Ferrari.
+Navigate through hundreds of manufacturers and thousands of models available in the UAE market.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,37 +17,47 @@ Browse or search through every car brand available in the UAE, from Toyota to Fe
 
 ## What this page covers
 
-- Alphabetical List
-- Popular Brands
-- Model Hierarchy
+- Brand Alphabetical Order
+- Popular Brands (Toyota, Nissan, Hyundai)
+- Discontinued Models
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Make (Brand)** | The manufacturer (e.g., Nissan). |
-| **Model** | The specific car (e.g., Patrol). |
+| **Make** | The manufacturer (e.g., BMW). |
+| **Model** | The specific product name (e.g., X5). |
 
 ## Step-by-step guide
 
-1. **Select Brand**: Click "Toyota".
-2. **Select Model**: Click "Land Cruiser".
-3. **Select Year**: Choose "2022-Present".
+1. **Browse**: Scroll through the logos or use the "Search" box.
+2. **Filter**: You can filter by Body Type (e.g., Show only SUVs).
+3. **Drill Down**: Clicking a brand shows *all* its historical models, not just the current ones.
+
+## Visual example
+
+<div align="center">
+
+![Catalog Brand Selection](images/catalog_main_brands.png)
+
+<p><em>Figure 1: Select a brand to see its full lineage of models.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Discontinued Models**: THe catalog includes classic and discontinued cars, useful for buyers of older used cars.
+- **Regional Names**: Some cars have different names. A "Nissan Patrol" might be listed, but its US equivalent "Armada" is separate in our catalog if specs differ significantly.
 
 ## Common mistakes
 
-- **Spelling**: "Porshe" instead of "Porsche". Use the brand logos if unsure.
+- **Spelling**: "Mercedes" vs "Mercedes-Benz". Our search is smart, but official names are preferred.
 
 ## Useful links
-- [All Brands](https://auto.ae/catalog/brands)
+- [All Brands](https://auto.ae/catalog)
 
 ## Related pages
 
-- [[Catalog – Generations and Trims|057-Generations-and-Trims]]
 - [[Catalog – Popular Models in GCC|059-Popular-Models-in-GCC]]
+- [[Catalog – Generations and Trims|057-Generations-and-Trims]]
 
 ## Next step
 

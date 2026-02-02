@@ -2,12 +2,13 @@
 
 ## Overview
 
-Modern cars have confusing features. ACC, HUD, LDW? We explain what they actually do.
+Modern cars have endless features. We categorize them into Safety, Comfort, and Tech to help you focus on what matters.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,38 +17,48 @@ Modern cars have confusing features. ACC, HUD, LDW? We explain what they actuall
 
 ## What this page covers
 
-- Safety Tech (ADAS)
-- Comfort Features
-- UAE Must-haves
+- ADAS (Advanced Driver Assistance)
+- Infotainment (CarPlay/Android Auto)
+- Comfort (Ventilated Seats)
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **ACC (Adaptive Cruise)** | Keeps distance from the car in front automatically. Great for Sheikh Zayed Road. |
-| **HUD (Heads Up Display)** | Projects speed onto the windshield. |
-| **Ventilated Seats** | Cools your back. A blessing in UAE summer. |
+| **ACC** | Adaptive Cruise Control. Maintains distance from the car in front automatically. |
+| **Ventilated Seats** | Cools the seat. A lifesaver in UAE summer. |
+| **HUD** | Head-Up Display. Projects speed onto the windshield. |
 
 ## Step-by-step guide
 
-1. **Prioritize Cooling**: Look for "Rear AC Vents" and "Ventilated Seats".
-2. **Safety First**: Blind Spot Monitoring is critical on wide UAE highways.
-3. **Connectivity**: Apple CarPlay / Android Auto is now standard on most new cars.
+1. **Expand Categories**: In the catalog view, click "Safety" or "Interior" to see the full list.
+2. **Look for Green**: Features present are usually marked with a check or green dot.
+3. **Compare Trims**: See which features are missing in the "Base" model vs "Full Option".
+
+## Visual example
+
+<div align="center">
+
+![Catalog Tech Features List](images/catalog_specs_categories.png)
+
+<p><em>Figure 1: Detailed breakdown of features like Audio, Seats, and Safety.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Remote Start**: Many GCC spec cars come with Remote Start on the key fob to cool the car before you enter.
+- **Safety First**: Never compromise on airbags. Ensure the car has Side and Curtain airbags, not just front ones.
 
 ## Common mistakes
 
-- **Ignoring Tinting**: Good window tinting is a "feature" you add later, but factory privacy glass helps too.
+- **Assuming Standard**: Just because a car is "Luxury" doesn't mean it has CarPlay standard. Always check the features list.
 
 ## Useful links
-- [Catalog Search](https://auto.ae/catalog)
+- [Tech Guide](https://auto.ae/tech)
 
 ## Related pages
 
-- [[Catalog – Comparison Tool|058-Comparing-Models]]
-- [[Guides – Choosing a Car in GCC Climate|085-Choosing-a-Car-in-GCC-Climate]]
+- [[Catalog – Comparing Models|058-Comparing-Models]]
+- [[Catalog – Generations and Trims|057-Generations-and-Trims]]
 
 ## Next step
 

@@ -2,12 +2,13 @@
 
 ## Overview
 
-Petrol is king in UAE, but Hybrid and EV are rising fast. Diesel is rare for private cars.
+The UAE market is shifting. While Petrol is King, Hybrid and EV options are gaining traction.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,38 +17,48 @@ Petrol is king in UAE, but Hybrid and EV are rising fast. Diesel is rare for pri
 
 ## What this page covers
 
-- Petrol (Super 98, Special 95)
-- Hybrid availability
-- Electric Charging
+- Petrol (Gasoline)
+- Diesel availability
+- Electric (EV) and Hybrids
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Petrol** | The standard. 95 Octane is fine for most cars. |
-| **Diesel** | Mostly for trucks and commercial buses. Not common for private SUVs here. |
-| **Electric (EV)** | Battery powered. Zero emissions. |
+| **Mild Hybrid** | Saves a little fuel, cannot drive on electricity alone. |
+| **PHEV** | Plug-in Hybrid. Can drive ~50km on battery, then engine turns on. |
+| **BEV** | Battery Electric Vehicle. No engine at all (Tesla, BYD). |
 
 ## Step-by-step guide
 
-1. **Check engine requirement**: High-performance cars need Super 98. Regular cars use Special 95. E-Plus 91 is for older low-compression engines.
-2. **Calculate Range**: EVs are great for city, but planning is needed for inter-city travel.
-3. **Hybrids**: Great for saving money without charging anxiety.
+1. **Check Consumption**: In Catalog specs, look for "L/100km". Lower is better.
+2. **Tank Size**: Larger tank = Fewer stops on highway trips.
+3. **EV Range**: For EVs, check "WLTP Range" (real-world range is usually 20% less).
+
+## Visual example
+
+<div align="center">
+
+![Engine and Fuel Options](images/catalog_engine_options.png)
+
+<p><em>Figure 1: Compare fuel economy and engine power across different trims.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Fuel Prices**: Prices change monthly in UAE based on global oil prices.
+- **Diesel**: Private diesel cars are rare in UAE and resale is harder than Petrol. Mostly used for commercial trucks.
 
 ## Common mistakes
 
-- **Putting Diesel in Petrol car**: This destroys the engine. The nozzles are usually different sizes to prevent this, but be careful.
+- **Ignoring Charging**: Buying an EV without having a charger at home (Villa) is difficult in apartments.
 
 ## Useful links
-- [Fuel Prices](https://www.moei.gov.ae)
+- [EV Guide](https://auto.ae/electric)
 
 ## Related pages
 
-- [[Guides – Electric Cars Basics|090-Electric-Cars-Basics]]
-- [[Guides – Hybrid Cars|091-Hybrid-Cars]]
+- [[Catalog – Drivetrain Types|062-Drivetrain-Types]]
+- [[Guides – City Cars Guide|086-City-Cars-Guide]]
 
 ## Next step
 

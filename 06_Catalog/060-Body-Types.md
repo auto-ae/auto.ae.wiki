@@ -2,12 +2,13 @@
 
 ## Overview
 
-Understanding car shapes helps you filter for what you need.
+Cars come in many shapes. Understanding the difference between a Crossover and an SUV is vital for your needs.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,33 +17,42 @@ Understanding car shapes helps you filter for what you need.
 
 ## What this page covers
 
-- SUV vs Crossover
 - Sedan vs Coupe
-- Pickup Trucks
+- Crossover vs Body-on-Frame SUV
+- Hatchback practicality
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **SUV (Body-on-Frame)** | Heavy, rugged, good for off-road (e.g., Patrol). |
-| **Crossover (Unibody)** | Car-based SUV, comfortable, good fuel economy (e.g., RAV4). |
-| **Coupe** | 2-door sporty car. |
+| **Crossover (CUV)** | Looks like an SUV but based on a car chassis (unibody). Good for city, bad for desert. |
+| **SUV** | Traditionally refers to a rugged truck-based vehicle (like Patrol/Land Cruiser). |
 
 ## Step-by-step guide
 
-1. **Assess Lifestyle**: Family of 5? You need a Crossover or SUV. Single? Coupe or Sedan.
-2. **Off-road?**: If you want to go to the desert, you *need* a 4x4 SUV.
-3. **Parking**: Large SUVs (Patrol, Tahoe) fit tightly in some mall parking spots.
+1. **Filter by Body**: In Catalog, select "SUV" or "Sedan".
+2. **Check Dimensions**: Use the dimensions tab to see if it fits your garage.
+3. **Compare Space**: Wheelbase length gives a hint about rear legroom.
+
+## Visual example
+
+<div align="center">
+
+![Body Type Dimensions](images/catalog_specs_dimensions.png)
+
+<p><em>Figure 1: Check Length, Width, and Height in the Specs tab.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Crossover craze**: Crossovers are the most popular segment now. They offer height + efficiency.
+- **Ground Clearance**: For UAE, higher clearance is better even if you don't go off-road (for parking kerbs and speed bumps).
 
 ## Common mistakes
 
-- **Thinking AWD is 4x4**: AWD (Crossovers) is for rain/grip. 4WD (SUVs) with Low Range is for deep sand/dunes.
+- **Thinking AWD = Offroad**: Many Crossovers are AWD but will get stuck essentially immediately in soft sand due to low clearance.
 
 ## Useful links
-- [Search by Body Type](https://auto.ae/sale/)
+- [Body Types](https://auto.ae/catalog)
 
 ## Related pages
 

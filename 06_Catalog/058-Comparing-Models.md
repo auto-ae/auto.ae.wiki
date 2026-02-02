@@ -2,12 +2,13 @@
 
 ## Overview
 
-Stuck between two cars? Use the Compare Tool to see them side-by-side.
+Can't decide between a Camry and an Accord? Use the Comparison Tool.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,36 +17,46 @@ Stuck between two cars? Use the Compare Tool to see them side-by-side.
 
 ## What this page covers
 
-- Dimensions Comparison
-- Engine Specs
-- Consumption features
+- Side-by-side spec view
+- Price differences
+- Size/Dimension comparison
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Side-by-Side** | A split view showing specs for Car A and Car B. |
-| **Dimensions** | Length, Width, Wheelbase (important for parking). |
+| **Direct Competitors** | Cars in the same class (e.g., Compact SUV). |
+| **Advantage** | The tool highlights which car has better numbers (e.g., More HP in green). |
 
 ## Step-by-step guide
 
-1. **Add Car 1**: Go to the model page and click "Compare".
-2. **Add Car 2**: Search for the competitor (e.g., Camry vs Accord).
-3. **Analyze**: Look at Horsepower, Fuel Economy, and Trunk space.
+1. **Add to Compare**: On any model page, click the "Scales" icon (Compare).
+2. **Select Rival**: Choose a second car to compare against.
+3. **Analyze**: Scroll down to see Engine, Size, and Features side-by-side.
+
+## Visual example
+
+<div align="center">
+
+![Catalog Side-by-Side Comparison](images/catalog_comparison_view.png)
+
+<p><em>Figure 1: Green highlights show the superior spec in each category.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Headroom**: Tall drivers should check headroom specs.
+- **Max 3 Cars**: You can comparing up to 3 cars simultaneously on Desktop, usually 2 on Mobile.
 
 ## Common mistakes
 
-- **Comparing different years**: Comparing a 2010 Camry to a 2025 Accord is unfair. Match the years.
+- **Comparing different classes**: Comparing a Yaris to a Patrol won't give useful insights. Stick to similar categories.
 
 ## Useful links
-- [Comparison Tool](https://auto.ae/catalog/compare)
+- [Compare Cars](https://auto.ae/catalog/compare)
 
 ## Related pages
 
-- [[Catalog – Popular Models in GCC|059-Popular-Models-in-GCC]]
+- [[Catalog – Body Types|060-Body-Types]]
 - [[Catalog – Fuel Types|061-Fuel-Types]]
 
 ## Next step

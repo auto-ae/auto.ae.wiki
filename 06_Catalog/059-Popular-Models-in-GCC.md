@@ -2,12 +2,13 @@
 
 ## Overview
 
-The Gulf region pushes cars to the limit. Some models are legendary for their reliability here.
+The UAE market has specific favorites due to climate, reliability, and resale value.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,37 +17,47 @@ The Gulf region pushes cars to the limit. Some models are legendary for their re
 
 ## What this page covers
 
-- The "Big Three" (Nissan Patrol, Toyota Land Cruiser, Lexus LX)
-- Popular Sedans
-- Resale Kings
+- Toyota Dominance (Land Cruiser, Prado, Camry)
+- Nissan Patrol Appeal
+- Rising stars (Chinese EV brands)
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **GCC Spec** | Built with larger radiators and stronger AC for Gulf heat. |
-| **Resale Value** | How much value the car retains. Toyota/Nissan/Lexus are high. |
+| **GCC Spec** | Cars built specifically for Gulf heat (better AC, larger radiators). Essential for popularity. |
+| **Reliability** | The #1 factor for UAE buyers. |
 
 ## Step-by-step guide
 
-1. **Consider Resale**: If you plan to leave UAE in 2 years, buy a popular model (easy to sell).
-2. **Parts Availability**: Popular cars have parts everywhere (from agency to scrapping yards).
-3. **AC Performance**: Japanese and GCC-spec cars generally have the best AC.
+1. **Visit "Trending"**: The Catalog homepage shows "Most Viewed" cars this week.
+2. **Check Resale**: Popular models depreciate much slower.
+3. **Availability**: Spare parts for popular models are cheap and everywhere.
+
+## Visual example
+
+<div align="center">
+
+![Popular Model Page Example](images/catalog_model_page.png)
+
+<p><em>Figure 1: High traffic pages reflect the market demand for specific models.</em></p>
+
+</div>
 
 ## Important tips
 
-- **White Color**: White cars are the most popular because they reflect heat and look cleaner in dust.
+- **White Speed**: White cars sell faster than any other color in GCC due to heat reflection and hiding dust.
 
 ## Common mistakes
 
-- **Buying niche european brands**: They are great to drive but can be very hard to sell later and expensive to fix.
+- **Buying Niche Brands**: European niche brands might be fun, but waiting 3 months for a spare part in summer is difficult.
 
 ## Useful links
-- [Most Searched](https://auto.ae/popular)
+- [Trending Cars](https://auto.ae/trends)
 
 ## Related pages
 
-- [[Catalog – Brands and Models|056-Brands-and-Models]]
 - [[Guides – Choosing a Car in GCC Climate|085-Choosing-a-Car-in-GCC-Climate]]
+- [[Catalog – Brands and Models|056-Brands-and-Models]]
 
 ## Next step
 

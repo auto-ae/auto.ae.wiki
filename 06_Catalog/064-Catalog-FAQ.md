@@ -2,45 +2,50 @@
 
 ## Overview
 
-Questions about the data, reliability, and sources of our Catalog information.
+Questions about data accuracy and model availability.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|065-Photo-Guidelines]]
 
-## What this page covers
-
-- Data Accuracy
-- Missing Models
-- Sources
-
 ## Q&A
 
+### Are these prices accurate?
+Catalog prices are "Starting MSRP" for new dealer cars. Used market prices will vary significantly based on condition and mileage.
+
 ### Why can't I find my car?
-We focus on cars sold in the GCC market since 2000. Very old or obscure private imports might be missing.
+If it's a very old model (pre-2000) or a non-GCC import rarity, it might not be fully indexed yet.
 
-### Are the prices listed in the Catalog?
-The Catalog shows "MSRP" (Original Sticker Price) for new cars. For used market values, check the "Valuation" tool or active listings.
+### Does the catalog show modifying parts?
+No, we strictly list factory specifications standard from the manufacturer.
 
-### Is the fuel economy real?
-It is the official rated economy. In UAE summer with AC on, expect 10-20% higher consumption.
+## Visual example
+
+<div align="center">
+
+![Catalog Overall Page View](images/catalog_view_example.png)
+
+<p><em>Figure 1: The Catalog is a research tool, not a marketplace listing.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Report Data**: If you see an error (e.g., wrong horsepower), use the "Report" button on the car page.
+- **Report Error**: If you see wrong horsepower or specs, use the "Report" button on the page so our data team can fix it.
 
 ## Common mistakes
 
-- **Confusing Model Years**: A "2022" model sold in 2021 might be listed as 2022. Check the manufacturing date on the door sticker.
+- **Using this for selling price**: Don't price your 5-year old used car based on the New Car Catalog price.
 
 ## Useful links
-- [Catalog Home](https://auto.ae/catalog)
+- [Contact Data Team](https://auto.ae/contact)
 
 ## Related pages
 
