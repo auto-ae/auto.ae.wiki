@@ -30,7 +30,7 @@ Understand what you are booking.
 ## Step-by-step guide
 
 1. **Check Deposit**: Ensure you have the funds available on your card.
-2. **Check Limit**: 250km/day is standard.
+2. **Check Usage**: Confirm if there are any specific usage rules in the description.
 3. **Book**: Contact button.
 
 ## Visual example

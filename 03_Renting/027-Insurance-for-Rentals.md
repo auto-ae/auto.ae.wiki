@@ -28,23 +28,23 @@ Know your liability before you crash.
 
 ## Step-by-step guide
 
-1. **Ask**: Insurance details are not usually shown on the site. You must ask the dealer: "Is CDW included?"
-2. **Police Report**: You ALWAYS need a police report (green or red) for any damage scratch.
-3. **Pay**: If basic insurance, you pay the excess fee.
+1. **Ask the Dealer**: Insurance details (Comprehensive vs Basic, Excess amounts) are **not displayed** on the website listing.
+2. **Chat**: You must click "Chat" or "WhatsApp" and ask: *"Is full insurance included? What is the excess charge?"*
+3. **Police Report**: Regardless of insurance type, you always need a valid Police Report (Green/Red paper) for any damage.
 
 ## Visual example
 
 <div align="center">
 
-![Insurance Terms](images/rental_deposit_conditions.png)
+![Rental Listing Contact](images/listing_contact_options.png)
 
-<p><em>Figure 1: Check the 'Excess Claim' amount. This is your risk exposure.</em></p>
+<p><em>Figure 1: Use the Chat/WhatsApp buttons to clarify insurance terms before booking.</em></p>
 
 </div>
 
 ## Important tips
 
-- **Green Paper**: Police report where you are NOT at fault. You pay nothing.
+- **Green Paper**: Police report where you are NOT at fault.
 - **Red Paper**: Police report where you ARE at fault. You pay Excess.
 
 ## Common mistakes

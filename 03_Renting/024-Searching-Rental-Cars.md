@@ -28,9 +28,14 @@ Find the vehicle that fits your trip.
 
 ## Step-by-step guide
 
-1. **Dates**: Decide how long you need it (1 day vs 1 month).
-2. **Category**: need an SUV for family or Convertible for fun?
-3. **Compare**: Check the deposit amounts on different listings.
+1. **Dates**: Select your Start and End dates (e.g., Jan 30 - Feb 01).
+2. **Category**: Choose from generic options like **Economy**, **Standard**, **Business**, **Sport**, **Luxury**, or **Electric**.
+3. **Advanced Filters**: Use the lower panel to filter by:
+    - **Make/Model** (e.g., Ferrari, Toyota)
+    - **Body Type** (SUV, Sedan)
+    - **Color** (Interior/Exterior)
+    - **No Deposit** (Check this box to avoid blocked funds)
+    - **Price Range** (Slider from 150 to 20,000+ AED)
 
 ## Visual example
 
@@ -38,7 +43,7 @@ Find the vehicle that fits your trip.
 
 ![Rental Filters](images/rental_filters_modal.png)
 
-<p><em>Figure 1: Filter by 'No Deposit' or 'Unlimited Mileage' to find the best deal.</em></p>
+<p><em>Figure 1: The comprehensive filter panel allowing selection by Car Type, Make, Price, and 'No Deposit'.</em></p>
 
 </div>
 
