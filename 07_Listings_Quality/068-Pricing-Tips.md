@@ -1,13 +1,14 @@
-# ✨ Listings Quality – Pricing Tips
+# 📸 Listings Quality – Pricing Tips
 
 ## Overview
 
-Price it right, sell it fast. Overpricing is the #1 reason ads sit for months.
+Price it right, and it sells in days. Price it wrong, and it sits for months.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,37 +17,47 @@ Price it right, sell it fast. Overpricing is the #1 reason ads sit for months.
 
 ## What this page covers
 
-- Market Voluation
-- Negotiation buffer
-- Psychological pricing
+- Market Value
+- Fixed Price vs Negotiable
+- "Call for Price"
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Market Value** | The price similar cars are actually selling for, not just listing for. |
-| **Buffer** | The amount you add to allow for haggling (usually 5-10%). |
+| **Market Value** | The average price similar cars are actually selling for (not just listed for). |
+| **POEA** | Price On Enquiry Application (Call for Price). Only recommended for ultra-rare hypercars. |
 
 ## Step-by-step guide
 
-1. **Research**: Search AUTO.AE for your exact car (Year, Model, Mileage).
-2. **Assess**: Is yours better? (Lower KM, Warranty) -> Price higher. Is yours worse? (Accidents) -> Price lower.
-3. **Set Price**: If average is 50k, list for 52k to settle at 50k.
+1. **Research**: Search for your exact model on AUTO.AE and see what others are asking.
+2. **Account for Condition**: If yours is cleaner or has lower mileage, add 5-10%. If it has accidents, subtract 15-20%.
+3. **Set a Strategy**: Price slightly higher to allow room for negotiation (e.g., list at 52k to sell at 50k).
+
+## Visual example
+
+<div align="center">
+
+![Fixed Pricing Display](images/listing_price_fixed_en.png)
+
+<p><em>Figure 1: Displaying a clear, fixed price attracts more serious buyers.</em></p>
+
+</div>
 
 ## Important tips
 
-- **990 vs 000**: 49,900 looks much cheaper than 50,000. Psychological pricing works.
+- **Filters**: Users filter by price ranges (e.g., 50k-70k). If you price at 71k, you miss the 70k buyers. Pricing at 69,500 might get more views.
 
 ## Common mistakes
 
-- **Emotional Pricing**: "I love this car so it's worth more." The market decides the value, not your feelings.
+- **Emotional Pricing**: "I loved this car" adds zero value to the buyer. Price based on the clear metal and rubber reality.
 
 ## Useful links
-- [Valuation Tool](https://auto.ae/value)
+- [Car Valuation](https://auto.ae/valuation)
 
 ## Related pages
 
-- [[Listings Quality – Writing Descriptions|067-Writing-Descriptions]]
-- [[Buying – Negotiation Tips|017-Negotiation-Tips]]
+- [[Buying – Managing Your Budget|018-Managing-Your-Budget]]
+- [[Listings Quality – Edited Listings|071-Edited-Listings]]
 
 ## Next step
 

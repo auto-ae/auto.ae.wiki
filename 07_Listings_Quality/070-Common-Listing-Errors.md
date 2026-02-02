@@ -1,13 +1,14 @@
-# ✨ Listings Quality – Common Listing Errors
+# 📸 Listings Quality – Common Listing Errors
 
 ## Overview
 
-Why was your ad rejected or why is nobody calling? Avoid these mistakes.
+Avoid these mistakes to prevent your listing from being rejected or ignored.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,37 +17,47 @@ Why was your ad rejected or why is nobody calling? Avoid these mistakes.
 
 ## What this page covers
 
-- Moderation Rejection reasons
 - Wrong Category
 - Duplicate Ads
+- Forbidden Content
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Watermarks** | Logos from other websites (e.g., Dubizzle, Yalla). These are forbidden. |
-| **Duplicate** | Posting the same car twice to get more views. The system auto-deletes duplicates. |
+| **Duplicate** | Posting the same car twice to get more views. This is banned. |
+| **Watermarks** | Logos or text overlays on your photos (e.g., phone numbers). Not allowed. |
 
 ## Step-by-step guide
 
-1. **Check Photos**: Any phone numbers written on photos? Rejected.
-2. **Check Price**: Is it unrealistic (e.g., 1 AED)? Rejected.
-3. **Check Description**: Any offensive language or ALL CAPS shouting? Rejected.
+1. **Check Category**: Don't put a "Number Plate" in the "Cars" section.
+2. **Clean Photos**: Ensure no watermarks or heavy filters.
+3. **One Account**: Do not use multiple accounts to post the same car.
+
+## Visual example
+
+<div align="center">
+
+![Listing Process Start](images/add_listing_step1.png)
+
+<p><em>Figure 1: Start correctly by selecting the right category and VIN.</em></p>
+
+</div>
 
 ## Important tips
 
-- **One Car per Ad**: Do not list "Mercedes and BMW for sale" in one ad. Separate them.
+- **Sold Cars**: If it's sold, mark it sold. Don't leave it up to "collect leads". Users hate this.
 
 ## Common mistakes
 
-- **Wrong Location**: Listing a car in Dubai when it is physically in Ras Al Khaimah. Users hate traveling to find the car isn't there.
+- **All Caps**: WRITING LIKE THIS IS SCREAMING. It looks unprofessional and spammy.
 
 ## Useful links
-- [Listing Rules](https://auto.ae/rules)
+- [Content Policy](https://auto.ae/policy)
 
 ## Related pages
 
 - [[Listings Quality – Reporting Issues|073-Reporting-Issues]]
-- [[Listings Quality – Listing Rules FAQ|074-Listing-Rules-FAQ]]
+- [[Listings Quality – Photo Guidelines|065-Photo-Guidelines]]
 
 ## Next step
 

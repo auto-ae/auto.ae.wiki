@@ -1,13 +1,14 @@
-# ✨ Listings Quality – Editing Listings
+# 📸 Listings Quality – Editing Listings
 
 ## Overview
 
-Car not selling? You can update the price, photos, and description at any time.
+Need to lower the price or add a new photo? You can edit your live listing at any time.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,37 +17,47 @@ Car not selling? You can update the price, photos, and description at any time.
 
 ## What this page covers
 
-- Modifying Price
-- Adding new photos
-- Marking 'Sold'
+- Changing Price
+- Updating Photos
+- Refreshing status
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Moderation Queue** | When you edit an ad, it might go back to "Pending" for a quick check by our team. |
+| **Under Review** | After editing, your ad might briefly go into review to ensure no policy violations (e.g., changing a Toyota to a Ferrari). |
+| **Boost** | Paying to promote the ad. This is separate from editing content. |
 
 ## Step-by-step guide
 
-1. **Login**: Go to "My Ads".
-2. **Edit**: Click the Pencil icon.
-3. **Save**: Publish changes.
-4. **Boost**: If you lowered the price significantly, buying a "Boost" can alert interested buyers.
+1. **Dashboard**: Go to "My Ads".
+2. **Edit**: Select the pencil icon on the card.
+3. **Save**: Make your changes and hit "Update".
+
+## Visual example
+
+<div align="center">
+
+![My Ads Edit Interface](images/my_ads_dashboard.png)
+
+<p><em>Figure 1: Use the buttons on your dashboard card to Edit, Delete, or Mark Sold.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Price History**: Smart buyers check if the price has dropped. A gradual drop shows you are motivated.
+- **Price Updates**: When you lower the price, users who "Favorited" your car are notified. It's a great way to re-engage interest.
 
 ## Common mistakes
 
-- **Creating a new ad instead of editing**: Don't spam. Just edit the existing ad.
+- **Changing the car**: You cannot edit a listing to sell a *different* car. You must delete and create a new one.
 
 ## Useful links
-- [My Ads](https://auto.ae/my-ads)
+- [My Dashboard](https://auto.ae/dashboard)
 
 ## Related pages
 
-- [[Listings Quality – Reporting Issues|073-Reporting-Issues]]
-- [[Listings Quality – Common Listing Errors|070-Common-Listing-Errors]]
+- [[Listings Quality – Pricing Tips|068-Pricing-Tips]]
+- [[Listings Quality – Mandatory Fields|069-Mandatory-Fields]]
 
 ## Next step
 

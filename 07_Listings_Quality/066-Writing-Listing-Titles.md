@@ -1,13 +1,14 @@
-# ✨ Listings Quality – Writing Listing Titles
+# 📸 Listings Quality – Writing Listing Titles
 
 ## Overview
 
-Your title is the first text a buyer reads. It needs to be precise and catchy.
+On AUTO.AE, titles are often auto-generated from the VIN to ensure accuracy (e.g., "Toyota Land Cruiser 2022"). However, manual adjustments for trims are key.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,40 +17,47 @@ Your title is the first text a buyer reads. It needs to be precise and catchy.
 
 ## What this page covers
 
-- Format (Year Make Model)
-- Key Selling Points
-- Length Limits
+- Generated format: Year Make Model Trim
+- Correcting Trim Levels
+- Special Editions
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **SEO** | Search Engine Optimization. Using the right words helps your ad appear in Google. |
+| **Trim** | The specific version (e.g., GXR, VXR, GR Sport). |
+| **Specs** | Regional specification (GCC vs American vs Canadian). |
 
 ## Step-by-step guide
 
-1. **Start with Basics**: Year + Make + Model + Trim.
-   - *Ex: 2020 Nissan Patrol Platinum*
-2. **Add Spec**: Engine or Region.
-   - *Ex: 2020 Nissan Patrol Platinum V8 GCC Specs*
-3. **Add Hook**: Low mileage or Warranty.
-   - *Ex: 2020 Nissan Patrol Platinum V8 - Under Warranty - Low KMs*
+1. **Enter VIN**: Access the "Sell" form and type the VIN.
+2. **Verify Title**: The system will suggest "Toyota Land Cruiser".
+3. **Select Trim**: Manually select "Grand Touring" or the correct sub-model if the VIN decoder returns a generic "Station Wagon".
+
+## Visual example
+
+<div align="center">
+
+![Listing Page Title Example](images/listing_page.png)
+
+<p><em>Figure 1: The title is the bold header. It must match the car exactly.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Be Specific**: "Toyota Camry" is boring. "Toyota Camry Sport SE V6" gets clicks.
+- **No Clickbait**: Do not write "LOOK!!!" or "BEST PRICE" in the title. These are removed by moderators. Keep it professional.
 
 ## Common mistakes
 
-- **ALL CAPS**: "NISSAN PATROL FOR SALE". Don't scream.
-- **Vague**: "Good Car". This tells us nothing.
+- **Wrong Year**: Using the registration year (2023) instead of the model year (2022). The VIN determines the Model Year.
 
 ## Useful links
-- [Sell My Car](https://auto.ae/sell)
+- [Sell My Car](https://auto.ae/sale/add)
 
 ## Related pages
 
 - [[Listings Quality – Writing Descriptions|067-Writing-Descriptions]]
-- [[Listings Quality – Photo Guidelines|065-Photo-Guidelines]]
+- [[Listings Quality – Mandatory Fields|069-Mandatory-Fields]]
 
 ## Next step
 

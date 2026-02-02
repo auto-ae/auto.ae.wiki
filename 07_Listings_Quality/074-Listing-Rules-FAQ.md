@@ -1,51 +1,56 @@
-# ✨ Listings Quality – Listing Rules FAQ
+# 📸 Listings Quality – Listing Rules FAQ
 
 ## Overview
 
-Clarifications on what is allowed and what gets banned on AUTO.AE.
+Quick answers to why your ad was rejected or how to improve it.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|075-Common-Scams]]
 
-## What this page covers
-
-- Commercial vs Private
-- Banned Items
-- Refund Policy
-
 ## Q&A
 
-### Can I list my rental car for sale?
-Yes, but you must clearly state "Ex-Rental" in the description. Hiding this history is a violation.
+### Why was my photo rejected?
+Likely due to low resolution, blurry content, or watermarks. We want clean visuals for our users.
 
-### How many free ads can I post?
-Private sellers get 1 free ad every 30 days. Dealers must buy a package.
+### Can I include my phone number in the description?
+Yes, but it's redundant. Use the dedicated "Mobile Number" field so users can click-to-call.
 
-### Can I sell number plates here?
-No. Number plates go in the "VIP Plates" section, not the "Cars" section.
+### How many ads can I post for free?
+It depends on the category. Usually, private sellers get 1 free car slot. Dealers need a package.
+
+## Visual example
+
+<div align="center">
+
+![Listing Contact Area](images/listing_contact.png)
+
+<p><em>Figure 1: Contact details are automatically displayed. No need to spam them in the title.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Export Cars**: If the car cannot be registered in UAE (e.g., damaged/salvage), you must mark it as "Export Only".
+- **Links**: Do not post links to other websites in your description. They will be blocked.
 
 ## Common mistakes
 
-- **Selling services**: Posting an ad for "Car Detailing" in the car sales section. This will be deleted.
+- **Keyword Stuffing**: Listing "Toyota Camry Honda Nissan BMW" to appear in all searches is banned and will result in account suspension.
 
 ## Useful links
-- [Terms of Use](https://auto.ae/terms)
+- [Rules & Policies](https://auto.ae/rules)
 
 ## Related pages
 
 - [[Listings Quality – Common Listing Errors|070-Common-Listing-Errors]]
-- [[Safety – Common Scams|075-Common-Scams]]
+- [[Listings Quality – Photo Guidelines|065-Photo-Guidelines]]
 
 ## Next step
 

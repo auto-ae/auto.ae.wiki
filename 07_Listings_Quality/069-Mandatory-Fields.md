@@ -1,13 +1,14 @@
-# ✨ Listings Quality – Mandatory Fields
+# 📸 Listings Quality – Mandatory Fields
 
 ## Overview
 
-Some fields are required by law or platform rules. You cannot publish without them.
+Some fields are required to prevent spam and ensure quality. You cannot publish a listing without them.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,37 +17,47 @@ Some fields are required by law or platform rules. You cannot publish without th
 
 ## What this page covers
 
-- VIN (Chassis Number)
-- Specification (GCC vs Import)
-- Odometer
+- Mileage
+- Regional Specs
+- Transmission
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **VIN** | 17-character ID code. Essential for history checks. |
-| **Specs** | Regional specification. GCC, American, Japanese. Mismatched specs are a major issue. |
+| **Regional Specs** | Crucial! GCC Specs (built for Gulf), American Specs (Import), Japanese Specs (Import). |
+| **Odometer** | The total distance traveled in Kilometers. |
 
 ## Step-by-step guide
 
-1. **Find VIN**: Check your registration card (Mulkiya) or driver's door dashboard.
-2. **Enter KM**: Be exact. Do not round 142,000 to "100k".
-3. **Color**: Select the verified color from the Mulkiya.
+1. **Fill Basics**: Kilometers, Color, Doors.
+2. **Specs**: Be truthful. Do not mark an American Import as GCC Specs. This is fraud.
+3. **Location**: Pin the car's location (City/Area).
+
+## Visual example
+
+<div align="center">
+
+![Mandatory Specs Fields](images/listing_specs_main.png)
+
+<p><em>Figure 1: Complete all fields. Blank fields can lower your listing's search ranking.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Hiding VIN**: We recommend showing the VIN so buyers can run reports. Ads with visible VINs get 30% more trust.
+- **VIN**: While optional for some private sellers, adding the VIN boosts trust significantly and unlocks history reports.
 
 ## Common mistakes
 
-- **Selecting GCC for US Import**: This is fraud. If the car came from US/Canada, select "North American Specs".
+- **Miles vs KM**: American cars show Miles. 100,000 Miles = 160,000 KM. Make sure you enter the correct unit.
 
 ## Useful links
-- [Sell My Car](https://auto.ae/sell)
+- [Listing Rules](https://auto.ae/rules)
 
 ## Related pages
 
-- [[Listings Quality – Photo Guidelines|065-Photo-Guidelines]]
 - [[Listings Quality – Common Listing Errors|070-Common-Listing-Errors]]
+- [[Listings Quality – Writing Descriptions|067-Writing-Descriptions]]
 
 ## Next step
 

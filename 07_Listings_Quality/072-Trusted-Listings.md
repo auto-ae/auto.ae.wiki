@@ -1,13 +1,14 @@
-# ✨ Listings Quality – Trusted Listings
+# 📸 Listings Quality – Trusted Listings
 
 ## Overview
 
-Build confidence. Trusted listings get priority ranking and special badges.
+The "Trusted" badge helps buyers filter out spam and irrelevant ads. Learn how to earn it.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,37 +17,47 @@ Build confidence. Trusted listings get priority ranking and special badges.
 
 ## What this page covers
 
-- Inspection Reports
-- Verified Ownership
-- Badges
+- Verification requirements
+- Identity checks
+- Score calculation
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Inspected Badge** | Means the car has a 3rd party inspection report attached. |
-| **Verified Owner** | Means you used UAE Pass to prove your identity. |
+| **Verified User** | Someone who has linked their UAE Pass or verified phone number. |
+| **Trusted Badge** | A prominent icon on the listing derived from user history and listing completeness. |
 
 ## Step-by-step guide
 
-1. **Inspect**: Pay for a pre-purchase inspection (at Tasjeel or Dynatrade) and upload the PDF.
-2. **Verify**: Link your account with UAE Pass.
-3. **Badge**: The system automatically awards the "Trusted" badge.
+1. **Verify ID**: Upload necessary documents in your profile.
+2. **Complete Profile**: Add a photo and confirm email.
+3. **Good History**: Sell cars without getting reported for scams or no-shows.
+
+## Visual example
+
+<div align="center">
+
+![Verified Showroom/Dealer Listing](images/listing_showroom_dealer.png)
+
+<p><em>Figure 1: Verified accounts display a badge, increasing buyer confidence.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Sell Faster**: Trusted ads sell 2x faster because expats are scared of scams.
+- **Response Rate**: Answering chats creates a "Responsive" tag on your profile, which is part of the Trust score.
 
 ## Common mistakes
 
-- **Uploading old reports**: An inspection report from 2023 is useless in 2026. It must be recent (last 30 days).
+- **Misleading Info**: One confirmed report of a fake odometer roll-back can permanently strip your trusted status.
 
 ## Useful links
-- [Inspection Partners](https://auto.ae/inspect)
+- [Trust & Safety](https://auto.ae/safety)
 
 ## Related pages
 
-- [[Listings Quality – Photo Guidelines|065-Photo-Guidelines]]
-- [[Safety – Verifying Sellers|076-Verifying-Sellers]]
+- [[Listings Quality – Common Listing Errors|070-Common-Listing-Errors]]
+- [[Listings Quality – Reporting Issues|073-Reporting-Issues]]
 
 ## Next step
 

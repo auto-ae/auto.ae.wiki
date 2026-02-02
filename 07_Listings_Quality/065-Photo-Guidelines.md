@@ -1,13 +1,14 @@
-# ✨ Listings Quality – Photo Guidelines
+# 📸 Listings Quality – Photo Guidelines
 
 ## Overview
 
-Photos are the #1 factor in selling a car. Bad photos = No clicks.
+Great photos sell cars. Listings with 10+ high-quality photos get 3x more views than those with poor images.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,38 +17,47 @@ Photos are the #1 factor in selling a car. Bad photos = No clicks.
 
 ## What this page covers
 
-- Angles
-- Lighting
-- Cleanliness
+- Lighting and Angles
+- Interior Shots
+- Engine and Trunk
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Hero Shot** | The front 3/4 angle. This should be your first photo (cover image). |
-| **Portrait vs Landscape** | ALWAYS shoot in Landscape (Horizontal). |
+| **Hero Image** | The first photo in your gallery. This is what users see in search results. Make it your best shot (usually front 3/4 angle). |
+| **Gallery** | The full collection of photos (up to 20). |
 
 ## Step-by-step guide
 
-1. **Wash the Car**: A dirty car looks neglected. Spend 40 AED for a wash.
-2. **Find a Spot**: Park in an open area, away from other cars. Simple background.
-3. **Shoot all 4 corners**: Front-Left, Front-Right, Rear-Left, Rear-Right.
-4. **Interior**: Dashboard, Drivers Seat, Back Seat, Odometer.
+1. **Clean the Car**: Wash the exterior and declutter the interior.
+2. **Find Light**: Shoot during the day, preferably morning or late afternoon (Golden Hour). Avoid harsh noon sun or dark garages.
+3. **Landscape Mode**: Always shoot horizontally (phone sideways), not vertically.
+
+## Visual example
+
+<div align="center">
+
+![Photo Upload Step](images/sell_step4_photos_features.png)
+
+<p><em>Figure 1: Upload a variety of angles. The system will guide you on the recommended shots.</em></p>
+
+</div>
 
 ## Important tips
 
-- **No Filters**: Don't use Instagram filters. Buyers want to see the real color.
+- **360 Degree**: Walk around the car. Front, Back, Left Side, Right Side, and 4 corners.
+- **Details**: Photograph the odometer (mileage), the steering wheel, and any defects/scratches (honesty builds trust).
 
 ## Common mistakes
 
-- **Thumb over lens**: Check your photos before uploading!
-- **Night shots**: Always shoot in daylight. Flash looks terrible.
+- **Screenshots**: Never upload a screenshot of a photo on your phone. It ruins the quality. Upload the original file.
 
 ## Useful links
-- [Sell My Car](https://auto.ae/sell)
+- [Add Listing](https://auto.ae/sale/add)
 
 ## Related pages
 
-- [[Listings Quality – Writing Listing Titles|066-Writing-Listing-Titles]]
+- [[Listings Quality – Common Listing Errors|070-Common-Listing-Errors]]
 - [[Listings Quality – Mandatory Fields|069-Mandatory-Fields]]
 
 ## Next step
