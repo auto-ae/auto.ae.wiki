@@ -37,7 +37,7 @@ AUTO.AE supports the entire Gulf region (UAE, Saudi Arabia, Oman, Qatar, Bahrain
 
 <div align="center">
 
-![Country Selection with Flags](images/language_menu.png)
+![Country Selection with Flags](images/country_list_flags.png)
 
 <p><em>Figure 1: Select your region to see local cars. Choose currency separately.</em></p>
 
