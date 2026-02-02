@@ -2,7 +2,7 @@
 
 ## Overview
 
-The platform is fully bilingual (English & Arabic).
+The platform currently supports **3 languages**: English, Arabic, and Russian (Beta). We are expanding to more soon.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -18,40 +18,41 @@ The platform is fully bilingual (English & Arabic).
 ## What this page covers
 
 - Switching Language
-- Auto-translation of listings
+- Interface Localization
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **RTL** | Right-to-Left layout for Arabic users. |
-| **Auto-Translate** | Specs like "Leather Seats" are automatically translated. User descriptions are not. |
+| **RTL Support** | Arabic layout flips the interface (Right-to-Left). |
+| **Native Translation** | Menus and Buttons are professionally translated. Car specs rely on database mapping. |
 
 ## Step-by-step guide
 
-1. **Header**: Click "EN" or "AR" in the top bar.
-2. **App**: Go to Settings -> Language.
-3. **Listings**: Specs will instantly toggle to the selected language.
+1. **Header**: Click the Language Globe icon or Text Code (EN/AR) in the top bar.
+2. **Select**: Choose your preferred language. The page will reload.
 
 ## Visual example
 
 <div align="center">
 
-![Bilingual Interface](images/header_new.png)
+| English | Arabic |
+| :---: | :---: |
+| ![English Listing](images/listing_price_fixed_en.png) | ![Arabic Listing](images/listing_price_fixed.png) |
 
-<p><em>Figure 1: Toggle language instantly from the header menu.</em></p>
+<p><em>Figure 1: The interface adapts fully to your preferred language (Left-to-Right vs Right-to-Left).</em></p>
 
 </div>
 
 ## Important tips
 
-- **Chat**: Chat messages are NOT auto-translated. Write in a language the seller understands.
+- **User Content**: Descriptions written by sellers are NOT auto-translated. If a seller writes in Arabic, it stays in Arabic.
 
 ## Common mistakes
 
-- **Mixing Languages**: Don't write half English/half Arabic in search. Stick to one.
+- **Mixing Languages in Search**: If using the English interface, search for "Toyota". If using Arabic, search for "تويوتا".
 
 ## Useful links
-- [Language Settings](https://auto.ae/settings)
+- [Language Settings](https://auto.ae)
 
 ## Related pages
 
@@ -63,4 +64,4 @@ The platform is fully bilingual (English & Arabic).
 
 ## Last updated
 
-January 2026
+February 2026

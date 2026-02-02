@@ -2,7 +2,7 @@
 
 ## Overview
 
-We display prices in local currency based on your selected region.
+Prices are displayed according to your header settings. Showrooms have advanced pricing options.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,41 +17,40 @@ We display prices in local currency based on your selected region.
 
 ## What this page covers
 
-- AED, SAR, OMR, QAR, BHD, KWD
-- VAT inclusion
+- Fixed Price vs Price on Request
+- Currency Suffixes
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **VAT Inclusive** | Dealer prices usually include 5% VAT. |
-| **VAT Exclusive** | Export prices usually exclude VAT. |
+| **Fixed Price** | A specific amount (e.g., "150,000 AED"). |
+| **Price on Request** | Exclusive to Showrooms. Used for high-end VIP cars where price is negotiable private. |
 
 ## Step-by-step guide
 
-1. **Check Label**: Listings explicitly state "AED" or "SAR".
-2. **VAT**: Check the description to see if "Tax included" is mentioned.
-3. **Export**: If buying for export, you may be exempt from local VAT.
+1. **Check Suffix**: Always verify if it says AED, SAR, or USD.
+2. **PoR**: If you see "Price on Request", you must contact the dealer via WhatsApp/Call to get the figure.
 
 ## Visual example
 
 <div align="center">
 
-![Price Display](images/listing_price_fixed.png)
+![Price Display Options](images/listing_price_fixed.png)
 
-<p><em>Figure 1: Prices are shown clearly in larger font.</em></p>
+<p><em>Figure 1: Example of Fixed Price (left) vs Price on Request (right).</em></p>
 
 </div>
 
 ## Important tips
 
-- **Exchange Rate**: We use live rates for estimation, but actual bank transfer rates may vary.
+- **VAT**: Unless stated "VAT Inclusive", assume dealer prices might have +5% VAT added at the contract stage.
 
 ## Common mistakes
 
-- **Confusing currencies**: 10,000 KWD is very different from 10,000 AED. Check the suffix.
+- **Ignoring PoR**: Don't be afraid to ask. Dealers use "Price on Request" to filter for serious buyers, not to hide an unfair price.
 
 ## Useful links
-- [Currency Converter](https://auto.ae/tools)
+- [Check Prices](https://auto.ae/sale/car/all/)
 
 ## Related pages
 
@@ -63,4 +62,4 @@ We display prices in local currency based on your selected region.
 
 ## Last updated
 
-January 2026
+February 2026

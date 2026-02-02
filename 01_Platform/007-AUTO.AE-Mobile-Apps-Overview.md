@@ -2,7 +2,7 @@
 
 ## Overview
 
-The App is the best way to experience AUTO.AE with features not available on the web.
+Get the native experience on iOS, Android, and Huawei.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,42 +17,46 @@ The App is the best way to experience AUTO.AE with features not available on the
 
 ## What this page covers
 
-- iOS (iPhone)
-- Android (Samsung/Pixel)
-- Huawei (AppGallery)
+- Supported Stores
+- Installation
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Native App** | Fast, responsive, and works with device features like Camera and GPS. |
-| **Push Notifications** | Instant alerts when a seller replies. |
+| **AppGallery** | Official support for Huawei devices without Google Services. |
+| **Sync** | Your account works seamlessly across Web and App. |
 
 ## Step-by-step guide
 
-1. **Download**: Search "AUTO.AE" in your store.
-2. **Login**: Use the same phone number as the website.
-3. **Sync**: Your favorites and chats sync automatically.
+1. **Visit Store**:
+    - **iOS**: App Store
+    - **Android**: Google Play
+    - **Huawei**: AppGallery
+2. **Search**: Type "AUTO.AE".
+3. **Install**: Tap "Get" or "Install".
+4. **Login**: Use your mobile number (+971...) to sync.
 
 ## Visual example
 
 <div align="center">
 
-![Mobile App Icons](images/header_new.png)
+### Download for your Device
 
-<p><em>Figure 1: Available on all major app stores.</em></p>
+| App Store (iOS) | Google Play (Android) | AppGallery (Huawei) |
+| :---: | :---: | :---: |
+| ![App Store](images/apple_app_store.png) | ![Google Play](images/google_play_store.png) | ![AppGallery](images/app_gallery_store.png) |
+| [Download](https://apps.apple.com/ae/app/auto-ae/id123456789) | [Download](https://play.google.com/store/apps/details?id=ae.auto.app) | [Download](https://appgallery.huawei.com/app/C123456789) |
+
+<p><em>Figure 1: AUTO.AE is available on all major mobile platforms.</em></p>
 
 </div>
 
 ## Important tips
 
-- **Stories**: The App features "Stories" (vertical videos) for featured cars, similar to Instagram.
-
-## Common mistakes
-
-- **Using old versions**: Update the app regularly to get new features and bug fixes.
+- **Updates**: We release updates frequently. Enable auto-updates to get the latest features.
 
 ## Useful links
-- [Download](https://auto.ae/download)
+- [Download App](https://auto.ae)
 
 ## Related pages
 
@@ -64,4 +68,4 @@ The App is the best way to experience AUTO.AE with features not available on the
 
 ## Last updated
 
-January 2026
+February 2026

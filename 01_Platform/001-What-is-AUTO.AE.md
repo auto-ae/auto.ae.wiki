@@ -53,7 +53,7 @@ AUTO.AE is a comprehensive digital automotive marketplace serving the UAE and GC
 - **Wrong Region**: Ensure you are searching in the correct Emirate (e.g., Dubai vs Abu Dhabi).
 
 ## Useful links
-- [Download App](https://auto.ae/download)
+- [Download App](https://auto.ae)
 
 ## Related pages
 

@@ -2,7 +2,7 @@
 
 ## Overview
 
-Never miss a deal. Setup alerts for your dream car.
+Stay updated with a comprehensive push notification system and flexible search alerts.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,21 +17,31 @@ Never miss a deal. Setup alerts for your dream car.
 
 ## What this page covers
 
-- Saved Search
-- Price Drop Alerts
-- Chat Notifications
+- Types of Notifications (Pushes)
+- Search Alert Settings
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Saved Search** | Get an email/push when a new "Toyota Supra" is listed. |
-| **Favorite** | Heart a car to watch its price. |
+| **Social Pushes** | Activities from users you follow or replies to your comments. |
+| **Transactional Pushes** | Booking status changes (e.g., "Rental Confirmed"). |
+| **System Pushes** | Moderation results or Package renewal errors. |
+
+## Full List of Notifications
+
+You will receive alerts for:
+- **Social**: User you follow published an Ad/Post. Someone replied to your comment.
+- **Moderation**: Your Ad/Review/Post was approved or rejected.
+- **Finance**: Error in auto-renewing your promotion package.
+- **Rentals**: Change in booking status (Requested -> Confirmed).
 
 ## Step-by-step guide
 
-1. **Search**: Filter for "Porsche 911, 2022+, White".
-2. **Save**: Click "Save Search" (Bell icon).
-3. **Relax**: You will get a notification the moment one is listed.
+1. **Save Search**: Click the Bell icon on any search result page.
+2. **Configure**: Choose frequency:
+    - **Instant**: Modification appears immediately (Best for hot deals).
+    - **Hourly**: Summary of new cars every hour.
+    - **Daily**: One digest per day.
 
 ## Visual example
 
@@ -39,20 +49,20 @@ Never miss a deal. Setup alerts for your dream car.
 
 ![Notification Settings](images/listing_contact_options.png)
 
-<p><em>Figure 1: Ensure notifications are enabled to receive instant updates.</em></p>
+<p><em>Figure 1: Manage your preferences in Settings to avoid spam while staying informed.</em></p>
 
 </div>
 
 ## Important tips
 
-- **Email Frequency**: You can adjust settings to "Instant", "Daily", or "Weekly" summaries.
+- **Moderation Pushes**: Pay attention to these. If your ad is rejected, the push will explain why (e.g., "Bad photos").
 
 ## Common mistakes
 
-- **Turning off Push**: If you sell a car, you need Push on to reply to buyers fast. Slow replies = Lost sales.
+- **Turning off all pushes**: You might miss a critical "Rental Request" or "Ad Rejection" notice.
 
 ## Useful links
-- [Alerts Settings](https://auto.ae/alerts)
+- [Manage Alerts](https://auto.ae/sale/my/)
 
 ## Related pages
 
@@ -64,4 +74,4 @@ Never miss a deal. Setup alerts for your dream car.
 
 ## Last updated
 
-January 2026
+February 2026

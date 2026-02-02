@@ -2,7 +2,7 @@
 
 ## Overview
 
-AUTO.AE supports the entire Gulf region (UAE, Saudi Arabia, Oman, Qatar, Bahrain, Kuwait). Your account works across all regions.
+AUTO.AE supports the entire Gulf region (UAE, Saudi Arabia, Oman, Qatar, Bahrain, Kuwait).
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,41 +17,42 @@ AUTO.AE supports the entire Gulf region (UAE, Saudi Arabia, Oman, Qatar, Bahrain
 
 ## What this page covers
 
-- Region settings
-- Cross-border searching
+- Changing Country Region
+- Changing Currency
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Region** | The country setting that filters listings (e.g., "UAE"). |
-| **Export** | Listings marked for export can be bought from other countries. |
+| **Region** | Filters the **cars** you see (e.g., "Show cars in KSA"). Selected in Filters. |
+| **Currency** | Changes the **price** display (e.g., "Show prices in SAR"). Selected at the top header. |
 
 ## Step-by-step guide
 
-1. **Tap Profile**: Go to user settings.
-2. **Select Country**: Choose your primary location.
-3. **Browse**: Listings will update to show local currency and cars.
+1. **Select Currency**: Tap the currency code (e.g., AED) at the top of the screen near the search bar to switch (e.g., to USD or SAR).
+2. **Select Region**: Go to Filters to choose the country where you want to buy the car.
+    > [!NOTE]
+    > Changing the Filter Region does NOT automatically change the Currency. You must set them separately.
 
 ## Visual example
 
 <div align="center">
 
-![Country Selection](images/listing_map.png)
+![Country Selection with Flags](images/language_menu.png)
 
-<p><em>Figure 1: Map view helps locate cars in specific Emirates or Countries.</em></p>
+<p><em>Figure 1: Select your region to see local cars. Choose currency separately.</em></p>
 
 </div>
 
 ## Important tips
 
-- **Currency**: Changing region changes the display currency (AED -> SAR).
+- **Export**: You can browse cars in UAE while viewing prices in KWD if you plan to export to Kuwait.
 
 ## Common mistakes
 
-- **Wrong Number Prefix**: When registering in KSA, ensure you use +966.
+- **Assuming auto-convert**: If you filter for "Oman", prices might still show in "AED" if you haven't changed your currency preference.
 
 ## Useful links
-- [Change Region](https://auto.ae/settings)
+- [Change Region](https://auto.ae)
 
 ## Related pages
 
@@ -63,4 +64,4 @@ AUTO.AE supports the entire Gulf region (UAE, Saudi Arabia, Oman, Qatar, Bahrain
 
 ## Last updated
 
-January 2026
+February 2026

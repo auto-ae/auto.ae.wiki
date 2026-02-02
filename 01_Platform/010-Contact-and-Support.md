@@ -51,7 +51,7 @@ We are here to help.
 - **Calling Dealer Support**: Private sellers have a separate support queue. Ensure you choose the right option.
 
 ## Useful links
-- [Contact Us](https://auto.ae/contact)
+- [Contact Support](https://auto.ae)
 
 ## Related pages
 

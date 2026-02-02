@@ -2,7 +2,7 @@
 
 ## Overview
 
-The marketplace is split into three main verticals: Selling, Renting, and Number Plates.
+The marketplace is split into main verticals: Selling, Renting, and Number Plates. Listings are clearly distinguished between **Showrooms** and **Private Sellers**.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,35 +17,37 @@ The marketplace is split into three main verticals: Selling, Renting, and Number
 
 ## What this page covers
 
-- Cars for Sale (New & Used)
+- Dealerships vs Private Sellers
 - Rental Market
 - VIP Plates
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Listings** | Advertisements posted by users. |
-| **Dealers** | Professional companies selling cars. |
+| **Showroom** | A professional dealer profile. Listings show the showroom logo and "Showroom" badge. |
+| **Private Seller** | Individual owner. Listings are labeled "Private". |
 
 ## Step-by-step guide
 
-1. **Select Tab**: On the home screen, toggle between "Used Cars", "Rent", or "Plates".
-2. **Browse**: Each section has its own specific filters (e.g., Daily/Monthly for rent).
-3. **Switch Region**: Change the country setting if you want to see cars in Saudi Arabia or Oman.
+1. **Identify Seller**: Look for the label on the listing card.
+2. **Visit Profile**: You can click on the Showroom name OR the Private Seller's name to see their other items.
+3. **Compare**:
+    - **Dealer**: Often has "Price on Request" or multiple similar cars.
+    - **Private**: Usually one specific car, fixed price.
 
 ## Visual example
 
 <div align="center">
 
-![Platform Overview](images/header_new.png)
+![AUTO.AE Marketplace Main](images/homepage_header.png)
 
-<p><em>Figure 1: The top navigation bar lets you switch between different marketplaces easily.</em></p>
+<p><em>Figure 1: The marketplace gives you direct access to Showrooms and Private Sellers.</em></p>
 
 </div>
 
 ## Important tips
 
-- **Cross-Shopping**: You can't compare a specific Rental car with a For Sale car directly; they are different databases.
+- **Rental Showrooms**: These are separate entities (e.g., "POF Rental"). Do not confuse a rental listing for a sales listing.
 
 ## Common mistakes
 
@@ -65,4 +67,4 @@ The marketplace is split into three main verticals: Selling, Renting, and Number
 
 ## Last updated
 
-January 2026
+February 2026
