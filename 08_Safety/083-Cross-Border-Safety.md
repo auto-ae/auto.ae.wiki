@@ -39,9 +39,9 @@ Export deals require extra documentation.
 
 <div align="center">
 
-![AUTO.AE Privacy Policy](images/privacy_policy_dark.png)
+![AUTO.AE Location Check](images/listing_map.png)
 
-<p><em>Figure 1: AUTO.AE Privacy Policy</em></p>
+<p><em>Figure 1: Verify the car's location before transferring money</em></p>
 
 </div>
 

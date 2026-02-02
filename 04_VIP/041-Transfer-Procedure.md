@@ -42,7 +42,7 @@ The listing details often mention if the plate is "Ready for Transfer".
 
 <div align="center">
 
-![AUTO.AE Visual Example](../images/vip_plate_dubai_private.png)
+![AUTO.AE Visual Example](images/vip_plate_dubai_private.png)
 
 <p><em>Figure 1: Verify the specific Plate Code and Number before transfer</em></p>
 

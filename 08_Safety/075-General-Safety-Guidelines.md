@@ -40,9 +40,9 @@ The platform emphasizes transparency in its Terms.
 
 <div align="center">
 
-![AUTO.AE Privacy Policy](images/privacy_policy_dark.png)
+![AUTO.AE Safety Tools](images/report_dialog.png)
 
-<p><em>Figure 1: AUTO.AE Privacy Policy</em></p>
+<p><em>Figure 1: Report suspicious behavior immediately</em></p>
 
 </div>
 

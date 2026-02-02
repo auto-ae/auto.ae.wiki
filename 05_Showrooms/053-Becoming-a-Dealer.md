@@ -19,7 +19,8 @@ If you own a car dealership in the UAE, listing on AUTO.AE can significantly boo
 
 - Requirements for verification
 - Trade License check
-- Benefits (Dashboard, Analytics)
+- Benefits (Dashboard, Social Media Integration)
+- Analytics
 
 ## Key concepts explained
 | Term | Definition |

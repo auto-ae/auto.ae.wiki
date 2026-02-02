@@ -41,7 +41,7 @@ The listing page asks for your asking price.
 
 <div align="center">
 
-![AUTO.AE Price Input](images/currency_list.png)
+![AUTO.AE Price Input](images/listing_price_fixed.png)
 
 <p><em>Figure 1: AUTO.AE Price Input</em></p>
 

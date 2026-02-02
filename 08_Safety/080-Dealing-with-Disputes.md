@@ -26,12 +26,13 @@ Sometimes a deal goes wrong. Maybe the car had a hidden fault, or the buyer back
 | :--- | :--- |
 | **Sold as Seen** | Private car sales in UAE are generally "As Is". Once money changes hands and transfer is complete, it is very hard to return a car legally unless fraud was involved. |
 | **Deposit Disputes** | If a buyer pays a deposit and ghosts you, or a seller takes a deposit and sells to someone else. |
+| **Providor** | The platform is operated by **AUTOAE PORTAL CO. L.L.C**. Disputes with the platform itself are governed by UAE Law. |
 
 ## Step-by-step guide
 
 1. **Communicate**: Try to resolve it politely. 90% of issues are misunderstandings.
 2. **Document**: Save all chats and receipts.
-3. **Escalate**: If fraud occurred (e.g., fake odometer), report it to the Police, not just the App.
+3. **Escalate**: If fraud occurred (e.g., fake odometer), report it to the Police, not just the App. For formal disputes with the platform, contact `mail@auto.ae`.
 
 ## Visual example
 
@@ -39,9 +40,9 @@ Keep your conversations inside the app for evidence.
 
 <div align="center">
 
-![AUTO.AE Privacy Policy](images/privacy_policy_dark.png)
+![AUTO.AE Legal Context](images/privacy_policy_intro.png)
 
-<p><em>Figure 1: AUTO.AE Privacy Policy</em></p>
+<p><em>Figure 1: Legal Entity details in Privacy Policy apply to disputes</em></p>
 
 </div>
 

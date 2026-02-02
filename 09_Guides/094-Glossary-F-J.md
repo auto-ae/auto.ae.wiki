@@ -1,4 +1,4 @@
-# 🧭 Guides – Glossary: F-J (FSH, GCC, HP)
+    # 🧭 Guides – Glossary: F-J (FSH, GCC, HP)
 
 ## Overview
 

@@ -39,9 +39,9 @@ Legitimate AUTO.AE links are clean and simple.
 
 <div align="center">
 
-![AUTO.AE Privacy Policy](images/privacy_policy_dark.png)
+![AUTO.AE Official Contact](images/privacy_policy_intro.png)
 
-<p><em>Figure 1: AUTO.AE Privacy Policy</em></p>
+<p><em>Figure 1: Check official contact details in the footer</em></p>
 
 </div>
 

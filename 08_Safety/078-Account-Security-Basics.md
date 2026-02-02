@@ -39,9 +39,9 @@ The Privacy Policy outlines how your data is protected.
 
 <div align="center">
 
-![AUTO.AE Privacy Policy](images/privacy_policy_dark.png)
+![AUTO.AE Security Settings](images/privacy_policy_cookies.png)
 
-<p><em>Figure 1: AUTO.AE Privacy Policy</em></p>
+<p><em>Figure 1: Security and Tracking settings</em></p>
 
 </div>
 

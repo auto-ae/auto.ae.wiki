@@ -40,9 +40,9 @@ Reporting tools are usually located near the contact buttons and in legal footer
 
 <div align="center">
 
-![AUTO.AE Privacy Policy](images/privacy_policy_dark.png)
+![AUTO.AE Report User](images/report_dialog.png)
 
-<p><em>Figure 1: AUTO.AE Privacy Policy</em></p>
+<p><em>Figure 1: Use the Report button on any suspicious listing</em></p>
 
 </div>
 

@@ -1,8 +1,8 @@
-# ✨ Listings Quality – Turbo Sale Options
+# ✨ Listings Quality – Speed Up Sale Options (Ultimate, Deluxe, Plus)
 
 ## Overview
 
-"Turbo" is the highest tier of promotion on AUTO.AE. It combines all features (Highlighting, Top Placement, Homepage feature) to give your car maximum exposure in the shortest time.
+AUTO.AE offers three "Speed Up" packages to sell your car faster. Instead of a single "Turbo" option, you can now choose between **Ultimate**, **Deluxe**, and **Plus** depending on your budget and urgency.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,42 +17,49 @@
 
 ## What this page covers
 
-- What "Turbo" includes
-- Homepage placement
-- Duration of boost
+- **Ultimate (200 AED)**: The all-in-one engaging package (Pin at Top + Special Offers).
+- **Deluxe (140 AED)**: High visibility without the top pin.
+- **Plus (80 AED)**: Basic highlight and refresh.
 
 ## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Homepage Carousel** | Turbo listings often appear on the main landing page of the app/website, not just in search results. |
-| **x10 Views** | Statistical average increase in views for Turbo ads. |
+| Package | Features | Price (Approx) |
+| :--- | :--- | :--- |
+| **Ultimate** 👑 | **Pin at top**, Special Offers, Large Photo, Refresh, Highlight Price | 200 AED |
+| **Deluxe** ⚡ | Special Offers, Large Photo, Refresh, Highlight Price | 140 AED |
+| **Plus** ⭐ | Refresh, Highlight Price | 80 AED |
+
+- **Refresh**: Moves your ad back to the top of the regular list (as if it was new).
+- **Pin at top**: Keeps your ad permanently stuck to the top of search results.
+- **Special Offers**: Appears in the "Deals" or "Special" carousel on the homepage.
 
 ## Step-by-step guide
 
 1. **Go to My Ads**: Find your active listing.
-2. **Click Promote**: Select the "Turbo" package.
-3. **Duration**: Choose 3, 7, or 30 days.
+2. **Click Boost/Promote**: Open the "Speed up the sale" menu.
+3. **Select Tier**: Choose Ultimate, Deluxe, or Plus.
+4. **Pay**: Payment is valid for 1 day of boosting (refresh effect lasts longer).
 
 ## Visual example
 
-Turbo ads have special badges.
+The new packages offer clear tiered benefits.
 
 <div align="center">
 
-!AUTO.AE Turbo Options
+![AUTO.AE Speed Up Packages](images/speed_up_sale_packages.png)
 
-<p><em>Figure 1: AUTO.AE Turbo Options</em></p>
+<p><em>Figure 1: Current "Speed up the sale" options (Prices subject to change)</em></p>
 
 </div>
 
 ## Important tips
 
-- **Best for Luxury**: Turbo makes sense for a 200,000 AED car. It might not be worth it for a 10,000 AED Corolla.
-- **Weekend Boost**: Activate Turbo on Thursday evening to capture the weekend traffic.
+- **Price First**: Boosting an expensive car won't help. Fix the price first.
+- **Ultimate Power**: Use "Ultimate" for high-value cars (100k+ AED) where visibility is key.
+- **Plus Value**: "Plus" is great for quick sales of cheaper cars just to get the "Refresh".
 
 ## Common mistakes
 
-- **Thinking it guarantees a sale**: It guarantees *views*. The *price* and *condition* sell the car.
+- **Ignoring the "Refresh"**: Even the cheapest package bumps your ad up. It's often better to buy "Plus" twice a week than "Ultimate" once a month.
 
 ## Useful links
 
@@ -61,8 +68,7 @@ Turbo ads have special badges.
 ## Related pages
 
 - [[Listings Quality – Featured vs Standard Ads|071-Featured-vs-Standard-Ads]]
-- [[Listings Quality – Importance of Quality Ads|065-Importance-of-Quality-Ads]]
-- [[Showrooms – Becoming a Dealer|053-Becoming-a-Dealer]]
+- [[Listings Quality – Managing Active Ads|073-Managing-Active-Ads]]
 
 ## Next step
 
@@ -70,4 +76,4 @@ Turbo ads have special badges.
 
 ## Last updated
 
-January 2026
+February 2026

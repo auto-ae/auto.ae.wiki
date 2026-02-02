@@ -2,7 +2,7 @@
 
 ## Overview
 
-Your data is valuable. AUTO.AE collects specific information to make the platform work, but we are transparent about how it is used. This page summarizes the key points of our legal Privacy Policy in simple terms.
+Your data is valuable. **AUTOAE PORTAL CO. L.L.C** collects specific information to make the platform work, but we are transparent about how it is used. This page summarizes the key points of our legal Privacy Policy in simple terms.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -19,7 +19,9 @@ Your data is valuable. AUTO.AE collects specific information to make the platfor
 
 - What data we collect (Name, Email, Location)
 - How we use it (Connecting buyers/sellers)
+- Cookies and Tracking Pixels (Retargeting)
 - Deleting your data (Right to be forgotten)
+- Our registered address (Office 17, Jumeirah Living Marina Gate, Dubai Marina)
 
 ## Key concepts explained
 | Term | Definition |
@@ -27,11 +29,16 @@ Your data is valuable. AUTO.AE collects specific information to make the platfor
 | **Public Data** | Your display name and ads are public. Anyone on the internet can see them. |
 | **Private Data** | Your email, password, and chat history are private and encrypted. |
 
+## Cookies & Tracking
+- **Cookies**: Small files stored on your device to keep you logged in and remember preferences.
+- **Pixels & Analytics**: We use third-party tools (like Google Analytics) and tracking pixels to analyze traffic and show you relevant ads (Retargeting) on other sites.
+We use Cookies and Third-Party Pixels (e.g., Google Analytics) to improve experience and show personalized ads (Retargeting). You can disable cookies in your browser, but some features may not work.
+
 ## Step-by-step guide
 
 1. **Access**: Go to "Settings" -> "Privacy".
 2. **Review**: Check permissions (e.g., Location access for "Near Me" search).
-3. **Delete**: You can request account deletion from the app settings if you wish to leave the platform.
+3. **Delete**: Request account deletion via App Settings or email **mail@auto.ae**. You can also remove the AUTO.AE integration directly from your Facebook/Instagram Apps settings.
 
 ## Visual example
 
@@ -39,9 +46,13 @@ The full policy is available in the footer.
 
 <div align="center">
 
-![AUTO.AE Privacy Policy](images/privacy_policy_dark.png)
+![AUTO.AE Privacy Policy Intro](images/privacy_policy_intro.png)
 
-<p><em>Figure 1: AUTO.AE Privacy Policy</em></p>
+<p><em>Figure 1: Privacy Policy Intro - Official Legal Entity & Contact</em></p>
+
+![AUTO.AE Cookies Policy](images/privacy_policy_cookies.png)
+
+<p><em>Figure 2: Cookies & Third-Party Analytics disclaimer</em></p>
 
 </div>
 

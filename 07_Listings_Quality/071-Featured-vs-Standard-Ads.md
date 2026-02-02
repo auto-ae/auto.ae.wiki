@@ -1,8 +1,8 @@
-# ✨ Listings Quality – Featured vs Standard Ads
+# ✨ Listings Quality – Paid vs Free Ads
 
 ## Overview
 
-When posting an ad, you have the option to boost it. "Featured" ads appear at the top of search results and have a distinct visual style, giving them significantly more visibility than standard free listings.
+When posting an ad, you can choose a standard free listing or boost it with a paid package. Paid options (**Ultimate, Deluxe, Plus**) give you extra visibility features like "Pin at Top" and "Large Photos".
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,15 +17,16 @@ When posting an ad, you have the option to boost it. "Featured" ads appear at th
 
 ## What this page covers
 
-- Color Highlighting
-- Top of Search placement
-- Cost vs Benefit
+- Free vs Paid differences
+- Valid durations (1 Day Boosts)
+- Features (Highlight, Pin, Special Offers)
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Color Highlighting** | Your ad gets a colored background (e.g., Yellow) to make it pop out among authorized white listings. |
-| **Stickiness** | Featured ads stay at the top even as new standard ads are posted below them. |
+| **Highlighting** | Paid ads get a "Price Highlight" and special badges to pop out. |
+| **Pin at Top** | Exclusive to the "Ultimate" tier – keeps your ad at the very top of search results. |
+| **Refresh** | Bumps your ad to the top of the *organic* list, as if it was just posted. |
 
 ## Step-by-step guide
 
@@ -40,7 +41,7 @@ The "Color Highlighting" option draws the eye.
 
 <div align="center">
 
-!AUTO.AE Promotion Options
+![AUTO.AE Promotion Options](images/speed_up_sale_packages.png)
 
 <p><em>Figure 1: AUTO.AE Promotion Options</em></p>
 

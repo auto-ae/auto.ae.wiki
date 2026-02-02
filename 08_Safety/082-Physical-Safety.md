@@ -39,9 +39,9 @@ Use the in-app map to find public landmarks.
 
 <div align="center">
 
-!AUTO.AE Dealer Locations
+![AUTO.AE Meeting Location](images/listing_map.png)
 
-<p><em>Figure 1: AUTO.AE Dealer Locations</em></p>
+<p><em>Figure 1: Use the map to choose a safe public meeting point</em></p>
 
 </div>
 
