@@ -17,7 +17,7 @@ Common questions from our dealer partners.
 ## Q&A
 
 ### How much does it cost?
-We have different packages: Starter (Free), Pro (Monthly subscription), and Enterprise (Unlimited listings).
+We offer tiered packages: **Ultimate**, **Deluxe**, and **Plus**. Each unlocks different listing limits and boosting features.
 
 ### Can I link my own website?
 Yes, Pro dealers can add a "Visit Website" button to their profile.

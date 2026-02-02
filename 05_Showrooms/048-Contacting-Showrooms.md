@@ -27,8 +27,8 @@ Multiple ways to get in touch: Phone, WhatsApp, or Location Map.
 
 ## Step-by-step guide
 
-1. **WhatsApp First**: It's the most common business tool in UAE. Ask "Is this car available?" and "Send location".
-2. **Call**: If no answer on WhatsApp, call the mobile number.
+1. **Check Description**: Most showrooms put their WhatsApp or Mobile number in the text description of their profile.
+2. **Map Location**: Use the map pin to find their physical address. There is no direct "Call Showroom" button on the profile header itself.
 3. **Visit**: Go to the showroom to see the car.
 
 ## Visual example

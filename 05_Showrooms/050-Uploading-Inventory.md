@@ -28,7 +28,7 @@ A clean, detailed listing sells faster. The upload process is designed to be qui
 
 ## Step-by-step guide
 
-1. **Enter VIN**: Start by typing the VIN. This prevents errors in Year/Make/Model.
+1. **Enter VIN (Optional)**: You can enter the VIN to auto-fill specs, but it is **not mandatory**. You can skip this step and enter details manually.
 2. **Select Specs**: Confirm the options (GCC vs American).
 3. **Photos**: Drag and drop your high-res photos. The first photo is the "Hero" image shown in search.
 

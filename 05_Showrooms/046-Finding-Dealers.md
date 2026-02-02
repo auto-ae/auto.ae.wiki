@@ -29,8 +29,8 @@ Use the Showroom directory to find trusted dealers in your area or those special
 ## Step-by-step guide
 
 1. **Go to Showrooms**: Click "Showrooms" in the main menu.
-2. **Filter**: Select "Dubai" -> "Al Aweer" to see local dealers.
-3. **Sort**: You can sort by "Most Active" or "Newest".
+32. **Filter**: Use the sidebar to filter by **Country** (UAE, Saudi Arabia), **City**, **Make** (e.g. Toyota), **Advert Type**, and **Additional** criteria.
+33. **Sort**: You can sort by "Most Active", "Newest", or "Reviews".
 
 ## Visual example
 
@@ -38,9 +38,9 @@ The directory view.
 
 <div align="center">
 
-![Showroom List Page](images/showrooms_list_page.png)
+![Showroom Filters](images/showroom_filters.png)
 
-<p><em>Figure 1: Browse dealers by City, Market (e.g., Souq Al Haraj), or Name.</em></p>
+<p><em>Figure 1: Browse showrooms by Country, City, Make, and specific Advert Types.</em></p>
 
 </div>
 

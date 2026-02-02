@@ -34,13 +34,13 @@ The Dealer Dashboard allows you to track performance, edit prices, and boost ads
 
 ## Visual example
 
-Your control center.
+Seller Analytics.
 
 <div align="center">
 
-![My Ads Dashboard](images/my_ads_dashboard.png)
+![Dealer Analytics Icons](images/dealer_analytics_icons.png)
 
-<p><em>Figure 1: View views, clicks, and leads for each car.</em></p>
+<p><em>Figure 1: Track Clicks (Finger), Views (Eye), Leads (Person), and Favorites (Heart).</em></p>
 
 </div>
 
