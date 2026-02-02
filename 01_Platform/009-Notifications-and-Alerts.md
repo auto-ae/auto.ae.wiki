@@ -1,10 +1,10 @@
 # 🏗️ Platform – Notifications and Alerts
 
-## Overview
+## ℹ️ Overview
 
 Stay updated with a comprehensive push notification system and flexible search alerts.
 
-## Table of contents
+## 📑 Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -15,12 +15,12 @@ Stay updated with a comprehensive push notification system and flexible search a
 - [Related pages](#related-pages)
 - [[Next step|010-Contact-and-Support]]
 
-## What this page covers
+## 🎯 What this page covers
 
 - Types of Notifications (Pushes)
 - Search Alert Settings
 
-## Key concepts explained
+## 💡 Key concepts explained
 | Term | Definition |
 | :--- | :--- |
 | **Social Pushes** | Activities from users you follow or replies to your comments. |
@@ -35,7 +35,7 @@ You will receive alerts for:
 - **Finance**: Error in auto-renewing your promotion package.
 - **Rentals**: Change in booking status (Requested -> Confirmed).
 
-## Step-by-step guide
+## 📝 Step-by-step guide
 
 1. **Save Search**: Click the Bell icon on any search result page.
 2. **Configure**: Choose frequency:
@@ -43,7 +43,7 @@ You will receive alerts for:
     - **Hourly**: Summary of new cars every hour.
     - **Daily**: One digest per day.
 
-## Visual example
+## 🖼️ Visual example
 
 <div align="center">
 
@@ -53,25 +53,25 @@ You will receive alerts for:
 
 </div>
 
-## Important tips
+## ⚠️ Important tips
 
 - **Moderation Pushes**: Pay attention to these. If your ad is rejected, the push will explain why (e.g., "Bad photos").
 
-## Common mistakes
+## ❌ Common mistakes
 
 - **Turning off all pushes**: You might miss a critical "Rental Request" or "Ad Rejection" notice.
 
-## Useful links
+## 🔗 Useful links
 - [Manage Alerts](https://auto.ae/sale/my/)
 
-## Related pages
+## 📚 Related pages
 
 - [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
 
-## Next step
+## ➡️ Next step
 
 - [[Platform – Contact and Support|010-Contact-and-Support]]
 
-## Last updated
+## 🕒 Last updated
 
 February 2026

@@ -1,10 +1,10 @@
 # 🏗️ Platform – Marketplace Overview
 
-## Overview
+## ℹ️ Overview
 
 The marketplace is split into main verticals: Selling, Renting, and Number Plates. Listings are clearly distinguished between **Showrooms** and **Private Sellers**.
 
-## Table of contents
+## 📑 Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -15,19 +15,19 @@ The marketplace is split into main verticals: Selling, Renting, and Number Plate
 - [Related pages](#related-pages)
 - [[Next step|004-Supported-GCC-Countries]]
 
-## What this page covers
+## 🎯 What this page covers
 
 - Dealerships vs Private Sellers
 - Rental Market
 - VIP Plates
 
-## Key concepts explained
+## 💡 Key concepts explained
 | Term | Definition |
 | :--- | :--- |
 | **Showroom** | A professional dealer profile. Listings show the showroom logo and "Showroom" badge. |
 | **Private Seller** | Individual owner. Listings are labeled "Private". |
 
-## Step-by-step guide
+## 📝 Step-by-step guide
 
 1. **Identify Seller**: Look for the label on the listing card.
 2. **Visit Profile**: You can click on the Showroom name OR the Private Seller's name to see their other items.
@@ -35,7 +35,7 @@ The marketplace is split into main verticals: Selling, Renting, and Number Plate
     - **Dealer**: Often has "Price on Request" or multiple similar cars.
     - **Private**: Usually one specific car, fixed price.
 
-## Visual example
+## 🖼️ Visual example
 
 <div align="center">
 
@@ -51,26 +51,26 @@ The marketplace is split into main verticals: Selling, Renting, and Number Plate
 
 </div>
 
-## Important tips
+## ⚠️ Important tips
 
 - **Rental Showrooms**: These are separate entities (e.g., "POF Rental"). Do not confuse a rental listing for a sales listing.
 
-## Common mistakes
+## ❌ Common mistakes
 
 - **Searching for rentals in "Used Cars"**: Ensure you are in the correct tab.
 
-## Useful links
+## 🔗 Useful links
 - [Marketplace](https://auto.ae)
 
-## Related pages
+## 📚 Related pages
 
 - [[Platform – Supported GCC Countries|004-Supported-GCC-Countries]]
 - [[Buying – Dealer vs Private Seller|022-Dealer-vs-Private-Seller]]
 
-## Next step
+## ➡️ Next step
 
 - [[Platform – Supported GCC Countries|004-Supported-GCC-Countries]]
 
-## Last updated
+## 🕒 Last updated
 
 February 2026

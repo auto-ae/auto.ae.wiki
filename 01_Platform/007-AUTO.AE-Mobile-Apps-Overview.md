@@ -1,10 +1,10 @@
 # 🏗️ Platform – AUTO.AE Mobile Apps Overview
 
-## Overview
+## ℹ️ Overview
 
 Get the native experience on iOS, Android, and Huawei.
 
-## Table of contents
+## 📑 Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -15,18 +15,18 @@ Get the native experience on iOS, Android, and Huawei.
 - [Related pages](#related-pages)
 - [[Next step|008-Website-vs-Mobile-App]]
 
-## What this page covers
+## 🎯 What this page covers
 
 - Supported Stores
 - Installation
 
-## Key concepts explained
+## 💡 Key concepts explained
 | Term | Definition |
 | :--- | :--- |
 | **AppGallery** | Official support for Huawei devices without Google Services. |
 | **Sync** | Your account works seamlessly across Web and App. |
 
-## Step-by-step guide
+## 📝 Step-by-step guide
 
 1. **Visit Store**:
     - **iOS**: App Store
@@ -46,21 +46,21 @@ Get the native experience on iOS, Android, and Huawei.
 
 </div>
 
-## Important tips
+## ⚠️ Important tips
 
 - **Updates**: We release updates frequently. Enable auto-updates to get the latest features.
 
-## Useful links
+## 🔗 Useful links
 - [Download App](https://auto.ae)
 
-## Related pages
+## 📚 Related pages
 
 - [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
 
-## Next step
+## ➡️ Next step
 
 - [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
 
-## Last updated
+## 🕒 Last updated
 
 February 2026

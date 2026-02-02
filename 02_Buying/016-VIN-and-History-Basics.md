@@ -29,9 +29,9 @@ The VIN is the car's fingerprint. It reveals the truth.
 
 ## Step-by-step guide
 
-1. **Locate VIN**: Bottom of windshield or driver door jamb.
-2. **Decode**: Use AUTO.AE VIN decoder or external sites like Carfax (for US cars).
-3. **Verify**: Ensure the VIN on the car matches the Mulkiya (registration card).
+1. **Ask Seller**: The VIN is not shown publicly. Request it via Chat or WhatsApp.
+2. **Decode**: Use external sites like Carfax (for US cars) or MOI (for UAE history).
+3. **Verify**: When viewing the car, check the dashboard VIN plate matches the Mulkiya.
 
 ## Visual example
 

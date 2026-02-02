@@ -1,10 +1,10 @@
 # 🏗️ Platform – Contact and Support
 
-## Overview
+## ℹ️ Overview
 
 We are here to help.
 
-## Table of contents
+## 📑 Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -15,24 +15,24 @@ We are here to help.
 - [Related pages](#related-pages)
 - [[Next step|011-How-to-Search-Cars-for-Sale]]
 
-## What this page covers
+## 🎯 What this page covers
 
 - Support Channels (Email, Chat, Phone)
 - Hours of operation
 
-## Key concepts explained
+## 💡 Key concepts explained
 | Term | Definition |
 | :--- | :--- |
 | **Ticket** | A support request ID. |
 | **Knowledge Base** | This Wiki you are reading right now! |
 
-## Step-by-step guide
+## 📝 Step-by-step guide
 
 1. **Self-Help**: Search this Wiki first. 90% of answers are here.
 2. **Chat**: Use the bubble in the bottom right corner (9am-6pm).
 3. **Email**: support@auto.ae (24/7).
 
-## Visual example
+## 🖼️ Visual example
 
 <div align="center">
 
@@ -42,25 +42,25 @@ We are here to help.
 
 </div>
 
-## Important tips
+## ⚠️ Important tips
 
 - **Screenshots**: Always attach screenshots of the error or listing you are reporting.
 
-## Common mistakes
+## ❌ Common mistakes
 
 - **Calling Dealer Support**: Private sellers have a separate support queue. Ensure you choose the right option.
 
-## Useful links
+## 🔗 Useful links
 - [Contact Support](https://auto.ae)
 
-## Related pages
+## 📚 Related pages
 
 - [[Guides – General FAQ|093-General-FAQ]]
 
-## Next step
+## ➡️ Next step
 
 - [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
 
-## Last updated
+## 🕒 Last updated
 
 January 2026

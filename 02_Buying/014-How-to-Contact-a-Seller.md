@@ -31,7 +31,7 @@ Multiple ways to connect, designed for speed and convenience.
 
 1. **Button**: Click "Contact" on the listing.
 2. **Choose**: Select Call, Chat, or WhatsApp.
-3. **Login**: You must be logged in to reveal the number (anti-spam measure).
+3. **Login**: You must be logged in. The system often displays a temporary/masked number for privacy.
 
 ## Visual example
 

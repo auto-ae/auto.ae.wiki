@@ -1,10 +1,10 @@
 # 🏗️ Platform – Website vs Mobile App
 
-## Overview
+## ℹ️ Overview
 
 Think of the **App** as your "Field Agent" and the **Website** as your "Command Center". Each is designed for a different part of your car buying or selling journey.
 
-## Table of contents
+## 📑 Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -15,12 +15,12 @@ Think of the **App** as your "Field Agent" and the **Website** as your "Command 
 - [Related pages](#related-pages)
 - [[Next step|009-Notifications-and-Alerts]]
 
-## What this page covers
+## 🎯 What this page covers
 
 - The "Command Center" (Web) vs "Field Agent" (App)
 - Workflow Synergy
 
-## Key concepts explained
+## 💡 Key concepts explained
 
 | Feature | 📱 Mobile App (Field Agent) | 💻 Website (Command Center) |
 | :--- | :--- | :--- |
@@ -36,7 +36,7 @@ Think of the **App** as your "Field Agent" and the **Website** as your "Command 
     - **Web**: Sit down and write a beautiful, detailed description of your car. Take your time.
     - **App**: Walk out to your driveway, open the App, and snap the photos directly into the draft you started.
 
-## Visual example
+## 🖼️ Visual example
 
 <div align="center">
 
@@ -46,26 +46,26 @@ Think of the **App** as your "Field Agent" and the **Website** as your "Command 
 
 </div>
 
-## Important tips
+## ⚠️ Important tips
 
 - **Stories**: Vertical video "Stories" are exclusive to the mobile layout.
 - **Chat**: Chat is often faster on mobile (like WhatsApp), but typing a long contract negotiation might be easier on a keyboard.
 
-## Common mistakes
+## ❌ Common mistakes
 
 - **Writing a Novel on a Phone**: Use the Web to write your car's description. Your thumbs will thank you, and the quality will be better.
 
-## Useful links
+## 🔗 Useful links
 - [My Ads](https://auto.ae/sale/my/)
 
-## Related pages
+## 📚 Related pages
 
 - [[Platform – AUTO.AE Mobile Apps Overview|007-AUTO.AE-Mobile-Apps-Overview]]
 
-## Next step
+## ➡️ Next step
 
 - [[Platform – Notifications and Alerts|009-Notifications-and-Alerts]]
 
-## Last updated
+## 🕒 Last updated
 
 February 2026

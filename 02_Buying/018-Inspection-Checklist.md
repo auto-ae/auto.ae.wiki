@@ -52,7 +52,7 @@ A guide for your walk-around inspection.
 - **Ignoring AC**: In UAE, a weak AC is a dealbreaker. Test it on MAX Cold.
 
 ## Useful links
-- [Inspection Partners](https://auto.ae/services)
+- [Google Maps: Garages near me](https://www.google.com/maps/search/car+testing/)
 
 ## Related pages
 

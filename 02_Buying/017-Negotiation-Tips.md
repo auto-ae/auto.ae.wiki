@@ -17,8 +17,8 @@ Negotiation is an art. In the UAE car market, it is expected, but there are rule
 
 ## What this page covers
 
-- When to negotiate
-- How much to offer
+- Chat/Phone Negotiation
+- "Ask Price" Listings
 - Respectful etiquette
 
 ## Key concepts explained
@@ -29,9 +29,9 @@ Negotiation is an art. In the UAE car market, it is expected, but there are rule
 
 ## Step-by-step guide
 
-1. **View First**: Never negotiate price before seeing the car.
-2. **Point out Flaws**: Use the inspection results as leverage ("It needs new tires, so remove 2000 AED").
-3. **Be Ready**: "I can pay 45,000 today".
+1. **Check Listing**: Look for "Negotiable" tag or "Ask for Price".
+2. **Contact**: Use Chat or WhatsApp to discuss price. There is no automated "Make Offer" button.
+3. **Be Ready**: "I can pay 45,000 today" is stronger than just asking "Last price?".
 
 ## Visual example
 

@@ -17,9 +17,7 @@ Decoding the listing page helps you spot features and flaws quickly.
 
 ## What this page covers
 
-- Specs Table
-- Description
-- Seller Info
+- Layout: Gallery -> Price & Contact -> Specs -> Description
 
 ## Key concepts explained
 | Term | Definition |
@@ -30,8 +28,10 @@ Decoding the listing page helps you spot features and flaws quickly.
 ## Step-by-step guide
 
 1. **Photos**: Scroll through the gallery first.
-2. **Specs**: Check the key specs (Mileage, Year, Cylinders).
-3. **Read**: Don't skip the description text.
+2. **Check Details**: Below the gallery, you'll see Price (Left) and Contact (Right).
+3. **Specs & Ownership**: Located directly below the price.
+4. **Description**: Read the full text below the specs.
+5. **Explore More**: Scroll down for "Same Cars", "Reports", and "Similar Ads".
 
 ## Visual example
 

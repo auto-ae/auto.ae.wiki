@@ -31,7 +31,7 @@ Finding the right car is designed to be intuitive and fast using our powerful se
 
 1. **Homepage**: Click "Buy a Car".
 2. **Select Brand**: Choose from the popular icons or "All Brands".
-3. **Refine**: Enter Model and maximum price.
+3. **Refine**: Enter Model and set your Price Range (Min - Max).
 
 ## Visual example
 

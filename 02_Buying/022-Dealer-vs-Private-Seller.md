@@ -39,7 +39,7 @@ Who should you buy from? Each has pros and cons.
 
 ![Dealer Listing Badge](images/listing_showroom_dealer.png)
 
-<p><em>Figure 1: Dealers have a 'Showroom' badge and often list multiple cars.</em></p>
+<p><em>Figure 1: Dealers operate via 'Showroom' profiles. Private sellers are individuals.</em></p>
 
 </div>
 

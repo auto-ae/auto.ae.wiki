@@ -24,7 +24,7 @@ Protect your money. Understand when to pay.
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Deposit** | Small amount (e.g., 500-1000 AED) to reserve the car while arranging finance/testing. |
+| **Deposit** | Offline payment (Cash/Transfer) to reserve the car. Not handled by the website. |
 | **Receipt** | Written proof of payment. Essential. |
 
 ## Step-by-step guide

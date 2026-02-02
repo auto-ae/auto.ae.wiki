@@ -1,10 +1,10 @@
 # 🏗️ Platform – How AUTO.AE Works
 
-## Overview
+## ℹ️ Overview
 
 AUTO.AE is a direct-connection marketplace. We provide the technology for buyers and sellers to meet. Important: We are the venue, not the seller.
 
-## Table of contents
+## 📑 Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
@@ -15,19 +15,19 @@ AUTO.AE is a direct-connection marketplace. We provide the technology for buyers
 - [Related pages](#related-pages)
 - [[Next step|003-AUTO.AE-Marketplace-Overview]]
 
-## What this page covers
+## 🎯 What this page covers
 
 - Direct Connection model
 - Buyer and Seller flows
 - No hidden commissions
 
-## Key concepts explained
+## 💡 Key concepts explained
 | Term | Definition |
 | :--- | :--- |
 | **Direct Connection** | You speak directly to the owner. AUTO.AE takes zero commission on the deal. |
 | **Filters** | Tools to narrow down results by main specs (Make, Model, Year, Transmission). |
 
-## Step-by-step guide
+## 📝 Step-by-step guide
 
 1. **Search**: Buyer finds a car using filters (Make, Model, Price).
     > [!NOTE]
@@ -35,7 +35,7 @@ AUTO.AE is a direct-connection marketplace. We provide the technology for buyers
 2. **Connect**: Buyer clicks "Call" or "Chat".
 3. **Deal**: Buyer and Seller meet and handle payment/transfer at the RTA.
 
-## Visual example
+## 🖼️ Visual example
 
 <div align="center">
 
@@ -45,27 +45,27 @@ AUTO.AE is a direct-connection marketplace. We provide the technology for buyers
 
 </div>
 
-## Important tips
+## ⚠️ Important tips
 
 - **Login**: Log in to save your favorite searches and get notified of new cars.
 - **No Dealer Docs**: We do not verify dealer trade licenses or internal documents. Always do your own due diligence.
 
-## Common mistakes
+## ❌ Common mistakes
 
 - **Thinking we sell the car**: We are the venue, not the seller. Do not transfer money to the website.
 
-## Useful links
+## 🔗 Useful links
 - [Search Cars](https://auto.ae/sale/car/all/)
 
-## Related pages
+## 📚 Related pages
 
 - [[Platform – Marketplace Overview|003-AUTO.AE-Marketplace-Overview]]
 - [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
 
-## Next step
+## ➡️ Next step
 
 - [[Platform – Marketplace Overview|003-AUTO.AE-Marketplace-Overview]]
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
