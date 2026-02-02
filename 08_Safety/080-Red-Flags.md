@@ -2,12 +2,13 @@
 
 ## Overview
 
-Instinct is powerful. If something feels wrong, check this list of red flags.
+Learn to spot the warning signs before you even make contact.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,37 +17,47 @@ Instinct is powerful. If something feels wrong, check this list of red flags.
 
 ## What this page covers
 
-- Seller Behavior
-- Car Condition mismatch
-- Pressure tactics
+- Pricing anomalies
+- Communication style
+- Photo inconsistencies
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Pressure Selling** | "I have another buyer coming in 1 hour, transfer deposit now." |
-| **Fresh Paint** | Wavy or inconsistent paint on a "clean" car usually hides accident repair. |
+| **Sense of Urgency** | Scammers often say "I am leaving the country tomorrow, buy now!". |
+| **Stock Photos** | Using glossy marketing photos instead of real camera shots. |
 
 ## Step-by-step guide
 
-1. **Listen to Engine**: Ticking or knocking noises? Red flag.
-2. **Check Gaps**: Panel gaps should be even. Large gaps = accident.
-3. **Seller Story**: "I'm a diplomat leaving tomorrow" is a common scam script.
+1. **Compare Price**: If it is 30% cheaper than market average, it's a red flag.
+2. **Reverse Search**: If the photo looks perfect, try Google Lens. If it appears on a US dealership site, it's a scam.
+3. **Listen**: Specific stories like "I won this car in a lottery" or "I am a diplomat" are usually fake.
+
+## Visual example
+
+<div align="center">
+
+![Price Display Context](images/listing_price_fixed.png)
+
+<p><em>Figure 1: Always check if the price makes sense. Extremely low prices are the biggest red flag.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Refusing Inspection**: If the seller refuses to go to a testing center, walk away immediately.
+- **VIN Check**: If they refuse to give the VIN, they are hiding an accident history.
 
 ## Common mistakes
 
-- **Falling for "Lady Driven"**: It's a marketing term. Focus on maintenance records, not the gender of the driver.
+- **Ignoring Gut Feeling**: If something feels "off", it usually is. Trust your instincts.
 
 ## Useful links
-- [Safety Guide](https://auto.ae/safety)
+- [Safety Data](https://auto.ae/safety)
 
 ## Related pages
 
+- [[Safety – Common Scams|075-Common-Scams]]
 - [[Safety – Reporting Fraud|081-Reporting-Fraud]]
-- [[Buying – Inspection Checklist|018-Inspection-Checklist]]
 
 ## Next step
 

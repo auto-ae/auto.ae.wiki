@@ -1,31 +1,39 @@
-# 🧭 Guides – Listing Terms Glossary
+# 📚 Guides – Listing Terms Glossary
 
 ## Overview
 
-Definitions of terms used in car advertisements.
+Decode the jargon used in car ads.
 
-## Terms
+## Table of contents
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Visual example](#visual-example)
+- [[Next step|098-Rental-Terms-Glossary]]
 
-### A-E
+## Glossary
+
+### A
 - **Accident Free**: No structural damage history.
-- **Agency Maintained**: Service history is exclusively from the official dealership.
-- **American Specs**: Imported from USA. Often salvage/repaired. Check history key.
+- **Agency Maintained**: Serviced only at official dealer.
 
-### F-J
+### F
 - **FSH**: Full Service History.
-- **GCC Specs**: Gulf Cooperation Council specs. Built for high heat.
 
-### K-O
-- **Keyless Entry**: Can unlock door with fob in pocket.
-- **Negotiable**: Seller is open to offers.
+### G
+- **GCC Specs**: Gulf Cooperation Council specifications.
 
-### P-T
-- **Panoramic Roof**: Large glass roof.
-- **Radar**: Adaptive Cruise Control sensor.
-- **Salvage**: A car that was written off by insurance (usually in US) and repaired here.
+### O
+- **O.N.O**: Or Nearest Offer. Price is negotiable.
 
-### U-Z
-- **Under Warranty**: Manufacturer warranty is still active.
+## Visual example
+
+<div align="center">
+
+![Listing Specs Terms](images/catalog_specs_categories.png)
+
+<p><em>Figure 1: Many terms appear in the standard features list.</em></p>
+
+</div>
 
 ## Related pages
 

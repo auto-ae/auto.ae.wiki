@@ -2,12 +2,13 @@
 
 ## Overview
 
-If you have been scammed or spot a criminal listing, you have a duty to report it.
+Taking action helps protect the entire community. Reporting is anonymous and effective.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,35 +17,46 @@ If you have been scammed or spot a criminal listing, you have a duty to report i
 
 ## What this page covers
 
-- Contacting Auto.ae
-- Contacting Police
-- Evidence needed
+- How to Report
+- What happens after
+- Feedback loops
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **eCrime** | The Dubai Police portal for reporting cybercrimes and online fraud. |
+| **Moderation Queue** | Where reports go. Reviewed by human agents. |
+| **Ban** | If fraud is confirmed, the user and device are permanently banned. |
 
 ## Step-by-step guide
 
-1. **Screenshots**: Capture the ad, chat history, and phone number.
-2. **Report on App**: Use the "Report Ad" button on AUTO.AE.
-3. **Police**: For monetary loss, file a case via the eCrime website or visit a police station.
+1. **Click Report**: Found on the listing page or chat menu.
+2. **Select "Fraud"**: Or "Scam". Be accurate.
+3. **Details**: Add a comment (e.g., "Asked for Western Union transfer").
+
+## Visual example
+
+<div align="center">
+
+![Reporting Dialog](images/report_dialog.png)
+
+<p><em>Figure 1: Select the reason that best describes the issue.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Do not engage**: Do not threaten the scammer. Just block and report.
+- **Chat Evidence**: We can review chat logs for safety purposes. If the conversation happened on WhatsApp, take screenshots and email them to support@auto.ae.
 
 ## Common mistakes
 
-- **Deleting chat**: Never delete the chat history. It is your evidence.
+- **Confronting the Scammer**: Don't tell them "I reported you". Just report and block.
 
 ## Useful links
-- [eCrime Portal](https://ecrime.police.ae)
+- [Support](https://auto.ae/support)
 
 ## Related pages
 
-- [[Safety – Trust Checklist|084-Trust-Checklist]]
+- [[Safety – Common Scams|075-Common-Scams]]
 - [[Listings Quality – Reporting Issues|073-Reporting-Issues]]
 
 ## Next step

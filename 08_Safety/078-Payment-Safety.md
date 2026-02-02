@@ -2,12 +2,13 @@
 
 ## Overview
 
-The moment money changes hands is the highest risk. Follow the golden rules.
+The transaction is the most critical moment. Ensure your money is safe until ownership is transferred.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,37 +17,47 @@ The moment money changes hands is the highest risk. Follow the golden rules.
 
 ## What this page covers
 
-- Cash vs Transfer
-- Manager's Cheque
-- Escrow Services
+- Cash vs Cheque
+- Transfer Timing
+- Avoiding Deposits
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Manager's Cheque** | A guaranteed cheque issued by the bank. The funds are already deducted. Safest method. |
-| **Personal Cheque** | Risky. It can bounce. Avoid accepting these. |
+| **Manager's Cheque** | A cheque guaranteed by the bank. Safest method for large amounts. |
+| **Escrow** | A neutral third-party holding funds. AUTO.AE currently does not offer native escrow. |
 
 ## Step-by-step guide
 
-1. **Inside RTA**: Only hand over cash/cheque once the RTA officer says "Ready to transfer".
-2. **Count It**: If cash, use a counting machine or count carefully.
-3. **Receipt**: Sign a simple "Sold as is" sales agreement confirming receipt of funds.
+1. **Agree**: Agree on price and method (Cash/Cheque) beforehand.
+2. **RTA**: Go to the RTA/Tasjeel center.
+3. **Pay**: Hand over the payment **ONLY** when the RTA officer asks the seller to sign the transfer papers.
+
+## Visual example
+
+<div align="center">
+
+![Chat Negotiation](images/vip_dealer_chat.png)
+
+<p><em>Figure 1: Discuss payment methods clearly in the chat before meeting.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Friday Transfers**: Bank transfers on weekends might be delayed. Instant transfers are better.
+- **No Online Transfers**: Do not "wire" money to a bank account before meeting. Reversing these transfers is very difficult.
 
 ## Common mistakes
 
-- **Accepting PayPal/Crypto**: These are reversible or high risk for local car sales. Stick to Bank or Cash.
+- **Paying Deposit**: "Pay 500 AED to hold the car". This is the #1 scam. Only pay deposit if you have a written receipt and have seen the car/seller ID.
 
 ## Useful links
-- [Central Bank UAE](https://www.centralbank.ae)
+- [RTA Payment Guide](https://www.rta.ae)
 
 ## Related pages
 
-- [[Buying – Deposits and Payments|020-Deposits-and-Payments]]
 - [[Safety – Common Scams|075-Common-Scams]]
+- [[VIP – Plate Transfer Basics|040-Plate-Transfer-Basics]]
 
 ## Next step
 

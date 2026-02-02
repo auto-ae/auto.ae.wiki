@@ -1,40 +1,47 @@
-# 🧭 Guides – Automotive Terms in GCC
+# 📚 Guides – Automotive Terms in GCC
 
 ## Overview
 
-Specific terms unique to the Gulf region car culture.
+Regional slang and official terms.
 
-## Terms
+## Table of contents
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Visual example](#visual-example)
+- [[Next step|001-What-is-AUTO.AE]]
 
-### Chamois (Shammy)
-The cloth used to wipe cars at petrol stations.
+## Glossary
 
-### Dune Bashing
-Driving off-road in sand dunes for fun. Requires a 4x4.
+### K
+- **Khaleeji**: Means "Gulf" or "GCC Spec" in Arabic slang.
 
-### GCC Specs
-Cars built to Gulf Standards Organization (GSO) requirements. Key features: heavy duty cooling, warning text in Arabic, speed chime at 120km/h.
+### M
+- **Mulkiya**: Vehicle Registration Card.
 
-### Mulkiya
-The Vehicle Registration Card. Gold colored. Must be kept in the car or on the app.
+### R
+- **RTA**: Roads and Transport Authority (Dubai).
+- **Mawaqif**: Parking authority in Abu Dhabi.
 
-### Passing Paper
-The result certificate from the vehicle testing center (Tasjeel/Adnoc). "Pass" means ready to register.
+### W
+- **Wasta**: Connections/Influence. (Joking: "You need Wasta to get that plate number").
 
-### Salik
-The electronic toll gate system in Dubai.
+## Visual example
 
-### Tasjeel / Enoc / Adnoc
-The official testing and registration centers.
+<div align="center">
+
+![Specs Visual](images/catalog_specs_main.png)
+
+<p><em>Figure 1: Understanding regional specs ensures you buy the right car.</em></p>
+
+</div>
 
 ## Related pages
 
-- [[Guides – Listing Terms Glossary|097-Listing-Terms-Glossary]]
-- [[Platform – Supported GCC Countries|004-Supported-GCC-Countries]]
+- [[Guides – Choosing a Car in GCC Climate|085-Choosing-a-Car-in-GCC-Climate]]
 
 ## Next step
 
-- [[Platform – What is AUTO.AE|001-What-is-AUTO.AE]]
+- [[Start – What is AUTO.AE|001-What-is-AUTO.AE]]
 
 ## Last updated
 

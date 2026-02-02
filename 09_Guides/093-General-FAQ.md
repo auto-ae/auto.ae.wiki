@@ -1,13 +1,14 @@
-# 🧭 Guides – General FAQ
+# 📚 Guides – General FAQ
 
 ## Overview
 
-General questions about the AUTO.AE platform and usage.
+Answers to the most common questions about the AUTO.AE platform.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -17,29 +18,39 @@ General questions about the AUTO.AE platform and usage.
 ## Q&A
 
 ### Is AUTO.AE free?
-Searching is free. Posting an ad is free for private sellers (1 ad). Dealers pay for listing packages.
+Yes, for buyers and renters. Sellers have free and paid listing options.
 
-### Can I trust the sellers?
-We verify dealers and many private sellers via UAE Pass. However, always inspect the car personally.
+### Is there an App?
+Yes, available on iOS and Android.
 
-### Do you offer finance?
-We partner with major UAE banks. Look for the "Finance Calculator" on every listing page.
+### Do you sell cars directly?
+No, we are a marketplace connecting buyers and sellers. We do not own the inventory.
+
+## Visual example
+
+<div align="center">
+
+![Platform Overview](images/catalog_view_example.png)
+
+<p><em>Figure 1: Browse Cars, Bikes, Plates, and more from the main menu.</em></p>
+
+</div>
 
 ## Important tips
 
-- **App**: Download our app for faster browsing and push notifications.
+- **Notifications**: Enable push notifications to see new listings first.
 
 ## Common mistakes
 
-- **Sharing Password**: AUTO.AE support will never ask for your password.
+- **Thinking we are the seller**: Please contact the phone number on the listing, not the app support, to inquire about a car.
 
 ## Useful links
-- [Help Center](https://auto.ae/help)
+- [About Us](https://auto.ae/about)
 
 ## Related pages
 
-- [[Platform – Contact and Support|010-Contact-and-Support]]
-- [[Guides – Buying FAQ|094-Buying-FAQ]]
+- [[Buying – Buying FAQ|028-Buying-FAQ]]
+- [[Renting – Renting FAQ|034-Renting-for-Tourists]]
 
 ## Next step
 

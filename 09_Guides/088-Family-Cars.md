@@ -1,13 +1,14 @@
-# 🧭 Guides – Family Cars
+# 📚 Guides – Family Cars
 
 ## Overview
 
-Safety and space are the priority. 7-seaters rule the market here.
+Safety and Space. The top priorities for your loved ones.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,32 +17,42 @@ Safety and space are the priority. 7-seaters rule the market here.
 
 ## What this page covers
 
-- 5 Seater vs 7 Seater
 - ISOFIX points
-- Trunk space with stroller
+- Boot capacity
+- Rear AC vents
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **ISOFIX** | Standard metal anchors for child seats. Essential for safety. |
-| **Rear AC** | Vents for the back row. Mandatory in UAE for kids. |
+| **ISOFIX** | Standard attachment points for child seats. Much safer than seatbelts. |
+| **Third Row** | 7-Seater option. Check if it fits adults or just kids. |
 
 ## Step-by-step guide
 
-1. **Bring the Car Seat**: When testing a car, install your actual child seat. Does it fit?
-2. **Check 3rd Row**: Can an adult sit there, or only small kids?
-3. **Stroller Test**: Can the stroller fit in the trunk when the 3rd row is UP? (Often the answer is no).
+1. **Count ISOFIX**: Some cars only have 2, others have 3 or 4.
+2. **Stroller Test**: Bring your stroller to the viewing and try to put it in the trunk.
+3. **Rear AC**: In UAE, rear AC vents are non-negotiable for kids in the back.
+
+## Visual example
+
+<div align="center">
+
+![Listing Features List](images/listing_features.png)
+
+<p><em>Figure 1: Scan the features list for 'Rear AC', 'ISOFIX', and 'Airbags'.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Leather seats**: Easier to wipe clean from spills than fabric.
+- **Leather vs Fabric**: Leather (or faux leather) is much easier to wipe clean from spills than fabric.
 
 ## Common mistakes
 
-- **Forgetting Rear AC**: Some base models don't have AC vents in the 3rd row. Those passengers will bake.
+- **Ignoring Airbags**: Ensure the car has Curtain Airbags that protect the rear passengers, not just the front.
 
 ## Useful links
-- [Family SUVs](https://auto.ae/search?features=7-seater)
+- [Safety Ratings](https://auto.ae/safety)
 
 ## Related pages
 

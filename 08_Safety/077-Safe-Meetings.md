@@ -2,12 +2,13 @@
 
 ## Overview
 
-Buying a car involves meeting strangers. Keep it safe and professional.
+Meeting a stranger to view a car requires common sense safety measures.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,36 +17,47 @@ Buying a car involves meeting strangers. Keep it safe and professional.
 
 ## What this page covers
 
-- Public Locations
-- Test Drive Safety
-- Daylight
+- Choosing a location
+- Bringing a friend
+- Test drive rules
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Neutral Ground** | A mall parking, gas station, or testing center. Avoid home addresses initially. |
+| **Public Place** | Malls, Gas Stations, or RTA Centers. Avoid dark alleys or secluded villas. |
+| **Cold Start** | Checking the car when the engine is cold (reveals more issues). |
 
 ## Step-by-step guide
 
-1. **Meet in Public**: Major landmarks or petrol stations with CCTV are best.
-2. **Bring a Friend**: Don't go alone, especially for high-value cash transactions.
-3. **Test Drive**: Always sit in the car. Do not let the buyer drive off alone "to hear the engine".
+1. **Suggest Location**: "Let's meet at Mall of the Emirates parking" or "Tasjeel Barsha".
+2. **Daytime**: Always view cars in daylight to see paint defects.
+3. **Friend**: Bring a second person. It's safer and asks for a second opinion on the car.
+
+## Visual example
+
+<div align="center">
+
+![Listing Map Location](images/listing_map.png)
+
+<p><em>Figure 1: Check the map pin before you go. Ensure it's in a safe, accessible area.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Keys**: Keep the key in your pocket when swapping seats. Car theft during test drives is rare but possible.
+- **Test Drive**: Never give your ID to the seller as "deposit" for a test drive. If necessary, let them take a photo of your license, but keep the physical card.
 
 ## Common mistakes
 
-- **Meeting late at night**: Inspecting a car in the dark hides scratches and is less safe.
+- **Carrying Cash**: Do not bring large amounts of cash to the first viewing. Inspect first, pay later at the RTA.
 
 ## Useful links
-- [Locations](https://maps.google.com)
+- [Viewing Tips](https://auto.ae/tips/viewing)
 
 ## Related pages
 
-- [[Safety – Privacy Tips|082-Privacy-Tips]]
-- [[Buying – Test Drive Checklist|019-Test-Drive-Checklist]]
+- [[Buying – Car Inspection Guide|020-Car-Inspection-Guide]]
+- [[Safety – Buyer Safety|083-Buyer-Safety]]
 
 ## Next step
 

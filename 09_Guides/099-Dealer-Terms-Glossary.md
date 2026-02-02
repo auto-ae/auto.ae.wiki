@@ -1,33 +1,39 @@
-# 🧭 Guides – Dealer Terms Glossary
+# 📚 Guides – Dealer Terms Glossary
 
 ## Overview
 
-Jargon used by showrooms and traders.
+Industry terms used by showrooms.
 
-## Terms
+## Table of contents
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Visual example](#visual-example)
+- [[Next step|100-Automotive-Terms-in-GCC]]
 
-### Consignment
-Selling a car on behalf of the owner. The dealer takes a commission.
+## Glossary
 
-### Curbstoner
-An illegal unlicensed dealer posing as a private seller.
+### C
+- **Consignment**: Selling a customer's car on their behalf for a commission.
 
-### Floor Plan
-Financing used by dealers to buy their inventory.
+### D
+- **Demo Car**: A car used for test drives. Usually low mileage but driven hard.
 
-### OTR (On The Road) Price
-The final price including registration, insurance, and tinting.
+### V
+- **VAT**: Value Added Tax (5%). Applied to dealer commissions and service fees.
 
-### Trade-In
-Swapping your old car as partial payment for a new one.
+## Visual example
 
-### VAT (Value Added Tax)
-5% tax applied to goods and services in UAE. Applied to dealer commission or full car price depending on the sale type.
+<div align="center">
+
+![Dealer Dashboard Terms](images/my_ads_dashboard.png)
+
+<p><em>Figure 1: Dealers use specific metrics like 'Leads' and 'Impressions'.</em></p>
+
+</div>
 
 ## Related pages
 
 - [[Showrooms – Dealer Best Practices|049-Dealer-Best-Practices]]
-- [[Guides – Automotive Terms in GCC|100-Automotive-Terms-in-GCC]]
 
 ## Next step
 

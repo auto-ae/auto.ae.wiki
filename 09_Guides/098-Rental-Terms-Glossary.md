@@ -1,30 +1,42 @@
-# 🧭 Guides – Rental Terms Glossary
+# 📚 Guides – Rental Terms Glossary
 
 ## Overview
 
-Terms used in rental agreements.
+Terms specifically used in rental contracts.
 
-## Terms
+## Table of contents
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Visual example](#visual-example)
+- [[Next step|099-Dealer-Terms-Glossary]]
 
-### CDW (Collision Damage Waiver)
-Limits your financial liability for damage to the rental vehicle. It usually does not cover tires or glass.
+## Glossary
 
-### Excess (Deductible)
-The amount you must pay in case of an accident where you are at fault. If Excess is 1000 AED, and damage is 5000 AED, you pay 1000, insurance pays 4000.
+### C
+- **CDW**: Collision Damage Waiver. Reduces your liability in an accident.
 
-### PAI (Personal Accident Insurance)
-Covers medical costs for driver and passengers.
+### E
+- **Excess**: The amount you pay if you damage the car (deductible).
 
-### Security Deposit
-Amount blocked on your credit card to cover potential fines, salik, or damages. Released after 14-30 days.
+### M
+- **Mileage Cap**: Daily limit (e.g., 250km). Above this, you pay per km.
 
-### Unlimited Mileage
-You can drive as much as you want without extra per-km charges.
+### S
+- **Salve**: Often a typo for "Salik" (Toll gate). Look for toll charges.
+
+## Visual example
+
+<div align="center">
+
+![Rental Terms Example](images/rental_listing_page.png)
+
+<p><em>Figure 1: Terms like 'Mileage' and 'Deposit' are standard fields.</em></p>
+
+</div>
 
 ## Related pages
 
 - [[Renting – Rental Agreement Basics|031-Rental-Agreement-Basics]]
-- [[Guides – Listing Terms Glossary|097-Listing-Terms-Glossary]]
 
 ## Next step
 

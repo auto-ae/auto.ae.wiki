@@ -1,13 +1,14 @@
-# 🧭 Guides – Maintenance Basics
+# 📚 Guides – Maintenance Basics
 
 ## Overview
 
-Cars in the UAE face harsh conditions: extreme heat, dust, and high speeds. Regular maintenance is the only way to prevent costly breakdowns.
+Keeping your car happy in the heat prevents costly breakdowns.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,39 +17,47 @@ Cars in the UAE face harsh conditions: extreme heat, dust, and high speeds. Regu
 
 ## What this page covers
 
-- Oil Change Intervals (5k vs 10k)
-- AC Servicing
-- Tire Safety
+- Oil service intervals (5k vs 10k)
+- Tire pressure
+- Coolant checks
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Minor Service** | Oil and Filter change. Usually every 10,000 km. |
-| **Major Service** | Includes Spark Plugs, Belts, Transmission Fluids. Usually every 40,000 - 60,000 km. |
+| **Minor Service** | Oil and Filter change. Every 5,000 or 10,000 km. |
+| **Major Service** | Includes Spark Plugs, Belts, Transmission Fluid. Usually every 40k or 60k km. |
 
 ## Step-by-step guide
 
-1. **Follow the Schedule**: Check your owner's manual. Do not skip oil changes.
-2. **Check Fluids**: Weekly check of coolant and washer fluid.
-3. **Monitor Tires**: Check pressure monthly. Heat increases pressure.
+1. **Read Manual**: Stick to the manufacturer's schedule.
+2. **Check Tyres**: Hot asphalt destroys tires. Check pressure monthly.
+3. **Listen**: Unusual squeaks or rattles are early warnings. Don't turn up the radio to ignore them.
+
+## Visual example
+
+<div align="center">
+
+![Listing Specs - Service History](images/listing_specs.png)
+
+<p><em>Figure 1: A 'Full Service History' usually means the owner followed the maintenance schedule perfectly.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Genuine Parts**: Always insist on genuine or high-quality OEM parts. Fake parts are common in some markets and can damage your engine.
-- **AC Gas**: If the AC isn't cold, don't just "top gas". Find the leak.
+- **Coolant**: Never open the radiator cap when the engine is hot. You will get burned.
 
 ## Common mistakes
 
-- **Ignoring "Check Engine" Light**: It could be a loose gas cap or a major failure. Scan it immediately.
-- **Using Water**: Never put tap water in the radiator. It causes rust.
+- **Skipping Transmission Fluid**: "Lifetime Oil" is a myth in this climate. Change it every 60k-80k km.
 
 ## Useful links
-- [Official Website](https://auto.ae)
+- [Service Partners](https://auto.ae/service)
 
 ## Related pages
 
-- [[Guides – Summer Car Care Guide|091-Summer-Car-Care-Guide]]
-- [[Guides – Vehicle Testing Centers|089-Vehicle-Testing-Centers]]
+- [[Listings Quality – Writing Descriptions|067-Writing-Descriptions]]
+- [[Buying – Car Inspection Guide|020-Car-Inspection-Guide]]
 
 ## Next step
 

@@ -2,12 +2,13 @@
 
 ## Overview
 
-Before you drive to see a car, verify who you are dealing with.
+Knowing who you are dealing with is the first line of defense. AUTO.AE provides tools to check seller credibility.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,37 +17,47 @@ Before you drive to see a car, verify who you are dealing with.
 
 ## What this page covers
 
-- Check Profile Age
-- Reverse Image Search
-- Asking the right questions
+- Verified Badges
+- Account Age
+- User Reviews
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Private Seller** | Selling their own car. usually 1-2 ads. |
-| **Curbstoner** | An unlicensed trader posing as a private seller. |
+| **Verified Badge** | The user has submitted ID (Emirates ID or Trade License) that matches their account. |
+| **Member Since** | Shows how long the user has been active. Long-term users are generally safer. |
 
 ## Step-by-step guide
 
-1. **Profile Check**: Member since yesterday? Be cautious.
-2. **Google Images**: Drag the car photo into Google Images. If it appears on a US auction site as "Salvage", run away.
-3. **Call**: Scammers prefer chat. Real sellers will pick up the phone.
+1. **Open Profile**: Click the seller's name.
+2. **Check Badge**: Look for the Blue Tick (Verified).
+3. **Read Reviews**: See what other buyers experienced.
+
+## Visual example
+
+<div align="center">
+
+![Verified Dealer Listing](images/listing_showroom_dealer.png)
+
+<p><em>Figure 1: Trusted sellers display a verification badge clearly on their listings.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Video Call**: Ask for a live video call to see the car. If they refuse, they might not have the car.
+- **Google Their Number**: A quick search of the phone number might reveal if they are a known dealer or have spam reports online.
 
 ## Common mistakes
 
-- **Sending ID**: Never send a photo of your Emirates ID to a stranger "for security". They will use it to scam others.
+- **Trusting "Dr/Pilot" Titles**: Scammers often use respectable titles like "Doctor" or "Pilot" to gain trust. ignore titles; verify facts.
 
 ## Useful links
-- [Safety Center](https://auto.ae/safety)
+- [Verification Guide](https://auto.ae/help/verification)
 
 ## Related pages
 
-- [[Safety – Common Scams|075-Common-Scams]]
-- [[Safety – Reporting Fraud|081-Reporting-Fraud]]
+- [[Showrooms – Verified Showrooms|047-Verified-Showrooms]]
+- [[Safety – Document Checks|079-Document-Checks]]
 
 ## Next step
 

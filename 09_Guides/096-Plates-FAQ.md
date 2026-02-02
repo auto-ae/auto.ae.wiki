@@ -1,13 +1,14 @@
-# 🧭 Guides – Plates FAQ
+# 📚 Guides – Plates FAQ
 
 ## Overview
 
-Questions about VIP number plates.
+Questions about VIP Number Plates.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,25 +17,35 @@ Questions about VIP number plates.
 
 ## Q&A
 
-### Can I buy a plate now and a car later?
-Yes. You can keep the plate on your traffic file as a "Retained" number for 6-12 months (renewing retention annually).
+### Can I put a Dubai plate on an Abu Dhabi car?
+No. The car must be registered in the same Emirate as the plate. You would need to transfer the car's file to Dubai.
 
-### Is the price negotiable?
-Private listings are usually negotiable. Fixed price listings are usually final.
+### Do plates expire?
+The ownership certificate expires annually if not attached to a car.
 
-### How do I install the plate?
-Most RTA centers have a "Plate Factory" attached where they print and install the plate for you (short or long size).
+### Can I sell my plate here?
+Yes, we have a active marketplace for plates.
+
+## Visual example
+
+<div align="center">
+
+![VIP Plate Listing](images/vip_listing_page.png)
+
+<p><em>Figure 1: Plate listings show the Code and Number clearly.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Lost Plate**: If you lose a plate, you must report it to police immediately to prevent misuse.
+- **Ownership**: You own the visuals of the plate, but the physical metal belongs to the state. Don't damage it intentionally.
 
 ## Common mistakes
 
-- **Selling the car with the plate**: Be very clear. If you sell the car, the plate usually goes with it unless you explicitly retain it beforehand.
+- **Overpricing**: Just because it's an "old plate" doesn't mean it's worth millions unless the number sequence is special.
 
 ## Useful links
-- [VIP Plates](https://auto.ae/plates)
+- [Plate Market](https://auto.ae/sale/vrp)
 
 ## Related pages
 

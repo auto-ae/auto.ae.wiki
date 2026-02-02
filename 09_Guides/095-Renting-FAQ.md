@@ -1,13 +1,14 @@
-# 🧭 Guides – Renting FAQ
+# 📚 Guides – Renting FAQ
 
 ## Overview
 
-Questions regarding car rentals.
+Common questions about short and long term auto rental.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,30 +17,40 @@ Questions regarding car rentals.
 
 ## Q&A
 
+### Is fuel included?
+No. You usually receive the car with full tank and must return it full.
+
 ### Can I drive to Oman?
-Most rentals act restrict driving to UAE only. You need special written permission (NOC) and insurance to cross the border.
+Most rentals forbid crossing borders. You need special insurance and NOC paper to go to Oman.
 
-### What happens if I get a fine?
-The rental company will charge your credit card for the fine amount + an administration fee (approx 50 AED).
+### Deposit return time?
+Credit card deposits take 14-30 days to release (to account for late fines).
 
-### Do I need an International License?
-If you are a tourist, yes (unless your country is exempt). Residents MUST use a UAE license.
+## Visual example
+
+<div align="center">
+
+![Rental Listing Example](images/rental_listing_page.png)
+
+<p><em>Figure 1: Check the 'Mileage Limit' and 'Insurance' section on the rental ad.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Salik**: You pay for Salik (tolls) when you return the car. The agency charges ~5 AED per crossing (4 AED toll + 1 AED admin).
+- **Debit Cards**: Many companies refuse debit cards for deposit because they cannot "block" funds, they have to charge them.
 
 ## Common mistakes
 
-- **Smoking**: Smoking in rental cars usually incurs a heavy cleaning fine (500+ AED).
+- **Speeding Fines**: Fines in rentals often come with an "admin fee" added by the agency (e.g., +50 AED per fine).
 
 ## Useful links
-- [Rentals](https://auto.ae/rent)
+- [Rental Rules](https://auto.ae/rent)
 
 ## Related pages
 
-- [[Renting – Rental Scams|032-Rental-Scams]]
-- [[Renting – Mileage Rules|029-Mileage-Rules]]
+- [[Renting – Rental Agreement Basics|031-Rental-Agreement-Basics]]
+- [[Renting – Renting for Tourists|034-Renting-for-Tourists]]
 
 ## Next step
 

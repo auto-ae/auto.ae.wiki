@@ -2,12 +2,13 @@
 
 ## Overview
 
-Knowledge is your best defense. Scammers target both buyers and sellers in the UAE.
+The UAE is safe, but online scammers exist everywhere. Learn the patterns to protect yourself.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,37 +17,47 @@ Knowledge is your best defense. Scammers target both buyers and sellers in the U
 
 ## What this page covers
 
-- Buyer Scams (Fake Shipping)
-- Seller Scams (Fake Cheques)
-- Phishing SMS
+- The "Shipping" Scam
+- Fake Cheques
+- Upfront Deposit Requests
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Shipping Scam** | "I am abroad, pay the shipping agent." The agent is the scammer. |
-| **Cheque Fraud** | Paying with a cheque that bounces on Friday afternoon after taking the car. |
+| **Shipping Scam** | Seller claims to be abroad and asks for shipping fees or an "escrow" payment. |
+| **Phishing** | Sending a fake link (like "aut0.ae/pay") to steal your credit card info. |
 
 ## Step-by-step guide
 
-1. **Verify Location**: If they refuse to meet face-to-face, walk away.
-2. **Verify Payment**: Cash or Manager's Cheque deposited inside the bank *before* transfer.
-3. **Verify Links**: Don't click "Emirates Post" links sent via SMS expecting payment.
+1. **Spot the Request**: Any request for Western Union, wire transfer, or crypto is 99% a scam.
+2. **Verify URL**: Ensure you are on `auto.ae`, not a fake site.
+3. **Report**: Use the in-app tool immediately.
+
+## Visual example
+
+<div align="center">
+
+![Report Scam Dialog](images/report_dialog.png)
+
+<p><em>Figure 1: If a user asks for money upfront, report them instantly as "Fraud".</em></p>
+
+</div>
 
 ## Important tips
 
-- **Overpayment**: If they send a fake receipt for "more" than the price and ask for a refund of the difference, it's a classic scam.
+- **Too Good To Be True**: If a 2024 Camry is listed for 20,000 AED, it is a scam. Do not waste your time.
 
 ## Common mistakes
 
-- **Trusting WhatsApp Profile Pics**: Scammers use photos of doctors, pilots, or families to build false trust.
+- **Moving to WhatsApp too fast**: Scammers try to get you off the app to avoid detection. Be cautious if they refuse to use the in-app chat.
 
 ## Useful links
-- [Dubai Police eCrime](https://ecrime.police.ae)
+- [Safety Center](https://auto.ae/safety)
 
 ## Related pages
 
-- [[Safety – Verifying Sellers|076-Verifying-Sellers]]
-- [[Safety – SAFE Meetings|077-Safe-Meetings]]
+- [[Safety – Reporting Fraud|081-Reporting-Fraud]]
+- [[Safety – Payment Safety|078-Payment-Safety]]
 
 ## Next step
 

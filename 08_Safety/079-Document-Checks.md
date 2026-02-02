@@ -2,12 +2,13 @@
 
 ## Overview
 
-Paperwork isn't just bureaucracy; it's proof of ownership.
+Paperwork proves ownership. Don't buy a car that the seller doesn't legally own.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,36 +17,46 @@ Paperwork isn't just bureaucracy; it's proof of ownership.
 
 ## What this page covers
 
-- Mulkiya Verification
-- Service History Proof
-- Outstanding Fines
+- Mulkiya (Registration Card)
+- Emirates ID
+- Service History records
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Mulkiya** | The golden card. Check the name matches the seller's ID. |
-| **Mortgage (Rahun)** | If the Mulkiya says "Rahun" or "Mortgaged", the bank owns the car. The loan must be cleared first. |
+| **Mulkiya** | The golden card showing vehicle registration. Check the "Owner Name". |
+| **Mortgage (Rahun)** | If the car has a bank loan, it cannot be transferred until the loan is cleared. |
 
 ## Step-by-step guide
 
-1. **Check Fines**: Use the Dubai Police app/website with the plate number.
-2. **Check Mortgage**: Ask "Is the car under bank loan?"
-3. **Match VIN**: Check VIN on dashboard matches Mulkiya.
+1. **Ask for Mulkiya**: Match the VIN on the card to the VIN on the car dashboard.
+2. **Check ID**: Does the seller's Emirates ID name match the Mulkiya owner name?
+3. **Loan Status**: Ask if the car is "Bank Finance" or "Cash".
+
+## Visual example
+
+<div align="center">
+
+![Document Requirements Example](images/rental_conditions.png)
+
+<p><em>Figure 1: Ensure you and the seller hava valid IDs. (Example shows ID/License check logic).</em></p>
+
+</div>
 
 ## Important tips
 
-- **Possession Certificate**: If the car is not registered (unregistered), ask for the Possession Certificate in the seller's name.
+- **Power of Attorney**: If the seller is NOT the owner but has a "Power of Attorney", read the document carefully. It must specifically allow "Selling Vehicle".
 
 ## Common mistakes
 
-- **Buying a "friend's" car**: Seller says "It's my friend's car". Only buy if the "friend" is present with ID.
+- **Buying from "My Cousin"**: If the seller says "It's my cousin's car", walk away unless the cousin is standing right there with ID.
 
 ## Useful links
-- [Dubai Police Fines](https://www.dubaipolice.gov.ae)
+- [MOI Open Data](https://moi.gov.ae)
 
 ## Related pages
 
-- [[Buying – Required Documents|043-Required-Documents]]
+- [[Buying – Required Documents|021-Required-Documents]]
 - [[Safety – Red Flags|080-Red-Flags]]
 
 ## Next step

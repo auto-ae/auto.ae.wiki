@@ -1,13 +1,14 @@
-# 🧭 Guides – City Cars Guide
+# 📚 Guides – City Cars Guide
 
 ## Overview
 
-Navigating Dubai or Abu Dhabi traffic requires a nimble, efficient car.
+Dubai and Sharjah traffic can be intense. A city car saves you fuel, time, and parking headaches.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,37 +17,47 @@ Navigating Dubai or Abu Dhabi traffic requires a nimble, efficient car.
 
 ## What this page covers
 
-- Parking in narrow spots
-- Fuel Economy in traffic
-- Best models
+- Dimensions for Mall Parking
+- Fuel Economy in Stop-and-Go
+- Technology features
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Hatchback** | Small car with a lifting rear door (e.g., Yaris, Picanto). Perfect for city. |
-| **Start-Stop System** | Engine turns off at red lights to save fuel. |
+| **Turning Radius** | How tight a circle the car can turn. Crucial for U-turns and tight parking. |
+| **Auto Hold** | Brake feature that holds the car at traffic lights without pressing the pedal. |
 
 ## Step-by-step guide
 
-1. **Size Matters**: Check width. Many older parking buildings in Deira have very tight spots.
-2. **Vision**: Good visibility is needed for lane changes in heavy traffic.
-3. **CVT**: CVT transmissions are smooth for stop-and-go traffic.
+1. **Check Width**: Anything over 1.9 meters is annoying in older mall parking lots.
+2. **Prioritize Tech**: CarPlay and Auto Hold are more valuable than Horsepower in a traffic jam.
+3. **Fuel Type**: Hybrids are kings of the city (regenerative braking saves fuel).
+
+## Visual example
+
+<div align="center">
+
+![Car Dimensions Specs](images/catalog_specs_dimensions.png)
+
+<p><em>Figure 1: Check Length and Width. Smaller footprints mean easier parking.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Ground Clearance**: Even in the city, there are high speed bumps. Avoid super-low sports cars for daily commute.
+- **Sensors**: Ensure the car has at least rear parking sensors or a camera. 360 camera is a bonus.
 
 ## Common mistakes
 
-- **Ignoring Highway Safety**: A tiny 1.0L car might struggle to merge on Sheikh Zayed Road at 120km/h. Get at least 1.5L.
+- **Buying a V8 for SZR**: Driving a Patrol on Sheikh Zayed Road daily burns fuel for no speed gain.
 
 ## Useful links
-- [City Cars for Sale](https://auto.ae/search?body=hatchback)
+- [City Driving](https://auto.ae/guides/city)
 
 ## Related pages
 
-- [[Guides – Hybrid Cars|091-Hybrid-Cars]]
-- [[Guides – Electric Cars Basics|090-Electric-Cars-Basics]]
+- [[Catalog – Fuel Types|061-Fuel-Types]]
+- [[Guides – SUV vs Sedan|089-SUV-vs-Sedan]]
 
 ## Next step
 

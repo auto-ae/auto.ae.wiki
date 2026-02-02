@@ -1,13 +1,14 @@
-# 🧭 Guides – Hybrid Cars
+# 📚 Guides – Hybrid Cars
 
 ## Overview
 
-Hybrid cars offer the best of both worlds: fuel efficiency for city driving and gasoline flexibility for long desert trips. They are extremely popular in the UAE for taxi fleets and families.
+The perfect middle ground. Save fuel without Range Anxiety.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,38 +17,45 @@ Hybrid cars offer the best of both worlds: fuel efficiency for city driving and 
 
 ## What this page covers
 
-- Mild vs Plug-in Hybrids (PHEV)
-- Fuel Savings in UAE
-- Maintenance Myths
+- Standard Hybrid vs Plug-in Hybrid (PHEV)
+- Battery life explanation
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Mild Hybrid** | The car charges itself while braking. You cannot plug it in. (e.g., Toyota Camry Hybrid). |
-| **PHEV** | You can plug it in for ~50km of electric range, then it switches to gas. |
+| **Parallel Hybrid** | Engine and Motor work together to drive wheels (Toyota Prius style). |
+| **PHEV** | Has a plug. Can be an EV for short trips, and a petrol car for long trips. |
 
 ## Step-by-step guide
 
-1. **Assess Needs**: If you drive mostly on Sheikh Zayed Road (highway), a hybrid is good. If you drive purely in the city, it's excellent.
-2. **Check Warranty**: Ensure the hybrid battery warranty is valid (usually 8-10 years).
-3. **Drive Smoothly**: Hybrids reward smooth braking (regen) to charge the battery.
+1. **Driving usage**: Lots of city driving? Hybrid is perfect. Mostly highway? Diesel or efficient Petrol might be similar.
+2. **Battery Test**: If buying used, check the text "Hybrid Battery Health". Replacements are expensive.
+3. **Tax Benefits**: Some emirates offer free parking or Salik tags for eco-friendly cars.
+
+## Visual example
+
+<div align="center">
+
+![Hybrid Specs Example](images/catalog_specs_main.png)
+
+<p><em>Figure 1: Check fuel economy ratings. Best-in-class hybrids achieve under 5.0 L/100km.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Battery Health**: Hybrid batteries are expensive to replace (though reliability is high). Test it before buying used.
-- **Fuel Economy**: Expect 4-5 L/100km in a hybrid sedan vs 8-10 L/100km in a petrol version.
+- **Brake Replacement**: Hybrid brakes last 2x longer because regenerative braking does most of the work.
 
 ## Common mistakes
 
-- **Thinking they are slow**: Modern hybrids have instant torque from the electric motor and significantly faster acceleration than base petrol models.
+- **Ignoring Battery Age**: Hybrid batteries degrade after 10-12 years. Factor a replacement cost (5k-10k AED) into the price of older hybrids.
 
 ## Useful links
-- [Official Website](https://auto.ae)
+- [Green Mobility](https://auto.ae/green)
 
 ## Related pages
 
 - [[Guides – Electric Cars Basics|090-Electric-Cars-Basics]]
-- [[Guides – Maintenance Basics|092-Maintenance-Basics]]
 - [[Catalog – Fuel Types|061-Fuel-Types]]
 
 ## Next step

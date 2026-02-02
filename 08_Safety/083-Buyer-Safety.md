@@ -2,12 +2,13 @@
 
 ## Overview
 
-A summary of safety protocols specifically for buyers.
+A summary for buyers to ensure a safe purchase journey.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,37 +17,47 @@ A summary of safety protocols specifically for buyers.
 
 ## What this page covers
 
-- Inspection First
-- Deposit Rules
-- Lemon Law reality
+- Inspection
+- Test Drive
+- Payment
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Sold as Seen** | Most private sales are final. No refunds. Inspection is your only safety net. |
-| **Lemon** | A car with major hidden defects. |
+| **PPI** | Pre-Purchase Inspection. Paying a garage to check the car. |
+| **Test Drive** | Driving the car to check for noises and handling. |
 
 ## Step-by-step guide
 
-1. **Research Model**: Know the common faults (e.g., CVT transmission issues).
-2. **Inspect**: PPI (Pre-Purchase Inspection) is mandatory.
-3. **Negotiate**: Use faults found in inspection to lower price.
+1. **Verify Ad**: Does the car match the photos?
+2. **Inspect**: Check engine, tires, AC.
+3. **Verify Paperwork**: Does the mechanic report match the seller's story?
+
+## Visual example
+
+<div align="center">
+
+![Car Specs Check](images/catalog_specs_main.png)
+
+<p><em>Figure 1: Use the specs list to verify the car has the features claimed (e.g., Navigation, Leather).</em></p>
+
+</div>
 
 ## Important tips
 
-- **Test Drive**: Drive on highway (100km/h+) to check for vibrations, not just around the block.
+- **Never Rush**: If the seller is rushing you, slow down. Impulsiveness leads to bad decisions.
 
 ## Common mistakes
 
-- **Buying blind**: Buying a car based only on photos because it was "cheap".
+- **Skipping Inspection**: "It looks clean" is not an inspection. A clean car can have a blown head gasket.
 
 ## Useful links
-- [Buyer Guide](https://auto.ae/guide)
+- [Buyer Guide](https://auto.ae/buying)
 
 ## Related pages
 
-- [[Buying – Inspection Checklist|018-Inspection-Checklist]]
-- [[Safety – Trust Checklist|084-Trust-Checklist]]
+- [[Buying – Car Inspection Guide|020-Car-Inspection-Guide]]
+- [[Safety – Safe Meetings|077-Safe-Meetings]]
 
 ## Next step
 
