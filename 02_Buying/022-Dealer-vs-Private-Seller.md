@@ -37,11 +37,13 @@ Who should you buy from? Each has pros and cons.
 
 <div align="center">
 
-| Showroom | Dealer/Private |
-| :---: | :---: |
-| ![Showroom Profile](images/showroom_profile_full.png) | ![Dealer Profile](images/private_seller_profile.png) |
+![Showroom Profile](images/showroom_profile_full.png)
+<p><em>Figure 1: Showrooms are fully branded with headers, location, and blogs.</em></p>
 
-<p><em>Figure 1: Showrooms (Left) are fully branded. Dealers (Right) have a simpler list view.</em></p>
+<br>
+
+![Dealer Profile](images/private_seller_profile.png)
+<p><em>Figure 2: Dealers and Private Sellers have a simpler profile layout.</em></p>
 
 </div>
 
