@@ -36,17 +36,11 @@ Get the native experience on iOS, Android, and Huawei.
 3. **Install**: Tap "Get" or "Install".
 4. **Login**: Use your mobile number (+971...) to sync.
 
-## Visual example
+## Download the App
 
-<div align="center">
-
-| **iOS** | **Android** | **Huawei** |
-| :---: | :---: | :---: |
-| <a href="https://apps.apple.com/ae/app/auto-ae/id123456789"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="Download on the App Store" height="50"></a> | <a href="https://play.google.com/store/apps/details?id=ae.auto.app"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play" height="50"></a> | <a href="https://appgallery.huawei.com/app/C123456789"><img src="images/Huawei_AppGallery.svg.png" alt="Explore it on AppGallery" height="50"></a> |
-
-<p><em>Figure 1: Download AUTO.AE for your specific device.</em></p>
-
-</div>
+| App Store | Google Play | AppGallery |
+| :-------: | :---------: | :--------: |
+| <a href="https://apps.apple.com/ae/app/auto-ae/id123456789"><img src="https://upload.wikimedia.org/wikipedia/commons/6/67/App_Store_%28iOS%29.svg" alt="App Store" height="50"></a> | <a href="https://play.google.com/store/apps/details?id=ae.auto.app"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg" alt="Google Play" height="50"></a> | <a href="https://appgallery.huawei.com/app/C123456789"><img src="images/Huawei_AppGallery.svg.png" alt="AppGallery" height="50"></a> |
 
 ## Important tips
 
