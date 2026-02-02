@@ -41,7 +41,7 @@ Reviewing similar ads helps gauge the right market price.
 
 ![Pricing comparison tool showing similar sold plates](images/vip_similar_ads_pricing.png)
 
-<p><em>Figure 1: The 'Similar Ads' or 'Pricing History' feature helps you spot good deals.</em></p>
+<p><em>Figure 1: Look for the Red/Green arrows in the VIP table to see if prices for this category are rising or falling.</em></p>
 
 </div>
 

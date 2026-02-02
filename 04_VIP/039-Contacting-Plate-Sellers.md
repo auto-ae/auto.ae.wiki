@@ -28,7 +28,7 @@ Negotiating for a plate is often direct and quick. Most sellers are private indi
 
 ## Step-by-step guide
 
-1. **Send Offer**: Use the pre-set offer buttons or type your own.
+1. **Send Offer**: The chat is free-text. You can type your offer directly (e.g., "Would you accept 45k?").
 2. **Agree on Price**: Confirm if the price includes the transfer fee or not.
 3. **Set Meeting**: Choose a main RTA center (e.g., Tasjeel Barsha or Al Manara) for the transfer.
 

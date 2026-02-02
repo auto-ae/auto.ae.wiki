@@ -38,7 +38,7 @@ The VIP Plates section allows users to browse exclusive numbers from all Emirate
 
 <div align="center">
 
-![VIP Plates Search Page showing various high-value plates](images/vip_search_page.png)
+![VIP Plates Search Page](images/vip_search_page.png)
 
 <p><em>Figure 1: The dedicated VIP Number Plates marketplace on AUTO.AE</em></p>
 

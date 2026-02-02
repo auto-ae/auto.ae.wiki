@@ -29,7 +29,7 @@ The transfer of ownership for a number plate is a government-regulated process t
 
 ## Step-by-step guide
 
-1. **Clarify with Seller**: Since the website does not display specific transfer documents or buttons, you **must ask the seller** directly via chat or call about the transfer readiness.
+1. **Clarify with Seller**: The app handles the introduction. The actual transfer is **100% offline** at the RTA. Start by chatting/calling the seller.
 2. **Meet at RTA**: Both buyer and seller must be present (or have Power of Attorney).
 3. **Waiver**: Seller signs a waiver giving up the number.
 4. **Registration**: Buyer pays the fees and the number is added to their Traffic File.

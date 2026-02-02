@@ -30,7 +30,8 @@ The listing page contains all the details you need to verify the plate's authent
 
 1. **Verify the Image**: Does the digital render match the description?
 2. **Check Price**: Is it Fixed or Negotiable?
-3. **Contact**: Click Chat or Call to initiate the deal.
+3. **Contact**: Use "Call Now", "WhatsApp", or the internal "Chat" to speak with the seller.
+4. **Share**: Use the Share button to send the listing to friends or partners.
 
 ## Visual example
 

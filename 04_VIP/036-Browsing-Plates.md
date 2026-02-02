@@ -16,9 +16,7 @@ Finding the perfect plate requires using the right filters. You can search by sp
 
 ## What this page covers
 
-- Searching by Emirate
-- Filtering by Digits (1, 2, 3, 4, 5 digits)
-- Sorting by Price
+- **Filters**: City, Category, Type, Number of Digits, Number, Price, Published Term.
 
 ## Key concepts explained
 | Term | Definition |
@@ -28,9 +26,10 @@ Finding the perfect plate requires using the right filters. You can search by sp
 
 ## Step-by-step guide
 
-1. **Select Emirate**: Prices vary wildly between Dubai and other Emirates.
-2. **Set Budget**: Set a max price to filter out the multi-million dirham plates.
-3. **Sort**: Use "Newest First" to catch fresh listings before they are sold.
+1. **City & Category**: Start by selecting the Emirate (e.g., Dubai) and Category (Private, Classic, Sport).
+2. **Number of Digits**: Filter specifically for 2, 3, 4, or 5 digit plates.
+3. **Specific Number**: Use the "Number" field to search for a specific combination (e.g., "786").
+4. **Price & Term**: Set your budget and filter by "Published Term" (New/Old listings).
 
 ## Visual example
 
