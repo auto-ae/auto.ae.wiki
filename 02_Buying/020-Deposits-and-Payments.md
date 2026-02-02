@@ -2,7 +2,7 @@
 
 ## Overview
 
-The financial transaction is the riskiest part of buying a car. Understanding how deposits work and when to make the full payment is critical to protecting your money.
+Protect your money. Understand when to pay.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,56 +17,47 @@ The financial transaction is the riskiest part of buying a car. Understanding ho
 
 ## What this page covers
 
-- When to pay a deposit
-- Acceptable payment methods
-- Avoiding deposit scams
+- Deposit receipt
+- Final Payment methods
+- Receipts
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Refundable Deposit** | Money paid to reserve the car, which should be returned if the car fails inspection (get this in writing). |
-| **RTA Transfer** | The official ownership transfer at the Roads and Transport Authority. |
-| **Manager's Cheque** | A guaranteed bank cheque, often safer than carrying large amounts of cash. |
+| **Deposit** | Small amount (e.g., 500-1000 AED) to reserve the car while arranging finance/testing. |
+| **Receipt** | Written proof of payment. Essential. |
 
 ## Step-by-step guide
 
-1. **Agree on Price**: Finalize the amount before discussing payment.
-2. **Arrange Agreement**: Deposits are handled directly between you and the seller. There is no "Pay Deposit" button on the site.
-3. **Payment Method**: Discuss accepted methods (Cash, Card, or Crypto) in the chat.
-4. **Receipt**: Always get a signed receipt or written confirmation in the chat before transferring any money.
-5. **Final Payment**: Only hand over the full amount AT the testing center (RTA/Tasjeel) right before the transfer.
+1. **Minimize Deposit**: Keep it small.
+2. **Receipt**: Write a simple paper: "Received 500 AED for Car VIN XXXXX, refundable if inspection fails". Both sign.
+3. **Final Pay**: Only at RTA during transfer.
 
 ## Visual example
 
-Agree on the price using the chat or phone before meeting for the transfer.
-
 <div align="center">
 
-![AUTO.AE Contact Options](images/listing_contact_options.png)
+![Payment Terms](images/rental_deposit_conditions.png)
 
-<p><em>Figure 1: AUTO.AE Contact Options</em></p>
+<p><em>Figure 1: Always clarify refund conditions in writing (chat or paper) before paying.</em></p>
 
 </div>
 
 ## Important tips
 
-- **Never transfer online**: Do not send money to a "shipping agent" or a seller abroad.
-- **Meet at RTA**: The safest place to exchange cash/cheque is inside the RTA building during the transfer process.
+- **Cash is King**: Cash is the easiest method at the RTA.
 
 ## Common mistakes
 
-- **Paying via Western Union**: AUTO.AE sellers will never ask for Western Union transfers. This is a scam.
-- **Paying full price before testing**: Once you have paid, you have no leverage if the car fails the RTA test.
+- **Non-refundable deposits**: Sellers might refuse to return deposit if you change your mind. Agree on terms first.
 
 ## Useful links
-
-- [Safety Guide](https://auto.ae/terms_of_use/)
+- [Payment Safety](https://auto.ae/safety)
 
 ## Related pages
 
-- [[Safety – Payment Safety|074-Safety-for-Sellers]]
-- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
-- [[Buying – Dealer vs Private Seller|022-Dealer-vs-Private-Seller]]
+- [[Safety – Payment Safety|078-Payment-Safety]]
+- [[Safety – Common Scams|075-Common-Scams]]
 
 ## Next step
 

@@ -2,7 +2,7 @@
 
 ## Overview
 
-AUTO.AE provides advanced filters to help buyers sort through thousands of listings. Understanding how to use these filters is the key to finding a car that meets specific technical and financial requirements without browsing aimlessly.
+Mastering filters is the key to finding a hidden gem.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,58 +17,47 @@ AUTO.AE provides advanced filters to help buyers sort through thousands of listi
 
 ## What this page covers
 
-- Core filters (Year, Price, Mileage)
-- Technical filters (Engine, Transmission, Drivetrain)
-- Status filters (Warranty, Finance)
+- GCC Specs
+- Mileage range
+- Dealer vs Private
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Generation** | Refers to the production cycle of a model (e.g., Land Cruiser 300 Series vs. 200 Series). |
-| **Specs** | The market the car was built for (GCC, US, China). This describes technical features, not legality. |
-| **Swap allowed** | Checkbox to find sellers willing to trade cars. |
-| **Export Only** | A legal status checkbox. These cars cannot be registered in the UAE and are sold strictly for export. |
-| **Under Warranty** | Filter for cars that still have a valid manufacturer or dealer warranty. |
+| **Regional Specs** | Filter for GCC, American, or Japanese imports. |
+| **Seller Type** | Toggle between "Showrooms" (Dealers) and "Private" (Individuals). |
 
 ## Step-by-step guide
 
-1. **Open Search**: Go to the listings page.
-2. **Basic Filters**: Set your Make, Model, Budget (Price) and Mileage.
-3. **Seller Type**: Use the toggle buttons to switch between **All**, **Showroom**, or **Private Person**.
-4. **More Filters**: Click **All filters** to select specific features (Regional Specs, Color, etc.).
-5. **Show Results**: Click the **Show offers** button to view the cars.
+1. **Open Filters**: Tap the filter icon on mobile or sidebar on desktop.
+2. **Set Range**: Drag the slider for Price (e.g., 20k - 40k).
+3. **Apply**: See updated results count.
 
 ## Visual example
 
-Filters allow you to target specific specs like "GCC" or "Warranty".
-
 <div align="center">
 
-![AUTO.AE Filters Panel](images/search_filters_modal.png)
+![Filters Panel](images/search_filters_modal.png)
 
-<p><em>Figure 1: Full Search Filters Panel (Make, Model, Price, Specs, etc.)</em></p>
+<p><em>Figure 1: Use detailed filters to exclude cars you don't want (e.g., Non-GCC).</em></p>
 
 </div>
 
 ## Important tips
 
-- **Check "GCC Specs"**: If you are new to the region, it is safest to filter for GCC Specs to ensure the car handles the heat.
-
+- **Warranty**: Filter by "Under Warranty" for peace of mind.
 
 ## Common mistakes
 
-- **Ignoring "Body Type"**: Don't just search by model; if you want an SUV, filter by "SUV" to see all options from different brands.
-- **Setting mileage too low**: Aim for a realistic mileage range; setting it to "0-10,000 km" excludes many good used cars.
+- **Ignoring export status**: Ensure "For Export" is unchecked if you want to drive it in UAE.
 
 ## Useful links
-
-- [Search with Filters](https://auto.ae/sale/car/all/)
+- [Advanced Search](https://auto.ae/search)
 
 ## Related pages
 
 - [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
-- [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
-- [[Catalog – Features Explained|063-Mobile-Catalog-Features]]
+- [[Guides – Choosing a Car in GCC Climate|085-Choosing-a-Car-in-GCC-Climate]]
 
 ## Next step
 

@@ -2,7 +2,7 @@
 
 ## Overview
 
-A rental listing on AUTO.AE is different from a sale listing. It focuses on the terms of use, such as daily limits and deposit requirements, rather than the car's mechanical history.
+Understand what you are booking.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,59 +17,47 @@ A rental listing on AUTO.AE is different from a sale listing. It focuses on the 
 
 ## What this page covers
 
-- Rental price breakdown
-- Security Deposit information
 - Mileage limits
+- Deposit info
+- Insurance type
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Mileage Limit** | The maximum distance you can drive per day (e.g., 250 km). Extra km are charged separately. |
-| **Minimum Age** | most companies require the driver to be 21+ or 25+ for luxury cars. |
-| **Delivery** | Whether the company brings the car to you or you pick it up. |
+| **KM Limit** | How many KM included per day. |
+| **Extra KM** | Cost per KM if you exceed the limit (e.g., 1 AED/km). |
 
 ## Step-by-step guide
 
-1. **Check Availability**: Look for the **"Available today"** tag on the listing card.
-2. **Review Pricing**: Check if the price includes VAT.
-3. **Check Conditions**: Scroll down to see:
-   - **Minimum Age** (e.g., 25 years old).
-   - **Driving Experience** (e.g., 1 year).
-   - **Payment Methods** (Cash, Debit/Credit Card).
-4. **Contact**: Use the **Call** or **WhatsApp** buttons to request the car for your dates.
-5. **Read Features**: Does it have Apple CarPlay? Tinted windows?
+1. **Check Deposit**: Ensure you have the funds available on your card.
+2. **Check Limit**: 250km/day is standard.
+3. **Book**: Contact button.
 
 ## Visual example
 
-The listing states the deposit and driver requirements.
-
 <div align="center">
 
-![AUTO.AE Rental Search](images/rental_search_results.png)
+![Rental Listing Details](images/rental_listing_page.png)
 
-<p><em>Figure 1: Rental Search Results (Compare Price, Deposit, and Availability)</em></p>
+<p><em>Figure 1: The listing clearly shows Daily Rate, Monthly Rate, and Deposit requirements.</em></p>
 
 </div>
 
 ## Important tips
 
-- **Check "Collision Damage Waiver" (CDW)**: See if full insurance is included or extra.
-- **Transmission**: Ensure you aren't booking a manual car if you only drive automatic (though most rentals are automatic).
+- **Price**: Prices often exclude VAT (5%).
 
 ## Common mistakes
 
-- **Ignoring the mileage cap**: Driving to Abu Dhabi and back might exceed the 250km limit, resulting in extra fees.
-- **Booking without a credit card**: Most companies require a credit card for the deposit.
+- **Not reading the fine print**: Some "Supercar" rentals have age restrictions (e.g., 25+ years old).
 
 ## Useful links
-
-- [Sample Rental Listings](https://auto.ae/rent/car/)
+- [Rental Help](https://auto.ae/help/rent)
 
 ## Related pages
 
-- [[Renting – Daily vs Monthly Rentals|026-Daily-vs-Monthly-Rentals]]
-- [[Renting – Insurance for Rentals|027-Insurance-for-Rentals]]
-- [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
+- [[Renting – Mileage Rules|029-Mileage-Rules]]
+- [[Guides – Rental Terms Glossary|098-Rental-Terms-Glossary]]
 
 ## Next step
 

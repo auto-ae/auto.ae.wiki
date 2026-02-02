@@ -2,7 +2,7 @@
 
 ## Overview
 
-5. AUTO.AE is a multilingual platform, offering native support for **3 languages** (English, Arabic, and French) with more coming soon. This ensures that users across the GCC can navigate, search, and communicate in their preferred language. The interface, including menus, filters, and notifications, fully adapts to the selected language.
+The platform is fully bilingual (English & Arabic).
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,59 +17,45 @@
 
 ## What this page covers
 
-- How to switch between English and Arabic
-- How content (listings) is translated
-- App vs. Website language settings
+- Switching Language
+- Auto-translation of listings
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Interface Language** | The language of buttons, menus, and system text. |
-| **Listing Language** | The text entered by the seller. The platform may offer automatic translation tools for descriptions. |
-| **RTL (Right-to-Left)** | When switching to Arabic, the entire layout mirrors to accommodate standard Arabic reading direction. |
+| **RTL** | Right-to-Left layout for Arabic users. |
+| **Auto-Translate** | Specs like "Leather Seats" are automatically translated. User descriptions are not. |
 
 ## Step-by-step guide
 
-1. **Locate the Toggle**: Look for the language switch code (e.g., "EN" or "AR") in the top navigation bar.
-2. **Click to Switch**:
-    - If you see **EN**, clicking it will often open a menu or switch to **Arabic**.
-    - If you see **AR** (or العربية), clicking it will switch to **English**.
-3. **App Settings**: On the mobile app, the language often defaults to your phone's system language but can be manually changed in the "Profile" or "Settings" tab.
+1. **Header**: Click "EN" or "AR" in the top bar.
+2. **App**: Go to Settings -> Language.
+3. **Listings**: Specs will instantly toggle to the selected language.
 
 ## Visual example
 
-The interface fully adapts to the selected language, including layout direction (RTL for Arabic).
-
 <div align="center">
 
-![AUTO.AE English Listing Interface](images/listing_showroom_dealer.png)
-<p><em>Figure 1: Listing in English (LTR)</em></p>
+![Bilingual Interface](images/header_new.png)
 
-![AUTO.AE Arabic Listing Interface](images/listing_price_fixed.png)
-<p><em>Figure 2: Listing in Arabic (RTL) - Note the flipped layout and translated labels</em></p>
+<p><em>Figure 1: Toggle language instantly from the header menu.</em></p>
 
 </div>
 
 ## Important tips
 
-- **Search in your language**: You can search for "Toyota" in English or "тойота" (if supported) or "تويوتا" in Arabic.
-- **Chat Translation**: When chatting with a seller who speaks a different language, use clear, standard phrases to help built-in or external translation tools work better.
+- **Chat**: Chat messages are NOT auto-translated. Write in a language the seller understands.
 
 ## Common mistakes
 
-- **Assuming listings translate perfectly**: Sellers write their own descriptions. If a seller writes only in English, the Arabic view might still show the English description unless auto-translated.
-- **Panic on layout flip**: Remember that determining left/right for buttons flips when switching to Arabic.
+- **Mixing Languages**: Don't write half English/half Arabic in search. Stick to one.
 
 ## Useful links
-
-- [English Version](https://auto.ae/en/)
-- [Arabic Version](https://auto.ae/ar/)
+- [Language Settings](https://auto.ae/settings)
 
 ## Related pages
 
-- [[Platform – Supported Countries|004-Supported-Countries]]
-- [[Platform – Contact and Support|010-Contact-and-Support]]
-- [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
+- [[Platform – Supported GCC Countries|004-Supported-GCC-Countries]]
 
 ## Next step
 

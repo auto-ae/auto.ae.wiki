@@ -2,7 +2,7 @@
 
 ## Overview
 
-On AUTO.AE, you can buy cars from two main types of sellers: Private Individuals and Professional Dealers ([Showrooms](https://auto.ae/showrooms/all/)). Understanding the pros and cons of each helps you decide where to look for your next car.
+Who should you buy from? Each has pros and cons.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,69 +17,47 @@ On AUTO.AE, you can buy cars from two main types of sellers: Private Individuals
 
 ## What this page covers
 
-- Differences in pricing
-- Warranty and support
-- Safety and reliability
+- Warranty differences
+- Price differences
+- Convenience
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Private Seller** | Typically selling their own used car. Lower price, no warranty, "sold as seen". |
-| **Dealer** | Registered business. Higher price, often offers warranty, finance options, and trade-ins. Look for the "Showroom" badge. |
+| **Dealer** | Business license. Offers warranty, finance, and trade-in. Higher price. |
+| **Private** | Individual owner. Lower price ("As is"), no warranty usually. |
 
 ## Step-by-step guide
 
-### Buying Private
-- **Pros**: Cheaper, no VAT (usually), direct history from owner.
-- **Cons**: No warranty, risk of scams, cash only (usually).
-
-### Buying from Dealer
-- **Pros**: Consumer protection rights, easy finance arrangement, polished cars.
-- **Cons**: Higher price, admin fees, sales pressure.
-
-1. **Check Profile**: Click on the dealer's name to see their full profile.
-2. **Read Reviews**: Scroll down to see the **Star Rating** (e.g., 5.0) and written feedback from other buyers.
-3. **Verify Info**: Check their "Working hours" and "Address" on the map.
-4. **Filter by Seller**: On the main search page, use the **Showroom** vs **Private Person** toggle to filter listed cars by seller type.
+1. **Assess Need**: Do you need bank finance? Dealers handle this easier.
+2. **Compare Price**: Private is usually 10-15% cheaper.
+3. **Warranty**: If buying an older luxury car, a dealer warranty adds value.
 
 ## Visual example
 
-Dealer profiles are comprehensive, showing location and total ads, while private sellers have a simpler profile.
-
 <div align="center">
 
-![AUTO.AE Dealer Profile](images/profile_showroom.png)
+![Dealer Listing Badge](images/listing_showroom_dealer.png)
 
-<p><em>Figure 1: Dealer Profile (Pupil of Fate Motors)</em></p>
-
-<br>
-
-![AUTO.AE Private Seller Profile](images/profile_private_seller.png)
-
-<p><em>Figure 2: Private Seller Profile (Bulat)</em></p>
+<p><em>Figure 1: Dealers have a 'Showroom' badge and often list multiple cars.</em></p>
 
 </div>
 
 ## Important tips
 
-- **Check the Rating**: A dealer with high ratings (4.5+) and recent reviews is generally more trustworthy.
-- **Ask about warranty**: Dealers often provide in-house warranties that private sellers cannot.
+- **Trade-In**: Only dealers take trade-ins. Private sellers want cash.
 
 ## Common mistakes
 
-- **Assuming the price is fixed**: Dealers expect negotiation.
-- **Not checking the license**: Ensure the showroom is a registered business.
+- **Assuming Dealers are Safer**: Some used card dealers sell bad cars too. Always inspect regardless of seller type.
 
 ## Useful links
-
-- [Browse Showrooms](https://auto.ae/showrooms/all/)
-- [Private Listings](https://auto.ae/sale/car/all/)
+- [Showrooms](https://auto.ae/showrooms)
 
 ## Related pages
 
-- [[Showrooms – Showroom Overview|045-Showroom-Overview]]
-- [[Buying – Negotiation Tips|017-Negotiation-Tips]]
-- [[Platform – AUTO.AE Marketplace Overview|003_Marketplace-Overview]]
+- [[Showrooms – Dealer Best Practices|049-Dealer-Best-Practices]]
+- [[Safety – Verifying Sellers|076-Verifying-Sellers]]
 
 ## Next step
 

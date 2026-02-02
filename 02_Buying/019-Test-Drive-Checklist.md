@@ -2,7 +2,7 @@
 
 ## Overview
 
-The test drive is the moment of truth. It is not just about driving the car; it is about listening, feeling, and observing how the vehicle behaves under different conditions. A 10-minute drive can save you from buying a lemon.
+How the car drives tells you more than how it looks.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,55 +17,47 @@ The test drive is the moment of truth. It is not just about driving the car; it 
 
 ## What this page covers
 
-- What to listen for
-- Transmission and Engine checks
-- Speed bumps and steering
+- Engine performance
+- Transmission shifts
+- Suspension noise
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Cold Start** | Starting the car when the engine is completely cold. |
-| **Hard Acceleration** | Pressing the pedal firmly to check for hesitation or smoke. |
-| **Alignment** | Whether the car drives straight without pulling to one side. |
+| **Hard Shift** | Jerky movement when changing gears. Sign of bad transmission. |
+| **Drift** | Car pulling to left or right when letting go of steering wheel. Alignment issue. |
 
 ## Step-by-step guide
 
-1. **Before Moving**: Turn the steering wheel fully left and right. Listen for whining noises (Power Steering pump).
-2. **City Driving**: Drive over speed bumps. Clunking sounds usually mean worn suspension/bushings.
-3. **Highway**: Go up to 100-120 km/h. Feel if the steering wheel vibrates (wheel balance issue).
-4. **Braking**: Brake firmly from 60 km/h. The car should stop straight, not pull to the side.
+1. **Cold Start**: Listen to the engine when it first starts. Rattles usually happen then.
+2. **Speed Bumps**: Go over bumps. Clunking sounds = Bad bushings/shocks.
+3. **Highway**: Go up to 100km/h to check for vibrations.
 
 ## Visual example
 
-Arrange with the seller to meet in a location that allows for both city and highway driving.
-
 <div align="center">
 
-![AUTO.AE Visual Inspection](images/listing_gallery_view.png)
+![Driving Stats](images/catalog_specs_main.png)
 
-<p><em>Figure 1: Visual Inspection is the first step of a Test Drive</em></p>
+<p><em>Figure 1: Compare the driving feel to the official specs (e.g., acceleration).</em></p>
 
 </div>
 
 ## Important tips
 
-- **Turn off the Radio**: You need to hear the engine and suspension, not the seller's music.
-- **Check the Exhaust**: Ask the seller to rev the engine while you look at the tailpipe. Blue smoke = burning oil (bad engine).
+- **Radio Off**: Turn off the music to hear the car.
 
 ## Common mistakes
 
-- **Driving only inside the parking lot**: You cannot test the transmission gears or wheel alignment at 20 km/h.
-- **Feeling pressured**: If the seller rushes you ("I have another buyer waiting"), walk away.
+- **Short Drive**: Driving around the block is not enough. Spend at least 15-20 minutes.
 
 ## Useful links
-
-- [Car Listings](https://auto.ae/sale/car/all/)
+- [Test Drive Tips](https://auto.ae/tips)
 
 ## Related pages
 
 - [[Buying – Inspection Checklist|018-Inspection-Checklist]]
-- [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
-- [[Safety – Safe Meetings|074-Safety-for-Sellers]]
+- [[Safety – Safe Meetings|077-Safe-Meetings]]
 
 ## Next step
 

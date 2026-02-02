@@ -2,7 +2,7 @@
 
 ## Overview
 
-Searching for a rental car on AUTO.AE is similar to buying. You can find cars based on daily price and specific features, avoiding the hassle of calling multiple agencies.
+Find the vehicle that fits your trip.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,56 +17,45 @@ Searching for a rental car on AUTO.AE is similar to buying. You can find cars ba
 
 ## What this page covers
 
-- Using rental-specific filters
-- Sorting by Daily Price
-- Finding "No Deposit" offers
+- Filtering by Price
+- Filtering by Type
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Daily Rate** | The cost per 24 hours. |
-| **Monthly Rate** | A significantly discounted rate for long-term rentals (often 30-50% cheaper per day). |
-| **No Deposit** | Specialized listings where trust or insurance simplifies the requirement (rare but exists). |
+| **Daily** | Short term price. |
+| **Monthly** | Long term price (usually heavily discounted). |
 
 ## Step-by-step guide
 
-1. **Go to Rent**: Click the "[Rent a Car](https://auto.ae/rent/car/)" tab.
-2. **Select Dates**: specific the "Rental Dates" (Start and End) to see available cars.
-3. **Filter by Class**: Check the boxes for **Economy**, **Standard**, **Business**, **Sport**, **Luxury**, or **Electric**.
-3. **Set Budget**: Filter by "Price per day". Note: There is currently no "Price per Month" filter, but you can sort results to find the best deal.
-4. **Browse**: Look for the specific car model you want (e.g., "Lamborghini Huracan").
+1. **Dates**: Decide how long you need it (1 day vs 1 month).
+2. **Category**: need an SUV for family or Convertible for fun?
+3. **Compare**: Check the deposit amounts on different listings.
 
 ## Visual example
 
-Filters allow you to find exact models available for rent.
-
 <div align="center">
 
-![AUTO.AE Rental Filters](images/rental_filters_modal.png)
+![Rental Filters](images/rental_filter_options.png)
 
-<p><em>Figure 1: Rental Filters (Type, Dates, No Deposit)</em></p>
+<p><em>Figure 1: Filter by 'No Deposit' or 'Unlimited Mileage' to find the best deal.</em></p>
 
 </div>
 
 ## Important tips
 
-- **Filter for "No Deposit"**: If you are short on cash flow, check if any cars offer "No Deposit" (though rare for luxury cars).
-- **Read the Title**: Sellers often put special deals like "Free Delivery" in the title.
+- **Monthly**: Rates are much cheaper. If staying for 3 weeks, a monthly rental might be cheaper than 21 daily payments.
 
 ## Common mistakes
 
-- **Assuming mostly price**: Extremely cheap rentals might be older cars or have strict mileage limits.
-- **Ignoring Brand**: You can filter by rental company if you prefer a specific provider.
+- **Ignoring delivery**: Many companies deliver the car to your door. Ask for it.
 
 ## Useful links
-
-- [Search Rentals](https://auto.ae/rent/car/)
+- [Search Rentals](https://auto.ae/rent)
 
 ## Related pages
 
-- [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
 - [[Renting – Daily vs Monthly Rentals|026-Daily-vs-Monthly-Rentals]]
-- [[Platform – AUTO.AE Mobile Apps Overview|007-AUTO-AE-Mobile-Apps-Overview]]
 
 ## Next step
 

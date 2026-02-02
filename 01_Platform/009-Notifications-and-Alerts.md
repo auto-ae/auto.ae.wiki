@@ -2,7 +2,7 @@
 
 ## Overview
 
-Staying updated is critical in a fast-moving marketplace. AUTO.AE provides a notification system to alert you about new messages, price drops on your favorite cars, and status updates for your listings.
+Never miss a deal. Setup alerts for your dream car.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,58 +17,46 @@ Staying updated is critical in a fast-moving marketplace. AUTO.AE provides a not
 
 ## What this page covers
 
-- Types of notifications (Push vs. In-App vs. Email)
-- How to manage alerts
+- Saved Search
+- Price Drop Alerts
+- Chat Notifications
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Push Notifications** | Alerts on your phone for: New posts from followed users, Moderation results (Ad/Review/Post), Promotion renewal errors, Booking status changes, and Replies to comments. |
-| **Saved Search** | Get notified when new cars match your criteria. You can configure this flexibly: **Instant**, **Hourly**, or **Daily**. |
-| **Favorites** | You can "Like" specific cars to save them to your list and monitor their price. |
+| **Saved Search** | Get an email/push when a new "Toyota Supra" is listed. |
+| **Favorite** | Heart a car to watch its price. |
 
 ## Step-by-step guide
 
-### Tracking Price Drops
-1. **Favorite a Car**: Click the **Red Heart icon** on the listing photo or details page.
-2. **Monitor**: Go to the **Favorites** tab in your profile to view your saved cars and check for price changes.
-
-### Chat Notifications
-1. Ensure notifications are enabled in your phone settings for the AUTO.AE app.
-2. You will receive a "ping" whenever a seller or buyer replies.
+1. **Search**: Filter for "Porsche 911, 2022+, White".
+2. **Save**: Click "Save Search" (Bell icon).
+3. **Relax**: You will get a notification the moment one is listed.
 
 ## Visual example
 
-The "Favorites" and account sections are where you manage your saved interests.
-
 <div align="center">
 
-![AUTO.AE Favorites and Alerts](images/favorites_page.png)
+![Notification Settings](images/listing_contact_options.png)
 
-<p><em>Figure 1: AUTO.AE Favorites and Alerts</em></p>
+<p><em>Figure 1: Ensure notifications are enabled to receive instant updates.</em></p>
 
 </div>
 
 ## Important tips
 
-- **Be specific**: Don't just save a search for "BMW". Save "BMW X5 2022-2024" to avoid being spammed with irrelevant results.
-- **Check Spam**: If you are relying on email notifications, ensure `auto.ae` is whitelisted.
+- **Email Frequency**: You can adjust settings to "Instant", "Daily", or "Weekly" summaries.
 
 ## Common mistakes
 
-- **Disabling Push**: Turning off app notifications defeats the purpose of instant communication.
-- **Ignoring Price Drops**: If you favorite a specific car, you will often be notified if the seller lowers the price.
+- **Turning off Push**: If you sell a car, you need Push on to reply to buyers fast. Slow replies = Lost sales.
 
 ## Useful links
-
-- [Manage Favorites](https://auto.ae/favourite/)
-- [My Messages](https://auto.ae/chat/)
+- [Alerts Settings](https://auto.ae/alerts)
 
 ## Related pages
 
-- [[Platform – AUTO.AE Mobile Apps Overview|007-AUTO-AE-Mobile-Apps-Overview]]
 - [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
-- [[Buying – Negotiation Tips|017-Negotiation-Tips]]
 
 ## Next step
 

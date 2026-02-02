@@ -2,7 +2,7 @@
 
 ## Overview
 
-Negotiation is a standard part of the car buying culture in the UAE and GCC. The listed price is rarely the final selling price. Approaching the negotiation professionally can save you thousands of Dirhams while verifying the car's value.
+Negotiation is an art. In the UAE car market, it is expected, but there are rules.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,59 +17,47 @@ Negotiation is a standard part of the car buying culture in the UAE and GCC. The
 
 ## What this page covers
 
-- Researching fair market value
-- Etiquette for making offers
-- Closing the deal
+- When to negotiate
+- How much to offer
+- Respectful etiquette
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Asking Price** | The price listed on AUTO.AE. |
-| **Last Price** | The lowest price the seller is willing to accept (often asked too early by buyers). |
-| **Cash Buyer** | Offering immediate payment, which is a strong negotiation lever. |
+| **Lowballing** | Offering a disrespectfully low price (e.g., offering 30k for a 60k car). Blockable offense. |
+| **Cash Buyer** | Means you have funds ready, not waiting for a bank loan. Stronger negotiating power. |
 
 ## Step-by-step guide
 
-1. **Compare Listings**: Use the AUTO.AE search to find 3-4 similar cars (same year/model) to establish an average price.
-2. **Inspect First**: Never negotiate before seeing the car. Point out valid flaws (e.g., worn tires, scratches) during the inspection.
-3. **Start the Chat**: Use the quick reply buttons if available:
-   - *"Is the price negotiable?"*
-   - *"Is it still available for sale?"*
-   - *"Where can I see?"*
-4. **Make an Offer**: Start slightly below your target price, but be realistic.
-4. **Agree**: Once a price is agreed upon, move quickly to the deposit stage.
+1. **View First**: Never negotiate price before seeing the car.
+2. **Point out Flaws**: Use the inspection results as leverage ("It needs new tires, so remove 2000 AED").
+3. **Be Ready**: "I can pay 45,000 today".
 
 ## Visual example
 
-Use the price of similar cars in the search results to back up your offer.
-
 <div align="center">
 
-![AUTO.AE Quick Reply Chips](images/chat_negotiation_chips.png)
+![Chat Negotiation](images/vip_dealer_chat.png)
 
-<p><em>Figure 1: Quick Reply Chips (Blue Buttons) to start negotiation professionally</em></p>
+<p><em>Figure 1: Keep chat professional. Agree on a meeting before final price discussions.</em></p>
 
 </div>
 
 ## Important tips
 
-- **Be Polite**: Aggressive low-balling (offering 50% of the value) often leads to the seller blocking you.
-- **Use Flaws as Leverage**: "The car needs new tires, which cost 2000 AED. Can we deduct that from the price?"
+- **Silence**: Sometimes staying silent after an offer makes the seller drop the price to fill the gap.
 
 ## Common mistakes
 
-- **Negotiating over chat**: Sellers take you more seriously if you negotiate face-to-face.
-- **Ignoring "Fixed Price"**: If a listing says "Fixed Price" or "Non-negotiable", respect it.
+- **Negotiating over text**: It rarely works. Sellers know you aren't serious until you show up.
 
 ## Useful links
-
-- [Compare Prices](https://auto.ae/sale/car/all/)
+- [Valuation Tool](https://auto.ae/tools/valuation)
 
 ## Related pages
 
-- [[Buying – Inspection Checklist|018-Inspection-Checklist]]
-- [[Buying – Deposits and Payments|020-Deposits-and-Payments]]
-- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
+- [[Buying – Dealer vs Private Seller|022-Dealer-vs-Private-Seller]]
+- [[Buying – Closing the Deal|019-Closing-the-Deal]]
 
 ## Next step
 

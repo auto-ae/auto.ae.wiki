@@ -2,7 +2,7 @@
 
 ## Overview
 
-Once you find a car you like, the next step is to contact the seller. AUTO.AE facilitates direct communication without intermediaries, allowing you to ask questions, request more photos, or schedule a viewing immediately.
+Multiple ways to connect, designed for speed and convenience.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,57 +17,47 @@ Once you find a car you like, the next step is to contact the seller. AUTO.AE fa
 
 ## What this page covers
 
-- Communication methods (Call, Chat, WhatsApp)
-- Etiquette for contacting sellers
-- Safety precautions
+- Chat
+- Phone
+- WhatsApp
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **In-App Chat** | A built-in messenger that keeps your phone number private initially. |
-| **WhatsApp** | The most popular communication method in the UAE. Most sellers prefer this for sharing locations and photos. |
-| **Show Number** | Clicking this reveals the seller's registered mobile number. |
+| **In-App Chat** | Keeps your number private. Best for initial questions. |
+| **WhatsApp** | Direct connection, good for asking for location pin. |
 
 ## Step-by-step guide
 
-1. **Find the Buttons**: Look for the large "Call" or "Message" buttons on the listing page (usually bottom on mobile, right side on desktop).
-2. **Choose Method**:
-   - **Call**: Best for urgent inquiries or serious buyers.
-   - **WhatsApp**: Best for asking for the location pin or VIN number.
-   - **Chat**: Good for initial simple questions like "Is it available?".
-3. **Introduce Yourself**: "Hi, I saw your Toyota Camry on AUTO.AE. Is it still available?"
+1. **Button**: Click "Contact" on the listing.
+2. **Choose**: Select Call, Chat, or WhatsApp.
+3. **Login**: You must be logged in to reveal the number (anti-spam measure).
 
 ## Visual example
 
-Contact buttons are always prominent on the listing.
-
 <div align="center">
 
-![AUTO.AE Contact Options](images/listing_contact.png)
+![Contact Options](images/listing_contact_options.png)
 
-<p><em>Figure 1: AUTO.AE Contact Options (Call, WhatsApp, Chat, Callback)</em></p>
+<p><em>Figure 1: Choose your preferred method. Dealers often prefer WhatsApp.</em></p>
 
 </div>
 
 ## Important tips
 
-- **Be respectful**: Calling late at night (after 10 PM) is generally frowned upon.
-- **Verify identity**: If the seller refuses to meet and asks for a transfer, stop immediately.
+- **Be Polite**: "Last price?" as a first message is rude and often ignored.
 
 ## Common mistakes
 
-- **Asking "Last Price" immediately**: This is widely considered rude. Ask about the car's condition first.
-- **Not confirming location**: Confirm the car is actually in the country before chatting for hours.
+- **Calling late**: Don't call private sellers after 9-10 PM.
 
 ## Useful links
-
-- [Safety Tips](https://auto.ae/terms_of_use/)
+- [Register](https://auto.ae/register)
 
 ## Related pages
 
-- [[Safety – Payment Safety|074-Safety-for-Sellers]]
-- [[Buying – Inspection Checklist|018-Inspection-Checklist]]
 - [[Buying – Negotiation Tips|017-Negotiation-Tips]]
+- [[Safety – Safe Meetings|077-Safe-Meetings]]
 
 ## Next step
 

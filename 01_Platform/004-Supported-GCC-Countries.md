@@ -1,13 +1,14 @@
-# 🌍 Platform – Supported GCC Countries
+# 🏗️ Platform – Supported GCC Countries
 
 ## Overview
 
-AUTO.AE operates across the Gulf Cooperation Council (GCC) region. While based in UAE, we support cross-border trade.
+AUTO.AE supports the entire Gulf region (UAE, Saudi Arabia, Oman, Qatar, Bahrain, Kuwait). Your account works across all regions.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,36 +17,45 @@ AUTO.AE operates across the Gulf Cooperation Council (GCC) region. While based i
 
 ## What this page covers
 
-- UAE (Primary Market)
-- Saudi Arabia (KSA)
-- Oman, Qatar, Bahrain, Kuwait
+- Region settings
+- Cross-border searching
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **GCC Specs** | Cars built for the Gulf climate (GCC). Accepted in all member countries. |
-| **Export** | Selling a car from UAE to KSA (or vice versa). |
+| **Region** | The country setting that filters listings (e.g., "UAE"). |
+| **Export** | Listings marked for export can be bought from other countries. |
 
 ## Step-by-step guide
 
-1. **Select Country**: Change your region in the footer/header to see local cars.
-2. **Export**: Listings marked "Export" are usually in freezones and tax-free for export.
+1. **Tap Profile**: Go to user settings.
+2. **Select Country**: Choose your primary location.
+3. **Browse**: Listings will update to show local currency and cars.
+
+## Visual example
+
+<div align="center">
+
+![Country Selection](images/listing_map.png)
+
+<p><em>Figure 1: Map view helps locate cars in specific Emirates or Countries.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Customs**: Importing a car from UAE to KSA requires it to be <5 years old usually. Check local laws.
+- **Currency**: Changing region changes the display currency (AED -> SAR).
 
 ## Common mistakes
 
-- **Assuming rules are same**: Tinting laws, fines, and transfer rules differ by country.
+- **Wrong Number Prefix**: When registering in KSA, ensure you use +966.
 
 ## Useful links
-- [Change Region](https://auto.ae/select-country)
+- [Change Region](https://auto.ae/settings)
 
 ## Related pages
 
-- [[Platform – Languages and Localization|005-Languages-and-Localization]]
-- [[Guides – Importing Cars to UAE|090-Electric-Cars-Basics]]
+- [[Platform – Currencies and Price Display|006-Currencies-and-Price-Display]]
 
 ## Next step
 

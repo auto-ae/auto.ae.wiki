@@ -2,7 +2,7 @@
 
 ## Overview
 
-AUTO.AE provides multiple channels for support. Whether you are a user needing help with the app, or a business looking for partnership, the platform is accessible via chat, social media, and direct inquiry channels.
+We are here to help.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,67 +17,45 @@ AUTO.AE provides multiple channels for support. Whether you are a user needing h
 
 ## What this page covers
 
-- How to get help as a User
-- How to report issues
-- Business inquiries
+- Support Channels (Email, Chat, Phone)
+- Hours of operation
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **In-App Support** | The primary way to get help for technical issues or account problems. |
-| **Report Listing** | A specific function to flag scam listings or incorrect data directly on the ad. |
+| **Ticket** | A support request ID. |
+| **Knowledge Base** | This Wiki you are reading right now! |
 
 ## Step-by-step guide
 
-### For General Support
-1. **Check the FAQ**: Many questions are answered in the Help section.
-2. **Contact via Chat**: Use the profile menu or "Messages" section to find support options.
-3. **Social Media**: AUTO.AE is active on platforms like Instagram and Facebook, where they can sometimes assist with general queries.
-
-### Reporting a Bad Listing
-1. Open the suspicious listing.
-2. Click the "Report" or "Complain" button (usually a flag icon or text link).
-3. Select the reason (e.g., "Wrong Price", "Scam").
+1. **Self-Help**: Search this Wiki first. 90% of answers are here.
+2. **Chat**: Use the bubble in the bottom right corner (9am-6pm).
+3. **Email**: support@auto.ae (24/7).
 
 ## Visual example
 
-The "Report" feature allows users to flag issues directly to the moderation team.
-
 <div align="center">
 
-![AUTO.AE Report Listing Dialog](images/report_dialog.png)
+![Support Interface](images/report_dialog.png)
 
-<p><em>Figure 1: AUTO.AE Report Listing Dialog</em></p>
+<p><em>Figure 1: Use the help center or report tools to contact us.</em></p>
 
 </div>
 
 ## Important tips
 
-- **Select the right reason**:
-    - **Sold**: If the car is no longer available.
-    - **Unable to reach/contact**: If the seller never answers.
-    - **Scammers**: If the seller asks for a deposit before viewing.
-    - **Incorrect price/model**: For data accuracy.
-
-- **Be detailed**: When contacting support, provide your User ID or the URL of the listing you are asking about.
-- **Screenshots**: If you have a bug, take a screenshot to help the team solve it faster.
+- **Screenshots**: Always attach screenshots of the error or listing you are reporting.
 
 ## Common mistakes
 
-- **Contacting Support to [buy a car](https://auto.ae/sale/car/all/)**: Support staff cannot sell you the cars listed; you must contact the seller directly via the buttons on the listing.
-- **Sharing passwords**: Support will never ask for your password.
+- **Calling Dealer Support**: Private sellers have a separate support queue. Ensure you choose the right option.
 
 ## Useful links
-
-- [Terms of Use](https://auto.ae/terms_of_use/)
-- [Privacy Policy](https://auto.ae/privacy-policy/)
-- [Instagram](https://www.instagram.com/auto.ae_official/) (example)
+- [Contact Us](https://auto.ae/contact)
 
 ## Related pages
 
-- [[Safety – Reporting Fraud|077-Reporting-Suspicious-Activity]]
-- [[Platform – What is AUTO.AE|001_What-is-AUTO-AE]]
-- [[Showrooms – Finding Dealers|046-Finding-Dealers]]
+- [[Guides – General FAQ|093-General-FAQ]]
 
 ## Next step
 

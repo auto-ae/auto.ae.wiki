@@ -1,8 +1,8 @@
-# Platform – AUTO.AE Marketplace ℹ️ Overview
+# 🏗️ Platform – Marketplace Overview
 
 ## Overview
 
-The AUTO.AE Marketplace is a hybrid ecosystem that combines the inventory of professional car dealerships ("[Showrooms](https://auto.ae/showrooms/all/)") with listings from private individual sellers. This structure ensures users have access to the widest possible range of vehicles, from certified pre-owned dealer cars to direct-from-owner bargains.
+The marketplace is split into three main verticals: Selling, Renting, and Number Plates.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -13,96 +13,55 @@ The AUTO.AE Marketplace is a hybrid ecosystem that combines the inventory of pro
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|004-Supported-Countries]]
+- [[Next step|004-Supported-GCC-Countries]]
 
 ## What this page covers
 
-- The difference between Dealer and Private listings
-- How [Showrooms](https://auto.ae/showrooms/all/) operate on the platform
-- Trust markers for marketplace participants
+- Cars for Sale (New & Used)
+- Rental Market
+- VIP Plates
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Private Seller** | An individual selling their personal car. Usually offers a lower price but no warranty. |
-| **Dealer (Showroom)** | A registered business. Often provides additional services like finance, insurance, and warranty. |
-| **Unified Account** | You can use one login to buy, sell, and rent across the entire marketplace. |
-| **Transaction Styles** | The flexibility to buy for Cash, Finance, or Rent. |
+| **Listings** | Advertisements posted by users. |
+| **Dealers** | Professional companies selling cars. |
 
 ## Step-by-step guide
 
-### Identifying Seller Type
-1. **Browse Listings**: Open any car listing.
-2. **Check the Profile**: Look at the seller's name.
-    - If it is a person's name (e.g., "Ahmed"), it is likely a Private Seller. You can click their name to see all their listings.
-    - If it has a logo and label (e.g., "Showroom"), it is a professional dealer.
-3. **Visit Showroom Page**: Click on the specific Showroom tab to see their full inventory map.
+1. **Select Tab**: On the home screen, toggle between "Used Cars", "Rent", or "Plates".
+2. **Browse**: Each section has its own specific filters (e.g., Daily/Monthly for rent).
+3. **Switch Region**: Change the country setting if you want to see cars in Saudi Arabia or Oman.
 
 ## Visual example
 
-Here is how to distinguish between a Private Seller and a Showroom.
-
 <div align="center">
 
-![AUTO.AE Private Seller Profile](images/profile_private_seller.png)
-<p><em>Figure 1: Private Seller Profile (Ahmad Kattan) - Simple list of ads</em></p>
+![Platform Overview](images/header_new.png)
 
-![AUTO.AE Showroom Profile](images/profile_showroom.png)
-<p><em>Figure 2: Showroom Profile (Pupil of Fate) - Includes Map, Hours, and Branding</em></p>
+<p><em>Figure 1: The top navigation bar lets you switch between different marketplaces easily.</em></p>
 
 </div>
 
-## 1. The Sales Marketplace
-
-- **Price Range**: From budget cars (1,000 AED) to hypercars (35,000,000+ AED).
-- **Participants**: Private Sellers and Registered [Showrooms](https://auto.ae/showrooms/all/).
-- **Key Features**:
-  - Direct Chat / WhatsApp.
-  - "My Ads" dashboard for managing listings.
-- **Notable [Showrooms](https://auto.ae/showrooms/all/)**: PUPIL OF FATE MOTORS.
-
-## 2. The Rental Marketplace
-
-- **Core Metric**: Daily Rate (Primary filter). Note: Monthly filters are not available, but long-term deals exist.
-- **Participants**: Rental Dealers.
-- **Key Features**:
-  - Clear Deposit requirements.
-  - Broad range: From Economy (60 AED/day) to Luxury (3000+ AED/day).
-
-## 3. The Car Plates Marketplace
-
-- **Product**: You are buying the *Ownership Right* to the number, not just the physical metallic plate.
-- **Key Features**:
-  - Filter by Code and Digit Count.
-  - Direct transfer at RTA.
-
 ## Important tips
 
-- **Compare pricing**: Dealers might be priced higher due to overhead and value-add services (polishing, warranty).
-- **Check reviews**: Users can leave reviews for [Showrooms](https://auto.ae/showrooms/all/) directly on the platform. Check the star rating before visiting.
-- **Chats**: Messages are organized by individual chats with sellers.
-- **[[Currencies|006-Currencies-and-Price-Display]]**: Sellers can create listings in SAR, OMR, or AED. The system handles display conversion.
+- **Cross-Shopping**: You can't compare a specific Rental car with a For Sale car directly; they are different databases.
 
 ## Common mistakes
 
-- **Expecting warranty from everyone**: Private sellers sell "as is". Only dealers typically offer warranties.
-- **Ignoring location**: Verify if the car is physically in the UAE.
+- **Searching for rentals in "Used Cars"**: Ensure you are in the correct tab.
 
 ## Useful links
-
-- [All Showrooms](https://auto.ae/showrooms/all/)
-- [Private Listings](https://auto.ae/sale/car/all/)
-- [Safety Guide](https://auto.ae/terms_of_use/)
+- [Marketplace](https://auto.ae)
 
 ## Related pages
 
-- [[Showrooms – Finding Dealers|046-Finding-Dealers]]
+- [[Platform – Supported GCC Countries|004-Supported-GCC-Countries]]
 - [[Buying – Dealer vs Private Seller|022-Dealer-vs-Private-Seller]]
-- [[Platform – Supported Countries|004-Supported-Countries]]
 
 ## Next step
 
-- [[Platform – Supported Countries|004-Supported-Countries]]
+- [[Platform – Supported GCC Countries|004-Supported-GCC-Countries]]
 
 ## Last updated
 

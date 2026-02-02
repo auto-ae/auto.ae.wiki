@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Vehicle Identification Number (VIN) is the car's fingerprint. Checking the VIN history is the single most important step in avoiding cars with hidden accidents, flood damage, or odometer fraud.
+The VIN is the car's fingerprint. It reveals the truth.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -18,57 +18,46 @@ The Vehicle Identification Number (VIN) is the car's fingerprint. Checking the V
 ## What this page covers
 
 - Where to find the VIN
-- How to check GCC vs. US specs history
-- Identifying "Salvage" cars
+- What a history report shows
+- US vs GCC history
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Chassis Number** | Another name for VIN. |
-| **Salvage Title** | A car that was declared a total loss (usually in the US/Canada) and imported to be repaired cheaply. |
-| **MOI Check** | Ministry of Interior accident check (for UAE history). |
+| **VIN** | Vehicle Identification Number (17 characters). |
+| **Chassis Number** | Same as VIN. |
 
 ## Step-by-step guide
 
-1. **Request VIN**: The VIN is not shown publicly on the listing. Use the **Chat** or **WhatsApp** button to ask the seller for it.
-2. **Physical Check**: Compare it with the VIN on the dashboard or driver's door sticker.
-3. **Run a Report (External)**:
-   - Copy the VIN.
-   - For **US Specs**: Visit Carfax or similar global services manually.
-   - For **UAE Specs**: Visit the EVG or MOI website to check for local accidents.
-   - *Note: There is no direct "Buy History" button on the site; you must use the VIN on these external portals.*
+1. **Locate VIN**: Bottom of windshield or driver door jamb.
+2. **Decode**: Use AUTO.AE VIN decoder or external sites like Carfax (for US cars).
+3. **Verify**: Ensure the VIN on the car matches the Mulkiya (registration card).
 
 ## Visual example
 
-The VIN is generally **hidden** from the public listing for privacy. You must contact the seller.
-
 <div align="center">
 
-![AUTO.AE Contact Buttons](images/listing_contact.png)
+![VIN Location](images/sell_step1_vin.png)
 
-<p><em>Figure 1: Use Contact Buttons to Request VIN</em></p>
+<p><em>Figure 1: The VIN is essential for checking history. Sellers enter it here.</em></p>
 
 </div>
 
 ## Important tips
 
-- **Google the VIN**: Sometimes simply searching the VIN on Google Images reveals photos of the car in a wrecked state at a salvage auction.
-- **Free Checks**: Some government portals offering basic accident history are free.
+- **MOI Check**: You can check accident history in UAE using the Ministry of Interior app with the VIN.
 
 ## Common mistakes
 
-- **Buying imported cars without history**: A "clean" looking US-spec car usually has a hidden past.
-- **Accepting a printed report**: Sellers might show a fake or old report. Buy your own.
+- **13-digit VINs**: Older Japanese cars (pre-1980) have short VINs. This is normal, but harder to track online.
 
 ## Useful links
-- [Official Website](https://auto.ae)
-- [EVG (UAE Accident Check)](https://evg.ae) (External Resource)
+- [MOI Open Data](https://moi.gov.ae)
 
 ## Related pages
 
-- [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
 - [[Buying – Inspection Checklist|018-Inspection-Checklist]]
-- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
+- [[Safety – Document Checks|079-Document-Checks]]
 
 ## Next step
 

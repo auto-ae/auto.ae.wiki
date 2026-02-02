@@ -2,7 +2,7 @@
 
 ## Overview
 
-Understanding rental insurance is crucial to avoiding huge bills in case of an accident. While basic insurance is mandatory in the UAE, it often comes with a high "excess" fee.
+Know your liability before you crash.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,61 +17,46 @@ Understanding rental insurance is crucial to avoiding huge bills in case of an a
 
 ## What this page covers
 
-- Basic vs Full Insurance (CDW)
-- What to do in an accident
-- The "Excess" fee explained
+- Basic vs Full Insurance
+- CDW explained
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Basic Insurance** | Covers damage to third parties and the car, but you must pay an "Excess" (e.g., 1500 AED) if the accident is your fault or "unknown" (hit and run). |
-| **CDW (Collision Damage Waiver)** | An optional extra you pay per day to reduce the Excess to zero. |
-| **Police Report** | A mandatory document for ANY accident in the UAE. Insurance pays nothing without it. |
+| **Basic Insurance** | You pay an "Excess" (e.g., 2000 AED) if you cause an accident. |
+| **CDW** | Collision Damage Waiver. You pay 0 even if it's your fault. |
 
 ## Step-by-step guide
 
-1. **Check the Listing**: Look for "Insurance Included" or ask for CDW prices.
-2. **In case of Accident**: Do NOT move the car if it's a major crash. Call 999.
-3. **Green Slip**: If you are not at fault, you get a green report. You pay nothing.
-4. **Red Slip**: If you are at fault, you pay the Excess fee (unless you bought CDW).
+1. **Ask**: "Is CDW included?"
+2. **Police Report**: You ALWAYS need a police report (green or red) for any damage scratch.
+3. **Pay**: If basic insurance, you pay the excess fee.
 
 ## Visual example
 
-Terms regarding insurance are often detailed in the description.
-
 <div align="center">
 
-<div align="center">
+![Insurance Terms](images/rental_deposit_conditions.png)
 
-![AUTO.AE Booking & Deposit](images/rental_booking_deposit.png)
-<p><em>Figure 1: Booking Block showing Security Deposit amount</em></p>
-
-![AUTO.AE Rental Conditions](images/rental_conditions.png)
-<p><em>Figure 2: Rental Conditions (Age, Docs, Payment Methods)</em></p>
-
-</div>
+<p><em>Figure 1: Check the 'Excess Claim' amount. This is your risk exposure.</em></p>
 
 </div>
 
 ## Important tips
 
-- **Always get a Police Report**: Even if you scratch the car against a wall in a parking lot, you need a police report (often done via the Dubai Police App) to fix it.
-- **Off-road use**: Rental insurance almost NEVER covers off-road driving (dune bashing).
+- **Green Paper**: Police report where you are NOT at fault. You pay nothing.
+- **Red Paper**: Police report where you ARE at fault. You pay Excess.
 
 ## Common mistakes
 
-- **Skipping CDW on luxury cars**: A small scratch on a Ferrari can cost more than the rental fee. CDW is worth it for high-end cars.
-- **Thinking "Full Insurance" covers everything**: It usually doesn't cover tires, rims, or glass.
+- **Scratching the car and returning it**: You will be charged heavily. Call the police for a report even for scratches.
 
 ## Useful links
-
-- [Safe Drivers Guide](https://auto.ae/terms_of_use/)
+- [Dubai Police App](https://dubaipolice.gov.ae)
 
 ## Related pages
 
-- [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
-- [[Safety – Emergency Contacts|074-Safety-for-Sellers]]
-- [[Renting – Common Rental Mistakes|033-Common-Rental-Mistakes]]
+- [[Renting – Accidents and Claims|033-Accidents-and-Claims]]
 
 ## Next step
 

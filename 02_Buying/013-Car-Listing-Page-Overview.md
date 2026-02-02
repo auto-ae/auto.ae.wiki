@@ -1,8 +1,8 @@
-# Buying – Car Listing Page ℹ️ Overview
+# 🛒 Buying – Car Listing Page Overview
 
 ## Overview
 
-The listing page contains all the critical information about a specific car. It is designed to give you a complete picture of the vehicle's condition, specifications, and history before you even contact the seller.
+Decoding the listing page helps you spot features and flaws quickly.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,67 +17,47 @@ The listing page contains all the critical information about a specific car. It 
 
 ## What this page covers
 
-- Breakdown of the listing interface
-- Price History and [[Currencies|006-Currencies-and-Price-Display]] display
-- Seller notes and description
+- Specs Table
+- Description
+- Seller Info
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Specs Breakdown** | A table showing Engine, Transmission, Color, and Trim. |
-| **VIN (Vehicle Identification Number)** | HIDDEN on listing. Ask seller. A 17-character unique code used to check the car's history. |
-| **Price History** | A green arrow or indicator showing if the price has dropped (e.g., `- 2,000 AED`). |
-| Contact Buttons | Direct options to **Call Now**, **WhatsApp**, or Request a **Callback**. |
-| Location Map | A map view showing the showroom location (e.g., "Alo Cars"). |
+| **Verified Badge** | Seller identity confirmed. |
+| **Trust Score** | Rating based on previous user feedback. |
 
 ## Step-by-step guide
 
-1. Title: Check the exact Year, Make, Model, and Trim (e.g., "Toyota Land Cruiser GXR 2022").
-2. Photos: Scroll through the gallery. Look for interior shots and dashboard photos.
-3. Details:
-   - Check **GCC Specs** vs **Import**.
-   - Verify **Mileage** (in km) and look for the Crown Icon (indicating a promoted or premium listing).
-   - *Note*: Some high-end cars might show "Ask For Price" instead of a number. Click it to query the seller.
-4. Tools: Use the **"Add to comparison"** button to compare specs with other cars.
-5. Financials: Check the **Price History** arrow or Loan Calculator.
-5. Description: Read the seller's text for details on modifications, accidents, or service history.
+1. **Photos**: Scroll through the gallery first.
+2. **Specs**: Check the key specs (Mileage, Year, Cylinders).
+3. **Read**: Don't skip the description text.
 
 ## Visual example
 
-Every listing follows a standard layout for easy reading.
-
 <div align="center">
 
-![AUTO.AE Specifications & Ownership](images/listing_specs.png)
-<p><em>Figure 1: Specifications & Ownership (Key data: Year, Specs, Mileage)</em></p>
+![Listing Page Layout](images/listing_page.png)
 
-![AUTO.AE Features & Chat](images/listing_features.png)
-<p><em>Figure 2: Individual Features & Chat Prompts</em></p>
-
-![AUTO.AE Location Map](images/listing_map.png)
-<p><em>Figure 3: Seller Location & Similar Cars</em></p>
+<p><em>Figure 1: The listing page contains all critical info: Photos, Price, Specs, and Contact.</em></p>
 
 </div>
 
 ## Important tips
 
-- **Look for the VIN**: If the VIN is hidden, ask the seller for it immediately.
-- **Date Posted**: Check when the ad was posted. Old ads (e.g., >3 months) might mean the car has issues or is overpriced.
+- **Map**: Use the map view to see if the car location is convenient for you.
 
 ## Common mistakes
 
-- **Skipping the description**: Photos don't tell the whole story. The seller might mention "Needs gearbox repair" in the text.
-- **Assuming "Full Option"**: Verify the buttons in the photos (e.g., Sunroof, Leather) match the "Full Option" claim.
+- **Asking what is written**: Don't call and ask "Is it automatic?" if the specs clearly say "Automatic".
 
 ## Useful links
-
-- [Sample Toyota Listings](https://auto.ae/sale/car/toyota/)
+- [Listings](https://auto.ae/sale)
 
 ## Related pages
 
 - [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
 - [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
-- [[Listing – Photo Guidelines|013-Car-Listing-Page-Overview]]
 
 ## Next step
 

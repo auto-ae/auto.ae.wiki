@@ -1,13 +1,14 @@
-# 📱 Platform – AUTO.AE Mobile Apps Overview
+# 🏗️ Platform – AUTO.AE Mobile Apps Overview
 
 ## Overview
 
-The AUTO.AE experience is optimized for mobile. Download our App for iOS and Android.
+The App is the best way to experience AUTO.AE with features not available on the web.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
@@ -16,37 +17,46 @@ The AUTO.AE experience is optimized for mobile. Download our App for iOS and And
 
 ## What this page covers
 
-- iOS & Android Features
-- Push Notifications
-- Camera Integration
+- iOS (iPhone)
+- Android (Samsung/Pixel)
+- Huawei (AppGallery)
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Push Notification** | Instant alert on your phone when a car matching your search is listed. |
-| **Native App** | Fast, smooth experience built specifically for your phone. |
+| **Native App** | Fast, responsive, and works with device features like Camera and GPS. |
+| **Push Notifications** | Instant alerts when a seller replies. |
 
 ## Step-by-step guide
 
-1. **Download**: Search "AUTO.AE" in App Store or Play Store.
-2. **Login**: Syncs with your website account.
-3. **Enable Location**: To find cars near you.
+1. **Download**: Search "AUTO.AE" in your store.
+2. **Login**: Use the same phone number as the website.
+3. **Sync**: Your favorites and chats sync automatically.
+
+## Visual example
+
+<div align="center">
+
+![Mobile App Icons](images/header_new.png)
+
+<p><em>Figure 1: Available on all major app stores.</em></p>
+
+</div>
 
 ## Important tips
 
-- **Uploads**: Selling is easier on the App. Take photos and upload directly from your camera roll.
+- **Stories**: The App features "Stories" (vertical videos) for featured cars, similar to Instagram.
 
 ## Common mistakes
 
-- **Using mobile browser**: The App is 3x faster than the mobile website.
+- **Using old versions**: Update the app regularly to get new features and bug fixes.
 
 ## Useful links
-- [Download App](https://auto.ae/app)
+- [Download](https://auto.ae/download)
 
 ## Related pages
 
 - [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
-- [[Platform – Notifications and Alerts|009-Notifications-and-Alerts]]
 
 ## Next step
 

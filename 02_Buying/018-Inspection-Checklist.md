@@ -2,7 +2,7 @@
 
 ## Overview
 
-A thorough inspection is the only way to ensure you are buying a reliable vehicle. This checklist covers the essential visual and functional checks you should perform when meeting the seller, even before taking the car for a professional test.
+A guide for your walk-around inspection.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,62 +17,47 @@ A thorough inspection is the only way to ensure you are buying a reliable vehicl
 
 ## What this page covers
 
-- Exterior and Bodywork
-- Interior and Electronics
-- Engine Bay basics
+- Exterior (Paint, Tires)
+- Interior (Wear, Odors)
+- Engine Bay (Leaks)
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Panel Gaps** | The space between body panels (e.g., hood and fender). Uneven gaps suggest an accident repair. |
-| **Fluid Leaks** | Oil or water spots under the car or in the engine bay. |
-| **Cold Start** | Starting the engine when it hasn't been running recently, which reveals issues masked by a warm engine. |
+| **Panel Gaps** | The space between door and fender. Uneven gaps = Accident history. |
+| **Overspray** | Paint on rubber seals. clear sign of repainting. |
 
 ## Step-by-step guide
 
-### 1. Exterior
-- Walk around the car. Look for mismatching paint shades.
-- Check tires for uneven wear (sign of alignment issues).
-
-### 2. Interior
-- Test every button: Windows, AC, Radio, Sunroof.
-- Check the dashboard for warning lights (Check Engine, ABS).
-
-### 3. Under the Hood
-- Look for oil leaks around the engine block.
-- Check the color of the oil (should not be milky/creamy).
+1. **Tires**: Check date code (4 digits: Week/Year). If older than 3 years, they need replacing (2000+ AED cost).
+2. **Oil Cap**: Look for "milky" oil foam (Head gasket failure).
+3. **Smoke**: Ask seller to start the car while you stand behind. Blue smoke = Oil burning.
 
 ## Visual example
 
-Review the photos in the listing first to spot obvious damage before driving to inspect.
-
 <div align="center">
 
-![AUTO.AE Listing Photos](images/listing_gallery_view.png)
+![Listing Specs Main](images/listing_specs_main.png)
 
-<p><em>Figure 1: Review all photos (Exterior, Interior) before meeting</em></p>
+<p><em>Figure 1: Verify the specs match what you see (e.g., does it actually have the Sunroof listed?).</em></p>
 
 </div>
 
 ## Important tips
 
-- **Bring a Friend**: A second pair of eyes often spots things you miss.
-- **Meet in Daylight**: Never inspect a car in the dark or rain; it hides scratches and dents.
+- **Bring a Flashlight**: Even in daylight, you need light to see leaks under the engine.
 
 ## Common mistakes
 
-- **Forgetting the AC**: In the GCC, a weak AC is a dealbreaker. optimal testing requires letting it run for 10 minutes.
-- **Believing "It just needs gas"**: If the AC is not cold, assume the compressor is broken, not just "low gas".
+- **Ignoring AC**: In UAE, a weak AC is a dealbreaker. Test it on MAX Cold.
 
 ## Useful links
-
-- [Car Listings](https://auto.ae/sale/car/all/)
+- [Inspection Partners](https://auto.ae/services)
 
 ## Related pages
 
 - [[Buying – Test Drive Checklist|019-Test-Drive-Checklist]]
-- [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
-- [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
+- [[Safety – Red Flags|080-Red-Flags]]
 
 ## Next step
 

@@ -2,7 +2,7 @@
 
 ## Overview
 
-Even experienced car buyers can make mistakes. The GCC market has specific nuances (imports, odometer fraud) that catch many buyers off guard. This page summarizes the most frequent errors so you can avoid them.
+Learn from the errors of others.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,53 +17,46 @@ Even experienced car buyers can make mistakes. The GCC market has specific nuanc
 
 ## What this page covers
 
-- Research failures
-- Inspection oversights
-- Financial errors
+- Emotional Buying
+- Skipping Checks
+- Ignoring Resale
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Impulse Buying** | Buying a car on the spot because it "looks nice" without checking history. |
-| **US Specs Fraud** | Believing a cheap US import has "no accidents" without checking the VIN. |
+| **Impulse Buy** | Buying on the spot without research. |
+| **Lemon** | A car with hidden, unfixable defects. |
 
 ## Step-by-step guide
 
-1. **Don't rush**: If a deal seems too good to be true (e.g., 30% below market price), it is a scam or a damaged car.
-2. **Don't ignore the warning lights**: A "little light" on the dashboard can cost 5000 AED to fix.
-3. **Don't buy without RTA Pass**: Ensure the car passes the official RTA testing before paying.
+1. **Sleep on it**: Never buy on the first visit. Give yourself 24 hours to think.
+2. **Check Insurance**: Call insurance *before* buying. Some sports cars are uninsurable for young drivers.
+3. **Total Cost**: Factor in registration, insurance, and immediate tires/service.
 
 ## Visual example
 
-Use the search filters to check if the price is realistic compared to other similar cars.
-
 <div align="center">
 
-![AUTO.AE Search Filters](images/search_results_filtered.png)
+![Price vs Value](images/listing_price_fixed.png)
 
-<p><em>Figure 1: AUTO.AE Search Filters (Use filters to spot price anomalies)</em></p>
+<p><em>Figure 1: Don't just look at the price. Consider the condition and history.</em></p>
 
 </div>
 
 ## Important tips
 
-- **Check the seller**: If a "private" seller has 10 other cars listed, they are likely an unlicensed trader.
-- **Read the contract**: If buying from a dealer, read the small print about warranty and admin fees.
+- **Walk Away**: If the seller is rude or pushing too hard, just leave. There are thousands of other cars.
 
 ## Common mistakes
 
-- **Falling for the "Doctor Owned" story**: Buy the car, not the story.
-- **Forgetting VAT**: Remember that dealer prices usually exclude 5% VAT.
+- **Buying for the Weekend**: Buying a convertible in May when summer is starting.
 
 ## Useful links
-
-- [Search Cars](https://auto.ae/sale/car/all/)
+- [Buying Guide](https://auto.ae/buying)
 
 ## Related pages
 
-- [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
-- [[Safety – Common Scams|021-Common-Buyer-Mistakes]]
-- [[Buying – Dealer vs Private Seller|022-Dealer-vs-Private-Seller]]
+- [[Safety – Red Flags|080-Red-Flags]]
 
 ## Next step
 
