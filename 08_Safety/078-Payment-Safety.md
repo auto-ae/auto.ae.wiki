@@ -26,10 +26,11 @@ The transaction is the most critical moment. Ensure your money is safe until own
 | :--- | :--- |
 | **Manager's Cheque** | A cheque guaranteed by the bank. Safest method for large amounts. |
 | **Escrow** | A neutral third-party holding funds. AUTO.AE currently does not offer native escrow. |
+| **Crypto** | Some sellers accept cryptocurrency. Ensure the transfer is confirmed *before* signing transfer papers. |
 
 ## Step-by-step guide
 
-1. **Agree**: Agree on price and method (Cash/Cheque) beforehand.
+1. **Agree**: Agree on price and method (Cash/Card/Crypto) beforehand. **Note: There is NO in-app payment system.**
 2. **RTA**: Go to the RTA/Tasjeel center.
 3. **Pay**: Hand over the payment **ONLY** when the RTA officer asks the seller to sign the transfer papers.
 

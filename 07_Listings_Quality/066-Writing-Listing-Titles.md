@@ -2,7 +2,7 @@
 
 ## Overview
 
-On AUTO.AE, titles are often auto-generated from the VIN to ensure accuracy (e.g., "Toyota Land Cruiser 2022"). However, manual adjustments for trims are key.
+5. On AUTO.AE, titles are **auto-generated** from the VIN or selected model. You cannot manually write a catchy title like "Cheap Camry in Dubai".
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -29,9 +29,9 @@ On AUTO.AE, titles are often auto-generated from the VIN to ensure accuracy (e.g
 
 ## Step-by-step guide
 
-1. **Enter VIN**: Access the "Sell" form and type the VIN.
-2. **Verify Title**: The system will suggest "Toyota Land Cruiser".
-3. **Select Trim**: Manually select "Grand Touring" or the correct sub-model if the VIN decoder returns a generic "Station Wagon".
+1. **Enter VIN**: If you enter a VIN, the system looks up the exact Make/Model/Year and locks the Title.
+2. **Skip VIN**: If you skip the VIN step, you must manually select Make, Model, and Year from the dropdowns. The title will be generated from these selections.
+3. **Trim**: You may need to select the specific Trim (e.g., GXR) to complete the title.
 
 ## Visual example
 

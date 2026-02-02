@@ -30,9 +30,9 @@ No, we strictly list factory specifications standard from the manufacturer.
 
 <div align="center">
 
-![Catalog Overall Page View](images/catalog_view_example.png)
+![Report Dialog](images/report_dialog.png)
 
-<p><em>Figure 1: The Catalog is a research tool, not a marketplace listing.</em></p>
+<p><em>Figure 1: Can't find an answer? Use the 'Report' function if you spot an error in the catalog.</em></p>
 
 </div>
 

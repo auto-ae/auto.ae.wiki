@@ -2,7 +2,7 @@
 
 ## Overview
 
-Some fields are required to prevent spam and ensure quality. You cannot publish a listing without them.
+While you technically can skip some fields, incomplete listings are highly likely to be **rejected** by our moderation team.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)

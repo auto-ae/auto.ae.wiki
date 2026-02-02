@@ -25,7 +25,7 @@ Great photos sell cars. Listings with 10+ high-quality photos get 3x more views 
 | Term | Definition |
 | :--- | :--- |
 | **Hero Image** | The first photo in your gallery. This is what users see in search results. Make it your best shot (usually front 3/4 angle). |
-| **Gallery** | The full collection of photos (up to 20). |
+| **Gallery** | The full collection of photos (up to 40). |
 
 ## Step-by-step guide
 
@@ -37,7 +37,7 @@ Great photos sell cars. Listings with 10+ high-quality photos get 3x more views 
 
 <div align="center">
 
-![Photo Upload Step](images/sell_step4_photos_features.png)
+![Photo Upload Limit 40](images/listing_photo_limit.png)
 
 <p><em>Figure 1: Upload a variety of angles. The system will guide you on the recommended shots.</em></p>
 

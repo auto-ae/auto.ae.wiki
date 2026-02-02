@@ -30,7 +30,7 @@ Need to lower the price or add a new photo? You can edit your live listing at an
 ## Step-by-step guide
 
 1. **Dashboard**: Go to "My Ads".
-2. **Edit**: Select the pencil icon on the card.
+2. **Edit**: Select the pencil icon. You can update the **Price** and **Currency** (AED/USD/EUR) anytime.
 3. **Save**: Make your changes and hit "Update".
 
 ## Visual example

@@ -25,7 +25,7 @@ Avoid these mistakes to prevent your listing from being rejected or ignored.
 | Term | Definition |
 | :--- | :--- |
 | **Duplicate** | Posting the same car twice to get more views. This is banned. |
-| **Watermarks** | Logos or text overlays on your photos (e.g., phone numbers). Not allowed. |
+| **Watermarks** | Professional dealer logos are **allowed**. However, messy text overlays that obscure the car are discouraged. |
 
 ## Step-by-step guide
 

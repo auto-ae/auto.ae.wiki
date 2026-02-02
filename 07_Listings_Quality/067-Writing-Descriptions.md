@@ -45,7 +45,7 @@ The description is your chance to tell the car's story. Buyers want to know hist
 
 ## Important tips
 
-- **Language**: Write in English. You can add Arabic below, but English is the universal language of the UAE car market.
+- **Language & Length**: You have up to **5000 characters**. English and Arabic are both supported and welcomed.
 
 ## Common mistakes
 
