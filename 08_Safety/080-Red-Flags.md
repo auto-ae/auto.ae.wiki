@@ -19,12 +19,11 @@ Learn to spot the warning signs before you even make contact.
 
 - Pricing anomalies
 - Communication style
-- Photo inconsistencies
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Sense of Urgency** | Scammers often say "I am leaving the country tomorrow, buy now!". |
+| **Direct Contact** | The phone numbers listed are **real**. We do not use call masking. You are speaking directly to the dealer. |
 | **Stock Photos** | Using glossy marketing photos instead of real camera shots. |
 
 ## Step-by-step guide

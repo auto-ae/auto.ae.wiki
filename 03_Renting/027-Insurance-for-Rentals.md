@@ -18,11 +18,11 @@ Know your liability before you crash.
 ## What this page covers
 
 - Basic vs Full Insurance
-- CDW explained
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
+| **Seller Provided** | The specific insurance type (Basic/Full) is selected by the seller when creating the listing. Check the "Insurance" tag on the ad. |
 | **Basic Insurance** | You pay an "Excess" (e.g., 2000 AED) if you cause an accident. |
 | **CDW** | Collision Damage Waiver. You pay 0 even if it's your fault. |
 

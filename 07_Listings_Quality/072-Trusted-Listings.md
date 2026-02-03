@@ -2,7 +2,7 @@
 
 ## Overview
 
-The "Trusted" badge helps buyers filter out spam and irrelevant ads. Learn how to earn it.
+Trust is earned through good service. Buyers rely on your ratings and reviews to decide if you are safe to deal with.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -25,7 +25,7 @@ The "Trusted" badge helps buyers filter out spam and irrelevant ads. Learn how t
 | Term | Definition |
 | :--- | :--- |
 | **Verified User** | Someone who has linked their UAE Pass or verified phone number. |
-| **Trusted Badge** | A prominent icon on the listing derived from user history and listing completeness. |
+| **Trust** | Trust on AUTO.AE is built on **Reviews**. There is no specific "Badge". Always check the seller's star rating. |
 
 ## Step-by-step guide
 
@@ -39,7 +39,7 @@ The "Trusted" badge helps buyers filter out spam and irrelevant ads. Learn how t
 
 ![Verified Showroom/Dealer Listing](images/listing_showroom_dealer.png)
 
-<p><em>Figure 1: Verified accounts display a badge, increasing buyer confidence.</em></p>
+<p><em>Figure 1: Always check the Star Rating and read comments before trusting a seller.</em></p>
 
 </div>
 

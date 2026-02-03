@@ -24,6 +24,7 @@ Understanding the blocked amount on your card.
 | Term | Definition |
 | :--- | :--- |
 | **Pre-authorization** | Blocking funds without charging. Released automatically. |
+| **Refund Period** | Defined by the dealer in the listing (e.g., 21 days). Varies by showroom and car. |
 | **Charge** | Taking the money. Requires a refund transaction to return. |
 
 ## Step-by-step guide

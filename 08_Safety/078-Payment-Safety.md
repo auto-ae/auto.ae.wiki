@@ -50,7 +50,7 @@ The transaction is the most critical moment. Ensure your money is safe until own
 
 ## Common mistakes
 
-- **Paying Deposit**: "Pay 500 AED to hold the car". This is the #1 scam. Only pay deposit if you have a written receipt and have seen the car/seller ID.
+- **Paying Blindly**: Paying a deposit is acceptable **IF** you have verified the seller. Check their reviews, ask for a video walk-around in the chat, and ensure they are reputable. If they have 0 reviews and refuse to video chat, do not pay.
 
 ## Useful links
 - [RTA Payment Guide](https://www.rta.ae)

@@ -2,7 +2,8 @@
 
 ## Overview
 
-The rental contract protects both you and the company. In the UAE, it is a legally binding document linked to the RTA system.
+The rentalThe rental contract is strictly between you and the rental company. **AUTO.AE does not provide contract templates and is not a party to the agreement.**
+ UAE, it is a legally binding document linked to the RTA system.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)

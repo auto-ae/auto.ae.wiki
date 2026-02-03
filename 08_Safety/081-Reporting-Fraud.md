@@ -25,7 +25,8 @@ Taking action helps protect the entire community. Reporting is anonymous and eff
 | Term | Definition |
 | :--- | :--- |
 | **Moderation Queue** | Where reports go. Reviewed by human agents. |
-| **Ban** | If fraud is confirmed, the user and device are permanently banned. |
+| **Anonymity** | The user you report **will not know** who reported them or that they were reported (until banned). |
+| **Blocking** | You can "Block" a user to stop all chat communication. |
 
 ## Step-by-step guide
 

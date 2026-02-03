@@ -29,8 +29,8 @@
 
 ## Step-by-step guide
 
-1. **Enter VIN**: If you enter a VIN, the system looks up the exact Make/Model/Year and locks the Title.
-2. **Skip VIN**: If you skip the VIN step, you must manually select Make, Model, and Year from the dropdowns. The title will be generated from these selections.
+1. **Enter VIN**: This auto-fills the specs.
+2. **Edit Anything**: Before you hit "Publish", you can edit any field (Model, Year, Trim) if the auto-filled info is incorrect.
 3. **Trim**: You may need to select the specific Trim (e.g., GXR) to complete the title.
 
 ## Visual example
