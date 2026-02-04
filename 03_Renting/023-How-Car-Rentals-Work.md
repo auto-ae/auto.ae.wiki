@@ -1,67 +1,123 @@
 # 🔑 Renting – How Car Rentals Work
 
-## Overview
+## ℹ️ Overview
 
-Rent a car for a day or a year directly from our partner network.
+Renting on AUTO.AE allows you to book vehicles ranging from budget-friendly sedans to luxury supercars directly from verified showrooms. The process is transparent: you see exactly what you pay for based on the duration, with no hidden monthly "estimates".
 
-## Table of contents
+---
+
+## 📑 Table of contents
+
 - [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
+- [How to Rent (The Process)](#how-to-rent-the-process)
+- [Pricing Logic Explained](#pricing-logic-explained)
+- [Rental Duration Rules](#rental-duration-rules)
+- [Deposits and Documents](#deposits-and-documents)
+- [Visual Examples](#visual-examples)
 - [Related pages](#related-pages)
 - [[Next step|024-Searching-Rental-Cars]]
 
-## What this page covers
+---
 
-- Rental Categories
-- Direct Booking
-- Requirements
+## 🎯 What this page covers
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Deposit** | Security block on card. |
-| **Excess** | Amount you pay in an accident. |
+This guide explains:
+- The simple workflow: Search -> Contact -> Book.
+- How **Dynamic Daily Pricing** works (paying less per day for longer bookings).
+- Understanding "No Deposit" offers.
+- Assistance with Tourist Driving Licenses.
 
-## Step-by-step guide
+---
 
-1. **Browse**: Go to "Rent" tab.
-2. **Filter**: Choose type (Luxury, Economy).
-3. **Book**: Chat with the company to reserve.
+## 🔄 How to Rent (The Process)
 
-## Visual example
+1.  **Search**: Filter by car type (Economy, Sport, Luxury) or specific dates.
+2.  **Contact**: Chat with the seller to confirm availability and ask questions.
+3.  **Select Dates**: Choose your exact rental period (Start Date to End Date).
+4.  **Reserve**: Confirm the booking.
+
+*Note: You generally stay within the UAE territory (usually free movement between Emirates like Dubai and Abu Dhabi, but check specific mileage limits).*
+
+---
+
+## 💸 Pricing Logic Explained
+
+AUTO.AE uses a **Dynamic Daily Rate**. There are no fixed "Monthly" prices displayed; instead, the **daily price decreases** as your rental period increases.
+
+**Example Calculation:**
+- **Longer = Cheaper**: A car might cost **200 AED/day** for a 1-day rental but only **100 AED/day** if you book for a week.
+
+### ⚠️ Tariff Limits & Gaps
+Sellers define specific "Time Ranges" (e.g., 1–10 days, 15+ days). You **must** fit into these ranges.
+- **Max Limits**: If a tariff is set to "1–10 days", you cannot book that car for 11 days unless a "11+" tariff exists.
+- **Gaps**: If a seller has tariffs for "2–7 days" and "15+ days", you **cannot** book for 10 days. The system will not allow it because no price is defined for that duration.
+- **Tip**: If your dates don't work, try adjusting your rental period to match the seller's tiers.
+
+You can adjust the rental duration with flexible steps up to 29+ days. The system automatically applies the correct daily rate for the total period.
+
+---
+
+## ⏳ Rental Duration Rules
+
+Sellers set specific rules for how long a car can be rented (Tariff Limits).
+- **Minimum/Maximum Limits**:
+    - If a tariff is set for **1–10 days**, you cannot rent this car for 11 days.
+    - If a tariff is **2–14 days** and **15+ days**: You can rent for 2 days or 30 days, but **not** for 1 day.
+- **Specific Gaps**:
+    - A car might have rates for **7–14 days** and **20–28 days**. In this case, you **cannot** rent it for 17 days (it falls between the allowed ranges).
+
+*Always check the "Available today" calendar or tariff details on the listing.*
+
+---
+
+## 📝 Deposits and Documents
+
+### The "No Deposit" Option
+Paying a security deposit is not always required.
+- Look for the **"No Deposit"** tag on the listing or use the filter in search.
+- If required, deposits cover fines and Salik (tolls) and are refunded later.
+
+### Driving Licenses for Tourists
+- **Tourists**: Need a Passport, Visa entry stamp, and International Driving Permit (IDP) / Valid Home Country License.
+- **Tip**: Many showrooms on AUTO.AE can **assist you in obtaining a temporary driving permit** or verifying if your home license is valid in UAE. Don't hesitate to ask them in the chat.
+
+---
+
+## 🖼️ Visual Examples
 
 <div align="center">
 
-![Rental Listing](images/rental_listing_page.png)
+### Rental Search
+![Rental Search Header](images/023_rental_search_header.png)
+<p><em>Figure 1: Start by choosing your dates and car category (Economy, Sport, Luxury).</em></p>
 
-<p><em>Figure 1: Rental listings show per-day and per-month pricing.</em></p>
+### Listing Card
+![Rental Listing Card](images/023_rental_listing_card.png)
+<p><em>Figure 2: The card shows the total price for your selected dates (e.g., 4,900 AED for 2 days) and highlights key benefits like "No Deposit".</em></p>
+
+### Filters
+![Deposit Filter](images/023_rental_filters_deposit.png)
+<p><em>Figure 3: Use the "No Deposit" checkbox to find cars that don't require blocking funds on your credit card.</em></p>
 
 </div>
 
-## Important tips
+---
 
-- **License**: You need a valid UAE license or International Driving Permit (for tourists).
+## 📚 Related pages
 
-## Common mistakes
+- [[Renting – Searching Rental Cars|024-Searching-Rental-Cars]]
+- [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
 
-- **Debit Card**: Many companies require a Credit Card for the deposit.
+---
 
-## Useful links
-- [Rent a Car](https://auto.ae/rent)
+## ➡️ Next step
 
-## Related pages
+Now that you understand the pricing logic, let's learn how to find the perfect car efficiently.
 
 - [[Renting – Searching Rental Cars|024-Searching-Rental-Cars]]
 
-## Next step
+---
 
-- [[Renting – Searching Rental Cars|024-Searching-Rental-Cars]]
+## 🕒 Last updated
 
-## Last updated
-
-January 2026
+February 2026

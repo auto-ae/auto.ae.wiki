@@ -1,71 +1,87 @@
-# 🚗 Renting – Accidents and Claims
+# 🔑 Renting – Accidents and Claims
 
-## Overview
+## ℹ️ Overview
 
-Accidents happen. In the UAE, the procedure is strict and must be followed exactly to ensure insurance coverage.
+Driving in the UAE is generally safe, but accidents can happen. If you are involved in a collision—whether it’s a major crash or a minor scratch—there is a strict protocol to follow. **No Police Report means No Insurance coverage.**
 
-## Table of contents
+---
+
+## 📑 Table of contents
+
 - [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
+- [Pre-Existing Damage](#pre-existing-damage)
+- [Step-by-Step: If You Have an Accident](#step-by-step-if-you-have-an-accident)
+- [The Police Report Colors](#the-police-report-colors)
+- [Visual Example](#visual-example)
 - [Related pages](#related-pages)
 - [[Next step|034-Renting-for-Tourists]]
 
-## What this page covers
+---
 
-- Calling Police (999 vs 901)
-- The Green/Red Paper
-- Reporting to Rental Agency
+## 🎯 What this page covers
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Green Report** | Police report stating you are NOT at fault. You pay 0. |
-| **Red Report** | Police report stating you ARE at fault. You pay the "Excess" fee. |
-| **Saeed / Enjad** | Roadside assistance patrols that handle minor accidents. |
+This guide explains:
+- How to check if a car has *past* accidents before you rent.
+- The mandatory steps to take immediately after a crash.
+- Understanding the difference between Green and Red police reports.
 
-## Step-by-step guide
+---
 
-1. **Stop Safely**: Do not move the car if major damage. If minor, move to shoulder.
-2. **Call Police**: Dial 999 for emergencies or use the Dubai Police App for minor accidents.
-3. **Confirm Insurance**: Since the "Insurance Type" field is not always visible on the website, ask the dealer explicitly: "Is this Comprehensive or Basic?"
-4. **Notify Agency**: Call the rental company immediately.
+## 🚗 Pre-Existing Damage
 
-## Visual example
+If a rental car has been in an accident previously or has existing bodywork issues, the seller **should indicate this** in the description or show it in the photos.
+- **Your Job**: Always inspect the car before accepting the keys. If you see a scratch that isn't marked, tell the seller immediately so you aren't blamed for it later.
+
+---
+
+## 🚨 Step-by-Step: If You Have an Accident
+
+1.  **Stop Constraints**: Do not flee the scene. If the damage is minor and blocking traffic, move to the shoulder.
+2.  **Call Police**: Dial **999** (Emergency) or **901** (Non-Emergency).
+3.  **Get the Report**: The police will issue a report via their app. **You absolutely need this**.
+    - Without this paper, the rental company cannot claim insurance, and you might be liable for the full repair cost.
+4.  **Notify Seller**: Call the rental agency immediately to inform them.
+
+---
+
+## 🟢🔴 The Police Report Colors
+
+The police will issue a report colored based on fault:
+
+- **Green Report**: You are **NOT at fault**.
+    - Result: The insurance covers everything. You pay nothing.
+- **Red Report**: You **ARE at fault**.
+    - Result: You must pay the **"Excess"** fee (e.g., 1000 - 5000 AED) specified in your agreement. The insurance pays the rest.
+
+---
+
+## 🖼️ Visual Example
 
 <div align="center">
 
-![Rental Deposit and Insurance Conditions](images/rental_deposit_conditions.png)
-
-<p><em>Figure 1: Check the Security Deposit terms. This is often the maximum amount (Excess) you risk in case of a non-covered accident.</em></p>
+![Car Condition](images/025_rental_gallery.png)
+<p><em>Figure 1: Always verify the car's condition in the gallery and in person. If you crash, the insurance process depends entirely on the Police Report you obtain.</em></p>
 
 </div>
 
-## Important tips
+---
 
-- **No Report = No Coverage**: If you scratch the car in a parking lot and drive away, you have no report. You will pay for repairs out of pocket.
+## 📚 Related pages
 
-## Common mistakes
-
-- **Apologizing**: admitting fault doesn't matter; the Police decide based on skid marks and position.
-
-## Useful links
-- [Accident Support](https://auto.ae/support/accidents)
-- [Dubai Police](https://www.dubaipolice.gov.ae)
-
-## Related pages
-
-- [[Renting – Renting for Tourists|034-Renting-for-Tourists]]
 - [[Renting – Insurance for Rentals|027-Insurance-for-Rentals]]
+- [[Renting – Rental Agreement Basics|031-Rental-Agreement-Basics]]
+- [[Renting – Renting for Tourists|034-Renting-for-Tourists]]
 
-## Next step
+---
+
+## ➡️ Next step
+
+Almost done! A dedicated summary for our international visitors.
 
 - [[Renting – Renting for Tourists|034-Renting-for-Tourists]]
 
-## Last updated
+---
 
-January 2026
+## 🕒 Last updated
+
+February 2026

@@ -1,68 +1,126 @@
 # 🛒 Buying – How to Contact a Seller
 
-## Overview
+## ℹ️ Overview
 
-Multiple ways to connect, designed for speed and convenience.
+Once you have found a car you like, contacting the seller on AUTO.AE is straightforward and secure. The platform provides three primary methods: **In-App Chat**, **Phone Call**, and **WhatsApp**. Each method helps you start the conversation with the right context.
 
-## Table of contents
+---
+
+## 📑 Table of contents
+
 - [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
+- [In-App Chat](#in-app-chat)
+- [Phone Calls](#phone-calls)
+- [WhatsApp](#whatsapp)
+- [Visual examples](#visual-examples)
+- [Safety tips](#safety-tips)
 - [Related pages](#related-pages)
 - [[Next step|015-What-to-Check-Before-Buying]]
 
-## What this page covers
+---
 
-- Chat
-- Phone
-- WhatsApp
+## 🎯 What this page covers
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **In-App Chat** | Keeps your number private. Best for initial questions. |
-| **WhatsApp** | Direct connection, good for asking for location pin. |
+This guide explains the specific steps for each contact method:
+- using Quick Chips to start a chat instantly.
+- revealing the seller's phone number.
+- sending pre-filled inquiries via WhatsApp.
 
-## Step-by-step guide
+---
 
-1. **Button**: Click "Contact" on the listing.
-2. **Click Option**: Tapping "Chat" opens quick replies, "WhatsApp" redirects you, and "Call" reveals the number.
-3. **Login**: required to see the seller's number.
+## 💬 In-App Chat
 
-## Visual example
+The built-in chat is the best way to keep a record of your conversation within the platform.
+
+### How to start
+*Note: You must be logged in to use any contact method (Chat, WhatsApp, or Call).*
+
+Under the car description, you will see a section called **"Ask the seller in chat"**.
+1.  **Select a Chip**: Click on one of the pre-set questions (e.g., *"Is it still available for sale?"* or *"Is the price negotiable?"*).
+2.  **Auto-fill**: This opens the chat window with the text already inserted.
+3.  **Send**: Just hit send to initiate the conversation.
+
+*Note: You can also click the general "Chat" icon in the contact block to open an empty chat window.*
+
+---
+
+## 📞 Phone Calls
+
+To protect privacy and prevent spam, phone numbers are not displayed openly.
+
+### How to call
+1.  **Click "Call Now"**: On the listing page, click the green phone button.
+2.  **Popup Menu**: A menu will appear showing the seller's details with a **Hidden Number**.
+3.  **Reveal**: Click the red **"Show phone"** button.
+4.  **Dial**: The real number is now visible and clickable. on Mobile, this will launch your phone's dialer.
+
+---
+
+## 📱 WhatsApp
+
+If you prefer messaging on WhatsApp, the platform automates the introduction.
+
+### How to message
+1.  **Click "WhatsApp"**: Select the WhatsApp icon from the contact options.
+2.  **Confirm**: In the popup menu, click the green **"WhatsApp"** button.
+3.  **Redirect**: You will be redirected to the WhatsApp application.
+4.  **Pre-filled Message**: A template message will be ready in the text box. It typically says:
+    > *"Hello! I'm interested in this car advertised by [Seller Name] on AUTO.AE. Link: [URL]"*
+5.  **Send**: Sending this ensures the seller knows exactly which car you are asking about.
+
+---
+
+## 🖼️ Visual examples
 
 <div align="center">
 
-![Contact Options](images/listing_contact_options.png)
+### 1. In-App Chat Chips
+![Chat Chips](images/014_chat_chips.png)
+<p><em>Figure 1: Quick questions you can ask with one click.</em></p>
 
-<p><em>Figure 1: Choose your preferred method. Dealers often prefer WhatsApp.</em></p>
+### 2. Chat Interface
+![Chat Window](images/014_chat_interface.png)
+<p><em>Figure 2: The chat window opens with your selected question ready to send.</em></p>
+
+### 3. Contact Options (Call Button)
+![Call Button](images/014_call_button.png)
+<p><em>Figure 3: The green "Call" button on the listing card.</em></p>
+
+### 4. Revealing the Number
+![Contact Popup](images/014_contact_popup.png)
+<p><em>Figure 4: The popup menu where you must click "Show phone" to see the number.</em></p>
+
+### 5. WhatsApp Template
+![WhatsApp Message](images/014_whatsapp_template.png)
+<p><em>Figure 5: The automatic message text generated when you switch to WhatsApp.</em></p>
 
 </div>
 
-## Important tips
+---
 
-- **Be Polite**: "Last price?" as a first message is rude and often ignored.
+## 🛡️ Safety tips
 
-## Common mistakes
+- **Never transfer money** before seeing the car.
+- **Keep communication on platform** (or WhatsApp) to have a record.
+- **Report suspicious sellers** using the report button in the chat or listing page.
 
-- **Calling late**: Don't call private sellers after 9-10 PM.
+---
 
-## Useful links
-- [Register](https://auto.ae/register)
+## 📚 Related pages
 
-## Related pages
+- [[Buying – Car Listing Page Overview|013-Car-Listing-Page-Overview]]
+- [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
 
-- [[Buying – Negotiation Tips|017-Negotiation-Tips]]
-- [[Safety – Safe Meetings|077-Safe-Meetings]]
+---
 
-## Next step
+## ➡️ Next step
+
+You have contacted the seller. Now, what should you verify before closing the deal?
 
 - [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
 
-## Last updated
+---
 
-January 2026
+## 🕒 Last updated
+
+February 2026

@@ -2,75 +2,115 @@
 
 ## ℹ️ Overview
 
-Stay updated with a comprehensive push notification system and flexible search alerts.
+AUTO.AE uses a comprehensive notification system to keep you updated on your marketplace activities. Whether you are buying, selling, or just browsing, notifications help you never miss a new listing, a reply, or a critical update about your account.
+
+Notifications are delivered via push alerts on the mobile app and can also be managed through the website.
+
+---
 
 ## 📑 Table of contents
+
 - [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
+- [Types of notifications](#types-of-notifications)
+- [Search alerts](#search-alerts)
+- [Managing alerts](#managing-alerts)
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|010-Contact-and-Support]]
 
+---
+
 ## 🎯 What this page covers
 
-- Types of Notifications (Pushes)
-- Search Alert Settings
+This guide explains:
+- The 5 main types of notifications you will receive.
+- How to subscribe to search results.
+- How to configure the frequency of alerts (Instant vs. Summary).
 
-## 💡 Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Social Pushes** | Activities from users you follow or replies to your comments. |
-| **Transactional Pushes** | Booking status changes (e.g., "Rental Confirmed"). |
-| **System Pushes** | Moderation results or Package renewal errors. |
+---
 
-## Full List of Notifications
+## 🔔 Types of notifications
 
-You will receive alerts for:
-- **Social**: User you follow published an Ad/Post. Someone replied to your comment.
-- **Moderation**: Your Ad/Review/Post was approved or rejected.
-- **Finance**: Error in auto-renewing your promotion package.
-- **Rentals**: Change in booking status (Requested -> Confirmed).
+The platform sends notifications for specific events. You will receive alerts for:
 
-## 📝 Step-by-step guide
+### 1. Subscriptions
+- **New Listings**: When a seller or showroom you follow publishes a new ad.
+- **New Posts**: When a user you follow publishes a new blog post.
 
-1. **Save Search**: Click the Bell icon on any search result page.
-2. **Configure**: Choose frequency:
-    - **Instant**: Modification appears immediately (Best for hot deals).
-    - **Hourly**: Summary of new cars every hour.
-    - **Daily**: One digest per day.
+### 2. Moderation
+- **Ad Status**: When your car listing is approved or rejected by moderators.
+- **Content Status**: When your review, post, or reply is approved or rejected.
+
+### 3. Finance
+- **Package Renewal Errors**: If there is an issue auto-renewing your promotion package (e.g., failed payment).
+
+### 4. Rentals
+- **Booking Status**: When a rental request changes status (e.g., from "Requested" to "Confirmed").
+
+### 5. Social Interactions
+- **Replies**: When someone replies to a comment you wrote on a car listing or blog post.
+
+---
+
+## 🔎 Search alerts
+
+One of the most powerful features for buyers is **Saved Search Alerts**. Instead of manually refreshing the page, you can let the platform notify you when a matching car appears.
+
+### How to set up
+1.  Perform a search with your desired criteria (e.g., "Toyota Land Cruiser, 2022+, White").
+2.  Click the **"Subscribe"** or **Bell icon** button on the search results page.
+3.  Configure your alert preferences.
+
+### Flexible frequency
+You can customize how often you want to be notified:
+- **Instant**: Receive a notification immediately when a new matching car is listed. (Best for finding hot deals before anyone else).
+- **Hourly**: Receive a summary of matching cars once every hour.
+- **Daily**: Receive a single digest of all new matching cars once a day.
+
+---
 
 ## 🖼️ Visual example
 
 <div align="center">
 
-![Notification Settings](images/listing_contact_options.png)
-
-<p><em>Figure 1: Manage your preferences in Settings to avoid spam while staying informed.</em></p>
+![Notifications Interface](images/009_notifications.png)
+<p><em>Figure 1: The platform interface. Notifications keep you connected to new listings and account updates.</em></p>
 
 </div>
 
+---
+
 ## ⚠️ Important tips
 
-- **Moderation Pushes**: Pay attention to these. If your ad is rejected, the push will explain why (e.g., "Bad photos").
+- **Moderation Feeback**: If you receive a rejection notification, open it to see the specific reason (e.g., "Blurry photos") so you can fix it.
+- **Instant Alerts**: We reliable "Instant" alerts for highly liquid cars (like Camrys or Land Cruisers) where good deals sell in minutes.
+
+---
 
 ## ❌ Common mistakes
 
-- **Turning off all pushes**: You might miss a critical "Rental Request" or "Ad Rejection" notice.
+- **Ignoring Finance Alerts**: If you miss a "Renewal Error" notification, your premium ad might get downgraded to a standard free ad, losing its visibility.
+- **Over-subscribing**: If you subscribe to "All Toyotas" with "Instant" alerts, you will be overwhelmed. Be specific with your filters (e.g., "Toyota Supra" only).
 
-## 🔗 Useful links
-- [Manage Alerts](https://auto.ae/sale/my/)
+---
 
 ## 📚 Related pages
 
 - [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
+- [[Platform – AUTO.AE Mobile Apps Overview|007-AUTO.AE-Mobile-Apps-Overview]]
+- [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
+
+---
 
 ## ➡️ Next step
 
+If you need help or have questions that aren't answered here, learn how to contact support.
+
 - [[Platform – Contact and Support|010-Contact-and-Support]]
+
+---
 
 ## 🕒 Last updated
 

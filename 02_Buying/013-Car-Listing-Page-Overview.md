@@ -1,68 +1,152 @@
 # 🛒 Buying – Car Listing Page Overview
 
-## Overview
+## ℹ️ Overview
 
-Decoding the listing page helps you spot features and flaws quickly.
+When you click on any car in the search results, you reach the **Detailed Listing Page**. This page contains every piece of information available about the vehicle, the seller, and the purchase terms. It is designed to be transparent and comprehensive.
 
-## Table of contents
+---
+
+## 📑 Table of contents
+
 - [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
+- [Visual Gallery](#visual-gallery)
+- [Key Information & Price](#key-information--price)
+- [Specifications & Ownership](#specifications--ownership)
+- [Contact & Seller Info](#contact--seller-info)
+- [Description & Features](#description--features)
+- [Location & Map](#location--map)
+- [Visual examples](#visual-examples)
 - [Related pages](#related-pages)
 - [[Next step|014-How-to-Contact-a-Seller]]
 
-## What this page covers
+---
 
-- Layout: Gallery -> Price & Contact -> Specs -> Description
+## 🎯 What this page covers
 
-## Key concepts explained
-| Term | Definition |
+This guide breaks down the listing page structure:
+- Where to find photos and videos.
+- How to read the technical specs and ownership history.
+- The difference between Showroom and Private Seller pages.
+- How to use the contact buttons.
+
+---
+
+## 📸 Visual Gallery
+
+At the top of the page, you will find the media gallery.
+- **Photos**: High-resolution images of the exterior, interior, and details.
+- **Video**: If the seller uploaded a video tour, a "Play" icon will appeal.
+- **Count**: In the bottom corner, you can see how many photos are available (e.g., "Show 26 photos").
+
+---
+
+## 📝 Key Information & Price
+
+Immediately below the gallery is the main header.
+- **Title**: The full name of the car (e.g., **"Rolls-Royce Cullinan Black Badge"**).
+- **Price**: The asking price in **AED** (Emirati Dirham).
+- **Currency Conversion**: Approximate values in **USD** and **EUR** are displayed below the AED price for international buyers.
+- **Actions**: Buttons to Share the listing, Favorite it, or Compare it.
+
+---
+
+## ⚙️ Specifications & Ownership
+
+This section is divided into two columns: **Specifications** (Vehicle Tech) and **Ownership** (History).
+
+| Specifications | Ownership |
 | :--- | :--- |
-| **Verified Badge** | Seller identity confirmed. |
-| **Trust Score** | Rating based on previous user feedback. |
+| **Year**: 2022 | **Mileage**: 24,700 km |
+| **HP**: 600 hp | **Condition**: Used |
+| **Gen**: I | **Owner**: One owner / Multiple |
+| **Drive**: AWD (All-Wheel Drive) | **Repair**: Not required / Needs repair |
+| **Wheel**: Left-Hand Drive (LHD) | |
+| **Specs**: GCC Specs | |
 
-## Step-by-step guide
+> [!IMPORTANT]
+> Always check **Regional Specs**. "GCC Specs" means the car was built for the Gulf climate. Imported specs (American, European) should be inspected carefully for accident history.
 
-1. **Photos**: Scroll through the gallery first.
-2. **Check Details**: Below the gallery, you'll see Price (Left) and Contact (Right).
-3. **Specs & Ownership**: Located directly below the price.
-4. **Description**: Read the full text below the specs.
-5. **Explore More**: Scroll down for "Same Cars", "Reports", and "Similar Ads".
+---
 
-## Visual example
+## 📞 Contact & Seller Info
+
+This block allows you to get in touch with the seller.
+
+### For Showrooms
+- **Logo & Name**: Displays the dealership branding (e.g., "PUPIL OF FATE MOTORS").
+- **Rating**: User review score (e.g., ⭐ 5.0).
+- **Inventory link**: "104 ads" link to see their other cars.
+
+### For Private Sellers
+- **Name**: The individual's name.
+- **No Logo**: Simple profile icon.
+
+### Contact Buttons
+- **Call Now**: Reveals the phone number to call directly.
+- **WhatsApp**: Opens a WhatsApp chat with the seller.
+- **Chat**: Opens the internal AUTO.AE secure chat.
+
+---
+
+## 📄 Description & Features
+
+### Description
+The seller's written text describing the car's condition, history, and unique selling points.
+- **Quick Chips**: One-tap buttons to ask common questions in chat like *"Is the price negotiable?"* or *"Where can I see?"*.
+
+### Features
+An accordion menu expanding on specific equipment:
+- **Individual Features**: Safety, Comfort, Multimedia, Exterior elements, Interior. Click the arrow `˅` to expand each section and see the full options list (e.g., "Leather seats," "Sunroof," "Apple CarPlay").
+
+---
+
+## 📍 Location & Map
+
+- **Showrooms**: A map widget displays the exact physical location of the dealership in the UAE. You can open this in Google Maps for navigation.
+- **Private Sellers**: Determining the specific location requires contacting the seller. No map is displayed for privacy/security reasons.
+
+---
+
+## 🖼️ Visual examples
 
 <div align="center">
 
-![Listing Page Layout](images/listing_page.png)
+### Gallery & Header
+![Listing Gallery](images/013_gallery.png)
+<p><em>Figure 1: The main gallery showing the vehicle from multiple angles.</em></p>
 
-<p><em>Figure 1: The listing page contains all critical info: Photos, Price, Specs, and Contact.</em></p>
+### Specs & Ownership
+![Specs Grid](images/013_specs.png)
+<p><em>Figure 2: Detailed breakdown of the car's technical data and history. Note the "GCC Specs" and "Left-Hand Drive" status.</em></p>
+
+### Contact Block
+![Contact Buttons](images/013_contact.png)
+<p><em>Figure 3: The Showroom card with rating, "Call Now", "WhatsApp", and "Chat" buttons.</em></p>
+
+### Description & Features
+![Description Section](images/013_desc.png)
+<p><em>Figure 4: Quick chat questions and the foldable "Features" menu.</em></p>
 
 </div>
 
-## Important tips
+---
 
-- **Map**: Use the map view to see if the car location is convenient for you.
-
-## Common mistakes
-
-- **Asking what is written**: Don't call and ask "Is it automatic?" if the specs clearly say "Automatic".
-
-## Useful links
-- [Listings](https://auto.ae/sale)
-
-## Related pages
+## 📚 Related pages
 
 - [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
+- [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
 - [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
 
-## Next step
+---
+
+## ➡️ Next step
+
+Now that you know what's on the page, learn the best ways to initiate contact and start the buying process.
 
 - [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
 
-## Last updated
+---
 
-January 2026
+## 🕒 Last updated
+
+February 2026

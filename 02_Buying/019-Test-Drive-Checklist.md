@@ -1,68 +1,97 @@
 # 🛒 Buying – Test Drive Checklist
 
-## Overview
+## ℹ️ Overview
 
-How the car drives tells you more than how it looks.
+A test drive is not just about seeing if the car runs; it is a stress test to reveal hidden mechanical issues. In the UAE, where cars face extreme heat and high highway speeds, a 5-minute drive around the block is insufficient. You need to verify the cooling system, high-speed stability, and transmission health under load.
 
-## Table of contents
+---
+
+## 📑 Table of contents
+
 - [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
+- [Before You Moves](#before-you-move)
+- [City Driving (Low Speed)](#city-driving-low-speed)
+- [Highway Driving (High Speed)](#highway-driving-high-speed)
+- [The Braking Test](#the-braking-test)
 - [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|020-Deposits-and-Payments]]
 
-## What this page covers
+---
 
-- Engine performance
-- Transmission shifts
-- Suspension noise
+## 🎯 What this page covers
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Hard Shift** | Jerky movement when changing gears. Sign of bad transmission. |
-| **Drift** | Car pulling to left or right when letting go of steering wheel. Alignment issue. |
+This guide details the specific maneuvers to perform:
+- **Cold Start**: Checking for smoke and rattling noises.
+- **Suspension Check**: Handling speed bumps and turns.
+- **Vibration Test**: Identifying bent rims or bad alignment at 120 km/h.
+- **Stress Testing**: AC performance in traffic and transmission shifts.
 
-## Step-by-step guide
+---
 
-1. **Cold Start**: Listen to the engine when it first starts. Rattles usually happen then.
-2. **Speed Bumps**: Go over bumps. Clunking sounds = Bad bushings/shocks.
-3. **Highway**: Go up to 100km/h to check for vibrations.
+## 🛑 Before You Move
 
-## Visual example
+Don't drive away immediately.
+1.  **Cold Start Check**: Ask the seller to touch the hood. It should be cool. Start the engine and listen for immediate rattles (chain tensioners) or ticking (lifters).
+2.  **Dashboard Lights**: Turn the key to "On" (without starting). Verify that **Check Engine**, **ABS**, and **Airbag** lights illuminate. After starting, they must all turn off. If they never turn on, the seller may have disabled the bulbs to hide faults.
+3.  **Idle Quality**: The RPM needle should be steady. Fluctuations indicate vacuum leaks or sensor issues.
+
+---
+
+## 🏙️ City Driving (Low Speed)
+
+Find a road with speed bumps and traffic.
+- **Speed Bumps**: Drive over bumps with the windows down. Listen for "clunks" or squeaks. Low-speed clunking usually means worn control arm bushings or ball joints.
+- **Cornering**: Turn the steering wheel fully to the left and right while moving slowly (figure-8 in a parking lot). Clicking sounds indicate bad CV joints (axles).
+- **Transmission (Low Gears)**: In stop-and-go traffic, the gearbox should shift between 1st and 2nd smoothly. Jerky shifts often happen when the transmission fluid is hot/old ("transmission kick").
+
+---
+
+## 🛣️ Highway Driving (High Speed)
+
+You **must** take the car to a highway (e.g., Sheikh Zayed Road or Al Khail Road).
+- **The "Vibration Zone"**: Accelerate to **100–120 km/h**.
+    - If the steering wheel shakes: Front wheels are unbalanced or rims are bent.
+    - If the seat/floor shakes: Rear wheels or driveshaft issues.
+- **Wind Noise**: At high speed, listen for whistling. This indicates dried-out door seals or poor accident repair (door alignment issues).
+- **Overheating**: Watch the temperature gauge after 10 minutes of highway driving. It should stay strictly in the middle.
+
+---
+
+## 🛑 The Braking Test
+
+Ensure the road is clear behind you.
+- **Hands-off Braking**: On a straight road, loosely hold the wheel and brake moderately. The car should stop straight. If it pulls to the left or right, a caliper is stuck or alignment is off.
+- **Pulsation**: Brake firmly from 80 km/h. If you feel the pedal pulsating or the steering wheel shaking, the **brake rotors (discs)** are warped. This is common in the UAE due to driving through puddles with hot brakes.
+
+---
+
+## 🖼️ Visual example
 
 <div align="center">
 
-![Driving Stats](images/catalog_specs_main.png)
-
-<p><em>Figure 1: Compare the driving feel to the official specs (e.g., acceleration).</em></p>
+![Dashboard and Interior View](images/013_gallery.png)
+<p><em>Figure 1: During the test drive, keep an eye on the instrument cluster for any warning lights or rising temperature gauges, especially while the AC is running on max.</em></p>
 
 </div>
 
-## Important tips
+---
 
-- **Radio Off**: Turn off the music to hear the car.
-
-## Common mistakes
-
-- **Short Drive**: Driving around the block is not enough. Spend at least 15-20 minutes.
-
-## Useful links
-- [Test Drive Tips](https://auto.ae/tips)
-
-## Related pages
+## 📚 Related pages
 
 - [[Buying – Inspection Checklist|018-Inspection-Checklist]]
-- [[Safety – Safe Meetings|077-Safe-Meetings]]
+- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
 
-## Next step
+---
+
+## ➡️ Next step
+
+The car drives perfectly. You are ready to buy. How do you pay safely?
 
 - [[Buying – Deposits and Payments|020-Deposits-and-Payments]]
 
-## Last updated
+---
 
-January 2026
+## 🕒 Last updated
+
+February 2026

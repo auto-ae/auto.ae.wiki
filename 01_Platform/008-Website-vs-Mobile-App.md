@@ -2,69 +2,112 @@
 
 ## ℹ️ Overview
 
-Think of the **App** as your "Field Agent" and the **Website** as your "Command Center". Each is designed for a different part of your car buying or selling journey.
+A common question users have is: *"Do I need the app if I can just use the website?"*
+
+The short answer is: **The functionality is identical.** You can Access Stories, receive Push Notifications, chat, and buy/sell cars on both the Desktop Website and the Mobile App. The choice depends on **where you are** and **how you prefer to browse**.
+
+---
 
 ## 📑 Table of contents
+
 - [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
+- [Feature Parity](#feature-parity)
+- [Why use the Mobile App?](#why-use-the-mobile-app)
+- [Why use the Website?](#why-use-the-website)
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|009-Notifications-and-Alerts]]
 
+---
+
 ## 🎯 What this page covers
 
-- The "Command Center" (Web) vs "Field Agent" (App)
-- Workflow Synergy
+This guide explains:
+- Confirmation that all features (Stories, Notifications, Chat) work on both platforms.
+- The specific use cases where the Mobile App shines.
+- The specific use cases where the Website shines.
 
-## 💡 Key concepts explained
+---
 
-| Feature | 📱 Mobile App (Field Agent) | 💻 Website (Command Center) |
+## ⚖️ Feature Parity
+
+We have designed the platform ensuring you miss nothing, regardless of device.
+
+| Feature | 📱 Mobile App | 💻 Website |
 | :--- | :--- | :--- |
-| **Best For** | Quick scrolling, Chatting, Uploading photos | Deep research, Comparing specs, Writing descriptions |
-| **Vibe** | Fast, Vertical, On-the-Go | Detailed, Widescreen, Focused |
-| **Unique** | Stories (Vertical Video), Push Notifications | Tabbed Browsing, Heavy Typing |
+| **Search & Filters** | ✅ Full Access | ✅ Full Access |
+| **Chat** | ✅ Native Chat | ✅ Web Chat |
+| **Notifications** | ✅ App Push | ✅ Web Push |
+| **Stories (Videos)** | ✅ Vertical View | ✅ Compatible View |
+| **Listing Creation** | ✅ Upload from Gallery/Cam | ✅ Drag & Drop |
 
-## Step-by-step guide: The Perfect Workflow
+---
 
-1.  **The Hunt (App)**: You're in a taxi or waiting for coffee. Open the App. Scroll the feed. Tap "Like" ❤️ on 5 interesting listings. It's fast and fun.
-2.  **The Analysis (Web)**: You get home. Open your laptop. Go to `Favorites`. Open those 5 cars in 5 separate tabs. Compare every horsepower and pixel side-by-side. Make your decision.
-3.  **The Sale (Hybrid)**:
-    - **Web**: Sit down and write a beautiful, detailed description of your car. Take your time.
-    - **App**: Walk out to your driveway, open the App, and snap the photos directly into the draft you started.
+## 📱 Why use the Mobile App?
+
+The App is optimized for **speed and convenience while on the move**.
+
+### 1. The "On-the-Go" Experience
+The app is perfect for moments when you are away from your desk:
+- **Commuting**: Browse listings while in a taxi or metro.
+- **Waiting**: Scroll through new car arrivals while waiting for an appointment.
+- **Walking the Lot**: Use the app to compare prices instantly while standing in front of a car at a showroom.
+
+### 2. One-Handed Navigation
+The interface is designed for vertical scrolling, making it easy to swipe through "Stories" (short car videos) and listings with just one thumb.
+
+### 3. Instant Access
+No need to open a browser and type a URL. Tap the icon, and you are instantly in the marketplace.
+
+---
+
+## 💻 Why use the Website?
+
+The Website is optimized for **deep research and management**.
+
+### 1. The "Command Center"
+When you are serious about analyzing the market:
+- **Multiple Tabs**: Open 5-10 listings in separate tabs to compare specs side-by-side.
+- **Big Screen Details**: View high-resolution photos on a large monitor to spot small details or defects.
+
+### 2. Seller Tools
+If you are a dealer managing 50+ listings, the desktop interface allows for faster data entry, bulk actions, and typing detailed descriptions on a full physical keyboard.
+
+---
 
 ## 🖼️ Visual example
 
 <div align="center">
 
-![Cross Platform Sync](images/my_ads_dashboard.png)
-
-<p><em>Figure 1: Your data moves with you. Start on the phone, finish on the laptop.</em></p>
+![Mobile App Feed](images/008_mobile_feed.png)
+<p><em>Figure 1: The Mobile App interface showing Stories, Search, and Recommendations. Optimized for vertical scrolling and quick access.</em></p>
 
 </div>
 
+---
+
 ## ⚠️ Important tips
 
-- **Stories**: Vertical video "Stories" are exclusive to the mobile layout.
-- **Chat**: Chat is often faster on mobile (like WhatsApp), but typing a long contract negotiation might be easier on a keyboard.
+- **Seamless Sync**: Your account, favorites, and chat history sync instantly. You can start searching on the App during your commute and finish the deal on your Laptop when you get home.
+- **Web Push**: If you prefer the website but want alerts, make sure to "Allow Notifications" when your browser asks.
 
-## ❌ Common mistakes
-
-- **Writing a Novel on a Phone**: Use the Web to write your car's description. Your thumbs will thank you, and the quality will be better.
-
-## 🔗 Useful links
-- [My Ads](https://auto.ae/sale/my/)
+---
 
 ## 📚 Related pages
 
 - [[Platform – AUTO.AE Mobile Apps Overview|007-AUTO.AE-Mobile-Apps-Overview]]
+- [[Platform – Notifications and Alerts|009-Notifications-and-Alerts]]
+
+---
 
 ## ➡️ Next step
 
+Learn how to manage the notifications you receive from both the app and website.
+
 - [[Platform – Notifications and Alerts|009-Notifications-and-Alerts]]
+
+---
 
 ## 🕒 Last updated
 

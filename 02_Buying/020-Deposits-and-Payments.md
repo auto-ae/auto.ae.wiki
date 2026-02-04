@@ -1,68 +1,102 @@
 # 🛒 Buying – Deposits and Payments
 
-## Overview
+## ℹ️ Overview
 
-Protect your money. Understand when to pay.
+Financial security is the most critical part of the car buying process. In the UAE market, huge sums turn into "scams" when buyers transfer money too early or use insecure methods. The golden rule of car buying in Dubai is simple: **No money changes hands until the car is at the RTA.**
 
-## Table of contents
+---
+
+## 📑 Table of contents
+
 - [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
+- [The Truth About Deposits](#the-truth-about-deposits)
+- [Safe Payment Methods](#safe-payment-methods)
+- [The Manager's Cheque](#the-managers-cheque)
+- [The RTA Handover Protocol](#the-rta-handover-protocol)
 - [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|021-Common-Buyer-Mistakes]]
 
-## What this page covers
+---
 
-- Deposit receipt
-- Final Payment methods
-- Receipts
+## 🎯 What this page covers
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Deposit** | Offline payment (Cash/Transfer) to reserve the car. Not handled by the website. |
-| **Receipt** | Written proof of payment. Essential. |
+This guide explains:
+- Why you should avoid "booking deposits".
+- The difference between a Personal Cheque and a Manager's Cheque.
+- Why Cash is king but risky to carry.
+- The exact moment to hand over the money during the transfer.
 
-## Step-by-step guide
+---
 
-1. **Minimize Deposit**: Keep it small.
-2. **Receipt**: Write a simple paper: "Received 500 AED for Car VIN XXXXX, refundable if inspection fails". Both sign.
-3. **Final Pay**: Only at RTA during transfer.
+## 🚫 The Truth About Deposits
 
-## Visual example
+A common scam involves a "seller" asking for a 1,000 AED deposit to "hold the car" because "many people are calling."
+- **Rule**: Never transfer money to confirm a viewing.
+- **Risk**: If you send a deposit online to a stranger, consider it lost. They will often block you immediately.
+- **Exception**: Dealerships may ask for a deposit to reserve a car while organizing finance. This is safe **only** if you get a stamped receipt and visit their physical showroom.
+
+---
+
+## 💳 Safe Payment Methods
+
+### 1. Cash (AED)
+- **Pros**: Instant, universally accepted, great for negotiation.
+- **Cons**: Carrying large amounts (e.g., 100k+ AED) is dangerous and cumbersome.
+- **Best for**: Cars under 50,000 AED.
+
+### 2. Manager's Cheque (Recommended)
+This is the standard for high-value transactions in the UAE.
+- **What is it?**: A cheque issued by the bank itself, not you. The bank withdraws the funds from your account *when they print the cheque*.
+- **Why it's safe**: The seller knows the cheque cannot bounce (unlike a personal cheque).
+- **Cost**: Banks charge a small fee (~20-50 AED) to issue it.
+
+### 3. Bank Transfer
+- **Pros**: Secure and digital.
+- **Cons**: Transfers between different banks can take 24 hours. Sellers will not release the car until funds clear.
+- **Solution**: Instant transfers are becoming more common, but Manager's Cheques remain preferred for speed at the RTA.
+
+---
+
+## 🤝 The RTA Handover Protocol
+
+Do not pay in the parking lot. Do not pay at the inspection bay. Follow this sequence:
+
+1.  **Pass Inspection**: Ensure the car passes the RTA technical test.
+2.  **Go to the Counter**: Walk with the seller to the RTA customer service or Typing Center desk.
+3.  **Process Transfer**: The officer will check IDs and insurance.
+4.  **Confirm**: The officer will ask the seller, *"Did you receive payment?"*
+5.  **Handover**: **This** is the moment you hand over the Cash or Manager's Cheque.
+6.  **Signature**: The seller confirms receipt, signs the pad, and the ownership card (Mulhiya) is printed in your name.
+
+---
+
+## 🖼️ Visual example
 
 <div align="center">
 
-![Car Deposit Chat](images/chat_negotiation_chips.png)
-
-<p><em>Figure 1: Always clarify refund conditions in writing (chat or paper) before paying.</em></p>
+![Agreed Price](images/006_fixed_price.png)
+<p><em>Figure 1: Once you and the seller agree on the final amount (e.g., 60,000 AED), prepare that exact sum. If paying via Manager's Cheque, ensure the name matches the owner on the registration card exactly.</em></p>
 
 </div>
 
-## Important tips
+---
 
-- **Cash is King**: Cash is the easiest method at the RTA.
+## 📚 Related pages
 
-## Common mistakes
+- [[Buying – Inspection Checklist|018-Inspection-Checklist]]
+- [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
 
-- **Non-refundable deposits**: Sellers might refuse to return deposit if you change your mind. Agree on terms first.
+---
 
-## Useful links
-- [Payment Safety](https://auto.ae/safety)
+## ➡️ Next step
 
-## Related pages
-
-- [[Safety – Payment Safety|078-Payment-Safety]]
-- [[Safety – Common Scams|075-Common-Scams]]
-
-## Next step
+You are almost ready. Before you go, review the most frequent errors buyers make to ensure you haven't missed anything.
 
 - [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
 
-## Last updated
+---
 
-January 2026
+## 🕒 Last updated
+
+February 2026

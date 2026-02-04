@@ -1,68 +1,85 @@
-# 🚗 Renting – Rental Agreement Basics
+# 🔑 Renting – Rental Agreement Basics
 
-## Overview
+## ℹ️ Overview
 
-The rentalThe rental contract is strictly between you and the rental company. **AUTO.AE does not provide contract templates and is not a party to the agreement.**
- UAE, it is a legally binding document linked to the RTA system.
+Before you take the keys, you will sign a formal **Rental Agreement**. This is the most important document in the process. It defines exactly when you get your deposit back, the condition of the car, and your responsibilities.
 
-## Table of contents
+---
+
+## 📑 Table of contents
+
 - [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
+- [Key Clauses to Check](#key-clauses-to-check)
+- [The Inspection (Critical)](#the-inspection-critical)
+- [Deposit Return Terms](#deposit-return-terms)
+- [Visual Example](#visual-example)
 - [Related pages](#related-pages)
 - [[Next step|032-Rental-Scams]]
 
-## What this page covers
+---
 
-- Insurance Coverage
-- Excess Amount
-- Additional Driver rules
+## 🎯 What this page covers
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Excess (Deductible)** | The max amount you pay if you damage the car. This detail is often in the final printed contract, not always on the booking screen. |
-| **CDW** | Collision Damage Waiver. Reduces your liability to zero. |
+This guide explains:
+- What specific details must be in the contract.
+- Why the **Deposit Refund Date** varies by seller.
+- The importance of documenting the car's condition *before* signing.
 
-## Step-by-step guide
+---
 
-1. **Check Requirements**: Ensure you meet the Age (e.g., 25+) and License requirements shown in "Conditions for Rent".
-2. **Check Driver**: Only the person listed on the contract is insured to drive.
-3. **Sign**: Physical paper contract is signed upon delivery/pickup.
+## 📝 Key Clauses to Check
 
-## Visual example
+Do not just sign blindly. Ensure these points align with what you agreed in the app/chat:
+
+1.  **Dates & Time**: Verify the exact Drop-off time (e.g., "Return by 2:00 PM"). Late returns often incur a full day's charge.
+2.  **Fuel Level**: Usually "Same to Same". If you receive it with 50% tank, return it with 50%.
+3.  **Mileage**: As mentioned before, limits are rare, but if agreed upon, ensure the number is written clearly here.
+
+---
+
+## 🔎 The Inspection (Critical)
+
+The contract will have a diagram of the car to mark existing scratches/dents.
+- **Action**: Walk around the car *with* the agent.
+- **Verify**: Make sure every scratch on the car is marked on the paper.
+- **Proof**: Take a 360-degree video on your phone. This is your protection against false damage claims later.
+
+---
+
+## 💰 Deposit Return Terms
+
+The contract **must** specify the deadline for your deposit refund.
+- **It varies**: There is no universal rule. One showroom might state "Refund in 14 days", another "Refund in 30 days".
+- **Check it**: Find the specific line stating: *"Security Deposit of [Amount] to be refunded by [Date/Period]"*.
+
+---
+
+## 🖼️ Visual Example
 
 <div align="center">
 
-![Rental conditions showing Age, Payment methods, and Required Documents](images/031-conditions.png)
-
-<p><em>Figure 1: Rental conditions showing Age, Payment methods, and Required Documents</em></p>
+![Inspect the Car](images/025_rental_gallery.png)
+<p><em>Figure 1: Before signing, compare the car in front of you with the photos and the contract diagram. Ensure the car you get matches the quality promised.</em></p>
 
 </div>
 
-## Important tips
+---
 
-- **Late Return**: Check the grace period (usually 1 hour). After that, they charge a full extra day.
+## 📚 Related pages
 
-## Common mistakes
-
-- **Letting a friend drive**: If an unauthorized driver crashes the car, insurance pays NOTHING. You pay 100%.
-
-## Useful links
-- [Rent a Car](https://auto.ae/rent/)
-
-## Related pages
-
+- [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
 - [[Renting – Rental Scams|032-Rental-Scams]]
-- [[Renting – Insurance for Rentals|027-Insurance-for-Rentals]]
 
-## Next step
+---
+
+## ➡️ Next step
+
+The contract is clear, but are you safe? Let's check common red flags to avoid.
 
 - [[Renting – Rental Scams|032-Rental-Scams]]
 
-## Last updated
+---
 
-January 2026
+## 🕒 Last updated
+
+February 2026

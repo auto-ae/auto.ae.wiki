@@ -1,65 +1,102 @@
-# 🔑 Renting – Daily vs Monthly Rentals
+# 🔑 Renting – Daily vs Long-Term Rentals
 
-## Overview
+## ℹ️ Overview
 
-Choosing the right contract saves money.
+On AUTO.AE, "Monthly Rental" isn't a complicate fixed contract. It is simply a long-term booking that automatically triggers a cheaper daily rate. The system uses **Dynamic Pricing Tiers**: the longer you rent, the less you pay per day.
 
-## Table of contents
+---
+
+## 📑 Table of contents
+
 - [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
+- [How Price Tiers Work](#how-price-tiers-work)
+- [Example: Short vs Long Term](#example-short-vs-long-term)
+- [Booking Calculation](#booking-calculation)
+- [Visual Examples](#visual-examples)
 - [Related pages](#related-pages)
 - [[Next step|027-Insurance-for-Rentals]]
 
-## What this page covers
+---
 
-- Cost comparison
-- Commitment
+## 🎯 What this page covers
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Daily** | Flexible, expensive per day. |
-| **Monthly** | Commitment for 30 days. Cheaper per day. |
+This guide explains:
+- How to unlock lower daily rates (e.g., 2,000 AED instead of 2,400 AED).
+- Understanding seller-specific tariffs (1-2 days, 3-7 days, 8-28 days).
+- How the system calculates the totals for long specific periods (e.g., 26 days).
 
-## Step-by-step guide
+---
 
-1. **Calculate**: (Daily Price x 30) vs Monthly Price.
-2. **Commit**: If you cancel a monthly rental early, you might be charged the daily rate for the days used.
+## 📉 How Price Tiers Work
 
-## Visual example
+Every car listing shows its specific **Tariffs**. These are ranges of days set by the seller.
+- **Short Term (High Rate)**: usually 1-2 days. The basic price.
+- **Medium Term (Discount)**: usually 3-7 days. A small discount (e.g., -4%).
+- **Long Term (Best Rate)**: usually 8+ or 30+ days. The maximum discount (e.g., -17%).
+
+*Important: These tiers are flexible and vary by seller. One seller might give a discount after 3 days, another only after 30 days.*
+
+---
+
+## 🧮 Example: Short vs Long Term
+
+Let's look at a real example (Mercedes G63 AMG):
+
+| Duration | Daily Rate | Total Price |
+| :--- | :--- | :--- |
+| **1 Day** | 2,400 AED | 2,400 AED |
+| **26 Days** | **2,000 AED** | **52,000 AED** |
+
+By booking for 26 days, you automatically fall into the "8—28 days" tier, saving 400 AED **per day** compared to the short-term rate.
+
+---
+
+## 📝 Booking Calculation
+
+When you select your dates in the calendar (e.g., February 4 to March 2), the system:
+1.  Counts the total days (e.g., 26 days).
+2.  Checks which "Tier" this duration falls into.
+3.  Multiplies `Days × Tier Rate` to show your **Total**.
+
+You can adjust the end date by just one or two days to see if you can jump into a cheaper tier!
+
+---
+
+## 🖼️ Visual Examples
 
 <div align="center">
 
-![Rental Date Selection](images/rental_filter_dates.png)
+### The Pricing Tiers
+![Rental Tariffs](images/026_tariff_tiers.png)
+<p><em>Figure 1: The seller has defined three tiers. Notice the -17% discount for longer rentals.</em></p>
 
-<p><em>Figure 1: Monthly rates can be 40-50% cheaper than the daily equivalent.</em></p>
+### Selecting Long Duration
+![Long Term Dates](images/026_long_dates.png)
+<p><em>Figure 2: Selecting a 3-week period (Feb 4 - Mar 2) to trigger the long-term rate.</em></p>
+
+### The Final Calculation
+![Booking Total](images/026_booking_total.png)
+<p><em>Figure 3: For 26 days, the system applies the cheapest rate (2,000 AED) automatically. Total: 52,000 AED.</em></p>
 
 </div>
 
-## Important tips
+---
 
-- **Extension**: Monthly rentals often auto-renew. Inform the company 3 days before if you want to return.
+## 📚 Related pages
 
-## Common mistakes
+- [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
+- [[Renting – Insurance for Rentals|027-Insurance-for-Rentals]]
 
-- **Returning early**: You lose the discount.
+---
 
-## Useful links
-- [Long Term Rental](https://auto.ae/rent/monthly)
+## ➡️ Next step
 
-## Related pages
-
-- [[Renting – Rental Agreement Basics|031-Rental-Agreement-Basics]]
-
-## Next step
+The price is right, but are you covered? Let's check insurance options.
 
 - [[Renting – Insurance for Rentals|027-Insurance-for-Rentals]]
 
-## Last updated
+---
 
-January 2026
+## 🕒 Last updated
+
+February 2026

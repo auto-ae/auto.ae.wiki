@@ -2,64 +2,117 @@
 
 ## ℹ️ Overview
 
-Get the native experience on iOS, Android, and Huawei.
+The AUTO.AE experience is fully available on mobile devices through our native applications. Whether you are buying, selling, renting, or researching, the mobile app offers the complete functionality of the platform in your pocket.
+
+We support all major mobile ecosystems: **iOS**, **Android**, and **Huawei**.
+
+---
 
 ## 📑 Table of contents
+
 - [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
+- [Supported platforms](#supported-platforms)
+- [Download links](#download-links)
+- [Universal QR Code](#universal-qr-code)
+- [Functionality](#functionality)
+- [Visual previews](#visual-previews)
 - [Related pages](#related-pages)
 - [[Next step|008-Website-vs-Mobile-App]]
 
+---
+
 ## 🎯 What this page covers
 
-- Supported Stores
-- Installation
+This guide provides:
+- Direct download links for Apple App Store, Google Play, and Huawei AppGallery.
+- A simplified installation method using a QR code.
+- Confirmation of feature parity between the app and website.
 
-## 💡 Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **AppGallery** | Official support for Huawei devices without Google Services. |
-| **Sync** | Your account works seamlessly across Web and App. |
+---
 
-## 📝 Step-by-step guide
+## 📱 Supported platforms
 
-1. **Visit Store**:
-    - **iOS**: App Store
-    - **Android**: Google Play
-    - **Huawei**: AppGallery
-2. **Search**: Type "AUTO.AE".
-3. **Install**: Tap "Get" or "Install".
-4. **Login**: Use your mobile number (+971...) to sync.
+The AUTO.AE app is optimized for all devices.
 
-## Download the App
+| Platform | Store | Compatibility |
+| :--- | :--- | :--- |
+| **iOS** | Apple App Store | iPhone and iPad |
+| **Android** | Google Play Store | Most Android devices (Samsung, Pixel, Xiaomi, etc.) |
+| **Huawei** | AppGallery | Huawei devices without Google Services |
+
+---
+
+## ⬇️ Download links
+
+You can download the app directly from your device's official store:
+
+- **Apple App Store**: [Download for iOS](https://apps.apple.com/us/app/auto-ae-buy-sell-cars/id1645549622)
+- **Google Play Store**: [Download for Android](https://play.google.com/store/apps/details?id=ae.auto)
+- **Huawei AppGallery**: [Download for Huawei](https://appgallery.huawei.com/app/C112528747)
+
+---
+
+## 🔳 Universal QR Code
+
+Scan this code with your phone's camera to go directly to the download page for your device.
 
 <div align="center">
 
-| App Store | Google Play | AppGallery |
-| :-------: | :---------: | :--------: |
-| <a href="https://apps.apple.com/ae/app/auto-ae/id123456789"><img src="https://upload.wikimedia.org/wikipedia/commons/6/67/App_Store_%28iOS%29.svg" alt="App Store" height="50"></a> | <a href="https://play.google.com/store/apps/details?id=ae.auto.app"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg" alt="Google Play" height="50"></a> | <a href="https://appgallery.huawei.com/app/C123456789"><img src="images/Huawei_AppGallery.svg.png" alt="AppGallery" height="50"></a> |
+![AUTO.AE App QR Code](images/007_qr.png)
+<p><em>Figure 1: Scan to download.</em></p>
 
 </div>
 
-## ⚠️ Important tips
+---
 
-- **Updates**: We release updates frequently. Enable auto-updates to get the latest features.
+## 🚀 Functionality
 
-## 🔗 Useful links
-- [Download App](https://auto.ae)
+The mobile app provides **identical functionality** to the desktop website. There are no missing features. You can:
+- specificy search filters and browse listings.
+- Contact sellers via Chat, WhatsApp, or Call.
+- Post ads and manage your inventory.
+- Top up your wallet and purchase promotion packages.
+- View vehicle history and catalogs.
+
+Everything you can do on the web, you can do in the app.
+
+---
+
+## 🖼️ Visual previews
+
+<div align="center">
+
+### App Store
+![App Store Preview](images/007_app_2.png)
+
+<br>
+
+### Google Play
+![Google Play Preview](images/007_app_1.png)
+
+<br>
+
+### Huawei AppGallery
+![AppGallery Preview](images/007_app_3.png)
+
+</div>
+
+---
 
 ## 📚 Related pages
 
 - [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
+- [[Platform – Languages and Localization|005-Languages-and-Localization]]
+
+---
 
 ## ➡️ Next step
 
+Compare the website and mobile app experience in more detail.
+
 - [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
+
+---
 
 ## 🕒 Last updated
 

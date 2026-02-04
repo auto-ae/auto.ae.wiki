@@ -1,72 +1,110 @@
 # 🛒 Buying – Dealer vs Private Seller
 
-## Overview
+## ℹ️ Overview
 
-Who should you buy from? Each has pros and cons.
+When searching for a car on AUTO.AE, you will encounter two distinct types of sellers: **Professional Showrooms** (Dealers) and **Private Owners**. Each offers a completely different buying experience. Understanding the pros and cons of each is vital, especially in the UAE market where regulations and pricing vary significantly between them.
 
-## Table of contents
+---
+
+## 📑 Table of contents
+
 - [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
+- [Buying from a Dealer](#buying-from-a-dealer)
+- [Buying from a Private Seller](#buying-from-a-private-seller)
+- [Comparison Table](#comparison-table)
+- [Visual comparison](#visual-comparison)
 - [Related pages](#related-pages)
-- [[Next step|023-How-Car-Rentals-Work]]
+- [[Next step|030-Rent-a-Car-Overview]]
 
-## What this page covers
+---
 
-- Warranty differences
-- Price differences
-- Convenience
+## 🎯 What this page covers
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Dealer** | Business license. Offers warranty, finance, and trade-in. Higher price. |
-| **Private** | Individual owner. Lower price ("As is"), no warranty usually. |
+This guide explains:
+- The benefits of buying from a showroom (Finance, Warranty, Trade-in).
+- The advantages of dealing with private owners (Lower price, Transparency).
+- Specifics of the Al Aweer Auto Market.
+- Visual differences in seller profiles.
 
-## Step-by-step guide
+---
 
-1. **Showroom**: Full profile with Header image, Location Map, Blog, and nice branding.
-2. **Dealer/Private**: Simple profile with Avatar, Reviews, and Car list only.
-3. **Warranty**: If buying an older luxury car, a dealer warranty adds value.
+## 🏢 Buying from a Dealer
 
-## Visual example
+Dealers in the UAE range from massive official agencies (Al Futtaim, Nabooda) to independent showrooms (mostly located in Al Aweer, Ras Al Khor).
+
+### ✅ The Pros
+- **Finance Options**: Dealers can arrange bank loans explicitly. Private sellers generally cannot offer finance directly; you have to do it yourself as a "cash loan" or Islamic finance.
+- **Warranty**: Many dealers offer a 3-12 month warranty on engine and transmission.
+- **Trade-In**: You can drive in with your old car and drive out with the new one.
+- **Convenience**: They handle all the RTA paperwork, passing, and insurance.
+
+### ❌ The Cons
+- **Higher Price**: You pay for the overheads (rent, staff). Prices are often 10-20% higher than private.
+- **VAT**: You must pay **5% VAT** on top of the sale price.
+- **"Polished" History**: Dealers are experts at detailing cars. A shiny car might hide a rough past.
+
+---
+
+## 👤 Buying from a Private Seller
+
+A direct transaction between two individuals.
+
+### ✅ The Pros
+- **Better Price**: No overheads and **No VAT** (for private-to-private sales).
+- **Direct History**: You can talk to the person who actually drove the car. You can ask "Why are you selling?" and get a (usually) honest answer.
+- **Negotiation**: Private sellers are often more flexible, especially if they are leaving the country.
+
+### ❌ The Cons
+- **"Sold as Seen"**: Once you buy it, there is no return. No warranty.
+- **Paperwork**: You have to do the RTA running around yourself.
+- **Cash/Manager Cheque Only**: It is harder to finance a private car unless you get a personal loan.
+
+---
+
+## 📊 Comparison Table
+
+| Feature | Showroom (Dealer) | Private Seller |
+| :--- | :--- | :--- |
+| **Warranty** | Often Included | None |
+| **VAT (Tax)** | **+5% Applicable** | **0% (Usually)** |
+| **Finance** | Bank Finance Available | Cash / Personal Loan |
+| **Condition** | Reconditioned / Polished | Original Condition |
+| **Price** | Market High | Market Low / Fair |
+| **RTA Transfer** | Done by Pro | Do it Yourself |
+
+---
+
+## 🖼️ Visual comparison
 
 <div align="center">
 
-![Showroom Profile](images/showroom_profile_full.png)
-<p><em>Figure 1: Showrooms are fully branded with headers, location, and blogs.</em></p>
+### Showroom Profile
+![Showroom Profile](images/profile_showroom.png)
+<p><em>Figure 1: A Showroom profile features a verified logo, location map, and a large inventory of cars (e.g., "104 ads"). They are professional businesses.</em></p>
 
-<br>
-
-![Dealer Profile](images/private_seller_profile.png)
-<p><em>Figure 2: Dealers and Private Sellers have a simpler profile layout.</em></p>
+### Private Seller Profile
+![Private Seller Profile](images/profile_private_seller.png)
+<p><em>Figure 2: A Private Seller profile is simple. It shows the individual's name and usually lists only one or two cars.</em></p>
 
 </div>
 
-## Important tips
+---
 
-- **Trade-In**: Only dealers take trade-ins. Private sellers want cash.
+## 📚 Related pages
 
-## Common mistakes
+- [[Platform – AUTO.AE Marketplace Overview|003-AUTO.AE-Marketplace-Overview]]
+- [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
 
-- **Assuming Dealers are Safer**: Some used card dealers sell bad cars too. Always inspect regardless of seller type.
+---
 
-## Useful links
-- [Showrooms](https://auto.ae/showrooms)
+## ➡️ Next step
 
-## Related pages
+The Buying section is complete. Now, let's look at the **Renting** vertical.
 
-- [[Showrooms – Dealer Best Practices|049-Dealer-Best-Practices]]
-- [[Safety – Verifying Sellers|076-Verifying-Sellers]]
+- [[Renting – Rent a Car Overview|030-Rent-a-Car-Overview]]
 
-## Next step
+---
 
-- [[Renting – How Car Rentals Work|023-How-Car-Rentals-Work]]
+## 🕒 Last updated
 
-## Last updated
-
-January 2026
+February 2026

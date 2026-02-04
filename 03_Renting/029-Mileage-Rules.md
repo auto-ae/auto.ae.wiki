@@ -1,71 +1,75 @@
-# 🚗 Renting – Mileage Rules
+# 🔑 Renting – Mileage Rules
 
-## Overview
+## ℹ️ Overview
 
-Most rental agreements in the UAE come with a specific mileage limit (e.g., 250km per day). Exceeding this limit results in extra charges.
+Unlike Price or Deposit, the **Mileage Limit** (how many kilometers you can drive per day) is not a standard field displayed on every listing. While most rentals in the UAE do have limits in the final contract, sellers rarely explicitly list them on the app unless they put it in the **Description**.
 
-## Table of contents
+---
+
+## 📑 Table of contents
+
 - [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
+- [Where to Find Mileage Limits](#where-to-find-mileage-limits)
+- [If No Limit is Listed](#if-no-limit-is-listed)
+- [Visual Example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|030-Delivery-and-Pickup]]
+- [[Next step|030-Delivery-and-Pick-up]]
 
-## What this page covers
+---
 
-- Daily vs Monthly Limits
-- Unlimited Mileage options
-- Cost of extra km
+## 🎯 What this page covers
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Mileage Cap** | The maximum distance you can drive per day/month without paying extra. |
-| **Excess Charge** | The cost per km if you go over the limit (usually 0.50 - 1.00 AED per km). |
+This guide explains:
+- Why you won't find a "Mileage" filter.
+- How to check the Description for hidden limits.
+- What to do if the mileage isn't mentioned.
 
-## Step-by-step guide
+---
 
-1. **Pay per Time**: You strictly pay for the rental period (e.g., 1 day).
-2. **No Default Limit**: The website does not display a specific kilometer limit (e.g., "250km/day") by default.
-3. **Check Description**: Some sellers might manually write limits in the text description. If not mentioned, assume nothing or **ask the dealer** to be safe.
-4. **Negotiate**: Ask for a higher limit or "Unlimited Mileage" package via chat before booking.
+## 🔍 Where to Find Mileage Limits
 
-## Visual example
+Since there is no dedicated "Mileage" box in the interface, you must look at the **Description** text provided by the seller.
 
-Use the contact options to discuss mileage packages with the manager.
+- **Rare Case**: Some sellers detail it clearly (e.g., "300 km per day").
+- **Common Case**: Most listings just show the Price per Day and say nothing about km limits.
+
+---
+
+## 🤷 If No Limit is Listed
+
+If the description is empty or doesn't mention kilometers:
+1.  **Don't assume it's unlimited.**
+2.  **Ask via Chat**: "Is there a daily mileage limit?"
+3.  **Standard Market Practice**: Even if not written, standard limits are usually **250km - 300km per day**.
+
+---
+
+## 🖼️ Visual Example
 
 <div align="center">
 
-![Contact Options for Negotiation](images/listing_contact_options.png)
-
-<p><em>Figure 1: Click 'WhatsApp' or 'Call' to negotiate terms directly with the rental agency.</em></p>
+![Mileage in Description](images/029_mileage_description.png)
+<p><em>Figure 1: An example where the seller explicitly added "Rental Terms & Conditions" in the text description, specifying a 300 km/day limit.</em></p>
 
 </div>
 
-## Important tips
+---
 
-- **Monthly Rentals**: Often have stricter daily averages (e.g., 3000km/month = 100km/day). Check the *Monthly* cap specifically.
+## 📚 Related pages
 
-## Common mistakes
+- [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
+- [[Renting – Delivery and Pick-up|030-Delivery-and-Pick-up]]
 
-- **Assuming Unlimited**: Unless explicitly stated "Unlimited Mileage", assume there is a cap.
+---
 
-## Useful links
-- [Rent a Car](https://auto.ae/rent/)
+## ➡️ Next step
 
-## Related pages
+Once you know how far you can drive, let's figure out how to get the car.
 
-- [[Renting – Daily vs Monthly Rentals|026-Daily-vs-Monthly-Rentals]]
-- [[Renting – Rental Agreement Basics|031-Rental-Agreement-Basics]]
+- [[Renting – Delivery and Pick-up|030-Delivery-and-Pick-up]]
 
-## Next step
+---
 
-- [[Renting – Delivery and Pickup|030-Delivery-and-Pickup]]
+## 🕒 Last updated
 
-## Last updated
-
-January 2026
+February 2026

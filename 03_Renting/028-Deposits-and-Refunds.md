@@ -1,67 +1,97 @@
 # 🔑 Renting – Deposits and Refunds
 
-## Overview
+## ℹ️ Overview
 
-Understanding the blocked amount on your card.
+A **Security Deposit** is a standard requirement for most car rentals in the UAE. It acts as a safety net for "post-rental" charges that might appear after you return the car, specifically **Traffic Fines** (Speeding, Salik tolls).
 
-## Table of contents
+---
+
+## 📑 Table of contents
+
 - [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
+- [How Deposits Work (Transfer vs Block)](#how-deposits-work-transfer-vs-block)
+- [Refund Process & Fines](#refund-process--fines)
+- [Advice for Tourists](#advice-for-tourists)
+- [Visual Examples](#visual-examples)
 - [Related pages](#related-pages)
 - [[Next step|029-Mileage-Rules]]
 
-## What this page covers
+---
 
-- Block vs Charge
-- Refund timeline
+## 🎯 What this page covers
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Pre-authorization** | Blocking funds without charging. Released automatically. |
-| **Refund Period** | Defined by the dealer in the listing (e.g., 21 days). Varies by showroom and car. |
-| **Charge** | Taking the money. Requires a refund transaction to return. |
+This guide explains:
+- Why the deposit is usually a **payment/transfer**, not just a card block.
+- How fines are deducted from your deposit weeks later.
+- Why tourists should prefer using cards for deposits.
 
-## Step-by-step guide
+---
 
-1. **Card Type**: Use Credit Card (blocks funds). Debit Card often requires a charge.
-2. **Timeline**: Discuss the refund timeline with the seller (standard is 21-30 days).
-3. **Receipt**: Keep the deposit receipt.
+## 💳 How Deposits Work (Transfer vs Block)
 
-## Visual example
+When you see "Security Deposit: 1,000 AED", understand this:
+- **It is typically a Transfer**: You pay this amount to the showroom (via Cash, Card, or Crypto). It is not just "frozen" on your account; you hand it over.
+- **It is Refundable**: The showroom holds this money for a specific period (usually 14–30 days) to check for RTA fines.
+
+*Note: The method of payment (Cash/Card) doesn't strictly matter for the rental itself — sellers accept what they prefer.*
+
+---
+
+## 🔄 Refund Process & Fines
+
+Traffic fines in the UAE (camera flashes) can take a few days or weeks to appear in the system.
+1.  **You return the car**: The rental ends.
+2.  **Waiting Period**: The showroom holds your deposit (e.g., for 21 days).
+3.  **Deduction (If any)**:
+    - *Scenario*: You rented for 2 days. Detailed checks show a speeding fine (600 AED) issued during your rental.
+    - *Result*: The seller pays the fine using your deposit.
+4.  **Refund**: The remaining balance (1000 - 600 = 400 AED) is returned to you.
+
+If there are no fines, you get the **full amount** back.
+
+---
+
+## ✈️ Advice for Tourists
+
+If you are visiting the UAE typically for a short stay:
+- **Use a Card for Deposit**: Even if you pay rent in crypto or cash, try to pay the deposit by card.
+- **Why?**: By the time the refund is due (e.g., 21 days later), you might have already left the country.
+    - If you paid **Cash**, receiving a refund abroad is difficult (western union fees, etc.).
+    - If you paid by **Card**, the seller can simply reverse the transaction or transfer directly to your bank account.
+
+---
+
+## 🖼️ Visual Examples
 
 <div align="center">
 
-![Deposit Conditions](images/rental_deposit_conditions.png)
+### Deposit in Booking
+![Deposit Booking Widget](images/028_deposit_booking_widget.png)
+<p><em>Figure 1: The Booking Widget clearly separates the Rental Cost (320 AED) from the Refundable Deposit (1,000 AED).</em></p>
 
-<p><em>Figure 1: Deposit amounts vary by car class (e.g., Economy 1000 AED vs Luxury 5000 AED).</em></p>
+### Deposit in Listings
+![Deposit Listing Card](images/028_deposit_listing_card.png)
+<p><em>Figure 2: You can see the required deposit amount right on the search card (bottom right).</em></p>
 
 </div>
 
-## Important tips
+---
 
-- **Foreign Cards**: Refunds to foreign cards can take extra time due to bank processing.
+## 📚 Related pages
 
-## Common mistakes
+- [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
+- [[Renting – Mileage Rules|029-Mileage-Rules]]
 
-- **Spending the money mentally**: Don't rely on getting the deposit back "tomorrow" to pay rent. It takes weeks.
+---
 
-## Useful links
-- [Rental FAQ](https://auto.ae/help/rent)
+## ➡️ Next step
 
-## Related pages
+The car is yours, the deposit is paid. Now, how far can you drive?
 
 - [[Renting – Mileage Rules|029-Mileage-Rules]]
 
-## Next step
+---
 
-- [[Renting – Mileage Rules|029-Mileage-Rules]]
+## 🕒 Last updated
 
-## Last updated
-
-January 2026
+February 2026

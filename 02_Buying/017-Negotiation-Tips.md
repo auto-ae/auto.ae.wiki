@@ -1,68 +1,100 @@
-# 🛒 Buying – Negotiation Tips
+# 🛒 Buying – Negotiation Tactics
 
-## Overview
+## ℹ️ Overview
 
-Negotiation is an art. In the UAE car market, it is expected, but there are rules.
+Negotiation is a common part of purchasing a car in the UAE, but it depends entirely on the seller's preference and the condition of the vehicle. Strategies that work for a private seller might not work for a large showroom. This guide outlines how to approach the conversation professionally.
 
-## Table of contents
+---
+
+## 📑 Table of contents
+
 - [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
+- [Check the Price Type](#check-the-price-type)
+- [Gather Information First](#gather-information-first)
+- [Understanding Low Prices](#understanding-low-prices)
+- [How to Ask](#how-to-ask)
 - [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|018-Inspection-Checklist]]
+- [[Next step|018-Finalizing-the-Deal]]
 
-## What this page covers
+---
 
-- Chat/Phone Negotiation
-- "Ask Price" Listings
-- Respectful etiquette
+## 🎯 What this page covers
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Lowballing** | Offering a disrespectfully low price (e.g., offering 30k for a 60k car). Blockable offense. |
-| **Cash Buyer** | Means you have funds ready, not waiting for a bank loan. Stronger negotiating power. |
+This guide explains:
+- Identifying if a car is "Negotiable" or "Fixed Price".
+- Using information (videos, history) as leverage.
+- Why a price might be suspiciously low.
+- Constructing a polite and effective offer.
 
-## Step-by-step guide
+---
 
-1. **Check Listing**: Look for "Negotiable" tag or "Ask for Price".
-2. **Contact**: Use Chat or WhatsApp to discuss price. There is no automated "Make Offer" button.
-3. **Be Ready**: "I can pay 45,000 today" is stronger than just asking "Last price?".
+## 🏷️ Check the Price Type
 
-## Visual example
+Before asking for a discount, check how the seller has listed the price.
+- **Negotiable**: If the seller has explicitly marked the ad as negotiable, they expect a conversation about the final figure.
+- **Fixed Price / Ask for Price**: Showrooms often use these settings. While you can still ask, do not expect a significant reduction unless you have a strong reason.
+
+---
+
+## 🕵️ Gather Information First
+
+Effective negotiation is based on facts, not just a desire to pay less. Before talking numbers, ask for details:
+1.  **Request a Video**: Ask for a walk-around video to see the real condition.
+2.  **Ask about History**: "Has the car had any accidents?" or "Are there any outstanding fines?"
+3.  **Check Specs**: Verify if the car has the features claimed.
+
+If you find minor issues (scratch, worn tires, or missing service history), you can use these as respectful arguments for a lower price:
+> *"I noticed the tires need replacing soon. Would you consider adjusting the price to cover that cost?"*
+
+---
+
+## 📉 Understanding Low Prices
+
+If a car is listed significantly cheaper than others in the market, be cautious.
+- **Hidden Damage**: A low price often indicates the car was previously in an accident (American salvage title) or has high mileage.
+- **Urgency**: Sometimes a seller is leaving the country and needs a quick sale.
+- **Advice**: Never assume a low price is a "deal" until you have verified the VIN and history.
+
+---
+
+## 💬 How to Ask
+
+The platform makes it easy to start this conversation without being awkward.
+1.  Open the Chat.
+2.  Use the **"Is the price negotiable?"** quick chip.
+3.  This sends a polite, pre-translated inquiry to the seller.
+
+**Golden Rule**: Aim for a "win-win". The seller gets a quick, hassle-free sale, and you get a fair price. approaching with respect ("What is your best price for a cash deal today?") often works better than aggressive low-balling.
+
+---
+
+## 🖼️ Visual example
 
 <div align="center">
 
-![Car Negotiation Chat](images/chat_negotiation_chips.png)
-
-<p><em>Figure 1: Keep chat professional. Agree on a meeting before final price discussions.</em></p>
+![Negotiation Chip](images/017_negotiation_chip.png)
+<p><em>Figure 1: Use the built-in "Is the price negotiable?" button to politely check the seller's stance before making an offer.</em></p>
 
 </div>
 
-## Important tips
+---
 
-- **Silence**: Sometimes staying silent after an offer makes the seller drop the price to fill the gap.
+## 📚 Related pages
 
-## Common mistakes
+- [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
+- [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
 
-- **Negotiating over text**: It rarely works. Sellers know you aren't serious until you show up.
+---
 
-## Useful links
-- [Valuation Tool](https://auto.ae/tools/valuation)
+## ➡️ Next step
 
-## Related pages
+The price is agreed. Now, how do you officially transfer ownership and pay?
 
-- [[Buying – Dealer vs Private Seller|022-Dealer-vs-Private-Seller]]
-- [[Buying – Deposits and Payments|020-Deposits-and-Payments]]
+- [[Buying – Finalizing the Deal|018-Finalizing-the-Deal]]
 
-## Next step
+---
 
-- [[Buying – Inspection Checklist|018-Inspection-Checklist]]
+## 🕒 Last updated
 
-## Last updated
-
-January 2026
+February 2026

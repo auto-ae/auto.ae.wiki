@@ -1,67 +1,91 @@
 # 🔑 Renting – Insurance for Rentals
 
-## Overview
+## ℹ️ Overview
 
-Know your liability before you crash.
+While all rental cars in the UAE must have basic insurance by law, the specific coverage details (like Excess amounts or Full Coverage options) are **not mandatory fields** on the AUTO.AE listing page. Sellers may mention them in the description, but often you need to clarify this directly.
 
-## Table of contents
+---
+
+## 📑 Table of contents
+
 - [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
+- [Standard UAE Insurance](#standard-uae-insurance)
+- [Where to Find Insurance Info](#where-to-find-insurance-info)
+- [What to Ask the Seller](#what-to-ask-the-seller)
+- [Visual Example](#visual-example)
 - [Related pages](#related-pages)
 - [[Next step|028-Deposits-and-Refunds]]
 
-## What this page covers
+---
 
-- Basic vs Full Insurance
+## 🎯 What this page covers
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Seller Provided** | The specific insurance type (Basic/Full) is selected by the seller when creating the listing. Check the "Insurance" tag on the ad. |
-| **Basic Insurance** | You pay an "Excess" (e.g., 2000 AED) if you cause an accident. |
-| **CDW** | Collision Damage Waiver. You pay 0 even if it's your fault. |
+This guide explains:
+- The baseline insurance required by UAE law (RTA).
+- Why you might not see "Insurance" listed clearly on every ad.
+- Key questions to ask the seller before booking.
 
-## Step-by-step guide
+---
 
-1. **Ask the Dealer**: Insurance details (Comprehensive vs Basic, Excess amounts) are **not displayed** on the website listing.
-2. **Chat**: You must click "Chat" or "WhatsApp" and ask: *"Is full insurance included? What is the excess charge?"*
-3. **Police Report**: Regardless of insurance type, you always need a valid Police Report (Green/Red paper) for any damage.
+## 🛡️ Standard UAE Insurance
 
-## Visual example
+By regulation, rental cars in the UAE typically come with **Comprehensive Insurance** (Basic).
+- **What it covers**: Damages to the car if you have a "Green" police report (you are not at fault).
+- **What it does NOT cover**:
+    - Accidents where you are at fault (Red report) – you pay an **"Excess"** fee.
+    - Tire or rim damage (usually).
+    - Off-road usage.
+
+---
+
+## 🔍 Where to Find Insurance Info
+
+Since insurance details are **optional** for sellers to fill out:
+1.  **Check the Description**: Some sellers write "Full Insurance Included" or "Excess 1000 AED" in the text description.
+2.  **Check Conditions**: Look at the "Conditions" block (Age, Docs), though insurance is rarely detailed there.
+
+*If you don't see it, don't assume. Always ask.*
+
+---
+
+## 🗣️ What to Ask the Seller
+
+Before you click "Book Now", use the **Chat** or **WhatsApp** button to ask:
+
+> "What is the insurance Excess amount involved if I am at fault?"
+
+> "Do you offer CDW (Collision Damage Waiver) or Full Coverage for an extra fee?"
+
+**Note**: CDW (Full Insurance) allows you to pay zero excess even if you are at fault, but it usually costs extra per day.
+
+---
+
+## 🖼️ Visual Example
 
 <div align="center">
 
-![Rental Listing Contact](images/listing_contact_options.png)
-
-<p><em>Figure 1: Use the Chat/WhatsApp buttons to clarify insurance terms before booking.</em></p>
+![Rental Conditions](images/025_rental_conditions.png)
+<p><em>Figure 1: The Conditions section shows Age and Document requirements. If Insurance info is missing here, you must ask the seller directly.</em></p>
 
 </div>
 
-## Important tips
+---
 
-- **Green Paper**: Police report where you are NOT at fault.
-- **Red Paper**: Police report where you ARE at fault. You pay Excess.
+## 📚 Related pages
 
-## Common mistakes
-
-- **Scratching the car and returning it**: You will be charged heavily. Call the police for a report even for scratches.
-
-## Useful links
-- [Rental Insurance Help](https://auto.ae/help/rent/insurance)
-
-## Related pages
-
+- [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
 - [[Renting – Accidents and Claims|033-Accidents-and-Claims]]
 
-## Next step
+---
+
+## ➡️ Next step
+
+Insurance often ties into your Deposit (which covers the Excess). Let's see how Deposits work.
 
 - [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
 
-## Last updated
+---
 
-January 2026
+## 🕒 Last updated
+
+February 2026

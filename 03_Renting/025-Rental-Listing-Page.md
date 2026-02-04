@@ -1,68 +1,117 @@
 # 🔑 Renting – Rental Listing Page
 
-## Overview
+## ℹ️ Overview
 
-Understand what you are booking.
+The Rental Listing Page is where you verify if you *can* rent the car (Conditions) and how much it will really cost (Booking Calculation). It contains critical information about driver requirements, insurance, and delivery options.
 
-## Table of contents
+---
+
+## 📑 Table of contents
+
 - [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
+- [1. Pricing & Tariffs](#1-pricing--tariffs)
+- [2. Booking Widget](#2-booking-widget)
+- [3. Rental Conditions (Important)](#3-rental-conditions-important)
+- [4. Features & Specs](#4-features--specs)
+- [5. Visual Tour](#5-visual-tour)
 - [Related pages](#related-pages)
 - [[Next step|026-Daily-vs-Monthly-Rentals]]
 
-## What this page covers
+---
 
-- Mileage limits
-- Deposit info (Visible directly on card)
-- Insurance type
+## 🎯 What this page covers
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **KM Limit** | How many KM included per day. |
-| **Extra KM** | Cost per KM if you exceed the limit (e.g., 1 AED/km). |
+This guide explains:
+- How to read the **Tiered Pricing** (1-2 days vs 8+ days).
+- Using the **Booking Widget** to calculate total cost.
+- Checking **Driver Requirements** (Age, Experience, IDs).
+- Understanding **Delivery** options.
 
-## Step-by-step guide
+---
 
-1. **Check Deposit**: Ensure you have the funds available on your card.
-2. **Check Usage**: Confirm if there are any specific usage rules in the description.
-3. **Book**: Contact button.
+## 💵 1. Pricing & Tariffs
 
-## Visual example
+At the top of the listing, you will see a "Tiered" pricing structure.
+- **Why multiple prices?**: The daily rate drops as you book for longer periods.
+- **Example**:
+    - **1—2 days**: 2,400 AED/day.
+    - **3—7 days**: 2,300 AED/day (-4% discount).
+    - **8—28 days**: 2,000 AED/day (-17% discount).
+
+*Note: The specific duration limits (e.g., max 28 days) are set by the seller for each car.*
+
+---
+
+## 🗓️ 2. Booking Widget
+
+On the right side (or bottom on mobile), the **Booking Widget** allows you to:
+1.  **Change Dates**: Click the pencil icon or date range to adjust your rental period.
+2.  **See Total Price**: It automatically calculates `(Daily Rate × Days)`.
+    - *Example*: 2,400 AED × 2 Days = **4,800 AED Total**.
+3.  **Delivery Options**: Check if the seller offers "Delivery to You" or "Airport Delivery".
+4.  **Book Now**: Click this to send the reservation request to the seller.
+
+---
+
+## 📋 3. Rental Conditions (Important)
+
+Scroll down to the **"Conditions for Rent this Car"** section. You **must** meet these criteria to rent:
+- **Minimum Age**: (e.g., "25 years old").
+- **Driving Experience**: (e.g., "3+ years" license holding period).
+- **Payment Methods**: Varies by seller. Some may accept **Crypto and Cards** but not Cash, while others might be **Cash-only**. Always check this specific block.
+- **Documents**:
+    - **Residents**: Emirates ID + UAE License.
+    - **Tourists**: Passport + Visa + International Driving Permit (IDP).
+
+---
+
+## ⚙️ 4. Features & Specs
+
+- **Gallery**: Swipe through high-quality photos. Look for the green **"No Deposit"** badge on the main photo if applicable.
+- **Specs**: Basic info like Horsepower (HP), Drivetrain (AWD), and Seats.
+- **Features**: Expandable lists showing "Safety", "Multimedia", "Comfort" options.
+
+---
+
+## 🖼️ 5. Visual Tour
 
 <div align="center">
 
-![Ferrari Rental Listing](images/rental_listing_ferrari.png)
+### Header & Tariffs
+![Rental Tariffs](images/025_rental_tariffs.png)
+<p><em>Figure 1: See how the price drops from 2,400 to 2,000 AED if you rent for longer.</em></p>
 
-<p><em>Figure 1: The listing clearly shows Daily Rate, Monthly Rate, and Deposit requirements.</em></p>
+### Booking Calculation
+![Booking Widget](images/025_rental_booking.png)
+<p><em>Figure 2: The widget calculates your total payment (4,800 AED) and lets you proceed to "Book Now".</em></p>
+
+### Conditions Block
+![Conditions Specs](images/025_rental_conditions.png)
+<p><em>Figure 3: Always check the "Minimum Age" (e.g., 25+) and Payment Methods (e.g., Crypto, Cash).</em></p>
+
+### Features List
+![Rental Features](images/025_rental_features.png)
+<p><em>Figure 4: Detailed breakdown of what the car includes.</em></p>
 
 </div>
 
-## Important tips
+---
 
-- **Price**: Prices often exclude VAT (5%).
+## 📚 Related pages
 
-## Common mistakes
+- [[Renting – Searching Rental Cars|024-Searching-Rental-Cars]]
+- [[Renting – Daily vs Monthly Rentals|026-Daily-vs-Monthly-Rentals]]
 
-- **Not reading the fine print**: Some "Supercar" rentals have age restrictions (e.g., 25+ years old).
+---
 
-## Useful links
-- [Rental Help](https://auto.ae/help/rent)
+## ➡️ Next step
 
-## Related pages
-
-- [[Renting – Mileage Rules|029-Mileage-Rules]]
-- [[Guides – Rental Terms Glossary|098-Rental-Terms-Glossary]]
-
-## Next step
+Let's dive deeper into the difference between Daily and Monthly rentals and why "Monthly" isn't always a fixed contract.
 
 - [[Renting – Daily vs Monthly Rentals|026-Daily-vs-Monthly-Rentals]]
 
-## Last updated
+---
 
-January 2026
+## 🕒 Last updated
+
+February 2026

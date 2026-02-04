@@ -1,67 +1,94 @@
-# 🚗 Renting – Renting for Tourists
+# 🔑 Renting – Renting for Tourists
 
-## Overview
+## ℹ️ Overview
 
-Tourists are welcome to drive in UAE. However, license requirements differ from residents.
+Visitors to the UAE can easily rent cars on AUTO.AE, provided they have the correct documents. The rules depend heavily on where your driving license was issued. If you are missing an **International Driving Permit (IDP)**, many showrooms on the platform can help you obtain one quickly.
 
-## Table of contents
+---
+
+## 📑 Table of contents
+
 - [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
+- [Essential Documents](#essential-documents)
+- [The IDP (International Driving Permit)](#the-idp-international-driving-permit)
+- [Can the Showroom Help?](#can-the-showroom-help)
+- [Payment Tips for Tourists](#payment-tips-for-tourists)
+- [Visual Example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|035-What-Are-VIP-Plates]]
+- [[Next section|040-Selling-intro]]
 
-## What this page covers
+---
 
-- IDP (International Driving Permit)
-- Accepted Countries list
-- Visa requirements
+## 🎯 What this page covers
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **IDP** | International Driving Permit. Required for many nationalities (e.g., India, Russia) to drive a rental car. |
-| **Home License** | Tourists from UK, US, GCC, EU can often use their home license directly without an IDP. |
+This guide explains:
+- The 4 documents every tourist needs.
+- Who needs an IDP and who is exempt.
+- How showrooms can assist with **Electronic IDPs**.
+- Why paying the deposit by card is crucial for travelers.
 
-## Step-by-step guide
+---
 
-1. **Check Requirements**: Look at the "Documents you need" section in the listing (see screenshot above).
-2. **Bring Passport**: Rental agencies need your Passport + Visit Visa entry stamp copy.
-3. **Credit Card**: Must be in the main driver's name for the deposit.
+## 📄 Essential Documents
 
-## Visual example
+When you book a car, you will need to upload/present:
+1.  **Passport** (Original).
+2.  **Visit Visa** (Copy or stamp).
+3.  **Home Country Driving License** (Valid).
+4.  **International Driving Permit (IDP)** (If your country is not on the exempt list).
+
+---
+
+## 🌍 The IDP (International Driving Permit)
+
+- **Exempt Countries**: If you have a license from the GCC, USA, UK, EU, Australia, Canada, etc., you *might* not need an IDP. You can drive with your home license.
+- **Required**: For most other countries (e.g., Russia, China, India), an IDP is mandatory by UAE law.
+
+---
+
+## 🤝 Can the Showroom Help?
+
+**Yes.** If you arrived in Dubai without an IDP, do not panic.
+- **Ask the Seller**: Many rental listings on AUTO.AE offer **"Tourist Driver License Assistance"**.
+- **Process**: They can often help you apply for an urgent electronic IDP or guide you to the correct local service.
+- **Action**: Use the Chat button to ask: *"I don't have an IDP, can you facilitate one for me?"*
+
+---
+
+## 💳 Payment Tips for Tourists
+
+As mentioned in the Deposit section:
+- **Pay Security Deposit by Credit Card**: This is the safest way to ensure you get your money back after you leave the country.
+- **Avoid Cash Deposits**: Refunding cash to a bank account abroad is slow and expensive due to transfer fees.
+
+---
+
+## 🖼️ Visual Example
 
 <div align="center">
 
-![Rental Conditions IDP](images/031-conditions.png)
-
-<p><em>Figure 1: Required Documents section showing IDP requirements</em></p>
+![Tourist Documents](images/034_tourist_docs.png)
+<p><em>Figure 1: The "conditions" block clearly distinguishes between Residents and Tourists. Always check this list before booking.</em></p>
 
 </div>
 
-## Important tips
+---
 
-- **Residents cannot drive rentals with foreign license**: Once you get your Emirates ID, you MUST get a UAE driving license. Continuing to use your UK/US license is illegal.
+## 📚 Related pages
 
-## Common mistakes
+- [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
+- [[Renting – Delivery and Pick-up|030-Delivery-and-Pick-up]]
 
-- **Debit Cards**: Many agencies only accept Credit Cards for the security block. Additional insurance might be required for Debit Card payment.
+---
 
-## Useful links
-- [Rent a Car](https://auto.ae/rent/)
+## ➡️ Next section
 
-## Related pages
+You have mastered Buying and Renting. Now, are you ready to sell?
 
-- [[Renting – Searching Rental Cars|024-Searching-Rental-Cars]]
-- [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
+- [[Selling – Introduction|040-Selling-intro]]
 
-## Next step
+---
 
-- [[VIP – What Are VIP Plates|035-What-Are-VIP-Plates]]
+## 🕒 Last updated
 
-## Last updated
-
-January 2026
+February 2026
