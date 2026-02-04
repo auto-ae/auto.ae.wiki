@@ -11,7 +11,8 @@ This page explains how prices are displayed, the different types of price listin
 ## 📑 Table of contents
 
 - [What this page covers](#what-this-page-covers)
-- [Currency conversion](#currency-conversion)
+- [Key concepts explained](#key-concepts-explained)
+- [Currency conversion display](#currency-conversion-display)
 - [Pricing types](#pricing-types)
 - [Fixed Price](#fixed-price)
 - [Ask for Price](#ask-for-price)
@@ -36,20 +37,28 @@ This page explains how prices are displayed, the different types of price listin
 
 This guide explains:
 
-- How currency conversion works on the platform.
+- How currency conversion works relative to the seller's chosen currency.
 - The difference between "Fixed Price" and "Ask for Price" listings.
 - What to do when a price is not listed.
 - How to identify if a price is negotiable.
 
 ---
 
-## 💱 Currency conversion
+## 💱 Currency conversion display
 
-As explained in the [[Supported GCC Countries|004-Supported-GCC-Countries]] guide, you can view prices in up to 14 different currencies (e.g., USD, EUR, SAR).
+As explained in the [[Supported GCC Countries|004-Supported-GCC-Countries]] guide, buyers can view prices in any of the 14 supported currencies.
 
-- **Base Currency**: All listings are originally priced in **AED (UAE Dirham)** by the seller.
-- **Display Currency**: If you select a different currency in the header, the platform automatically converts the price using current exchange rates.
-- **Reference Only**: Converted prices are for reference. The actual transaction will likely take place in AED unless otherwise agreed with the seller.
+### How it works
+1.  **Original Currency**: The price the **Seller** set when creating the ad (e.g., USD, AED, SAR).
+2.  **Display Currency**: The currency **You** (the buyer) selected in the header.
+
+### The Display Logic
+- If your Display Currency matches the Seller's Currency, you see just the price.
+- If they differ, you see:
+    *   **Main Price**: Converted to *your* selected currency.
+    *   **Label**: A note showing the "Original price" in the seller's currency.
+
+This ensures you always know the exact asking price, while viewing potential costs in your own currency.
 
 ---
 
@@ -60,7 +69,6 @@ Sellers on AUTO.AE can choose how to display the price of their vehicle. There a
 ### 1. Fixed Price
 This is the standard listing type where the seller states a specific amount.
 - **Display**: The price is clearly shown (e.g., "1,350,000 AED").
-- **Secondary Currencies**: The platform often displays the approximate value in USD and EUR below the main price for quick reference.
 - **Action**: You know exactly what the asking price is and can decide if it fits your budget.
 
 ### 2. Ask for Price
@@ -86,7 +94,7 @@ Sellers have the option to indicate if they are open to negotiation.
 
 ### Fixed Price Example
 ![Fixed Price Listing](images/006_fixed_price.png)
-<p><em>Figure 1: A listing for a McLaren 620R I with a fixed price of 1,350,000 AED. Note the approximate conversions to USD and EUR below it.</em></p>
+<p><em>Figure 1: A listing for a McLaren 620R I with a fixed price of 1,350,000 AED.</em></p>
 
 <br>
 
@@ -100,7 +108,7 @@ Sellers have the option to indicate if they are open to negotiation.
 
 ## ⚠️ Important tips
 
-- **Verify final price**: Always confirm the final amount with the seller directly. Online currency conversions might differ slightly from the exchange rate at a money exchange or bank.
+- **Verify final price**: Always confirm the final amount with the seller directly in their preferred currency. Online currency conversions might differ slightly from actual exchange rates.
 - **Ask confidence**: Do not hesitate to contact sellers with "Ask for Price" listings. They are expecting inquiries.
 - **Export costs**: Remember that the listed price usually applies to the car itself. Exporting a car involves additional costs for shipping, insurance, and customs in the destination country.
 
@@ -109,7 +117,7 @@ Sellers have the option to indicate if they are open to negotiation.
 ## ❌ Common mistakes
 
 - **Assuming "Ask for Price" is expensive**: While common for luxury cars, it is sometimes used for standard cars where the seller wants to negotiate personally.
-- **Paying in foreign currency without agreement**: Do not assume a seller accepts USD or EUR just because the site displays it. Always agree on the payment currency beforehand.
+- **Paying in converted currency**: The converted price is the platform's estimate. Always agree on the exact payment amount and currency with the seller.
 
 ---
 

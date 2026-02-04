@@ -11,6 +11,7 @@ This is a critical distinction: **AUTO.AE is the venue, not the seller**. When y
 ## 📑 Table of contents
 
 - [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
 - [The direct connection model](#the-direct-connection-model)
 - [How listings get published](#how-listings-get-published)
 - [Contact methods available](#contact-methods-available)
@@ -65,41 +66,37 @@ AUTO.AE does not take a percentage of the sale price. Whether you buy a 50,000 A
 Before a listing appears on the platform, it must pass through a **moderation process**. This is a quality control measure to filter out spam, fraudulent ads, and listings that violate platform rules.
 
 ### Moderation criteria
-The moderation team checks for:
-- **Photo quality**: Images must clearly show the vehicle. Stock photos or heavily edited images may be rejected.
-- **Accurate information**: The make, model, year, and specifications must match the photos.
-- **Prohibited content**: Listings for stolen vehicles, illegal modifications, or vehicles without proper documentation are rejected.
-- **Contact validity**: The phone number or account must be verifiable.
+The moderation team checks that:
+- Description, specifications, and photos match the vehicle and don't contradict each other.
+- No prohibited content is present.
 
 ### Moderation timeline
-Most listings are reviewed within a few hours. Complex cases (unusual vehicles, high-value plates, flagged accounts) may take up to 24 hours.
+If everything is correct, moderation passes quickly (often in a few minutes).
 
-### After approval
-Once approved, the listing goes live immediately. The seller can edit the listing at any time, but significant changes (new photos, price adjustments) may trigger a re-moderation.
+### Editing rules (Important)
+- **Locked Fields**: Once approved, you **cannot** change the main specs (Make, Model, Year, Drivetrain).
+- **Re-moderation**: If you change the **Photos**, **Description**, or **Color**, the ad goes back to moderation.
+- **Instant Changes**: Changing the **Price** does NOT trigger re-moderation and applies instantly.
 
 ---
 
 ## 📞 Contact methods available
 
 AUTO.AE provides four ways to contact a seller. **All contact methods require user authorization (login).**
+> [!NOTE]
+> The seller decides which methods to enable. For example, a seller might allow WhatsApp but block in-app Chat.
 
 ### 1. Call
 Click the green "Call" button to reveal the seller's phone number. This is a direct call—AUTO.AE does not record or mask the number. The phone number shown is the real number provided by the seller.
 
 ### 2. Chat
-The in-app messaging system. Messages are stored on the platform and can be accessed from any device where you are logged in. Chat is useful for:
-- Asking initial questions without revealing your phone number.
-- Sending photos (e.g., of your trade-in).
-- Keeping a written record of negotiations.
+The in-app messaging system. Messages are stored on the platform and can be accessed from any device where you are logged in.
 
 ### 3. WhatsApp
-Opens a WhatsApp conversation with the seller. This redirects you to the WhatsApp application (or WhatsApp Web) with the seller's number pre-filled. Useful for buyers who prefer WhatsApp over the in-app chat.
+Opens a WhatsApp conversation with the seller. This redirects you to the WhatsApp application (or WhatsApp Web) with the seller's number pre-filled.
 
 ### 4. Callback
-Request the seller to call you back. You enter your preferred time and phone number, and the seller receives a notification to contact you. This is useful if:
-- You are in a different time zone.
-- The seller has "Preferred call times" set and you want to respect their schedule.
-- You prefer to receive calls rather than make them.
+Request the seller to call you back. You enter your preferred time and phone number, and the seller receives a notification to contact you.
 
 ---
 
@@ -163,7 +160,7 @@ While AUTO.AE does not guarantee transactions, buyers can protect themselves by:
 
 ![Listing Page with Contact Options](images/listing_page_002.png)
 
-<p><em>Figure 1: A typical listing page showing the vehicle details, price (in AED with USD/EUR conversion), seller information (PUPIL OF FATE MOTORS, Showroom), and contact buttons (Call, Chat). Tags indicate condition (Excellent condition, For export only, Fully loaded). Specs include engine (3.7L, 650 hp), drivetrain (AWD), and regional specification (GCC Specs).</em></p>
+<p><em>Figure 1: A typical Listing Page showing the vehicle details, price, seller information, and contact buttons. Note that the seller ("PUPIL OF FATE MOTORS") has enabled specific contact options.</em></p>
 
 </div>
 

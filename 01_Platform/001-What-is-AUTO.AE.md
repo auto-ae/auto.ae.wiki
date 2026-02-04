@@ -2,7 +2,7 @@
 
 ## ℹ️ Overview
 
-**AUTO.AE** is a specialized automotive marketplace built for the United Arab Emirates. The platform connects car buyers, sellers, and renters through a unified interface available on both web and mobile applications. As of February 2026, the marketplace hosts over **20,000 active vehicle listings** across the UAE.
+**AUTO.AE** is a specialized automotive marketplace built for the **UAE and the wider GCC region**. The platform connects car buyers, sellers, and renters through a unified interface available on both web and mobile applications. As of February 2026, the marketplace hosts over **20,000 active vehicle listings**.
 
 The platform operates as a direct-connection service. This means that AUTO.AE facilitates the meeting between buyer and seller but does not participate in the transaction itself. There are no hidden commissions or platform fees for completed deals. Users communicate directly via built-in chat, phone calls, or WhatsApp.
 
@@ -13,14 +13,6 @@ The platform operates as a direct-connection service. This means that AUTO.AE fa
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Main navigation sections](#main-navigation-sections)
-
-## 🔑 Key concepts explained
-
-| Term | Definition |
-| :--- | :--- |
-| **Marketplace** | A platform connecting buyers and sellers directly. We are a venue, not the seller. |
-| **Showroom** | A professional car dealership with a physical location and trade license. |
-| **Direct Connection** | You contact the seller directly via Chat/Call without any middleman fees. |
 - [Homepage interface breakdown](#homepage-interface-breakdown)
 - [Quick filters and search categories](#quick-filters-and-search-categories)
 - [Header tools and account features](#header-tools-and-account-features)
@@ -29,6 +21,16 @@ The platform operates as a direct-connection service. This means that AUTO.AE fa
 - [Common mistakes](#common-mistakes)
 - [Related pages](#related-pages)
 - [[Next step|002-How-AUTO.AE-Works]]
+
+---
+
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Marketplace** | A platform connecting buyers and sellers directly. We are a venue, not the seller. |
+| **Showroom** | A professional car dealership with a physical location and trade license. |
+| **Direct Connection** | You contact the seller directly via Chat/Call without any middleman fees. |
 
 ---
 
@@ -52,7 +54,7 @@ The top navigation bar provides access to six core areas of the platform. These 
 The primary marketplace for purchasing vehicles. This section contains listings from both private sellers and professional showrooms. Users can filter by Make, Model, Body Type, Year, Price, and condition (New or Used).
 
 ### 2. Rent a Car
-A dedicated section for vehicle rentals. Listings here are from rental companies and private owners offering short-term or long-term car hire. Prices are displayed per day, and users can contact providers directly to negotiate longer rental periods.
+A dedicated section for vehicle rentals. Listings here are from **rental companies and showrooms only** (private individuals cannot list rentals). Prices are displayed per day, and users can contact providers directly to negotiate longer rental periods.
 
 ### 3. Buy a License Plate
 The UAE has a unique market for vehicle registration plates (also called "VIP plates" or "fancy numbers"). This section allows users to browse and purchase plates from different emirates. Plates are categorized by emirate code (Dubai, Abu Dhabi, Sharjah, etc.) and number length.
@@ -75,12 +77,12 @@ The homepage is designed as the central starting point for all user journeys. He
 ### Top header bar
 Located at the very top of the page, the header contains:
 - **AUTO.AE logo**: Clicking returns you to the homepage from any page.
-- **Search bar**: A universal search field for finding specific cars, showrooms, or plate numbers.
+- **Search bar**: A universal search field for finding specific cars or showrooms.
 - **Comparisons**: Access your saved vehicle comparisons (requires login).
 - **Favorites**: View your saved listings (requires login).
 - **Messages**: Access the in-app chat with sellers (requires login).
 - **My Ads**: Manage your own listings if you are selling (requires login).
-- **Language and Currency**: Toggle between English (EN) and Arabic (AR). The default currency is AED (UAE Dirham).
+- **Language and Currency**: Toggle between English (EN) and Arabic (AR). You can also change the display currency (USD, EUR, etc.).
 - **Sell my car**: A prominent red button that initiates the listing creation process.
 
 ### Main hero section
@@ -142,7 +144,7 @@ Clicking any of these cards applies the corresponding technical filters and navi
 The header provides access to several account-bound features. These require a registered account and login.
 
 ### Comparisons
-Save up to 3 vehicles for side-by-side comparison. This tool displays key specifications (engine, transmission, price, mileage) in a table format for easy evaluation.
+Save **unlimited vehicles** for side-by-side comparison. This tool displays key specifications (engine, transmission, price, mileage) in a table format for easy evaluation.
 
 ### Favorites
 Bookmark listings you want to revisit. Favorites are synchronized across devices, so a car saved on mobile will appear in your web favorites.
@@ -170,7 +172,7 @@ If you are selling a car, plate, or offering rentals, this section shows the sta
 ## ⚠️ Important tips
 
 - **Language**: The platform supports full Arabic localization. Switch using the "EN/AR" toggle in the header.
-- **Currency**: Prices are displayed in AED. There is no option to display prices in other currencies.
+- **Currency**: While AED is the base currency, you **can** change the display currency using the header selector for convenience.
 - **Listings Count**: The number next to each brand (e.g., "Toyota — 5,080") represents live, active listings only. Sold or expired ads are not counted.
 - **Login Benefits**: While browsing is possible without an account, saving favorites, comparing cars, and contacting sellers all require a free registration.
 

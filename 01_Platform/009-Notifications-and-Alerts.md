@@ -83,8 +83,8 @@ You can customize how often you want to be notified:
 
 <div align="center">
 
-![Notifications Interface](images/009_notifications.png)
-<p><em>Figure 1: The platform interface. Notifications keep you connected to new listings and account updates.</em></p>
+![Subscriptions to Showrooms](images/009_subscriptions.png)
+<p><em>Figure 1: The "Favorites" section showing the "Accounts" tab. Here you can see the showrooms you are subscribed to (e.g., DEIZ, PUPIL OF FATE MOTORS). You will receive notifications when they post new ads.</em></p>
 
 </div>
 
@@ -93,13 +93,13 @@ You can customize how often you want to be notified:
 ## ⚠️ Important tips
 
 - **Moderation Feeback**: If you receive a rejection notification, open it to see the specific reason (e.g., "Blurry photos") so you can fix it.
-- **Instant Alerts**: We reliable "Instant" alerts for highly liquid cars (like Camrys or Land Cruisers) where good deals sell in minutes.
+- **Instant Alerts**: Use "Instant" alerts for highly liquid cars (like Camrys or Land Cruisers) where good deals sell in minutes. Note that you only receive these **if you have subscribed** to a specific search with matching criteria.
 
 ---
 
 ## ❌ Common mistakes
 
-- **Ignoring Finance Alerts**: If you miss a "Renewal Error" notification, your premium ad might get downgraded to a standard free ad, losing its visibility.
+- **Ignoring Finance Alerts**: If you miss a "Renewal Error" notification, your premium ad might get **downgraded to a standard free ad**. It will not disappear completely, but it will lose its premium features (coloring, pinning) and visibility boost.
 - **Over-subscribing**: If you subscribe to "All Toyotas" with "Instant" alerts, you will be overwhelmed. Be specific with your filters (e.g., "Toyota Supra" only).
 
 ---

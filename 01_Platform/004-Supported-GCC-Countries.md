@@ -2,18 +2,21 @@
 
 ## ℹ️ Overview
 
-AUTO.AE is a regional automotive marketplace that serves users across the Middle East and beyond. The platform supports multiple countries as listing locations and offers a wide range of currencies for price display. This allows users to search for vehicles in different regions and view prices in their preferred currency.
+AUTO.AE is a regional automotive marketplace that serves users across the Middle East and beyond. The platform supports multiple countries as listing locations and offers a wide range of currencies.
+
+Sellers can choose to list their vehicles in various currencies (AED, SAR, USD, etc.), and buyers can view prices in their preferred currency. This allows users to search for vehicles in different regions and understand costs in their own potential payment currency.
 
 ---
 
 ## 📑 Table of contents
 
 - [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
 - [Supported countries](#supported-countries)
 - [How to select a country](#how-to-select-a-country)
 - [Supported currencies](#supported-currencies)
 - [How to change currency](#how-to-change-currency)
-- [Important differences](#important-differences)
+- [Display logic](#display-logic)
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
@@ -25,7 +28,8 @@ AUTO.AE is a regional automotive marketplace that serves users across the Middle
 | Term | Definition |
 | :--- | :--- |
 | **GCC** | Gulf Cooperation Council. Includes UAE, Saudi Arabia, Qatar, Oman, Kuwait, Bahrain. |
-| **Base Currency** | All prices are stored in AED (Dirhams). Other currencies are estimates. |
+| **Listing Currency** | The currency chosen by the seller when creating the ad (e.g., SAR, USD). |
+| **Display Currency** | The currency chosen by the buyer to view all prices on the platform. |
 | **Export** | The process of buying a car in one country (e.g., UAE) and shipping it to another. |
 
 ---
@@ -36,9 +40,9 @@ This guide explains:
 
 - Which countries are available as listing locations.
 - How to filter listings by country.
-- Which currencies are supported for price display.
+- Which currencies are supported for listings and display.
 - How to switch between currencies.
-- The difference between country filters and currency settings.
+- The difference between the seller's choosing price and the buyer's viewing price.
 
 ---
 
@@ -54,6 +58,7 @@ The platform supports listings from the following countries:
 | Qatar | 🇶🇦 |
 | Bahrain | 🇧🇭 |
 | Oman | 🇴🇲 |
+| Saudi Arabia | 🇸🇦 |
 
 ### Middle East & North Africa
 | Country | Flag |
@@ -62,7 +67,7 @@ The platform supports listings from the following countries:
 | Iran | 🇮🇷 |
 | Syria | 🇸🇾 |
 
-The **United Arab Emirates** is the default and primary market. The majority of listings are located in the UAE, with Dubai and Abu Dhabi being the most active regions.
+The platform hosts listings from all these regions. Users can filter by any combination of countries to find vehicles relevant to them.
 
 ---
 
@@ -78,22 +83,15 @@ Country selection is done through the **Filters** panel on the search results pa
 4. **Select country**: Check the checkbox next to the country you want to browse. You can select multiple countries.
 5. **Apply filters**: The search results will update to show only listings from the selected countries.
 
-### What happens when you select a country
-
-When you select a country in the filters:
-- The search results will only show listings **located in that country**.
-- Sellers and showrooms displayed will be based in the selected region.
-- If you select multiple countries, listings from all selected countries will appear.
-
 ### Default behavior
 
-If no country filter is applied, the platform shows listings from all supported countries with UAE listings prioritized by default.
+If no country filter is applied, the platform shows listings from **all supported countries**, sorted by date (Newest first) by default. There is no automatic prioritization of UAE listings over others; the sort order determines what you see.
 
 ---
 
 ## 💰 Supported currencies
 
-The platform supports 14 currencies for price display:
+The platform supports 14 currencies for both **Listing** (by the seller) and **Display** (by the buyer).
 
 ### Regional currencies
 | Currency | Code |
@@ -117,46 +115,30 @@ The platform supports 14 currencies for price display:
 | Japanese Yen | JPY |
 | Russian Ruble | RUB |
 
-The **default currency is AED** (UAE Dirham). All listings are originally priced in AED, and other currency displays are calculated using current exchange rates.
-
 ---
 
 ## 🔄 How to change currency
 
-Currency selection is done through the **header** at the top of the page.
+Buyers can choose their preferred display currency through the **header** at the top of the page.
 
 ### Step-by-step
-
-1. **Locate the currency selector**: In the top header bar, find the current currency code (e.g., "AED" or "EN, AED").
-2. **Click to open**: Click on the currency code to open the currency selection menu.
-3. **Select your currency**: Choose your preferred currency from the list.
-4. **Confirm**: The page will refresh and all prices will now display in the selected currency.
-
-### What happens when you change currency
-
-When you change the currency setting:
-- **All prices across the platform** will display in the selected currency.
-- The conversion is automatic and based on current exchange rates.
-- The original listing price remains in AED—only the display changes.
-- Some listings may also show the original AED price alongside the converted price.
+1. **Locate the currency selector**: In the top header bar, find the current currency code (e.g., "ED" or "EN, AED").
+2. **Click to open menu**: Click on the currency code to open the selection list.
+3. **Select your currency**: Choose your preferred currency (e.g., USD).
+4. **Confirm**: The page will refresh.
 
 ---
 
-## ⚡ Important differences
+## 👁️ Display logic
 
-It is critical to understand that **Country Filter** and **Currency Display** are two separate settings:
+It is important to understand how prices are calculated and displayed:
 
-| Setting | What it controls | Where to change |
-| :--- | :--- | :--- |
-| **Country Filter** | Which listings appear in search results (by location) | Filters panel |
-| **Currency Display** | How prices are shown (which currency symbol and value) | Header currency selector |
+1.  **Seller's Choice**: When a seller posts an ad, they choose the currency. For example, a seller in Saudi Arabia might list a car for **100,000 SAR**. A seller in Dubai might list a car for **50,000 USD** (common for export cars).
+2.  **Buyer's View**: If you (the buyer) have selected **AED** as your display currency:
+    *   You will see the price converted to **AED** (e.g., "98,000 AED").
+    *   You will also see a label indicating the **Original Currency** set by the seller (e.g., "Original price: 100,000 SAR").
 
-### Example scenario
-
-- You want to browse cars **located in Kuwait** but see prices in **US Dollars**.
-- Set the **Country Filter** to Kuwait in the Filters panel.
-- Set the **Currency** to USD in the header.
-- Result: You will see only cars from Kuwait with prices displayed in USD.
+This ensures you always know the exact amount the seller is asking for, while still being able to browse in your familiar currency.
 
 ---
 
@@ -174,18 +156,16 @@ It is critical to understand that **Country Filter** and **Currency Display** ar
 
 ## ⚠️ Important tips
 
-- **Exchange rates**: Currency conversions are approximate and based on market rates. The actual transaction will be in the seller's local currency (usually AED).
-- **Negotiation currency**: When contacting a seller, negotiate in their local currency to avoid confusion.
+- **Negotiation currency**: Always negotiate based on the **Original Currency** the seller used. Exchange rates fluctuate, so the fixed point should be the seller's asking price.
 - **Multiple countries**: You can select multiple countries in the filter to compare listings across regions.
-- **Export consideration**: If you plan to import a car from another country, use the country filter to find cars abroad while keeping your preferred currency for easy price comparison.
+- **Export consideration**: If you see a car listed in USD in the UAE, it is often an indication that the car is intended for export, though this is not a hard rule.
 
 ---
 
 ## ❌ Common mistakes
 
-- **Assuming automatic sync**: Changing the country filter does **not** automatically change your currency. You must set them separately.
-- **Forgetting to reset filters**: If you previously filtered by a specific country and forgot to clear it, you may not see UAE listings. Check your active filters.
-- **Relying on converted prices for payment**: The converted price is for reference only. Always confirm the actual price in the seller's local currency before making a payment.
+- **Assuming all prices are AED**: Sellers can list in any currency. Pay attention to the "Original price" note if your display currency differs from the listing currency.
+- **Relying on converted prices for payment**: The converted price is a platform estimate. The actual payment amount depends on the agreed exchange rate between you and the seller.
 
 ---
 

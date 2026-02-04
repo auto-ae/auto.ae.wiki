@@ -11,6 +11,7 @@ This localization allows users to navigate the marketplace, use filters, and man
 ## 📑 Table of contents
 
 - [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
 - [Supported languages](#supported-languages)
 - [How to switch language](#how-to-switch-language)
 - [Interface vs. User Content](#interface-vs-user-content)
@@ -26,7 +27,7 @@ This localization allows users to navigate the marketplace, use filters, and man
 | Term | Definition |
 | :--- | :--- |
 | **Localization** | Adapting the interface (buttons, menus) to the user's language (EN, AR, RU). |
-| **UGC** | User Generated Content (Descriptions). These are NOT auto-translated. |
+| **Auto-Translation** | Automatic translation of seller descriptions into your selected language. |
 | **RTL** | Right-To-Left layout. Used for Arabic language to ensure correct reading flow. |
 
 ---
@@ -37,7 +38,7 @@ This guide explains:
 
 - The three supported interface languages.
 - How to change the language setting from the header.
-- Which parts of the site are translated and which remain in the original language.
+- Which parts of the site are standardized or translated.
 - How the layout adapts for the Arabic language.
 
 ---
@@ -67,20 +68,18 @@ You can change the language at any time from the **top header**.
 
 ## 📝 Interface vs. User Content
 
-It is important to understand the distinction between the **Platform Interface** and **User-Generated Content**.
+It is important to understand how the platform handles content translation.
 
-### What gets translated (The Interface)
-- Navigation menus (Buy, Rent, Showrooms, etc.)
-- Button labels ("Search", "Filter", "Call")
-- Static text and headers ("Good cars are sold here")
-- Filter options (Make, Model, Body Type, Color)
-- System notifications and settings
+### What gets translated (Everything)
+Unlike many other platforms, AUTO.AE strives to translate **all content** to provide a seamless experience.
+- **Interface**: Menus, buttons, filters, and system text are professionally localized.
+- **Seller Descriptions**: The platform **automatically translates** the description text written by the seller into your selected language.
+- **Titles**: Titles are **standardized and auto-generated** based on the car's Make, Model, Year, and Specifications. Sellers *cannot* write their own custom titles, ensuring that car names are always accurate and readable in any language you select.
 
-### What does NOT get translated (User Content)
-- **Seller Descriptions**: The text written by the seller to describe their car remains in the language they wrote it in.
-- **Titles**: If a seller types a custom title, it stays as is.
-
-**Example**: If you view the site in Russian, the buttons will say "Позвонить" (Call), but the seller's description might still be in English if that is how they wrote it.
+**Example**: If you view the site in Russian:
+*   The "Call" button becomes "Позвонить".
+*   The car title "Toyota Camry" is standardized (brands usually remain in Latin or localized as per standard).
+*   The seller's description "Great car, clean interior" is automatically translated to "Отличная машина, чистый салон".
 
 ---
 
@@ -117,14 +116,14 @@ When you switch to **Arabic**, the specific layout of the website changes to res
 
 ## ⚠️ Important tips
 
-- **Search Language**: If you are using the site in Arabic, try searching for brands in typically used Arabic spellings (e.g., "تويوتا" for Toyota), although the system is optimized to understand common terms.
-- **Seller Communication**: Changing the interface language does not change the language the seller speaks. If a seller's ad is in English, they likely prefer English communication.
+- **Seller Communication**: While the interface and description are translated, the seller usually speaks the language of their location (often English or Arabic in UAE). If you chat, you may need to speak a common language.
+- **Search Logic**: Use standard Latin characters for brand names (e.g., "Toyota") even if using the Arabic interface, as complex Arabic spellings might not always match the standardized database keys efficiently.
 
 ---
 
 ## ❌ Common mistakes
 
-- **Expecting auto-translation of descriptions**: Do not panic if you see English text in the description while using the Russian version. This is normal behavior for user-generated content.
+- **Trying to write custom titles**: Sellers cannot write custom titles like "Best car in Dubai!!!" Titles are strict and auto-generated to keep the catalog clean.
 - **Confusing Currency with Language**: You can view the site in **Russian** but keep prices in **AED**. These are separate settings.
 
 ---

@@ -4,7 +4,7 @@
 
 A common question users have is: *"Do I need the app if I can just use the website?"*
 
-The short answer is: **The functionality is identical.** You can Access Stories, receive Push Notifications, chat, and buy/sell cars on both the Desktop Website and the Mobile App. The choice depends on **where you are** and **how you prefer to browse**.
+The short answer is: **The functionality is identical.** You can Access Video Listings, receive Push Notifications, chat, and buy/sell cars on both the Desktop Website and the Mobile App. The choice depends on **where you are** and **how you prefer to browse**.
 
 ---
 
@@ -32,7 +32,7 @@ The short answer is: **The functionality is identical.** You can Access Stories,
 ## 🎯 What this page covers
 
 This guide explains:
-- Confirmation that all features (Stories, Notifications, Chat) work on both platforms.
+- Confirmation that all features (Video Listings, Notifications, Chat) work on both platforms.
 - The specific use cases where the Mobile App shines.
 - The specific use cases where the Website shines.
 
@@ -47,7 +47,7 @@ We have designed the platform ensuring you miss nothing, regardless of device.
 | **Search & Filters** | ✅ Full Access | ✅ Full Access |
 | **Chat** | ✅ Native Chat | ✅ Web Chat |
 | **Notifications** | ✅ App Push | ✅ Web Push |
-| **Stories (Videos)** | ✅ Vertical View | ✅ Compatible View |
+| **Video Listings** | ✅ Vertical View | ✅ Compatible View |
 | **Listing Creation** | ✅ Upload from Gallery/Cam | ✅ Drag & Drop |
 
 ---
@@ -63,7 +63,7 @@ The app is perfect for moments when you are away from your desk:
 - **Walking the Lot**: Use the app to compare prices instantly while standing in front of a car at a showroom.
 
 ### 2. One-Handed Navigation
-The interface is designed for vertical scrolling, making it easy to swipe through "Stories" (short car videos) and listings with just one thumb.
+The interface is designed for vertical scrolling, making it easy to swipe through "Listing Videos" (short video tours) and listings with just one thumb.
 
 ### 3. Instant Access
 No need to open a browser and type a URL. Tap the icon, and you are instantly in the marketplace.
@@ -89,7 +89,7 @@ If you are a dealer managing 50+ listings, the desktop interface allows for fast
 <div align="center">
 
 ![Mobile App Feed](images/008_mobile_feed.png)
-<p><em>Figure 1: The Mobile App interface showing Stories, Search, and Recommendations. Optimized for vertical scrolling and quick access.</em></p>
+<p><em>Figure 1: The Mobile App interface showing Video Listings, Search, and Recommendations. Optimized for vertical scrolling and quick access.</em></p>
 
 </div>
 

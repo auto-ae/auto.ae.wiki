@@ -11,6 +11,7 @@ This page provides an overview of everything available on the platform and expla
 ## 📑 Table of contents
 
 - [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
 - [Platform navigation structure](#platform-navigation-structure)
 - [Buy a Car](#buy-a-car)
 - [Rent a Car](#rent-a-car)
@@ -53,7 +54,7 @@ The top navigation bar provides access to six core sections:
 | Section | Description |
 | :--- | :--- |
 | **Buy a Car** | Marketplace for purchasing new and used vehicles. |
-| **Rent a Car** | Marketplace for daily and long-term car rentals. |
+| **Rent a Car** | Marketplace for daily car rentals from licensed companies. |
 | **Buy a License Plate** | Marketplace for UAE vehicle registration plates. |
 | **Showrooms** | Directory of professional car dealerships. |
 | **Catalog** | Technical database of car makes, models, and generations. |
@@ -83,9 +84,9 @@ Each listing displays:
 - **Photos**: Multiple images uploaded by the seller.
 - **Title**: Make, model, generation (e.g., "Porsche 911 Turbo S VIII (992)").
 - **Year and mileage**: Model year and odometer reading.
-- **Price**: In AED with USD/EUR conversion.
+- **Price**: In AED (can be converted to multiple other currencies in settings).
 - **Specifications**: Engine size, horsepower, transmission, drivetrain, body type, regional specification (GCC Specs, American Specs, etc.).
-- **Tags**: Condition indicators like "Excellent condition," "For export only," "Fully loaded."
+- **Tags**: Features and condition indicators (e.g., "Leather seats"). "Fully loaded" (Full Option) refers to a **vehicle** equipped with the highest trim level and all available factory options.
 - **Seller info**: Showroom name/logo or private seller name, with time since posting.
 - **Contact buttons**: "Call" and "Chat" for direct communication.
 
@@ -105,11 +106,11 @@ Each listing displays:
 
 ## 🚙 Rent a Car
 
-A dedicated marketplace for vehicle rentals. Listings come from rental companies and individual car owners offering their vehicles for short-term or long-term hire.
+A dedicated marketplace for vehicle rentals. Listings come **exclusively from licensed rental companies and showrooms** (private individuals cannot list rentals).
 
 ### What you can find
 - **Daily rentals**: Cars available for 1+ day hire.
-- **Long-term rentals**: Monthly and annual rental options.
+- **Flexible terms**: Negotiate directly with the company for longer periods.
 - **Vehicle categories**: Economy, business, sport, luxury, SUVs.
 
 ### Listing information
@@ -117,7 +118,7 @@ Each rental listing displays:
 - **Photos**: High-quality images of the vehicle.
 - **Title**: Make, model, trim.
 - **Year**: Model year.
-- **Price**: Daily rate in AED, with monthly rate if applicable.
+- **Price**: Daily rate in AED (can be converted to multiple other currencies). There is no "monthly pricing" displayed; rates are strictly per day.
 - **Specifications**: Horsepower, transmission, drivetrain, number of seats, number of doors, 0-100 km/h acceleration time.
 - **Rental terms**: Deposit requirements vary by company. Listings without deposit show a "No Deposit" badge. Availability status shows "Available today" if the car is ready for pickup.
 - **Rental company**: Company name and location.
@@ -150,7 +151,7 @@ Each plate listing displays:
 - **Plate image**: Visual representation of the plate with emirate logo and number.
 - **Emirate and category**: e.g., "Abu Dhabi, Private car."
 - **Plate code and number**: e.g., "8 5418" or "4 96868."
-- **Price**: In AED with USD/EUR conversion.
+- **Price**: In AED (can be converted to multiple other currencies).
 - **Seller info**: Private person or showroom, with location.
 
 ### Example listings
@@ -180,7 +181,7 @@ Each showroom card displays:
 - **Header photo**: Showroom exterior or featured cars.
 - **Logo**: Company branding.
 - **Name**: Showroom name.
-- **Statistics**: Number of ads, rating, number of reviews, number of followers.
+- **Statistics**: Number of ads, rating, number of reviews (reviews of the dealer's cars, not services, as per policy), number of followers.
 - **Follow button**: Subscribe to receive updates when the showroom posts new listings.
 
 ### Sorting options
@@ -205,11 +206,8 @@ A technical database for researching car specifications. The Catalog is **not a 
 - **Models by popularity**: The most searched models on the platform.
 - **Market statistics**: How many units are for sale, how many for rent, and the price range.
 
-### Example catalog entries
-- Toyota Land Cruiser — 1,779 for sale, 1 for rent — 22,300–435,000 AED
-- Toyota Hilux — 847 for sale — 19,000–198,000 AED
-- Nissan Patrol — 716 for sale, 10 for rent — 33,000–474,999 AED
-- Toyota Land Cruiser Prado — 634 for sale, 1 for rent — 12,150–330,000 AED
+### Content
+- **Technical Reviews**: Detailed specs and general model overviews. Note that these are descriptive technical reviews, not personal usage opinions.
 
 ### Usage
 Click on any brand or model to view detailed specifications, generations, and a list of matching listings in the marketplace.
@@ -231,7 +229,7 @@ A community content platform called "Car Owners' Blog" where users can share aut
 ### Content categories
 The blog is organized into 12 categories:
 - **Home**: Main feed with latest posts.
-- **Reviews**: User reviews of cars and services.
+- **Reviews**: Technical reviews of specific car models (not services).
 - **Advice**: Tips and recommendations.
 - **Purchase**: Buying guides and market analysis.
 - **Tuning**: Car modifications and upgrades.
@@ -241,7 +239,7 @@ The blog is organized into 12 categories:
 - **Maintenance**: Service schedules and care tips.
 - **News**: Industry news and platform updates.
 - **Comparison**: Side-by-side car comparisons.
-- **Overview**: 360-degree car reviews.
+- **Overview**: General car overviews (marked with a video/play icon, not 360-degree).
 
 ### Features
 - **Create posts**: Users can write their own articles using the "+ Create" button.
@@ -279,7 +277,7 @@ The top header bar provides quick access to account features and site-wide tools
 | **Favorites** | View saved listings. |
 | **Messages** | Access in-app chat with sellers. |
 | **My ads** | Manage your own listings. |
-| **EN, AED** | Switch language (English/Arabic) and currency. |
+| **EN, AED** | Switch language (English/Arabic) and currency (multiple currencies supported in settings). |
 | **Avatar** | Access account settings and profile. |
 | **Sell my car** | Create a new listing to sell your vehicle. |
 
