@@ -15,6 +15,14 @@ We are here to help.
 - [Related pages](#related-pages)
 - [[Next step|011-How-to-Search-Cars-for-Sale]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Support Ticket** | A formal request for help sent via email or the app's Help Center. |
+| **Response Time** | Typical waiting period for a reply (e.g., 24-48 hours). |
+| **Toll-Free** | A phone number starting with 800 that is free to call from UAE landlines/mobiles. |
+
 ## 🎯 What this page covers
 
 - Support Channels (Email, Chat, Phone)

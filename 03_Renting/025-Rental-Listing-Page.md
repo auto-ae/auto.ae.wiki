@@ -17,6 +17,14 @@ The Rental Listing Page is where you verify if you *can* rent the car (Condition
 - [Related pages](#related-pages)
 - [[Next step|026-Daily-vs-Monthly-Rentals]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Tiered Pricing** | A pricing structure where the daily rate drops for longer rental periods (e.g., 1-2 days vs 8+ days). |
+| **Booking Widget** | The tool on the listing page that calculates the total cost based on your selected dates. |
+| **Conditions** | Requirements you must meet to rent, such as Minimum Age, Driving Experience, and Documents. |
+
 ---
 
 ## 🎯 What this page covers

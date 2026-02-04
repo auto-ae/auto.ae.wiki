@@ -22,6 +22,14 @@ This page explains how prices are displayed, the different types of price listin
 - [Related pages](#related-pages)
 - [[Next step|007-AUTO.AE-Mobile-Apps-Overview]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Fixed Price** | A clearly stated selling price. The seller might still negotiate, but the start point is clear. |
+| **Ask for Price** | A hidden price (usually for high-end cars). You must contact the showroom to reveal it. |
+| **Negotiable** | A tag indicating the seller is explicitly open to discussing a lower price. |
+
 ---
 
 ## 🎯 What this page covers

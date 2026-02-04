@@ -25,6 +25,14 @@ This page provides an overview of everything available on the platform and expla
 - [Related pages](#related-pages)
 - [[Next step|004-Supported-GCC-Countries]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Verticals** | The main sections of the app: Buy (Sale), Rent, and Plates. |
+| **Listing** | An individual advertisement for a vehicle, posted by a seller. |
+| **Dealer Profile** | A dedicated page showing a showroom's inventory, location, and reviews. |
+
 ---
 
 ## 🎯 What this page covers

@@ -17,6 +17,14 @@ Searching on AUTO.AE is designed to be universal and accessible from anywhere. T
 - [Related pages](#related-pages)
 - [[Next step|012-Filters-Explained]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Universal Search** | The main search bar that works for cars, brands, and license plates simultaneously. |
+| **Listing Card** | The preview block for each ad, showing price, photo, and key specs. |
+| **Advanced Filters** | A detailed menu requiring you to click "All Filters" to see options like Color and Interior. |
+
 ---
 
 ## 🎯 What this page covers

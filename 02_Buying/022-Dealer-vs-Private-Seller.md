@@ -14,7 +14,17 @@ When searching for a car on AUTO.AE, you will encounter two distinct types of se
 - [Comparison Table](#comparison-table)
 - [Visual comparison](#visual-comparison)
 - [Related pages](#related-pages)
-- [[Next step|030-Rent-a-Car-Overview]]
+- [[Next step|023-Export-Buying-Guide]]
+
+---
+
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Showroom** | A licensed business. Prices are higher, but they offer consumer protection and warranty. |
+| **Private Seller** | An individual selling their personal car. Cheaper, but "Sold as Seen" (no warranty). |
+| **Consignment** | A private car sold *through* a showroom. The dealer handles the sale for a fee. |
 
 ---
 

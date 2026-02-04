@@ -22,6 +22,14 @@ This is a critical distinction: **AUTO.AE is the venue, not the seller**. When y
 - [Related pages](#related-pages)
 - [[Next step|003-AUTO.AE-Marketplace-Overview]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Direct Connection** | The core model of AUTO.AE: buyers speak directly to sellers. No broker involved. |
+| **Commission-Free** | AUTO.AE does not charge a percentage fee on successful car sales. |
+| **Login** | A required step to access interactive features like Chat, Favorites, and Comparisons. |
+
 ---
 
 ## 🎯 What this page covers

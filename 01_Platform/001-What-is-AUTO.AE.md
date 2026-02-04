@@ -11,7 +11,16 @@ The platform operates as a direct-connection service. This means that AUTO.AE fa
 ## 📑 Table of contents
 
 - [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
 - [Main navigation sections](#main-navigation-sections)
+
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Marketplace** | A platform connecting buyers and sellers directly. We are a venue, not the seller. |
+| **Showroom** | A professional car dealership with a physical location and trade license. |
+| **Direct Connection** | You contact the seller directly via Chat/Call without any middleman fees. |
 - [Homepage interface breakdown](#homepage-interface-breakdown)
 - [Quick filters and search categories](#quick-filters-and-search-categories)
 - [Header tools and account features](#header-tools-and-account-features)

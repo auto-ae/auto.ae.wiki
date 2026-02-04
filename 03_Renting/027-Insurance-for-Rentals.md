@@ -16,6 +16,14 @@ While all rental cars in the UAE must have basic insurance by law, the specific 
 - [Related pages](#related-pages)
 - [[Next step|028-Deposits-and-Refunds]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Seller Provided** | The specific insurance type (Basic/Full) is selected by the seller. Check the description. |
+| **Basic Insurance** | Comprehensive coverage mandated by law. You pay an "Excess" (e.g., 2000 AED) if you cause an accident. |
+| **CDW** | Collision Damage Waiver. An optional upgrade where you pay 0 excess even if the accident is your fault. |
+
 ---
 
 ## 🎯 What this page covers

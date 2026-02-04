@@ -16,6 +16,14 @@ Once you have booked the car, you need to get the keys. Sellers on AUTO.AE typic
 - [Related pages](#related-pages)
 - [[Next step|031-Rental-Agreement-Basics]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Self Pick-up** | You visit the showroom location to collect the car yourself. This is usually free. |
+| **Delivery to You** | The seller brings the car to your specified location (hotel/home). Fees may apply. |
+| **Airport Delivery** | A service where the car is delivered to you at the airport terminal upon arrival. |
+
 ---
 
 ## 🎯 What this page covers

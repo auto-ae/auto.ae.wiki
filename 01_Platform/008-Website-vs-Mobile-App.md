@@ -19,6 +19,14 @@ The short answer is: **The functionality is identical.** You can Access Stories,
 - [Related pages](#related-pages)
 - [[Next step|009-Notifications-and-Alerts]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Parity** | Feature parity means the App and Website have the exact same capabilities. |
+| **Deep Research** | Using the desktop web version to open many tabs and compare specs in detail. |
+| **On-the-go** | Using the mobile app for quick responses and GPS navigation to showrooms. |
+
 ---
 
 ## 🎯 What this page covers

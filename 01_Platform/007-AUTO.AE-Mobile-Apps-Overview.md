@@ -19,6 +19,14 @@ We support all major mobile ecosystems: **iOS**, **Android**, and **Huawei**.
 - [Related pages](#related-pages)
 - [[Next step|008-Website-vs-Mobile-App]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Synchronization** | Actions taken on the app (like saving a car) instantly appear on the website, and vice-versa. |
+| **AppGallery** | The app store for Huawei devices, supported alongside iOS and Android stores. |
+| **Account** | Your single identity (email/password) acts as the key to all platform versions. |
+
 ---
 
 ## 🎯 What this page covers

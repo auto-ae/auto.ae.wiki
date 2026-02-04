@@ -14,7 +14,15 @@ The **Vehicle Identification Number (VIN)** is a unique 17-character code that a
 - [Checking the History](#checking-the-history)
 - [Important tips](#important-tips)
 - [Related pages](#related-pages)
-- [[Next step|017-Negotiation-Tactics]]
+- [[Next step|017-Negotiation-Tips]]
+
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **VIN** | Vehicle Identification Number (17 characters). The car's unique fingerprint. |
+| **Chassis No** | Another common name for VIN in the UAE. |
+| **History Report** | A paid document (e.g., EVG, CarFax) showing past accidents and odometer readings. |
 
 ---
 

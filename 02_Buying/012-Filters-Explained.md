@@ -18,6 +18,14 @@ To find the perfect car among thousands of listings, AUTO.AE offers a comprehens
 - [Related pages](#related-pages)
 - [[Next step|013-Car-Listing-Page-Overview]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **GCC Specs** | Cars manufactured specifically for the Gulf region (bigger radiators, stronger AC). |
+| **Mileage Range** | A filter slider allowing you to exclude high-mileage vehicles (e.g., ex-taxis). |
+| **Regional Specs** | The most critical technical filter. Always separate GCC specs from US/Japan imports. |
+
 ---
 
 ## 🎯 What this page covers

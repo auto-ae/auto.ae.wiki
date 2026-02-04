@@ -17,6 +17,14 @@ A test drive is not just about seeing if the car runs; it is a stress test to re
 - [Related pages](#related-pages)
 - [[Next step|020-Deposits-and-Payments]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Cold Start** | Starting the engine when it is completely cold. Best time to hear rattles or smoke issues. |
+| **Kickdown** | Pressing the gas pedal fully to check if the transmission shifts down smoothly. |
+| **Alignment** | If the car pulls left or right when the steering wheel is straight, alignment is off. |
+
 ---
 
 ## 🎯 What this page covers

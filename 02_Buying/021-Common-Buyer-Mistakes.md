@@ -17,6 +17,14 @@ The UAE car market is unique. The combination of extreme climate ("always summer
 - [Related pages](#related-pages)
 - [[Next step|022-Dealer-vs-Private-Seller]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Salvage Title** | A car that was declared "Total Loss" abroad (usually US/Canada) and rebuilt cheaply. |
+| **Odometer Fraud** | Rewinding the mileage counter to make the car look newer. |
+| **GCC Specs** | Cars built for the Gulf. Imports often lack proper cooling for UAE summers. |
+
 ---
 
 ## 🎯 What this page covers

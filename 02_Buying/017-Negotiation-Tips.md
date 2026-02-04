@@ -15,7 +15,15 @@ Negotiation is a common part of purchasing a car in the UAE, but it depends enti
 - [How to Ask](#how-to-ask)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|018-Finalizing-the-Deal]]
+- [[Next step|018-Inspection-Checklist]]
+
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Negotiable** | A listing tag indicating the seller expects offers and hasn't set a firm final price. |
+| **Lowballing** | Making an offensively low offer (e.g., 50% of asking price). This usually blocks further talk. |
+| **Leverage** | Using facts (scratches, needed repairs, bald tires) to justify a lower price offer. |
 
 ---
 

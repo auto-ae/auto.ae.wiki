@@ -21,6 +21,14 @@ This localization allows users to navigate the marketplace, use filters, and man
 - [Related pages](#related-pages)
 - [[Next step|006-Currencies-and-Price-Display]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Localization** | Adapting the interface (buttons, menus) to the user's language (EN, AR, RU). |
+| **UGC** | User Generated Content (Descriptions). These are NOT auto-translated. |
+| **RTL** | Right-To-Left layout. Used for Arabic language to ensure correct reading flow. |
+
 ---
 
 ## 🎯 What this page covers

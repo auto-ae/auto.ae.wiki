@@ -17,6 +17,14 @@ Once you have found a car you like, contacting the seller on AUTO.AE is straight
 - [Related pages](#related-pages)
 - [[Next step|015-What-to-Check-Before-Buying]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Chips** | Pre-written quick questions (e.g., "Is this still available?") to start a chat instantly. |
+| **Hidden Number** | Phone numbers are masked by default to prevent scraping. You must click to reveal. |
+| **Login Wall** | You cannot see contact details (Phone/WhatsApp) without being signed in. |
+
 ---
 
 ## 🎯 What this page covers

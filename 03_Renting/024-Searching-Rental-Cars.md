@@ -17,6 +17,14 @@ Finding the right rental car on AUTO.AE is fast and flexible. Unlike buying, whe
 - [Related pages](#related-pages)
 - [[Next step|025-Rental-Listing-Page]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Rental Dates** | The specific start and end days for your booking. This is the primary factor that determines the price. |
+| **Price Chips** | Quick filter buttons (e.g., "up to 150 AED") that help you find cars within your daily budget. |
+| **No Deposit** | A filter option to show only cars that do not require a security deposit. |
+
 ---
 
 ## 🎯 What this page covers

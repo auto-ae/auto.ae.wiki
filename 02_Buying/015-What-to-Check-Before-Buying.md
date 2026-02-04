@@ -17,6 +17,14 @@ Before committing to a purchase, it is essential to verify that the car matches 
 - [Related pages](#related-pages)
 - [[Next step|016-VIN-and-History-Basics]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Market Value** | The average price range for a specific model/year. If a price is way lower, it's suspicious. |
+| **Full Option** | A term often misused. Verify features (sunroof, leather, cameras) visually. |
+| **Re-painted** | A car panel that has been painted again, usually hiding accident damage. |
+
 ---
 
 ## 🎯 What this page covers

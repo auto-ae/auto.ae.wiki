@@ -20,6 +20,14 @@ AUTO.AE is a regional automotive marketplace that serves users across the Middle
 - [Related pages](#related-pages)
 - [[Next step|005-Languages-and-Localization]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **GCC** | Gulf Cooperation Council. Includes UAE, Saudi Arabia, Qatar, Oman, Kuwait, Bahrain. |
+| **Base Currency** | All prices are stored in AED (Dirhams). Other currencies are estimates. |
+| **Export** | The process of buying a car in one country (e.g., UAE) and shipping it to another. |
+
 ---
 
 ## 🎯 What this page covers

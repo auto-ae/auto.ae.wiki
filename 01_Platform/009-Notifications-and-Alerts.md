@@ -20,6 +20,14 @@ Notifications are delivered via push alerts on the mobile app and can also be ma
 - [Related pages](#related-pages)
 - [[Next step|010-Contact-and-Support]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Push Notification** | An instant alert sent to your mobile device's lock screen. |
+| **Saved Search** | A subscription to a specific set of filters (e.g., "Toyota Camry 2020+"). You get alerted when new matches arrive. |
+| **Status Update** | Notification when your own ad is approved, rejected, or expires. |
+
 ---
 
 ## 🎯 What this page covers

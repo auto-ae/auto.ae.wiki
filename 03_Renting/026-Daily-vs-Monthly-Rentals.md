@@ -16,6 +16,14 @@ On AUTO.AE, "Monthly Rental" isn't a complicate fixed contract. It is simply a l
 - [Related pages](#related-pages)
 - [[Next step|027-Insurance-for-Rentals]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Monthly Discount** | A lower daily rate automatically applied when you select dates totaling 30+ days. |
+| **Dynamic Tiers** | Price brackets set by the seller (e.g., 3-7 days, 8-28 days) that trigger discounts. |
+| **Duration Limit** | The maximum number of days a car can be rented in one booking (e.g., max 28 days). |
+
 ---
 
 ## 🎯 What this page covers

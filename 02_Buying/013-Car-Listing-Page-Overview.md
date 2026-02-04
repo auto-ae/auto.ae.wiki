@@ -19,6 +19,14 @@ When you click on any car in the search results, you reach the **Detailed Listin
 - [Related pages](#related-pages)
 - [[Next step|014-How-to-Contact-a-Seller]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Listing ID** | A unique reference number for the ad, useful if you need to report an issue to support. |
+| **Reference Price** | If the currency is not AED, the displayed price is an estimate based on current rates. |
+| **Dealer Badge** | A "Showroom" tag indicates a professional seller, while no tag usually means a private owner. |
+
 ---
 
 ## 🎯 What this page covers

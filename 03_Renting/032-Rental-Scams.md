@@ -16,6 +16,14 @@ While AUTO.AE verifies showrooms, you may occasionally encounter listings that s
 - [Related pages](#related-pages)
 - [[Next step|033-Accidents-and-Claims]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Report Button** | A feature allowing users to flag suspicious listings or unethical dealer behavior. |
+| **Scam** | Fraudulent activity such as fake prices, refusal to refund deposits, or ghost listings. |
+| **Support Resolution** | The process where AUTO.AE investigates reports and takes action (banning dealers) if necessary. |
+
 ---
 
 ## 🎯 What this page covers

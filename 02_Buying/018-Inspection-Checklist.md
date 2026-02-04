@@ -17,6 +17,14 @@ A thorough physical inspection is your best defense against buying a problematic
 - [Related pages](#related-pages)
 - [[Next step|019-Test-Drive-Checklist]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Paint Meter** | A device that measures paint thickness. Uneven numbers indicate repainting/putty. |
+| **Chassis Damage** | Structural damage to the frame. The biggest red flag—never buy such a car. |
+| **Putty** | Body filler used to hide dents under the paint. Detectable with a magnet or meter. |
+
 ---
 
 ## 🎯 What this page covers

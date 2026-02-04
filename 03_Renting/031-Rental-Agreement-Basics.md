@@ -16,6 +16,14 @@ Before you take the keys, you will sign a formal **Rental Agreement**. This is t
 - [Related pages](#related-pages)
 - [[Next step|032-Rental-Scams]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Rental Agreement** | The formal contract you sign with the showroom. It defines the return date, mileage, and liability. |
+| **Inspection** | The process of checking the car for existing scratches and dents before you drive away. |
+| **Fuel Policy** | Usually "Same-to-Same", meaning you must return the car with the same fuel level as you received it. |
+
 ---
 
 ## 🎯 What this page covers

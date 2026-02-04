@@ -17,6 +17,14 @@ Renting on AUTO.AE allows you to book vehicles ranging from budget-friendly seda
 - [Related pages](#related-pages)
 - [[Next step|024-Searching-Rental-Cars]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Dynamic Rate** | The daily price decreases as the rental duration increases (e.g., 1 day = 200 AED, 7 days = 100 AED/day). |
+| **Tariff Range** | Specific duration blocks defined by the seller (e.g., "1–10 days"). You must book within these limits. |
+| **Security Deposit** | A refundable amount held to cover traffic fines and potential damages (Excess). |
+
 ---
 
 ## 🎯 What this page covers

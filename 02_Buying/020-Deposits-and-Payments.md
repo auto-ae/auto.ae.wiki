@@ -17,6 +17,14 @@ Financial security is the most critical part of the car buying process. In the U
 - [Related pages](#related-pages)
 - [[Next step|021-Common-Buyer-Mistakes]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Manager's Cheque** | A bank-issued cheque that is as good as cash. The safest way to pay large amounts. |
+| **Holding Deposit** | A small sum (e.g., 2000 AED) paid to reserve the car. Always get a receipt. |
+| **RTA Transfer** | The official moment ownership changes. Do not pay the full amount before this step. |
+
 ---
 
 ## 🎯 What this page covers

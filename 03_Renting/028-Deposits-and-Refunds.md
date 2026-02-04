@@ -16,6 +16,14 @@ A **Security Deposit** is a standard requirement for most car rentals in the UAE
 - [Related pages](#related-pages)
 - [[Next step|029-Mileage-Rules]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Transfer Deposit** | A deposit method where funds are transferred to the showroom (Cash/Card/Crypto) and returned later. |
+| **Refund Period** | The time (e.g., 21-30 days) the seller holds the deposit to check for traffic fines before refunding. |
+| **Traffic Fines** | Penalties (speeding, Salik) that are deducted from your security deposit. |
+
 ---
 
 ## 🎯 What this page covers

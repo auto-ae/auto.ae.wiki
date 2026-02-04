@@ -16,6 +16,14 @@ Driving in the UAE is generally safe, but accidents can happen. If you are invol
 - [Related pages](#related-pages)
 - [[Next step|034-Renting-for-Tourists]]
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Police Report** | A mandatory document issued by the optimal police (via app/call) required for any insurance claim. |
+| **Green Report** | Issued when you are NOT at fault. Repair is free, and you pay no excess. |
+| **Red Report** | Issued when you ARE at fault. You must pay the insurance "Excess" fee. |
+
 ---
 
 ## 🎯 What this page covers
