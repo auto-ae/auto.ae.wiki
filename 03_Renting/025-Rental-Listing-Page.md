@@ -42,9 +42,9 @@ This guide explains:
 At the top of the listing, you will see a "Tiered" pricing structure.
 - **Why multiple prices?**: The daily rate drops as you book for longer periods.
 - **Example**:
-    - **1—2 days**: 2,400 AED/day.
-    - **3—7 days**: 2,300 AED/day (-4% discount).
-    - **8—28 days**: 2,000 AED/day (-17% discount).
+    - **1—2 days**: Standard Rate.
+    - **3—7 days**: Small discount (e.g., -4%).
+    - **8—28 days**: Best rate (e.g., -17%).
 
 *Note: The specific duration limits (e.g., max 28 days) are set by the seller for each car.*
 
@@ -54,8 +54,8 @@ At the top of the listing, you will see a "Tiered" pricing structure.
 
 On the right side (or bottom on mobile), the **Booking Widget** allows you to:
 1.  **Change Dates**: Click the pencil icon or date range to adjust your rental period.
-2.  **See Total Price**: It automatically calculates `(Daily Rate × Days)`.
-    - *Example*: 2,400 AED × 2 Days = **4,800 AED Total**.
+2.  **See Total Price**: It automatically calculates `(Daily Rate × Days)` in your **Display Currency**.
+    - *Example*: 2,400 × 2 Days = **4,800 Total**.
 3.  **Delivery Options**: Check if the seller offers "Delivery to You" or "Airport Delivery".
 4.  **Book Now**: Click this to send the reservation request to the seller.
 
@@ -108,15 +108,15 @@ Scroll down to the **"Conditions for Rent this Car"** section. You **must** meet
 ## 📚 Related pages
 
 - [[Renting – Searching Rental Cars|024-Searching-Rental-Cars]]
-- [[Renting – Daily vs Monthly Rentals|026-Daily-vs-Monthly-Rentals]]
+- [[Renting – Daily vs Long-Term Rentals|026-Daily-vs-Monthly-Rentals]]
 
 ---
 
 ## ➡️ Next step
 
-Let's dive deeper into the difference between Daily and Monthly rentals and why "Monthly" isn't always a fixed contract.
+Let's dive deeper into the difference between Daily and Long-Term rentals and why "Long-Term" isn't always a fixed contract.
 
-- [[Renting – Daily vs Monthly Rentals|026-Daily-vs-Monthly-Rentals]]
+- [[Renting – Daily vs Long-Term Rentals|026-Daily-vs-Monthly-Rentals]]
 
 ---
 

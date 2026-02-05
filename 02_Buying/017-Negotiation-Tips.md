@@ -69,8 +69,8 @@ If a car is listed significantly cheaper than others in the market, be cautious.
 
 The platform makes it easy to start this conversation without being awkward.
 1.  Open the Chat.
-2.  Use the **"Is the price negotiable?"** quick chip.
-3.  This sends a polite, pre-translated inquiry to the seller.
+2.  Use the **"What is your best price?"** phrasing in your message.
+3.  This starts a polite inquiry.
 
 **Golden Rule**: Aim for a "win-win". The seller gets a quick, hassle-free sale, and you get a fair price. approaching with respect ("What is your best price for a cash deal today?") often works better than aggressive low-balling.
 
@@ -81,7 +81,7 @@ The platform makes it easy to start this conversation without being awkward.
 <div align="center">
 
 ![Negotiation Chip](images/017_negotiation_chip.png)
-<p><em>Figure 1: Use the built-in "Is the price negotiable?" button to politely check the seller's stance before making an offer.</em></p>
+<p><em>Figure 1: Use the chat to politely check the seller's stance before making an offer.</em></p>
 
 </div>
 

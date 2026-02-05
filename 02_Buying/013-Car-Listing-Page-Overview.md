@@ -24,7 +24,7 @@ When you click on any car in the search results, you reach the **Detailed Listin
 | Term | Definition |
 | :--- | :--- |
 | **Listing ID** | A unique reference number for the ad, useful if you need to report an issue to support. |
-| **Original Price** | The currency and price the seller actually set (e.g., if you view in USD but they listed in AED). |
+| **Original Price** | The currency and price the seller actually set (e.g., if you view in Euros but they listed in Dirhams). |
 | **Dealer Badge** | A "Showroom" tag indicates a professional seller, while no tag usually means a private owner. |
 
 ---
@@ -100,7 +100,7 @@ This block allows you to get in touch with the seller.
 
 ### Description
 The seller's written text describing the car's condition, history, and unique selling points.
-- **Quick Chips**: One-tap buttons to ask common questions in chat like *"Is the price negotiable?"* or *"Where can I see?"*.
+- **Quick Chips**: One-tap buttons to ask common questions in chat like *"Is this available?"* or *"Where can I see?"*.
 
 ### Features
 An accordion menu expanding on specific equipment:

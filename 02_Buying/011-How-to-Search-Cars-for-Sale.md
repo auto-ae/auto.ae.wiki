@@ -82,7 +82,7 @@ Once you apply your filters, the results are displayed as a list of "Listing Car
 Each card gives you the essential information at a glance so you can decide if you want to click for more details.
 - **Header**: "New" or "Viewed" tags.
 - **Title**: Full car name (e.g., "Porsche 911 Turbo S") and Year.
-- **Price**: In your selected currency (Green badge).
+- **Price**: In your selected currency.
 - **Specs**: Engine volume, Horsepower, Transmission, Drive.
 - **Badges**: "Excellent condition", "GCC Specs", "Fully loaded".
 - **Seller**: Showroom logo/name or Private Seller.

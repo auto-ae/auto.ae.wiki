@@ -44,7 +44,7 @@ The built-in chat is the best way to keep a record of your conversation within t
 *Note: You must be logged in to use any contact method (Chat, WhatsApp, or Call).*
 
 Under the car description, you will see a section called **"Ask the seller in chat"**.
-1.  **Select a Chip**: Click on one of the pre-set questions (e.g., *"Is it still available for sale?"* or *"Is the price negotiable?"*).
+1.  **Select a Chip**: Click on one of the pre-set questions (e.g., *"Is it still available for sale?"* or *"When can I see the car?"*).
 2.  **Auto-fill**: This opens the chat window with the text already inserted.
 3.  **Send**: Just hit send to initiate the conversation.
 
