@@ -111,7 +111,7 @@ An accordion menu expanding on specific equipment:
 ## 📍 Location & Map
 
 - **Showrooms**: A map widget displays the exact physical location of the dealership in the UAE. You can open this in Google Maps for navigation.
-- **Private Sellers**: Determining the specific location requires contacting the seller. No map is displayed for privacy/security reasons.
+- **Private Sellers**: A map is displayed if the seller specified their address when adding the listing.
 
 ---
 
@@ -129,11 +129,11 @@ An accordion menu expanding on specific equipment:
 
 ### Contact Block
 ![Contact Buttons](images/013_contact.png)
-<p><em>Figure 3: The Showroom card with rating, "Call Now", "WhatsApp", and "Chat" buttons.</em></p>
+<p><em>Figure 3: Quick chat questions and the foldable "Features" menu.</em></p>
 
 ### Description & Features
 ![Description Section](images/013_desc.png)
-<p><em>Figure 4: Quick chat questions and the foldable "Features" menu.</em></p>
+<p><em>Figure 4: The Showroom card with rating, "Call Now", "WhatsApp", and "Chat" buttons.</em></p>
 
 </div>
 

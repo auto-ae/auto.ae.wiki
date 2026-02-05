@@ -79,14 +79,7 @@ Do not pay in the parking lot. Do not pay at the inspection bay. Follow this seq
 
 ---
 
-## 🖼️ Visual example
 
-<div align="center">
-
-![Agreed Price](images/006_fixed_price.png)
-<p><em>Figure 1: Once you and the seller agree on the final amount (e.g., 60,000 AED), prepare that exact sum. If paying via Manager's Cheque, ensure the name matches the owner on the registration card exactly.</em></p>
-
-</div>
 
 ---
 

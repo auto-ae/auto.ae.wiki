@@ -92,11 +92,11 @@ If you prefer messaging on WhatsApp, the platform automates the introduction.
 
 ### 3. Contact Options (Call Button)
 ![Call Button](images/014_call_button.png)
-<p><em>Figure 3: The green "Call" button on the listing card.</em></p>
+<p><em>Figure 3: The popup menu where you must click "Show phone" to see the number.</em></p>
 
 ### 4. Revealing the Number
 ![Contact Popup](images/014_contact_popup.png)
-<p><em>Figure 4: The popup menu where you must click "Show phone" to see the number.</em></p>
+<p><em>Figure 4: The green "Call" button on the listing card.</em></p>
 
 ### 5. WhatsApp Template
 ![WhatsApp Message](images/014_whatsapp_template.png)

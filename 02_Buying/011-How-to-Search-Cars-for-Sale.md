@@ -2,7 +2,7 @@
 
 ## ℹ️ Overview
 
-Searching on AUTO.AE is designed to be universal and accessible from anywhere. The search bar is present on every page, allowing you to find cars, license plates, or showrooms instantly. For more specific needs, the platform offers a powerful filter system and quick-access categories.
+Searching on AUTO.AE is designed to be universal and accessible from anywhere. The search bar is present on every page, allowing you to find cars or showrooms instantly. For more specific needs, the platform offers a powerful filter system and quick-access categories.
 
 ---
 
@@ -21,7 +21,7 @@ Searching on AUTO.AE is designed to be universal and accessible from anywhere. T
 
 | Term | Definition |
 | :--- | :--- |
-| **Universal Search** | The main search bar that works for cars, brands, and license plates simultaneously. |
+| **Universal Search** | The main search bar that works for cars and brands simultaneously. |
 | **Listing Card** | The preview block for each ad, showing price, photo, and key specs. |
 | **Advanced Filters** | A detailed menu requiring you to click "All Filters" to see options like Color and Interior. |
 
@@ -80,13 +80,13 @@ Once you apply your filters, the results are displayed as a list of "Listing Car
 
 ### The Listing Card
 Each card gives you the essential information at a glance so you can decide if you want to click for more details.
-- **Header**: "New" or "Viewed" tags.
+- **Header**: "New" indicates a brand-new car (0 km), while "Viewed" means you have already seen this ad.
 - **Title**: Full car name (e.g., "Porsche 911 Turbo S") and Year.
-- **Price**: In your selected currency.
+- **Price**: In your selected currency. (Price shows in **Green** if the ad is promoted).
 - **Specs**: Engine volume, Horsepower, Transmission, Drive.
 - **Badges**: "Excellent condition", "GCC Specs", "Fully loaded".
 - **Seller**: Showroom logo/name or Private Seller.
-- **Buttons**: Quick "Call" and "Chat" buttons.
+- **Buttons**: Quick "Call" and "Chat" buttons (only on promoted listings).
 
 Clicking anywhere on the card opens the full **Listing Page** with all photos and detailed description.
 

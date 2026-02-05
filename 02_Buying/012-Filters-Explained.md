@@ -47,11 +47,11 @@ These are the most commonly used filters to narrow down your search quickly.
 - **Make**: The brand of the car (e.g., Toyota, Mercedes-Benz, Nissan).
 - **Model**: The specific model family (e.g., Camry, G-Class, Patrol).
 - **Generation**: The specific production series/facelift (e.g., "Land Cruiser 300 Series" vs "200 Series"). Extremely useful for finding a specific body shape.
-- **Price, from / to**: Set your budget range in AED (e.g., 50,000 to 100,000 AED).
+- **Price, from / to**: Set your budget range in your selected currency.
 - **Year from / to**: Filter by manufacturing year.
 
 ### Major Features
-- **Regional specifications**: **CRITICAL**. Choose between **GCC Specs** (built for Gulf climate) or imported specs (American, Japanese, European, Canadian).
+- **Regional specifications**: **Important**. Choose between **GCC Specs** (built for Gulf climate) or imported specs (American, Japanese, European, Canadian).
 - **Mileage**: Use the slider to define a specific range (e.g., "0 to 50,000 km"). This filters out high-mileage taxis or worn-out vehicles.
 - **Warranty**: Does the car still have agency warranty? (Yes/No).
 - **Car Finance**: Checkbox. Shows cars potentially eligible for bank finance.

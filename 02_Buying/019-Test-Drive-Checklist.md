@@ -78,7 +78,7 @@ Ensure the road is clear behind you.
 
 <div align="center">
 
-![Dashboard and Interior View](images/013_gallery.png)
+![Dashboard and Interior View](images/019_dashboard.png)
 <p><em>Figure 1: During the test drive, keep an eye on the instrument cluster for any warning lights or rising temperature gauges, especially while the AC is running on max.</em></p>
 
 </div>

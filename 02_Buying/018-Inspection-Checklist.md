@@ -57,11 +57,9 @@ Walk around the car slowly. Look for inconsistencies rather than just scratches.
 | **Overspray** | Paint on rubber seals. A clear sign of repainting. |
 | **Paint Thickness** | Inconsistent thickness **implies** repainting due to an accident. |
 | **Leakage** | Oil spots **mean** a potential engine seal failure. Costly to fix. |
+| **Sandblasting** | Pitted front bumper/headlights/windshield indicates heavy highway use. |
 
-## Step-by-step guide
 
-1. **Tires**: Check date code (4 digits: Week/Year). If older than 3 years, they need replacing (costs more than 2,000 AED).
-- **Sandblasting**: In the UAE, highway driving causes "sandblasting" on the front bumper, headlights, and windshield. Extensive pitting indicates high mileage or heavy highway use.
 
 ### 2. Tires and Wheels
 - **Date Code**: This is critical in the UAE. Find the 4-digit code in an oval on the tire sidewall (e.g., **"3223"** means 32nd week of 2023). Tires older than 3-4 years often fail inspection (RTA) and are dangerous in summer heat.
@@ -119,7 +117,7 @@ Open the hood. You don't need to be a mechanic to spot trouble.
 
 <div align="center">
 
-![Visual Inspection Guide](images/018_visual_inspection.png)
+![Visual Inspection Guide](images/013_gallery.png)
 <p><em>Figure 1: Use the gallery photos to plan your inspection. Zoom in on the bumper alignment, seat wear, and tire condition before you even arrange the meeting.</em></p>
 
 </div>
