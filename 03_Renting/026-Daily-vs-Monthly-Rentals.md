@@ -2,7 +2,7 @@
 
 ## ℹ️ Overview
 
-On AUTO.AE, "Monthly Rental" isn't a complicate fixed contract. It is simply a long-term booking that automatically triggers a cheaper daily rate. The system uses **Dynamic Pricing Tiers**: the longer you rent, the less you pay per day.
+On AUTO.AE, "Long-Term Rental" isn't a complicated fixed contract. It is simply a booking that automatically triggers a cheaper daily rate. The system uses **Dynamic Pricing Tiers**: the longer you rent, the less you pay per day.
 
 ---
 
@@ -20,7 +20,7 @@ On AUTO.AE, "Monthly Rental" isn't a complicate fixed contract. It is simply a l
 
 | Term | Definition |
 | :--- | :--- |
-| **Monthly Discount** | A lower daily rate automatically applied when you select dates totaling 30+ days. |
+| **Long-Term Discount** | A lower daily rate automatically applied when you select dates totaling 30+ days. |
 | **Dynamic Tiers** | Price brackets set by the seller (e.g., 3-7 days, 8-28 days) that trigger discounts. |
 | **Duration Limit** | The maximum number of days a car can be rented in one booking (e.g., max 28 days). |
 

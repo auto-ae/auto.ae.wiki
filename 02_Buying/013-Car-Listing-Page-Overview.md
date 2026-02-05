@@ -24,7 +24,7 @@ When you click on any car in the search results, you reach the **Detailed Listin
 | Term | Definition |
 | :--- | :--- |
 | **Listing ID** | A unique reference number for the ad, useful if you need to report an issue to support. |
-| **Reference Price** | If the currency is not AED, the displayed price is an estimate based on current rates. |
+| **Original Price** | The currency and price the seller actually set (e.g., if you view in USD but they listed in AED). |
 | **Dealer Badge** | A "Showroom" tag indicates a professional seller, while no tag usually means a private owner. |
 
 ---
@@ -52,8 +52,8 @@ At the top of the page, you will find the media gallery.
 
 Immediately below the gallery is the main header.
 - **Title**: The full name of the car (e.g., **"Rolls-Royce Cullinan Black Badge"**).
-- **Price**: The asking price in **AED** (Emirati Dirham).
-- **Currency Conversion**: Approximate values in **USD** and **EUR** are displayed below the AED price for international buyers.
+- **Price**: The asking price in your **Display Currency**.
+- **Original Price**: If your display currency differs from the seller's listing currency, the original price is shown for reference.
 - **Actions**: Buttons to Share the listing, Favorite it, or Compare it.
 
 ---

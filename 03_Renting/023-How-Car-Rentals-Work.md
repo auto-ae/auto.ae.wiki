@@ -2,7 +2,9 @@
 
 ## ℹ️ Overview
 
-Renting on AUTO.AE allows you to book vehicles ranging from budget-friendly sedans to luxury supercars directly from verified showrooms. The process is transparent: you see exactly what you pay for based on the duration, with no hidden monthly "estimates".
+Renting on AUTO.AE allows you to book vehicles ranging from budget-friendly sedans to luxury supercars directly from **verified rental companies and showrooms**. The process is transparent: you see exactly what you pay for based on the duration.
+> [!IMPORTANT]
+> **Private individuals cannot list cars for rent.** All rental listings are from licensed businesses.
 
 ---
 

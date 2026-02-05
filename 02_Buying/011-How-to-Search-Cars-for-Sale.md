@@ -41,7 +41,6 @@ This guide provides a high-level overview of the search tools:
 
 No matter where you are on the site (Home, Catalog, Blog, or Rent), the search bar is always available at the top of the page. You can type anything into it:
 - A car model (e.g., "Land Cruiser")
-- A license plate number
 - A showroom name
 
 It serves as the fastest way to jump to what you need.
@@ -83,7 +82,7 @@ Once you apply your filters, the results are displayed as a list of "Listing Car
 Each card gives you the essential information at a glance so you can decide if you want to click for more details.
 - **Header**: "New" or "Viewed" tags.
 - **Title**: Full car name (e.g., "Porsche 911 Turbo S") and Year.
-- **Price**: In AED (Green badge), with secondary currencies below.
+- **Price**: In your selected currency (Green badge).
 - **Specs**: Engine volume, Horsepower, Transmission, Drive.
 - **Badges**: "Excellent condition", "GCC Specs", "Fully loaded".
 - **Seller**: Showroom logo/name or Private Seller.

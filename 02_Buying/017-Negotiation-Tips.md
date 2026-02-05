@@ -21,7 +21,7 @@ Negotiation is a common part of purchasing a car in the UAE, but it depends enti
 
 | Term | Definition |
 | :--- | :--- |
-| **Negotiable** | A listing tag indicating the seller expects offers and hasn't set a firm final price. |
+
 | **Lowballing** | Making an offensively low offer (e.g., 50% of asking price). This usually blocks further talk. |
 | **Leverage** | Using facts (scratches, needed repairs, bald tires) to justify a lower price offer. |
 
@@ -30,7 +30,7 @@ Negotiation is a common part of purchasing a car in the UAE, but it depends enti
 ## 🎯 What this page covers
 
 This guide explains:
-- Identifying if a car is "Negotiable" or "Fixed Price".
+- Identifying reasonable price flexibility.
 - Using information (videos, history) as leverage.
 - Why a price might be suspiciously low.
 - Constructing a polite and effective offer.
@@ -40,8 +40,7 @@ This guide explains:
 ## 🏷️ Check the Price Type
 
 Before asking for a discount, check how the seller has listed the price.
-- **Negotiable**: If the seller has explicitly marked the ad as negotiable, they expect a conversation about the final figure.
-- **Fixed Price / Ask for Price**: Showrooms often use these settings. While you can still ask, do not expect a significant reduction unless you have a strong reason.
+- **Fixed Price / Ask for Price**: Sellers set a specific price or hide it ("Ask for Price"). However, in the UAE market, **almost every price is open to some discussion**, regardless of tags.
 
 ---
 
