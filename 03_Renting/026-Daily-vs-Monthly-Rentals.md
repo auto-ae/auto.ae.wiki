@@ -2,7 +2,7 @@
 
 ## ℹ️ Overview
 
-On AUTO.AE, "Long-Term Rental" isn't a complicated fixed contract. It is simply a booking that automatically triggers a cheaper daily rate. The system uses **Dynamic Pricing Tiers**: the longer you rent, the less you pay per day.
+On AUTO.AE, "Long-Term Rental" offers **maximum flexibility**. It is a seamless booking process that automatically applies a **cheaper daily rate**. The system uses **Dynamic Pricing Tiers**: the longer you rent, the less you pay per day.
 
 ---
 
