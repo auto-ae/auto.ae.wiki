@@ -52,7 +52,7 @@ This guide explains:
 
 ## 💸 Pricing Logic Explained
 
-AUTO.AE uses a **Dynamic Daily Rate**. There are no fixed "Monthly" contracts; instead, the **daily price decreases** as your rental period increases.
+AUTO.AE uses a **Dynamic Daily Rate**. You pay for each day of use, but the **daily price decreases** as your rental duration increases (depending on the seller's specific tariffs).
 
 **Example Calculation:**
 - **Longer = Cheaper**: A car might cost **200 AED/day** for a 1-day rental but only **100 AED/day** if you book for a week.
