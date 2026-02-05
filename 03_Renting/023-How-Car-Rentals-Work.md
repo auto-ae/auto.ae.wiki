@@ -58,10 +58,9 @@ AUTO.AE uses a **Dynamic Daily Rate**. You pay for each day of use, but the **da
 - **Longer = Cheaper**: A car might cost **200 AED/day** for a 1-day rental but only **100 AED/day** if you book for a week.
 
 ### ⚠️ Tariff Limits & Gaps
-Sellers define specific "Time Ranges" (e.g., 1–10 days, 15+ days). You **must** fit into these ranges.
 - **Max Limits**: If a tariff is set to "1–10 days", you cannot book that car for 11 days unless a "11+" tariff exists.
-- **Gaps**: If a seller has tariffs for "2–7 days" and "15+ days", you **cannot** book for 10 days. The system will not allow it because no price is defined for that duration.
-- **Tip**: If your dates don't work, try adjusting your rental period to match the seller's tiers.
+- **Sequential Tariffs**: Discounts are strictly sequential (e.g., 1-2 days, 3-7 days, 8+ days). There are no gaps between tiers.
+- **Tip**: If the car's maximum rental duration is limited (e.g., up to 10 days) but you need it for 20, contact the owner in chat and try to book for two consecutive periods.
 
 You can adjust the rental duration with flexible steps up to 29+ days. The system automatically applies the correct daily rate for the total period.
 

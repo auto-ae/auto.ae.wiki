@@ -61,7 +61,6 @@ AUTO.AE organizes rentals into clear segments to match your needs:
 
 Click **"All filters"** to narrow down the 500+ offers:
 - **No Deposit**: Check this to see cars that do not require credit card blocking.
-- **Features**: Filter by specific needs like "Leather Seats" or "Apple CarPlay".
 - **Specs**: Filter by Engine (V8, V12) or Drive (AWD/RWD).
 
 ---

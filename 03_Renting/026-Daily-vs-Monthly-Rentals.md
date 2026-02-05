@@ -50,6 +50,11 @@ Every car listing shows its specific **Tariffs**. These are ranges of days set b
 
 Let's look at a real example (Mercedes G63 AMG):
 
+**The owner has set the following tariffs:**
+- **1–2 days**: 2,400 AED/day (Standard)
+- **3–7 days**: 2,200 AED/day (Small discount)
+- **8–28 days**: 2,000 AED/day (Best Price)
+
 | Duration | Daily Rate | Total Price |
 | :--- | :--- | :--- |
 | **1 Day** | 2,400 AED | 2,400 AED |
@@ -78,9 +83,9 @@ You can adjust the end date by just one or two days to see if you can jump into 
 ![Rental Tariffs](images/026_tariff_tiers.png)
 <p><em>Figure 1: The seller has defined three tiers. Notice the -17% discount for longer rentals.</em></p>
 
-### Selecting Long Duration
+### Selecting Dates
 ![Long Term Dates](images/026_long_dates.png)
-<p><em>Figure 2: Selecting a 3-week period (Feb 4 - Mar 2) to trigger the long-term rate.</em></p>
+<p><em>Figure 2: Start by selecting your dates in the calendar. (Note: To get the Long-Term rate used in the example above, you would select a period of 8+ days).</em></p>
 
 ### The Final Calculation
 ![Booking Total](images/026_booking_total.png)

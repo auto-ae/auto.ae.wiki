@@ -64,8 +64,8 @@ On the right side (or bottom on mobile), the **Booking Widget** allows you to:
 ## 📋 3. Rental Conditions (Important)
 
 Scroll down to the **"Conditions for Rent this Car"** section. You **must** meet these criteria to rent:
-- **Minimum Age**: (e.g., "25 years old").
-- **Driving Experience**: (e.g., "3+ years" license holding period).
+- **Minimum Age** (e.g., "25 years old").
+- **Driving Experience** (e.g., "3+ years" license holding period).
 - **Payment Methods**: Varies by seller. Some may accept **Crypto and Cards** but not Cash, while others might be **Cash-only**. Always check this specific block.
 - **Documents**:
     - **Residents**: Emirates ID + UAE License.
@@ -87,7 +87,7 @@ Scroll down to the **"Conditions for Rent this Car"** section. You **must** meet
 
 ### Header & Tariffs
 ![Rental Tariffs](images/025_rental_tariffs.png)
-<p><em>Figure 1: See how the price drops from 2,400 to 2,000 AED if you rent for longer.</em></p>
+<p><em>Figure 1: See how the price drops from 2,400 per day to 2,000 per day if you rent for longer.</em></p>
 
 ### Booking Calculation
 ![Booking Widget](images/025_rental_booking.png)

@@ -1,4 +1,4 @@
-# � Renting – Safety & Reporting Scams
+﻿# 🔑 Renting Safety & Reporting Scams
 
 ## ℹ️ Overview
 
