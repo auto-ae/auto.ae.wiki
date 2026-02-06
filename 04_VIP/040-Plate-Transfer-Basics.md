@@ -1,70 +1,109 @@
 # 👑 VIP – Plate Transfer Basics
 
-## Overview
+## ℹ️ Overview
 
-The transfer of ownership for a number plate is a government-regulated process that takes place at RTA centers.
+The transfer of ownership for a number plate is a government-regulated process. Since AUTO.AE connects you directly with the seller, the final legal exchange happens offline at an official center (like RTA in Dubai).
 
-## Table of contents
+This ensures both parties are protected: the buyer receives the number, and the seller receives the payment simultaneously.
+
+---
+
+## 📑 Table of contents
+
 - [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
+- [The Transfer Process](#the-transfer-process)
+- [Requirements](#requirements)
+- [Payment Safety](#payment-safety)
+- [Step-by-step Guide](#step-by-step-guide)
+- [Common Mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|041-Plate-Pricing-Factors]]
 
-## What this page covers
+---
 
-- The "Waiver" Process
-- Direct Ownership Transfer
-- Fees involved
+## 🎯 What this page covers
 
-## Key concepts explained
-| Term | Definition |
+- **Offline Only**: Why you must meet in person.
+- **Traffic File**: The one strict requirement for buyers.
+- **Clearing Fines**: Seller responsibility.
+
+---
+
+## 🏛️ The Transfer Process
+
+To officially move a number plate from the Seller's name to the Buyer's name, you must follow this procedure:
+
+1.  **Agreement**: Agree on a price and meeting time via Chat/WhatsApp.
+2.  **Meeting**: Meet physically at an official Customer Service Center (e.g., Tasjeel or RTA Main Center).
+3.  **Verification**: The officer checks the Seller's ownership and the Buyer's eligibility (Traffic File).
+4.  **Exchange**: The officer initiates the transfer in the system.
+5.  **Completion**: You pay the seller (Cash/Manager's Cheque) and receive the new Ownership Certificate.
+
+---
+
+## 📋 Requirements
+
+To receive a plate in your name, you must have a valid **Traffic File** (Traffic Code No.) in the Emirate where the plate is registered.
+
+| Requirement | Explanation |
 | :--- | :--- |
-| **Retained Number** | A number owned by you but not currently attached to a car. |
-| **Certificate of Ownership** | The official paper proving you own the number. |
+| **Emirates ID** | Valid original ID is mandatory. |
+| **Traffic File** | You must open a file if you don't have one (easy to do at the center). |
+| **Visa** | Your residence visa must usually be issued from the same Emirate (e.g., Dubai Visa for Dubai Plate), although rules can vary for investors. |
 
-## Step-by-step guide
+---
 
-1. **Clarify with Seller**: The app handles the introduction. The actual transfer is **100% offline** at the RTA. Start by chatting/calling the seller.
-2. **Meet at RTA**: Both buyer and seller must be present (or have Power of Attorney).
-3. **Waiver**: Seller signs a waiver giving up the number.
-4. **Registration**: Buyer pays the fees and the number is added to their Traffic File.
+## 💰 Payment Safety
 
-## Visual example
+Since this is a high-value transaction (often 50k - 1M+ AED), security is paramount.
 
-<div align="center">
+- **NO Online Payments**: Do not send bank transfers before meeting.
+- **Manager's Cheque**: The safest way to pay large amounts. It guarantees funds to the seller.
+- **Cash**: Acceptable for smaller amounts, but counting large cash bundles at the center can be risky/tedious.
 
-![VIP Plate Listing - Ask Seller for Details](images/vip_listing_page.png)
+---
 
-<p><em>Figure 1: View the listing details and contact the seller to confirm transfer requirements.</em></p>
+## 🛍️ Step-by-step Guide
 
-</div>
+1.  **Clear Fines**: The seller must pay off any traffic fines linked to that plate code.
+2.  **Visit Center**: Go to a main center (e.g., Tasjeel Al Barsha, Al Manara).
+3.  **Service**: Select "Transfer Number Plate Ownership".
+4.  **Sign**: Both parties sign (digitally or physically).
+5.  **Pay Fees**: The buyer typically pays the RTA transfer fees (approx 400-600 AED depending on Emirate).
+6.  **Receive Ownership**: You get a new Ownership Certificate (Mulkiya for the plate).
 
-## Important tips
+---
 
-- **Traffic File**: The buyer MUST have a Traffic File (TC No) in the same Emirate. If you live in Dubai, you need a Dubai Traffic File to buy a Dubai plate.
+## ⚠️ Common Mistakes
 
-## Common mistakes
+- **Forgetting the "Code"**: Ensure the transfer paper specifies the exact Code + Number you agreed on.
+- **Wrong Emirate Visa**: Trying to buy an Abu Dhabi plate with a Dubai Visa *without* opening an Abu Dhabi traffic file first. (You *can* open a file, but you need to do that step first).
 
-- **Assuming Website Info**: Do not rely solely on the listing description. Always verify document requirements with the seller before meeting.
-- **Outstanding Fines**: The seller must clear all fines related to that number plate before it can be transferred.
+---
 
-## Useful links
-- [Transfer Services](https://auto.ae/services/transfer)
+## 🔗 Useful links
 
-## Related pages
+- [RTA Services](https://www.rta.ae)
+- [Ministry of Interior (MOI)](https://moi.gov.ae)
+
+---
+
+## 📚 Related pages
 
 - [[VIP – Required Documents|043-Required-Documents]]
 - [[VIP – What Are VIP Plates|035-What-Are-VIP-Plates]]
 
-## Next step
+---
+
+## ➡️ Next step
+
+Understanding how the price is determined.
 
 - [[VIP – Plate Pricing Factors|041-Plate-Pricing-Factors]]
 
-## Last updated
+---
 
-January 2026
+## 🕒 Last updated
+
+February 2026

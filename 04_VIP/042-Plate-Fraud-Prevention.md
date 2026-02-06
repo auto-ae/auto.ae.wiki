@@ -1,68 +1,86 @@
 # 👑 VIP – Plate Fraud Prevention
 
-## Overview
+## ℹ️ Overview
 
-The VIP plate market involves large sums of cash. Stay safe by following strict protocols.
+The VIP plate market involves high-value assets and significant cash transactions. While the RTA transfer process is secure, the *negotiation phase* is where scams can happen.
 
-## Table of contents
+This page covers how to spot common red flags and ensure your money is safe.
+
+---
+
+## 📑 Table of contents
+
 - [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
+- [The "Fake Deposit" Scam](#the-fake-deposit-scam)
+- [The "Ghost" Plate](#the-ghost-plate)
+- [Safety Checklist](#safety-checklist)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|043-Required-Documents]]
 
-## What this page covers
+---
 
-- Fake Ownership Certificates
-- Advance Fee fraud
-- Safe payment methods
+## 🎯 What this page covers
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **RTA App Verification** | Asking the seller to open their RTA app and show the plate under "My License Plates" in person. |
+- **No Deposits**: Why you should never pay to "reserve".
+- **Ownership Check**: Verifying the seller actually owns the plate.
+- **Meeting Safety**: Where to conduct the transaction.
 
-## Step-by-step guide
+---
 
-1. **Verify Ownership**: Always ask to see the physical ownership certificate or the live entry in the RTA app. Screenshots can be faked.
-2. **Meet at RTA**: Do not meet in parking lots or homes. Meet inside the RTA center where there are cameras and police.
-3. **No Upfront Payments**: never send a "booking fee" to hold the plate.
+## 🚫 The "Fake Deposit" Scam
 
-## Visual example
+This is the most common trick in the book.
+- **Scenario**: A seller lists a very attractive plate (e.g., Code A 12345) at a suspicious bargain price (e.g., 50,000 AED instead of 500,000 AED).
+- **The Hook**: "I have many buyers. Send me 1,000 AED now to reserve it for you."
+- **The Result**: You send the money, and they block you.
 
-If you suspect a scam, report it immediately.
+**Rule #1**: **NEVER send a deposit online.** Legitimate sellers of high-value plates do not need 500 AED to "hold" a deal. They wait for the serious buyer who comes to the RTA.
 
-<div align="center">
+---
 
-![Report Dialog to alert admins](images/report_dialog.png)
+## 👻 The "Ghost" Plate
 
-<p><em>Figure 1: Use the 'Report' function on any suspicious listing.</em></p>
+Some sellers list plates they do not own, hoping to broker a deal later or just to collect data.
 
-</div>
+- **How to Spot**: They refuse to show the "Mulkiya" (Ownership Certificate) or blur out the name/date entirely.
+- **The Fix**: Ask for a screenshot of the ownership certificate from the RTA app or website. If they can't provide it, walk away.
 
-## Important tips
+---
 
-- **Pressure Tactics**: Scammers often say "I have another buyer coming in 1 hour, send 500 AED to book it". Ignore them.
+## ✅ Safety Checklist
 
-## Common mistakes
+Before handing over any money:
 
-- **Buying "Rights" Papers**: Only official RTA transfers are valid. Do not sign external "agreements" on paper.
+1.  **Meet at RTA**: Only transact inside the government center.
+2.  **Verify Ownership**: Ask the officer to confirm the seller's ID matches the plate owner.
+3.  **No "Links"**: Do not click on "Payment Links" sent via WhatsApp.
+4.  **Check Reviews**: Look at the seller's profile on AUTO.AE for community feedback.
 
-## Useful links
-- [Safety Center](https://auto.ae/safety)
+---
 
-## Related pages
+## 🔗 Useful links
 
-- [[Safety – Reporting Fraud|081-Reporting-Fraud]]
+- [AUTO.AE Safety Guide](https://auto.ae/safety)
+- [Dubai Police Cybercrime](https://www.dubaipolice.gov.ae)
+
+---
+
+## 📚 Related pages
+
+- [[VIP – Plate Transfer Basics|040-Plate-Transfer-Basics]]
 - [[VIP – Contacting Plate Sellers|039-Contacting-Plate-Sellers]]
 
-## Next step
+---
+
+## ➡️ Next step
+
+Prepare your paperwork for the big day.
 
 - [[VIP – Required Documents|043-Required-Documents]]
 
-## Last updated
+---
 
-January 2026
+## 🕒 Last updated
+
+February 2026
