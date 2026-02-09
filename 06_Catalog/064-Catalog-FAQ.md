@@ -1,61 +1,77 @@
 # 📖 Catalog – Catalog FAQ
 
-## Overview
+## ℹ️ Overview
 
-Questions about data accuracy and model availability.
+Common questions about how we organize the car data.
 
-## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
+---
+
+## 📑 Table of contents
+
+- [Accuracy & Sources](#accuracy--sources)
+- [Generations & Years](#generations--years)
+- [Missing Data](#missing-data)
+- [Report Issues](#report-issues)
 - [[Next step|065-Photo-Guidelines]]
 
-## Q&A
+---
 
-### Are these prices accurate?
-Catalog prices are "Starting MSRP" for new dealer cars. Used market prices will vary significantly based on condition and mileage.
+## 🎯 Accuracy & Sources
 
-### Why can't I find my car?
-If it's a very old model (pre-2000) or a non-GCC import rarity, it might not be fully indexed yet.
+### Q: Where do you get these specs?
+**A:** We source data directly from manufacturer "Build Sheets" and official GCC glossaries. We do not use generic American databases, so our data reflects the actual cars sold in Dubai/Abu Dhabi/Riyadh (e.g., higher horsepower for some engines, larger cooling systems).
 
-### Does the catalog show modifying parts?
-No, we strictly list factory specifications standard from the manufacturer.
+### Q: Why is the price a range?
+**A:** The "Price" in the catalog (e.g., 20k - 50k) is dynamic. It is calculated live based on the *actual listings* currently on the site.
+*   **Note**: The currency displayed depends on your settings (AED, SAR, USD, etc.).
 
-## Visual example
+---
 
-<div align="center">
+## 📅 Generations & Years
 
-![Report Dialog](images/report_dialog.png)
+### Q: Why do I see two "2024" Land Cruisers?
+**A:** Sometimes a new shape comes out (300 Series), but the old shape (70 Series) is still being sold as new. Check the **Generation Card** photos to be sure which one you are researching.
 
-<p><em>Figure 1: Can't find an answer? Use the 'Report' function if you spot an error in the catalog.</em></p>
+### Q: What does "Facelift" mean?
+**A:** It means the car got a cosmetic update (new lights/grille) but is mechanically the same generation.
 
-</div>
+---
 
-## Important tips
+## ❓ Missing Data
 
-- **Report Error**: If you see wrong horsepower or specs, use the "Report" button on the page so our data team can fix it.
+### Q: I can't find a specific trim (e.g., "Grand Touring").
+**A:** Some import trims (US Spec) differ from GCC trims. Try looking at the "Specifications" tab to match the features (Engine/Options) rather than relying solely on the badge name.
 
-## Common mistakes
+---
 
-- **Using this for selling price**: Don't price your 5-year old used car based on the New Car Catalog price.
+## 📢 Report Issues
 
-## Useful links
-- [Contact Data Team](https://auto.ae/contact)
+### Q: The horsepower listed is wrong!
+**A:** If you spot an error, please click the "Report Data" button at the bottom of the specs page. Our team verifies corrections within 48 hours.
 
-## Related pages
+---
+
+## 🔗 Useful links
+
+- [Contact Support](https://auto.ae/support)
+
+---
+
+## 📚 Related pages
 
 - [[Catalog – What Is the Catalog|055-What-Is-the-Catalog]]
-- [[Catalog – Brands and Models|056-Brands-and-Models]]
+- [[Catalog – Generations and Trims|057-Generations-and-Trims]]
 
-## Next step
+---
+
+## ➡️ Next step
+
+You have mastered the Catalog. Now let's learn how to create a high-quality listing.
 
 - [[Listings Quality – Photo Guidelines|065-Photo-Guidelines]]
 
-## Last updated
+---
 
-January 2026
+## 🕒 Last updated
+
+February 2026

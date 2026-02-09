@@ -1,68 +1,88 @@
 # 📖 Catalog – Comparing Models
 
-## Overview
+## ℹ️ Overview
 
-Can't decide between a Camry and an Accord? Use the Comparison Tool.
+Can't decide between a Range Rover and a Mercedes S-Class? The **Comparison Tool** allows you to see them side-by-side to judge value, specs, and features.
 
-## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
+---
+
+## 📑 Table of contents
+
+- [How to Compare](#how-to-compare)
+- [The Comparison Table](#the-comparison-table)
 - [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|059-Popular-Models-in-GCC]]
 
-## What this page covers
+---
 
-- Side-by-side spec view
-- Price differences
-- Size/Dimension comparison
+## ⚖️ How to Compare
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Direct Competitors** | Cars in the same class (e.g., Compact SUV). |
-| **Advantage** | The tool highlights which car has better numbers (e.g., More HP in green). |
+You can access the tool from almost anywhere in the app.
 
-## Step-by-step guide
+### 1. From the Navigation Bar
+Click the **Comparison Icon** (🚗|🚗) in the top menu to view your current list.
 
-1. **Add to Compare**: On any model page, click the "Split Car" icon (Comparison tool).
-2. **Select Rival**: Choose a second car to compare against.
-3. **Analyze**: Scroll down to see Engine, Size, and Features side-by-side.
+### 2. From a Listing
+On any car card or listing page, click the **"Compare" button** (Split Car Icon).
+*   *Action*: Adds the car to your comparison bucket.
+*   **Limit**: You can add an **unlimited** number of cars to compare.
 
-## Visual example
+### 3. From the Catalog List
+You can add multiple cars directly from the search results without opening them.
+
+---
+
+## 📊 The Comparison Table
+
+Once you add cars (e.g., Range Rover vs S-Class vs Land Cruiser), open the Comparison page.
+
+### What you see:
+*   **Price**: Side-by-side market value.
+*   **Specs**: Mileage, Color, Condition (New/Used).
+*   **Communication**: You can "Call" or "WhatsApp" the seller of any specific car directly from this table.
+
+---
+
+## 🖼️ Visual example
 
 <div align="center">
 
-![Catalog Side-by-Side Comparison](images/catalog_comparison_view.png)
+<img src="images/058_icon_split.png" width="100" />
+<br>
+*Figure 1: Look for the Split Car icon to add vehicles.*
 
-<p><em>Figure 1: Green highlights show the superior spec in each category.</em></p>
+<br><br>
+
+![Comparison Table](images/058_compare_table.png)
+<br>
+*Figure 2: Compare listings side-by-side to find the best deal.*
 
 </div>
 
-## Important tips
+---
 
-- **Max 3 Cars**: You can comparing up to 3 cars simultaneously on Desktop, usually 2 on Mobile.
+## 🔗 Useful links
 
-## Common mistakes
+- [Compare Cars](https://auto.ae/compare)
 
-- **Comparing different classes**: Comparing a Yaris to a Patrol won't give useful insights. Stick to similar categories.
+---
 
-## Useful links
-- [Compare Cars](https://auto.ae/catalog/compare)
+## 📚 Related pages
 
-## Related pages
+- [[Catalog – Generations and Trims|057-Generations-and-Trims]]
+- [[Catalog – Features Explained|063-Features-Explained]]
 
-- [[Catalog – Body Types|060-Body-Types]]
-- [[Catalog – Fuel Types|061-Fuel-Types]]
+---
 
-## Next step
+## ➡️ Next step
+
+See which models are the most popular in the GCC market.
 
 - [[Catalog – Popular Models in GCC|059-Popular-Models-in-GCC]]
 
-## Last updated
+---
 
-January 2026
+## 🕒 Last updated
+
+February 2026

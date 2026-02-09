@@ -1,68 +1,78 @@
 # 📖 Catalog – Body Types
 
-## Overview
+## ℹ️ Overview
 
-Cars come in many shapes. Understanding the difference between a Crossover and an SUV is vital for your needs.
+Cars come in many shapes. In the AUTO.AE Catalog, filters help you distinguish between a city-friendly Crossover and a desert-ready SUV.
 
-## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
+---
+
+## 📑 Table of contents
+
+- [Common Body Types](#common-body-types)
+- [SUV vs Crossover](#suv-vs-crossover)
 - [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|061-Fuel-Types]]
 
-## What this page covers
+---
 
-- Sedan vs Coupe
-- Crossover vs Body-on-Frame SUV
-- Hatchback practicality
+## 🚗 Common Body Types
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Crossover (CUV)** | Looks like an SUV but based on a car chassis (unibody). Good for city, bad for desert. |
-| **SUV** | Traditionally refers to a rugged truck-based vehicle (like Patrol/Land Cruiser). |
+You will see these filters on the main Catalog page:
+*   **Sedan**: 4-door, separate trunk (e.g., Camry, Accord). Good for highway stability.
+*   **SUV**: High ground clearance (e.g., Patrol, Land Cruiser). The most popular type in UAE.
+*   **Coupe**: 2-door sporty car (e.g., Mustang, Supra).
+*   **Pickup**: Open bed (e.g., Hilux, Raptor).
+*   **Convertible**: Roof opens (e.g., 911 Cabrio).
 
-## Step-by-step guide
+---
 
-1. **Filter by Body**: In Catalog, select "SUV" or "Sedan".
-2. **Check Dimensions**: Use the dimensions tab to see if it fits your garage.
-3. **Compare Space**: Wheelbase length gives a hint about rear legroom.
+## 🚙 SUV vs Crossover
 
-## Visual example
+The catalog often groups these, but the technical specs reveal the truth:
+
+| Type | Structure | Best For | Example |
+| :--- | :--- | :--- | :--- |
+| **Crossover (CUV)** | Unibody (Car-based) | Mall runs, School runs, Highway | RAV4, X-Trail |
+| **SUV (4x4)** | Body-on-Frame (Truck-based) | Desert, Towing, Off-road | Patrol, Land Cruiser |
+
+**Tip**: Check the **Clearance** tag in Specifications. a true SUV usually has >220mm clearance.
+
+---
+
+## 🖼️ Visual example
 
 <div align="center">
 
-![Body Type Dimensions](images/catalog_specs_dimensions.png)
-
-<p><em>Figure 1: Check Length, Width, and Height in the Specs tab.</em></p>
+![Specs Dimensions](images/057_specs_tags.png)
+<br>
+*Figure 1: Use the Dimensions/Weight tags to check the size and clearance of the body.*
 
 </div>
 
-## Important tips
+---
 
-- **Ground Clearance**: For UAE, higher clearance is better even if you don't go off-road (for parking kerbs and speed bumps).
+## 🔗 Useful links
 
-## Common mistakes
+- [Catalog Filters](https://auto.ae/catalog)
 
-- **Thinking AWD = Offroad**: Many Crossovers are AWD but will get stuck essentially immediately in soft sand due to low clearance.
+---
 
-## Useful links
-- [Body Types](https://auto.ae/catalog)
+## 📚 Related pages
 
-## Related pages
-
-- [[Guides – SUV vs Sedan|089-SUV-vs-Sedan]]
 - [[Catalog – Drivetrain Types|062-Drivetrain-Types]]
+- [[Guides – SUV vs Sedan|089-SUV-vs-Sedan]]
 
-## Next step
+---
+
+## ➡️ Next step
+
+Does it run on Petrol or Battery?
 
 - [[Catalog – Fuel Types|061-Fuel-Types]]
 
-## Last updated
+---
 
-January 2026
+## 🕒 Last updated
+
+February 2026

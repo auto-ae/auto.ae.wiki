@@ -1,68 +1,81 @@
 # 📖 Catalog – Popular Models in GCC
 
-## Overview
+## ℹ️ Overview
 
-The UAE market has specific favorites due to climate, reliability, and resale value.
+The GCC market is unique. Cars that are popular here (e.g., Nissan Patrol, Toyota Land Cruiser) reign supreme due to their reliability in desert conditions and high resale value. The Catalog highlights these models to help you see what's hot in the market.
 
-## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
+---
+
+## 📑 Table of contents
+
+- [The Big Three](#the-big-three)
+- [Resale Value Factor](#resale-value-factor)
 - [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|060-Body-Types]]
 
-## What this page covers
+---
 
-- Toyota Dominance (Land Cruiser, Prado, Camry)
-- Nissan Patrol Appeal
-- Rising stars (Chinese EV brands)
+## 🏆 The Big Three
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **GCC Spec** | Cars built specifically for Gulf heat (better AC, larger radiators). Essential for popularity. |
-| **Reliability** | The #1 factor for UAE buyers. |
+In the **GCC**, three models dominate the landscape. You will see them at the top of the "Popular" list.
 
-## Step-by-step guide
+### 1. Nissan Patrol
+*   **Status**: The "King of the Desert". Known for its V8 power and comfort.
+*   **Market**: extremely high liquidity. You can sell a clean Patrol in 24 hours.
 
-1. **Visit "Trending"**: The Catalog homepage shows "Most Viewed" cars this week.
-2. **Check Resale**: Popular models depreciate much slower.
-3. **Availability**: Spare parts for popular models are cheap and everywhere.
+### 2. Toyota Land Cruiser
+*   **Status**: The symbol of reliability. "Built to last 25 years".
+*   **Market**: Holds value better than any other car. A 2-year-old Land Cruiser often sells for near-new price.
 
-## Visual example
+### 3. Toyota Hilux / Camry
+*   **Status**: Workhorses.
+*   **Market**: High demand for export and commercial use.
+
+---
+
+## 📉 Resale Value Factor
+
+Why buy a popular model?
+*   **Parts**: Available in every garage.
+*   **Depreciation**: Slower than niche brands (e.g., French or Chinese cars).
+*   **Liquidity**: Instant cash when you need to sell.
+
+---
+
+## 🖼️ Visual example
 
 <div align="center">
 
-![Popular Model Page Example](images/catalog_model_page.png)
-
-<p><em>Figure 1: High traffic pages reflect the market demand for specific models.</em></p>
+![Popular Models in Catalog](images/055_popular_models.png)
+<br>
+*Figure 1: The Catalog sorts models by market demand, showing active listings and price ranges.*
 
 </div>
 
-## Important tips
+---
 
-- **White Speed**: White cars sell faster than any other color in GCC due to heat reflection and hiding dust.
+## 🔗 Useful links
 
-## Common mistakes
+- [Top Popular Models](https://auto.ae/catalog)
 
-- **Buying Niche Brands**: European niche brands might be fun, but waiting 3 months for a spare part in summer is difficult.
+---
 
-## Useful links
-- [Trending Cars](https://auto.ae/trends)
+## 📚 Related pages
 
-## Related pages
-
-- [[Guides – Choosing a Car in GCC Climate|085-Choosing-a-Car-in-GCC-Climate]]
 - [[Catalog – Brands and Models|056-Brands-and-Models]]
+- [[Catalog – Body Types|060-Body-Types]]
 
-## Next step
+---
+
+## ➡️ Next step
+
+If you don't know the model, search by shape.
 
 - [[Catalog – Body Types|060-Body-Types]]
 
-## Last updated
+---
 
-January 2026
+## 🕒 Last updated
+
+February 2026

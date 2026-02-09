@@ -1,76 +1,83 @@
 # 📖 Catalog – Brands and Models
 
-## Overview
+## ℹ️ Overview
 
-Navigate through hundreds of manufacturers and thousands of models available in the UAE market.
+Finding the right car starts with the Brand (Make) and Model. The Catalog organizes these by popularity to help you see what's hot in the market.
 
-## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
+---
+
+## 📑 Table of contents
+
+- [Browsing by Brand](#browsing-by-brand)
+- [Models by Popularity](#models-by-popularity)
+- [Understanding the Price Range](#understanding-the-price-range)
 - [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|057-Generations-and-Trims]]
 
-## What this page covers
+---
 
-- Brand Alphabetical Order
-- Popular Brands (Toyota, Nissan, Hyundai)
-- Discontinued Models
+## 🏢 Browsing by Brand
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Make** | The manufacturer (e.g., BMW). |
-| **Model** | The specific product name (e.g., X5). |
+Top brands are listed with their logos.
+*   **Major Players**: Toyota, Nissan, Mercedes-Benz, BMW, Lexus.
+*   **Search**: Use the "Find Make" input to locate niche brands like "Ferrari" or "BYD".
 
-## Step-by-step guide
+---
 
-1. **Browse**: Scroll through the logos or use the "Search" box.
-2. **Filter**: You can filter by Body Type (e.g., Show only SUVs).
-3. **Drill Down**: Clicking a brand shows *all* its historical models, not just the current ones.
+## 🔥 Models by Popularity
 
-## Visual example
+This section shows the specific cars people are buying right now.
+*   **Why it matters**: Popular cars (like Nissan Patrol or Toyota Land Cruiser) have better resale value and availability of parts.
+*   **The Card Data**:
+    *   **Listings Count**: "738 for sale" tells you if the car is easy to find.
+    *   **Rentals**: "10 for rent" (if applicable).
+
+---
+
+## 💰 Understanding the Price Range
+
+On every model card, you see a range like **33,000 — 474,999 AED**.
+*   **What this means**: This is the price spread for **ALL** listed cars of this model.
+    *   **33,000 AED**: Likely a 2010 model with high mileage.
+    *   **474,999 AED**: Likely a brand new 2025 Platinum V8.
+*   **Use this**: To check if the model fits your budget *at all*.
+
+---
+
+## 🖼️ Visual example
 
 <div align="center">
 
-![Catalog Brand Selection](images/catalog_main_brands.png)
-
-<p><em>Figure 1: Select a brand to see its full lineage of models.</em></p>
+![Popular Models](images/055_popular_models.png)
+<br>
+*Figure 1: Nissan Patrol and Land Cruiser dominating the popular list.*
 
 </div>
 
-## Important tips
+---
 
-- **Regional Names**: WE strictly separate markets. The **Nissan Patrol** (GCC/Global) and **Nissan Armada** (US Spec) are listed as distinct models because their specs, trims, and values differ.
+## 🔗 Useful links
 
-## Visual example
-
-<div align="center">
-  <img src="images/catalog_nissan_patrol.png" width="45%" />
-  <img src="images/catalog_nissan_armada.png" width="45%" />
-  <p><em>Figure 1: Distinct entries for Patrol and Armada to ensure accurate pricing and specs.</em></p>
-</div>
-
-## Common mistakes
-
-- **Spelling**: "Mercedes" vs "Mercedes-Benz". Our search is smart, but official names are preferred.
-
-## Useful links
 - [All Brands](https://auto.ae/catalog)
 
-## Related pages
+---
 
-- [[Catalog – Popular Models in GCC|059-Popular-Models-in-GCC]]
-- [[Catalog – Generations and Trims|057-Generations-and-Trims]]
-
-## Next step
+## 📚 Related pages
 
 - [[Catalog – Generations and Trims|057-Generations-and-Trims]]
+- [[Catalog – Comparing Models|058-Comparing-Models]]
 
-## Last updated
+---
 
-January 2026
+## ➡️ Next step
+
+You picked a model (e.g. Patrol). Now, which **Generation** do you want? The Y62 or the new Y63?
+
+- [[Catalog – Generations and Trims|057-Generations-and-Trims]]
+
+---
+
+## 🕒 Last updated
+
+February 2026

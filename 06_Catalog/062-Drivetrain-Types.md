@@ -1,68 +1,77 @@
 # 📖 Catalog – Drivetrain Types
 
-## Overview
+## ℹ️ Overview
 
-FWD, RWD, AWD, 4WD... What do these acronyms mean for your driving experience?
+The "Drive Type" tag in the Catalog tells you which wheels power the car. This is critical for performance and off-road capability.
 
-## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
+---
+
+## 📑 Table of contents
+
+- [Drive Systems](#drive-systems)
+- [AWD vs 4WD (The Desert Rule)](#awd-vs-4wd-the-desert-rule)
 - [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|063-Features-Explained]]
 
-## What this page covers
+---
 
-- Front Wheel Drive vs Rear Wheel Drive
-- AWD vs 4WD
+## ⚙️ Drive Systems
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **FWD** | Front-Wheel Drive. Efficient, safe, common in economic cars. |
-| **RWD** | Rear-Wheel Drive. Sporty feel, common in luxury/performance cars. |
-| **4WD 4x4** | Has a transfer case (Low Gear). Capable of serious off-roading. |
+*   **FWD (Front-Wheel Drive)**: The engine pulls the car. Efficient and safe for normal roads.
+    *   *Found in*: Camry, Corolla, Sunny.
+*   **RWD (Rear-Wheel Drive)**: The engine pushes the car. Better balance and sporty feel.
+    *   *Found in*: BMW 3 Series, Mustang, older luxury sedans.
+*   **AWD / 4WD**: Power to all four wheels.
 
-## Step-by-step guide
+---
 
-1. **Check Specs**: Look for "Drive Type" in the catalog.
-2. **Match Need**: Commuting? FWD is fine. Desert? You need 4WD (4x4).
-3. **Safety**: AWD offers better grip in rain/slippery roads than RWD.
+## 🏜️ AWD vs 4WD (The Desert Rule)
 
-## Visual example
+The Catalog distinguishes these clearly in the **"Drive Type"** tag.
+
+| Type | Mechanism | Sandbox Capability |
+| :--- | :--- | :--- |
+| **AWD** (All-Wheel Drive) | Computer controls power. No Low Gear. | ❌ **Low**. Good for beach sand, bad for dunes. |
+| **4WD/4x4** (Four-Wheel Drive) | Mechanical Low Range (4L) gear. | ✅ **High**. Essential for Big Red or Liwa dunes. |
+
+**Rule**: If the Specs don't say "4WD" or "Low Gear", think twice before entering deep sand.
+
+---
+
+## 🖼️ Visual example
 
 <div align="center">
 
-![Drivetrain Specs Details](images/catalog_specs_main.png)
-
-<p><em>Figure 1: Ensure you select the right Drive Type (e.g., 4WD for SUVs).</em></p>
+![Drive Type Tag](images/057_specs_tags.png)
+<br>
+*Figure 1: The 'Drive type' tag will specify FWD, RWD, or AWD.*
 
 </div>
 
-## Important tips
+---
 
-- **Diff Lock**: For serious desert driving, a Rear Differential Lock is a highly desired feature. Check if the spec includes it.
+## 🔗 Useful links
 
-## Common mistakes
+- [Off-road Guide](https://auto.ae/guides/offroad)
 
-- **Taking AWD to Desert**: Most AWD crossovers will overheat or get stuck in deep sand. They lack the low-range gearing of a defined 4x4.
+---
 
-## Useful links
-- [Offroad Guide](https://auto.ae/offroad)
+## 📚 Related pages
 
-## Related pages
-
-- [[Guides – Choosing a Car in GCC Climate|085-Choosing-a-Car-in-GCC-Climate]]
 - [[Catalog – Body Types|060-Body-Types]]
+- [[Catalog – Features Explained|063-Features-Explained]]
 
-## Next step
+---
+
+## ➡️ Next step
+
+Explore the tech features (Cameras, Sensors, etc).
 
 - [[Catalog – Features Explained|063-Features-Explained]]
 
-## Last updated
+---
 
-January 2026
+## 🕒 Last updated
+
+February 2026

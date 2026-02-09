@@ -1,69 +1,84 @@
 # 📖 Catalog – Features Explained
 
-## Overview
+## ℹ️ Overview
 
-Modern cars have endless features. We categorize them into Safety, Comfort, and Tech to help you focus on what matters.
+In the Catalog, technical specifications are organized into easy-to-read **Tags**. This allows you to quickly scan the capabilities of any car.
 
-## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
+---
+
+## 📑 Table of contents
+
+- [The Specs Tags System](#the-specs-tags-system)
+- [Key Tags Explained](#key-tags-explained)
 - [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|064-Catalog-FAQ]]
 
-## What this page covers
+---
 
-- ADAS (Advanced Driver Assistance)
-- Infotainment (CarPlay/Android Auto)
-- Comfort (Ventilated Seats)
+## 🏷️ The Specs Tags System
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **ACC** | Adaptive Cruise Control. Maintains distance from the car in front automatically. |
-| **Ventilated Seats** | Cools the seat. A lifesaver in UAE summer. |
-| **HUD** | Head-Up Display. Projects speed onto the windshield. |
+When you select the **Specifications** tab, you won't see a boring spreadsheet. instead, you see a cloud of clickable tags.
 
-## Step-by-step guide
+### How to use it:
+1.  **Scan**: Look for the icon that interests you (e.g., the Gas Pump for Fuel).
+2.  **Click (Optional)**: On some platforms, clicking a tag might show more details or definitions.
 
-1. **View Specs**: The catalog lists the native specifications of that model generation (e.g., Horsepower, Torque, Dimensions).
-2. **Find Your Spec**: Use this data to search for the exact car you want (e.g., "I need a 2022 model with 400HP").
-3. **Compare Trims**: See which features are missing in the "Base" model vs "Full Option".
+---
 
-## Visual example
+## 🔑 Key Tags Explained
+
+Here is what the icons mean:
+
+### 1. 📏 Dimensions & Weight
+*   **Length/Width/Height**: Critical for garage fitment.
+*   **Wheelbase**: Longer wheelbase usually means more legroom.
+*   **Clearance**: High clearance (200mm+) is needed for off-roading.
+
+### 2. ⚙️ Performance
+*   **Engine**: Displays configuration (e.g., V6, V8) and Displacement (e.g., 5.6L).
+*   **Acceleration**: 0-100 km/h time.
+*   **Transmission**: Automatic (AT), Manual (MT), or CVT.
+
+### 3. ⛽ Efficiency
+*   **Fuel Consumption**: L/100km.
+*   **Tank Capacity**: Essential for long desert trips (some Patrols have 140L tanks).
+
+---
+
+## 🖼️ Visual example
 
 <div align="center">
 
-![Catalog Tech Features List](images/catalog_specs_categories.png)
-
-<p><em>Figure 1: Detailed breakdown of features like Audio, Seats, and Safety.</em></p>
+![Specs Tags](images/057_specs_tags.png)
+<br>
+*Figure 1: The Specs interface uses clear icons for Dimensions, Transmission, Drive Type, and more.*
 
 </div>
 
-## Important tips
+---
 
-- **Safety First**: Never compromise on airbags. Ensure the car has Side and Curtain airbags, not just front ones.
+## 🔗 Useful links
 
-## Common mistakes
+- [Car Specs](https://auto.ae/catalog)
 
-- **Assuming Standard**: Just because a car is "Luxury" doesn't mean it has CarPlay standard. Always check the features list.
+---
 
-## Useful links
-- [Tech Guide](https://auto.ae/tech)
+## 📚 Related pages
 
-## Related pages
-
-- [[Catalog – Comparing Models|058-Comparing-Models]]
 - [[Catalog – Generations and Trims|057-Generations-and-Trims]]
+- [[Catalog – Drivetrain Types|062-Drivetrain-Types]]
 
-## Next step
+---
+
+## ➡️ Next step
+
+Any questions? Check the FAQ.
 
 - [[Catalog – Catalog FAQ|064-Catalog-FAQ]]
 
-## Last updated
+---
 
-January 2026
+## 🕒 Last updated
+
+February 2026

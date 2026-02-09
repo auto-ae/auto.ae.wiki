@@ -1,69 +1,80 @@
 # 📖 Catalog – Fuel Types
 
-## Overview
+## ℹ️ Overview
 
-The UAE market is shifting. While Petrol is King, Hybrid and EV options are gaining traction.
+The energy source of your car affects your wallet and your range. The Catalog tracks consumption and tank size for every model.
 
-## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
+---
+
+## 📑 Table of contents
+
+- [Fuel Options](#fuel-options)
+- [Understanding Consumption](#understanding-consumption)
 - [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|062-Drivetrain-Types]]
 
-## What this page covers
+---
 
-- Petrol (Gasoline)
-- Diesel availability
-- Electric (EV) and Hybrids
+## ⛽ Fuel Options
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Mild Hybrid** | Saves a little fuel, cannot drive on electricity alone. |
-| **PHEV** | Plug-in Hybrid. Can drive ~50km on battery, then engine turns on. |
-| **BEV** | Battery Electric Vehicle. No engine at all (Tesla, BYD). |
+*   **Petrol (Gasoline)**: The standard in UAE. 95% of cars.
+*   **Hybrid (HEV)**: Uses a small battery to save fuel in traffic (e.g., Camry Hybrid). No plug needed.
+*   **Electric (EV)**: 100% Battery. Requires charging (e.g., Tesla).
+*   **Diesel**: Rare for private cars. Mostly used for commercial pickups (Hilux generally comes in Diesel or Petrol).
 
-## Step-by-step guide
+---
 
-1. **Check Consumption**: In Catalog specs, look for "L/100km". Lower is better.
-2. **Tank Size**: Larger tank = Fewer stops on highway trips.
-3. **EV Range**: For EVs, check "WLTP Range" (real-world range is usually 20% less).
+## 📉 Understanding Consumption
 
-## Visual example
+In the **Specifications** tab, look for these tags:
+
+### 1. Fuel Consumption
+*   Measured in **L/100km** (Liters per 100km).
+*   *Lower is better*.
+    *   **< 8.0 L**: Economic (Corolla).
+    *   **> 15.0 L**: Thirsty (V8 Patrol).
+
+### 2. Fuel Tank Capacity
+*   Measured in **Liters**.
+*   *Higher is better* for long trips.
+*   *Desert Tip*: A Patrol with a 140L tank can go deep into the desert without jerry cans. A crossover with a 50L tank cannot.
+
+---
+
+## 🖼️ Visual example
 
 <div align="center">
 
-![Engine and Fuel Options](images/catalog_engine_options.png)
-
-<p><em>Figure 1: Compare fuel economy and engine power across different trims.</em></p>
+![Fuel Specs Tags](images/057_specs_tags.png)
+<br>
+*Figure 1: Look for the 'Fuel consumption' and 'Fuel tank capacity' tags in the Specs list.*
 
 </div>
 
-## Important tips
+---
 
-- **Diesel**: Private diesel cars are rare in UAE and resale is harder than Petrol. Mostly used for commercial trucks.
+## 🔗 Useful links
 
-## Common mistakes
+- [EV Charging Map](https://auto.ae/map)
 
-- **Ignoring Charging**: Buying an EV without having a charger at home (Villa) is difficult in apartments.
+---
 
-## Useful links
-- [EV Guide](https://auto.ae/electric)
-
-## Related pages
+## 📚 Related pages
 
 - [[Catalog – Drivetrain Types|062-Drivetrain-Types]]
-- [[Guides – City Cars Guide|086-City-Cars-Guide]]
+- [[Catalog – Features Explained|063-Features-Explained]]
 
-## Next step
+---
+
+## ➡️ Next step
+
+How does the power get to the wheels?
 
 - [[Catalog – Drivetrain Types|062-Drivetrain-Types]]
 
-## Last updated
+---
 
-January 2026
+## 🕒 Last updated
+
+February 2026

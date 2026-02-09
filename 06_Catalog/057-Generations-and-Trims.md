@@ -1,68 +1,104 @@
 # 📖 Catalog – Generations and Trims
 
-## Overview
+## ℹ️ Overview
 
-Cars change over time. The Catalog groups them by "Generations" so you know if you are buying the "New Shape" or the "Old Shape".
+When you open a car model page (e.g., Toyota Land Cruiser), you are presented with three powerful tools to filter the data.
 
-## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
+---
+
+## 📑 Table of contents
+
+- [The 3 Filtering Modes](#the-3-filtering-modes)
+- [Mode 1: Generations](#mode-1-generations)
+- [Mode 2: Specifications (Tags)](#mode-2-specifications-tags)
+- [Mode 3: Trims (The Market List)](#mode-3-trims-the-market-list)
 - [Related pages](#related-pages)
 - [[Next step|058-Comparing-Models]]
 
-## What this page covers
+---
 
-- Timeline view of a car's history
-- Facelifts vs New Generations
-- Trim comparisons
+## 🎛️ The 3 Filtering Modes
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Facelift (LCI)** | A mid-cycle update (e.g., new headlights) but same chassis. |
-| **All-New** | A complete redesign (New Generation). |
-
-## Step-by-step guide
-
-1. **Select Model**: Go to a car like "Honda Civic".
-2. **View Timeline**: You will see a horizontal scroll of years (e.g., 2016-2021, 2022-Present).
-3. **Select Trim**: Inside a generation, click "Trims" to see the difference between "EX" and "RS".
-
-## Visual example
+At the top of the page, you will see a navigation bar with three options:
 
 <div align="center">
-
-![Catalog Generations Timeline](images/catalog_generations_timeline.png)
-
-<p><em>Figure 1: Visual timeline helps you identify the exact model year range.</em></p>
-
+<img src="images/057_tabs.png" width="400" />
+<br>
+*Figure 1: Use the top tabs to switch between Generations, Tech Specs, and Trims.*
 </div>
 
-## Important tips
+1.  **Generations**: Filter by age/shape (e.g., 2022 New Shape vs 2021 Old Shape).
+2.  **Specifications**: detailed technical data (Dimensions, Engine, Fuel).
+3.  **Trims**: Specific packages (GXR, VXR) with price ranges.
 
-- **Resale Value**: Newer generations usually hold value better. Buying the *first* year of a new generation is often a smart investment.
+---
 
-## Common mistakes
+## 📅 Mode 1: Generations
 
-- **Mixing Specs**: Spec sheets change yearly. A 2020 features list might not apply to a 2019 model even if they look similar.
+This is your starting point. Use it to select the *era* of the car.
+*   **The Grid**: Cars are shown as cards with year ranges (e.g., **2021 — 2026 300 Series**).
+*   **Action**: Click a card to narrow down your search to that specific shape.
 
-## Useful links
-- [Car History](https://auto.ae/catalog)
+---
 
-## Related pages
+## 🛠️ Mode 2: Specifications (Tags)
 
+Need to know if it fits in your garage? Or how much gas it uses?
+Select the **Specifications** tab to see a cloud of technical tags.
+
+<div align="center">
+<img src="images/057_specs_tags.png" width="600" />
+<br>
+*Figure 2: Click on tags like Dimensions or Transmission for details.*
+</div>
+
+*   **Dimensions**: Length, Width, Height.
+*   **Engine**: Horsepower, Torque, Cylinders.
+*   **Transmission**: Gearbox type.
+*   **Fuel**: Tank capacity and consumption.
+
+---
+
+## 📋 Mode 3: Trims (The Market List)
+
+This is the most powerful tool for value. It lists every version of the car sold in the UAE.
+
+<div align="center">
+<img src="images/057_trims_list.png" width="800" />
+<br>
+*Figure 3: Compare prices and availability for each trim level (e.g., GXL vs VXR).*
+</div>
+
+### Columns Explained:
+*   **Features**: The name of the trim (e.g., **GXL, LX, VXR**).
+*   **Price**: The estimated market price range (e.g., **155K - 216K AED** for a VXR).
+*   **Currently Available**: How many are for sale right now (e.g., **36 offers** for LX).
+
+**Tip**: If "WorkMate" shows "no offers", it means none are currently listed on AUTO.AE.
+
+---
+
+## 🔗 Useful links
+
+- [Car Catalog](https://auto.ae/catalog)
+
+---
+
+## 📚 Related pages
+
+- [[Catalog – Comparing Models|058-Comparing-Models]]
 - [[Catalog – Features Explained|063-Features-Explained]]
+
+---
+
+## ➡️ Next step
+
+Found the right Trim? Compare it.
+
 - [[Catalog – Comparing Models|058-Comparing-Models]]
 
-## Next step
+---
 
-- [[Catalog – Comparing Models|058-Comparing-Models]]
+## 🕒 Last updated
 
-## Last updated
-
-January 2026
+February 2026
