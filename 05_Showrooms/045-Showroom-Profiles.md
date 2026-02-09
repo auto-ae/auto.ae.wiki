@@ -1,69 +1,101 @@
 # 🏢 Showrooms – Showroom Profiles
 
-## Overview
+## ℹ️ Overview
 
-Professional car dealers on AUTO.AE have dedicated Showroom Profiles. These pages showcase their brand, inventory, and reputation.
+A Showroom Profile on AUTO.AE is the dealer's dedicated page. It displays their inventory, reputation, and business information.
 
-## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
+---
+
+## 📑 Table of contents
+
+- [Profile Structure](#profile-structure)
+- [The "About" Section](#the-about-section)
+- [Inventory & Filters](#inventory--filters)
+- [Blog & News](#blog--news)
+- [The "Follow" Feature](#the-follow-feature)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|046-Finding-Dealers]]
 
-## What this page covers
+---
 
-- Profile layout
-- Inventory tab
-- Contact information
+## 🏗️ Profile Structure
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Inventory** | The list of all cars currently for sale by this dealer. |
-| **Sold Listings** | Historically sold cars (shows activity and turnover). |
+Understanding the layout helps you find information quickly.
 
-## Step-by-step guide
+### 1. The Header
+Contains the dealer's branding:
+*   **Logo & Cover**: The business identity.
+*   **Key Stats**:
+    *   *Followers*: Number of interested users.
+    *   *Sold*: Count of successfully sold cars.
+    *   *Member Since*: Account creation date.
 
-1. **Visit Profile**: Click on the dealer's name from any car listing.
-2. **Follow**: Click "Follow" to get notified when they add new stock.
-3. **Contact**: Use the buttons on the header to Call or WhatsApp the main office.
+### 2. The "About" Section (Crucial)
+This is where the dealer communicates with you.
+*   **Description**: This text block contains the **Contact Details**. Look here for:
+    *   Phone Numbers.
+    *   Website Links.
+    *   Opening Hours.
+    *   Terms of Service.
+*   **Location**: A map pin showing their physical showroom address.
 
-## Visual example
+### 3. The Inventory List
+The list of cars currently for sale. You can switch tabs to see:
+*   **Active**: Cars available now.
+*   **Sold**: Past sales history (useful for checking pricing trends).
 
-A complete dealer storefront.
+---
 
-<div align="center">
+## 🔍 Inventory & Filters
 
-![Showroom Profile Page Example](images/showroom_profile_page.png)
+Dealers can have hundreds of cars. Use the profile-specific search:
+*   **Search Bar**: Type "Toyota" or "SUV" to filter *only* this showroom's stock.
+*   **Sort**: Organize by "Newest" or "Price: Low to High".
 
-<p><em>Figure 1: A dealer profile showing logo, description, and available cars.</em></p>
+---
 
-</div>
+## 📰 Blog & News
 
-## Important tips
+Dealers can post updates in the "Blog" tab.
+These may include:
+*   New stock announcements.
+*   Showroom news or event photos.
+*   Car reviews or articles.
 
-- **Verification**: Look for the "Verified" tick. It means we have checked their trade license.
+*Note: Not all dealers use this feature.*
 
-## Common mistakes
+---
 
-- **Wrong Branch**: Large dealers have multiple locations (e.g., Al Aweer, Sheikh Zayed Road). Check the map pin on the profile.
+## 🔔 The "Follow" Feature
 
-## Useful links
-- [All Showrooms](https://auto.ae/showrooms/all)
+Click the **Follow** button to subscribe to the dealer.
+*   **Notification**: You will be alerted when they post new cars.
+*   **My Feed**: Their cars will appear more frequently in your recommendations.
 
-## Related pages
+---
 
+## 🔗 Useful links
+
+- [Browse All Showrooms](https://auto.ae/showrooms)
+
+---
+
+## 📚 Related pages
+
+- [[Showrooms – Finding Dealers|046-Finding-Dealers]]
 - [[Showrooms – Verified Showrooms|047-Verified-Showrooms]]
-- [[Showrooms – Contacting Showrooms|048-Contacting-Showrooms]]
 
-## Next step
+---
+
+## ➡️ Next step
+
+Now that you know how the profile works, use the directory to find one.
 
 - [[Showrooms – Finding Dealers|046-Finding-Dealers]]
 
-## Last updated
+---
 
-January 2026
+## 🕒 Last updated
+
+February 2026

@@ -1,69 +1,89 @@
 # 🏢 Showrooms – Dealer Best Practices
 
-## Overview
+## ℹ️ Overview
 
-For dealers: How to maximize your success on AUTO.AE.
+To be successful on AUTO.AE, dealers should follow standards for listing quality and responsiveness. High-quality listings sell faster and reduce questions from buyers.
 
-## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
+---
+
+## 📑 Table of contents
+
+- [Photos](#photos)
+- [Description & Contact](#description--contact)
+- [Managing Activity](#managing-activity)
+- [Common Mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|050-Uploading-Inventory]]
 
-## What this page covers
+---
 
-- Photo Quality
-- Response Time
-- Profile completeness
+## 📷 Photos
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Lead Response** | How fast you answer a chat or call. Under 1 hour is ideal. |
-| **High Res Photos** | Using clear, bright images (auto.ae supports HD). |
+You can upload up to 40 photos. Buyers expect to see the full condition of the car.
 
-## Step-by-step guide
+### Recommended Angles
+1.  **Exterior**: Front, Back, Both Sides, and corners.
+2.  **Interior**: Dashboard, Driver Seat, Rear Seats.
+3.  **Details**: Odometer (Mileage), Screen, Tires, Engine Bay.
+4.  **Documents**: Service history book (if available).
 
-1. **Upload Daily**: Regular activity keeps your profile at the top of "Active Dealers".
-2. **Answer Reviews**: Respond to customer feedback, both positive and negative.
-3. **Update Status**: Mark sold cars as "Sold" immediately to build trust.
+**Rules**:
+*   Do not use screenshots.
+*   Do not use heavy watermarks that cover the car.
+*   Do not use stock/catalog images.
 
-## Visual example
+---
 
-Engage your audience.
+## ✍️ Description & Contact
 
-<div align="center">
+Since buyers look to the **Description** for contact info, make it clear.
 
-![Showroom Following State](images/showroom_following_state.png)
+### What to write
+*   **Car Details**: Specs, Condition, Warranty status.
+*   **Contact Info**: Explicitly write "Call [Number]" or "Visit [Website]" in the text.
+*   **Languages**: Mention if you speak English, Arabic, or Russian.
 
-<p><em>Figure 1: Gain followers by posting high-quality, consistent inventory.</em></p>
+**Note**: AUTO.AE auto-translates descriptions, but writing simple, clear sentences helps the translation accuracy.
 
-</div>
+---
 
-## Important tips
+## 🔄 Managing Activity
 
-- **Cover Image**: Your profile cover image is your digital storefront. Make it professional.
+Keep your inventory fresh.
+*   **Refresh**: Use the "Refresh" button to bump ads to the top.
+*   **Update Sold**: Mark cars as "Sold" immediately. This builds your "Sold Count" stat, which buyers check for reliability.
+*   **Don't Re-Post**: Deleting and re-uploading the same car deletes your view history and is considered spam.
 
-## Common mistakes
+---
 
-- **Ghosting**: Ignoring messages leads to bad reviews and loss of Verified status.
+## ⚠️ Common Mistakes
 
-## Useful links
-- [Dealer Portal](https://auto.ae/dealer)
+1.  **Wrong Category**: Listing a sedan as an SUV.
+2.  **Price Manipulation**: Entering "1 AED" or "Downpayment" price. You must enter the **Total Cash Price**.
+3.  **Ignoring the Description**: Leaving it blank means the buyer doesn't know how to call you (if you hid the button) or the specific terms of the sale.
 
-## Related pages
+---
+
+## 🔗 Useful links
+
+- [Photo Guidelines](https://auto.ae/guidelines/photos)
+
+---
+
+## 📚 Related pages
 
 - [[Showrooms – Uploading Inventory|050-Uploading-Inventory]]
-- [[Listings Quality – Photo Guidelines|065-Photo-Guidelines]]
+- [[Showrooms – Managing Listings|051-Managing-Listings]]
 
-## Next step
+---
+
+## ➡️ Next step
 
 - [[Showrooms – Uploading Inventory|050-Uploading-Inventory]]
 
-## Last updated
+---
 
-January 2026
+## 🕒 Last updated
+
+February 2026

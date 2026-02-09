@@ -1,68 +1,106 @@
 # 🏢 Showrooms – Dealer Reputation
 
-## Overview
+## ℹ️ Overview
 
-Your reputation is your currency. Reviews and ratings directly impact your sales volume.
+Your Dealer Rating (Stars) is permanent. On AUTO.AE, **dealers cannot delete or report reviews**. This makes your reputation extremely fragile and valuable.
 
-## Table of contents
+This guide explains how to manage your reputation when you cannot control the reviews.
+
+---
+
+## 📑 Table of contents
+
 - [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
+- [The Hard Truth (No Deletions)](#the-hard-truth-no-deletions)
+- [How Ratings Work](#how-ratings-work)
+- [Getting More Positive Reviews](#getting-more-positive-reviews)
+- [Handling Negative Reviews](#handling-negative-reviews)
+- [Frequently Asked Questions](#frequently-asked-questions)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|054-Dealer-FAQ]]
+- [[Next step|054-Dealer-Packages]]
 
-## What this page covers
+---
 
-- Star Ratings
-- Written Reviews
-- Disputing fake reviews
+## 🎯 What this page covers
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Verified Purchase Review** | A review from a user who actually bought a car from you (marked as Sold to them). These carry more weight. |
+- **Policy**: Why you cannot remove "Unfair" reviews.
+- **Strategy**: Diluting negative reviews with positive ones.
+- **Recovery**: How to reply publicly to save face.
 
-## Step-by-step guide
+---
 
-1. **Ask for Reviews**: After a successful sale, send the buyer a link to your profile and ask for 5 stars.
-2. **Monitor**: Check your profile weekly for new feedback.
-3. **Reply**: Thank positive reviewers. Professionaly address negative ones.
+## 🔒 The Hard Truth (No Deletions)
 
-## Visual example
+**You cannot delete, hide, or report a review.**
 
-Reputation displayed on profile.
+Even if you think a review is unfair or from a competitor, the system does not have a "Report" button for dealers.
+*   **Why?**: To ensure total transparency for buyers.
+*   **Consequence**: You must treat every customer perfectly, because one mistake stays on your profile forever.
 
-<div align="center">
+---
 
-![Showroom Profile showing ratings](images/showroom_profile_full.png)
+## ⭐ How Ratings Work
 
-<p><em>Figure 1: High ratings build trust with new customers.</em></p>
+Your score is a simple average of all stars received.
+*   **Impact**: Buyers filter by "4 Stars & Up". If you drop below 4.0, your cars disappear from their search.
 
-</div>
+---
 
-## Important tips
+## 📈 Getting More Positive Reviews
 
-- **One bad review**: Don't panic. If you have fifty 5-star reviews, one 1-star review won't kill your business.
+Since you cannot remove bad reviews, your only defense is to **outnumber** them with good ones.
 
-## Common mistakes
+### The "QR Code" Strategy
+*   **Action**: Ask happy customers to review you *before* they leave the showroom.
+*   **Script**: "If you are happy with the car, please give us 5 stars now. It helps us a lot."
 
-- **Buying Reviews**: We detect and ban fake bot reviews. Never pay for positive ratings.
+### The "Sold" Volume
+*   The more you sell, the more chances you have for positive ratings. High volume dilutes the occasional angry customer.
 
-## Useful links
-- [Support](https://auto.ae/support)
+---
 
-## Related pages
+## 🩹 Handling Negative Reviews
 
-- [[Showrooms – Showroom Profiles|045-Showroom-Profiles]]
+If you get a 1-star review:
+1.  **Do Not Fight**: You cannot remove it. Fighting in comments makes you look worse.
+2.  **Reply Professionally**:
+    *   "We are sorry you felt this way. Please contact the manager at 050-XXXXXXX to resolve this."
+3.  **Bury It**: Quickly get 3-5 positive reviews to push the negative one down the list.
+
+---
+
+## ❓ Frequently Asked Questions
+
+### Q: Can I pay to remove a review?
+**A:** No.
+
+### Q: What if a competitor attacks me?
+**A:** You cannot stop them. Focus on getting verified sales reviews from real customers to prove your quality.
+
+---
+
+## 🔗 Useful links
+
+- [Dealer Dashboard](https://auto.ae/dashboard)
+
+---
+
+## 📚 Related pages
+
 - [[Showrooms – Dealer Best Practices|049-Dealer-Best-Practices]]
+- [[Showrooms – Dealer Packages|054-Dealer-Packages]]
 
-## Next step
+---
 
-- [[Showrooms – Dealer FAQ|054-Dealer-FAQ]]
+## ➡️ Next step
 
-## Last updated
+Now that you know the risks, let's talk about the rewards: Promotion.
 
-January 2026
+- [[Showrooms – Dealer Packages|054-Dealer-Packages]]
+
+---
+
+## 🕒 Last updated
+
+February 2026
