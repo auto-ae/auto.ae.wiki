@@ -2,7 +2,9 @@
 
 ## ℹ️ Overview
 
-A Showroom Profile on AUTO.AE is the dealer's dedicated page. It displays their inventory, reputation, and business information.
+A Showroom Profile is the dealer's brand page. It displays their entire inventory in one place.
+
+**Important**: The Profile page itself is for **browsing**, not contacting. To contact the dealer, you must open a specific car listing or read the "About" text.
 
 ---
 
@@ -21,29 +23,19 @@ A Showroom Profile on AUTO.AE is the dealer's dedicated page. It displays their 
 
 ## 🏗️ Profile Structure
 
-Understanding the layout helps you find information quickly.
-
 ### 1. The Header
-Contains the dealer's branding:
-*   **Logo & Cover**: The business identity.
-*   **Key Stats**:
-    *   *Followers*: Number of interested users.
-    *   *Sold*: Count of successfully sold cars.
-    *   *Member Since*: Account creation date.
+Contains the business identity only:
+*   **Logo & Cover**: The dealer's branding.
+*   **Stats**: Count of Followers and Sold cars.
+*   **No Contact Buttons**: You generally cannot "Call" the profile directly. You call regarding a specific car.
 
-### 2. The "About" Section (Crucial)
-This is where the dealer communicates with you.
-*   **Description**: This text block contains the **Contact Details**. Look here for:
-    *   Phone Numbers.
-    *   Website Links.
-    *   Opening Hours.
-    *   Terms of Service.
-*   **Location**: A map pin showing their physical showroom address.
+### 2. The "About" Section
+This is the only place on the profile with contact info.
+*   **Description**: Dealers manually write their phone numbers and website links here.
+*   **Location**: A map pin to the showroom.
 
 ### 3. The Inventory List
-The list of cars currently for sale. You can switch tabs to see:
-*   **Active**: Cars available now.
-*   **Sold**: Past sales history (useful for checking pricing trends).
+The grid of cars. Click any car to see the **Contact Buttons** for that specific listing.
 
 ---
 
@@ -61,9 +53,6 @@ Dealers can post updates in the "Blog" tab.
 These may include:
 *   New stock announcements.
 *   Showroom news or event photos.
-*   Car reviews or articles.
-
-*Note: Not all dealers use this feature.*
 
 ---
 
@@ -90,7 +79,7 @@ Click the **Follow** button to subscribe to the dealer.
 
 ## ➡️ Next step
 
-Now that you know how the profile works, use the directory to find one.
+Found a dealer? Now search their stock.
 
 - [[Showrooms – Finding Dealers|046-Finding-Dealers]]
 

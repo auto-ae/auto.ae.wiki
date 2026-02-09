@@ -2,44 +2,49 @@
 
 ## ℹ️ Overview
 
-Dealers on AUTO.AE have specific preferences for how they want to be contacted. Unlike private sellers, showrooms often direct you to their official channels.
+How you contact a dealer depends on where you are in the app. The **Profile Page** is passive (reading), while the **Listing Page** is active (clicking).
 
-This guide explains how to find the correct contact details for a showroom.
+This guide explains the difference.
 
 ---
 
 ## 📑 Table of contents
 
-- [Where to find Contact Info](#where-to-find-contact-info)
-- [Available Methods](#available-methods)
+- [Method 1: The Listing Page (Buttons)](#method-1-the-listing-page-buttons)
+- [Method 2: The Profile Description (Text)](#method-2-the-profile-description-text)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|049-Dealer-Best-Practices]]
 
 ---
 
-## 📍 Where to find Contact Info
+## 📱 Method 1: The Listing Page (Buttons)
 
-When you visit a **Showroom Profile**, the contact details are located in the **Description** (About) section.
+When you open a specific car (e.g., "2020 Nissan Patrol"), you will see contact buttons at the bottom.
 
-### 1. The Description Text
-Dealers write their preferred contact methods here. Look for:
-*   **Phone Numbers**: Often listed directly in the text (e.g., "Call us at 050-XXXXXXX").
-*   **Website Links**: A direct link to their official website for their full inventory.
+**Crucial Note**: The **Dealer chooses** which buttons appear here.
+*   **Call Button**: Connects to their registered mobile.
+*   **WhatsApp**: Opens a chat with a pre-filled message ("I am interested in...").
+*   **Chat**: The in-app messenger.
 
-**Important**: Always read the description first. Some dealers may not monitor the in-app chat and explicitly ask you to call or visit their site.
+*If a button is missing (e.g., No Chat), the dealer has disabled it. Do not try to force it.*
 
 ---
 
-## 📞 Available Methods
+## 📄 Method 2: The Profile Description (Text)
 
-While the platform supports 4 methods, the **Seller decides** which ones are active (as per their settings).
+If you are on the main **Showroom Profile**, there are usually **NO contact buttons** in the header.
 
-1.  **Phone Call**: Look for the number in the description.
-    *   *Note*: The dealer may hide their number from the "Button" and only write it in the text to ensure you read their terms.
-2.  **Website**: Click the link in the description to view their external site.
-3.  **WhatsApp**: If enabled, use this for sending location pins or photos.
-4.  **In-App Chat**: The dealer can **disable** this feature. If they have disabled it, do not try to find a workaround; use the phone number provided.
+To find their details:
+1.  Read the **About / Description** text.
+2.  Dealers manually write their:
+    *   **Direct Numbers**: "Call Ahmed at 050..."
+    *   **Website**: "Visit www.custom-site.ae"
+    *   **Location**: Physical address.
+
+**Summary**:
+*   On a **Car**: Click the buttons.
+*   On a **Profile**: Read the text.
 
 ---
 
@@ -58,7 +63,7 @@ While the platform supports 4 methods, the **Seller decides** which ones are act
 
 ## ➡️ Next step
 
-Knowing how to contact them is the first step. Next, learn how top dealers operate.
+Now you know how to reach them. Let's look at how good dealers behave.
 
 - [[Showrooms – Dealer Best Practices|049-Dealer-Best-Practices]]
 
