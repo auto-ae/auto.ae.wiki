@@ -18,11 +18,11 @@ In the Catalog, technical specifications are organized into easy-to-read **Tags*
 
 ## 🏷️ The Specs Tags System
 
-When you select the **Specifications** tab, you won't see a boring spreadsheet. instead, you see a cloud of clickable tags.
+When you select the **Specifications** tab, you see a row of filter buttons at the top. Each button opens a detailed data table below.
 
 ### How to use it:
-1.  **Scan**: Look for the icon that interests you (e.g., the Gas Pump for Fuel).
-2.  **Click (Optional)**: On some platforms, clicking a tag might show more details or definitions.
+1.  **Scan**: Look for the button that interests you (e.g., "Fuel consumption", "Engine").
+2.  **Click**: Clicking a button shows a table with detailed data for each modification of the car.
 
 ---
 

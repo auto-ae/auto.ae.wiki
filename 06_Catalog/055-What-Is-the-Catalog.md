@@ -40,8 +40,8 @@ Below the brands, you see the most trending cars in the **GCC**.
 *   **Card Details**:
     *   **Photo**: High-quality image of the car.
     *   **Name**: e.g., "Toyota Land Cruiser".
-    *   **Count**: "1,950 for sale" (Shows market availability).
-    *   **Price Range**: "22,300 — 537,655" (in your selected currency).
+    *   **Count**: Shows how many listings are currently available for sale.
+    *   **Price Range**: Shows the full price spread (in your selected currency).
     *   *Note*: This range covers ALL generations (old used cars to brand new ones).
 
 > **Note on Currency**: Prices are displayed in your preferred currency (AED, SAR, USD, etc.) based on your header settings.

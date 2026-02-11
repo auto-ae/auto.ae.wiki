@@ -61,7 +61,7 @@ The catalog often groups these, but the technical specs reveal the truth:
 ## 📚 Related pages
 
 - [[Catalog – Drivetrain Types|062-Drivetrain-Types]]
-- [[Guides – SUV vs Sedan|089-SUV-vs-Sedan]]
+- [[Guides – SUV vs Sedan|099-SUV-vs-Sedan]]
 
 ---
 

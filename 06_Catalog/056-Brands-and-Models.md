@@ -30,17 +30,15 @@ Top brands are listed with their logos.
 This section shows the specific cars people are buying right now.
 *   **Why it matters**: Popular cars (like Nissan Patrol or Toyota Land Cruiser) have better resale value and availability of parts.
 *   **The Card Data**:
-    *   **Listings Count**: "738 for sale" tells you if the car is easy to find.
-    *   **Rentals**: "10 for rent" (if applicable).
+    *   **Listings Count**: Shows how many cars of this model are currently for sale.
+    *   **Rentals**: Shows rental availability (if applicable).
 
 ---
 
 ## 💰 Understanding the Price Range
 
-On every model card, you see a range like **33,000 — 474,999 AED**.
-*   **What this means**: This is the price spread for **ALL** listed cars of this model.
-    *   **33,000 AED**: Likely a 2010 model with high mileage.
-    *   **474,999 AED**: Likely a brand new 2025 Platinum V8.
+On every model card, you see a price range.
+*   **What this means**: This is the price spread for **ALL** listed cars of this model, from older used cars to brand new ones.
 *   **Use this**: To check if the model fits your budget *at all*.
 
 ---

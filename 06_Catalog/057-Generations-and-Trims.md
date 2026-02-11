@@ -44,18 +44,21 @@ This is your starting point. Use it to select the *era* of the car.
 ## 🛠️ Mode 2: Specifications (Tags)
 
 Need to know if it fits in your garage? Or how much gas it uses?
-Select the **Specifications** tab to see a cloud of technical tags.
+Select the **Specifications** tab to see filter buttons and a detailed data table.
 
 <div align="center">
 <img src="images/057_specs_tags.png" width="600" />
 <br>
-*Figure 2: Click on tags like Dimensions or Transmission for details.*
+*Figure 2: Click on filter buttons like Dimensions or Transmission to see the corresponding data table.*
 </div>
 
-*   **Dimensions**: Length, Width, Height.
-*   **Engine**: Horsepower, Torque, Cylinders.
-*   **Transmission**: Gearbox type.
-*   **Fuel**: Tank capacity and consumption.
+*   **Dimensions and weight**: Length, Width, Height, Weight per modification.
+*   **Engine**: Horsepower, Displacement, Cylinders.
+*   **Transmission**: Gearbox type (AT, MT).
+*   **Fuel consumption / Fuel tank capacity**: Consumption and tank size.
+*   **Drive type**: FWD, RWD, AWD.
+*   **Clearance**: Ground clearance.
+*   **0–100 km/h acceleration**: Performance data.
 
 ---
 
@@ -71,10 +74,10 @@ This is the most powerful tool for value. It lists every version of the car sold
 
 ### Columns Explained:
 *   **Features**: The name of the trim (e.g., **GXL, LX, VXR**).
-*   **Price**: The estimated market price range (e.g., **155K - 216K AED** for a VXR).
-*   **Currently Available**: How many are for sale right now (e.g., **36 offers** for LX).
+*   **Price**: The estimated market price range for each trim.
+*   **Currently Available**: How many are for sale right now.
 
-**Tip**: If "WorkMate" shows "no offers", it means none are currently listed on AUTO.AE.
+**Tip**: If a trim (e.g., "WorkMate") shows "no offers", it means none are currently listed on AUTO.AE.
 
 ---
 

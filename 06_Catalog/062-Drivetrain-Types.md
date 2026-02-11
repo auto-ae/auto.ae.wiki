@@ -53,7 +53,7 @@ The Catalog distinguishes these clearly in the **"Drive Type"** tag.
 
 ## 🔗 Useful links
 
-- [Off-road Guide](https://auto.ae/guides/offroad)
+- [Car Catalog](https://auto.ae/catalog)
 
 ---
 

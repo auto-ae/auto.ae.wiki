@@ -18,7 +18,7 @@ The energy source of your car affects your wallet and your range. The Catalog tr
 
 ## ⛽ Fuel Options
 
-*   **Petrol (Gasoline)**: The standard in UAE. 95% of cars.
+*   **Petrol (Gasoline)**: The most common fuel type in the UAE.
 *   **Hybrid (HEV)**: Uses a small battery to save fuel in traffic (e.g., Camry Hybrid). No plug needed.
 *   **Electric (EV)**: 100% Battery. Requires charging (e.g., Tesla).
 *   **Diesel**: Rare for private cars. Mostly used for commercial pickups (Hilux generally comes in Diesel or Petrol).
@@ -56,7 +56,7 @@ In the **Specifications** tab, look for these tags:
 
 ## 🔗 Useful links
 
-- [EV Charging Map](https://auto.ae/map)
+- [Car Catalog](https://auto.ae/catalog)
 
 ---
 

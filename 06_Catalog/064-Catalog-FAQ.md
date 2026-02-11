@@ -12,14 +12,14 @@ Common questions about how we organize the car data.
 - [Generations & Years](#generations--years)
 - [Missing Data](#missing-data)
 - [Report Issues](#report-issues)
-- [[Next step|065-Photo-Guidelines]]
+- [[Next step|075-Photo-Guidelines]]
 
 ---
 
 ## 🎯 Accuracy & Sources
 
 ### Q: Where do you get these specs?
-**A:** We source data directly from manufacturer "Build Sheets" and official GCC glossaries. We do not use generic American databases, so our data reflects the actual cars sold in Dubai/Abu Dhabi/Riyadh (e.g., higher horsepower for some engines, larger cooling systems).
+**A:** We source data from official manufacturer specifications for the GCC market. Our data reflects the actual cars sold in the region.
 
 ### Q: Why is the price a range?
 **A:** The "Price" in the catalog (e.g., 20k - 50k) is dynamic. It is calculated live based on the *actual listings* currently on the site.
@@ -47,7 +47,7 @@ Common questions about how we organize the car data.
 ## 📢 Report Issues
 
 ### Q: The horsepower listed is wrong!
-**A:** If you spot an error, please click the "Report Data" button at the bottom of the specs page. Our team verifies corrections within 48 hours.
+**A:** If you spot an error, please contact our Support team. We will review and correct the data.
 
 ---
 
@@ -68,7 +68,7 @@ Common questions about how we organize the car data.
 
 You have mastered the Catalog. Now let's learn how to create a high-quality listing.
 
-- [[Listings Quality – Photo Guidelines|065-Photo-Guidelines]]
+- [[Listings Quality – Photo Guidelines|075-Photo-Guidelines]]
 
 ---
 

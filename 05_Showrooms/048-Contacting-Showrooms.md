@@ -12,7 +12,7 @@ How you contact a dealer depends on where you are in the app. You can reach them
 - [Method 2: From the Profile](#method-2-from-the-profile)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|049-Dealer-Best-Practices]]
+- [[Next step|065-Dealer-Best-Practices]]
 
 ---
 
@@ -49,8 +49,8 @@ This is the best way to reach the main office or manager if you are not calling 
 
 ## 📚 Related pages
 
-- [[Showrooms – Finding Dealers|045-Finding-Dealers]]
-- [[Showrooms – Showroom Profiles|046-Showroom-Profiles]]
+- [[Showrooms – Finding Dealers|046-Finding-Dealers]]
+- [[Showrooms – Showroom Profiles|045-Showroom-Profiles]]
 
 ---
 
@@ -58,7 +58,7 @@ This is the best way to reach the main office or manager if you are not calling 
 
 Now you know how to reach them. Let's look at how good dealers behave.
 
-- [[Showrooms – Dealer Best Practices|049-Dealer-Best-Practices]]
+- [[Showrooms – Dealer Best Practices|065-Dealer-Best-Practices]]
 
 ---
 

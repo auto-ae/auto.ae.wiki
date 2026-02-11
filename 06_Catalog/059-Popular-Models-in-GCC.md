@@ -22,11 +22,11 @@ In the **GCC**, three models dominate the landscape. You will see them at the to
 
 ### 1. Nissan Patrol
 *   **Status**: The "King of the Desert". Known for its V8 power and comfort.
-*   **Market**: extremely high liquidity. You can sell a clean Patrol in 24 hours.
+*   **Market**: Extremely high liquidity and demand in the GCC.
 
 ### 2. Toyota Land Cruiser
-*   **Status**: The symbol of reliability. "Built to last 25 years".
-*   **Market**: Holds value better than any other car. A 2-year-old Land Cruiser often sells for near-new price.
+*   **Status**: The symbol of reliability.
+*   **Market**: Holds value better than most cars in the region.
 
 ### 3. Toyota Hilux / Camry
 *   **Status**: Workhorses.

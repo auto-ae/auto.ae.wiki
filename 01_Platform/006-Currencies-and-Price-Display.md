@@ -125,7 +125,7 @@ Sellers have the option to indicate if they are open to negotiation.
 
 - [[Platform – Supported GCC Countries|004-Supported-GCC-Countries]]
 - [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
-- [[Listings Quality – Pricing Tips|068-Pricing-Tips]]
+- [[Listings Quality – Pricing Tips|078-Pricing-Tips]]
 
 ---
 

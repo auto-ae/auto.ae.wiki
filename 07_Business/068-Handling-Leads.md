@@ -1,0 +1,75 @@
+# 💼 AUTO.AE for Business – Handling Leads
+
+## ℹ️ Overview
+
+Getting the lead is half the battle. Closing the deal requires speed and professionalism. AUTO.AE provides tools to manage your conversations efficiently.
+
+---
+
+## 📑 Table of contents
+
+- [Lead Sources](#lead-sources)
+- [Best Practices](#best-practices)
+- [Common Scenarios](#common-scenarios)
+- [Visual example](#visual-example)
+- [Related pages](#related-pages)
+- [[Next step|069-Dealer-Reputation]]
+
+---
+
+## 📥 Lead Sources
+
+Leads come from three main channels:
+1.  **Calls**: High intent. The buyer wants to see the car now.
+2.  **WhatsApp**: Medium intent. The buyer wants more photos or location.
+3.  **In-App Chat**: Low/Medium intent. Good for initial questions.
+
+---
+
+## 🚀 Best Practices
+
+*   **Speed Matters**: Respond within **15 minutes**. A lead that waits an hour is a lead lost to a competitor.
+*   **Be Transparent**: If the car has a scratch, say it. If the price is fixed, say it politely.
+*   **Follow Up**: If a buyer goes silent, send one polite follow-up after 24 hours.
+
+---
+
+## 🎭 Common Scenarios
+
+### Q: "What is your last price?"
+**A:** This is the most common question.
+*   *Strategy*: Invite them to the showroom. "For serious buyers, we can discuss a small discount upon viewing."
+
+### Q: "Is the car still available?"
+**A:** "Yes, it is here. When would you like to see it?"
+
+### Q: Lowball Offers (Ridiculously low price)
+**A:** Do not get angry. Simply decline.
+*   *Response*: "Thank you for the offer, but it is too far from our asking price. We can offer a small discount for cash, but not that much."
+
+---
+
+## 🔗 Useful links
+
+- [My Leads](https://auto.ae/leads)
+
+---
+
+## 📚 Related pages
+
+- [[Showrooms – Managing Listings|067-Managing-Listings]]
+- [[Showrooms – Dealer Reputation|069-Dealer-Reputation]]
+
+---
+
+## ➡️ Next step
+
+Closing deals builds your reputation. How do ratings work?
+
+- [[Showrooms – Dealer Reputation|069-Dealer-Reputation]]
+
+---
+
+## 🕒 Last updated
+
+February 2026
