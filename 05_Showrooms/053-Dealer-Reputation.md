@@ -2,102 +2,63 @@
 
 ## ℹ️ Overview
 
-Your Dealer Rating (Stars) is permanent. On AUTO.AE, **dealers cannot delete or report reviews**. This makes your reputation extremely fragile and valuable.
-
-This guide explains how to manage your reputation when you cannot control the reviews.
+Your reputation is your most valuable asset. On AUTO.AE, trust is built through Verified interaction, ensuring that your rating reflects real customer experiences.
 
 ---
 
 ## 📑 Table of contents
 
-- [What this page covers](#what-this-page-covers)
-- [The Hard Truth (No Deletions)](#the-hard-truth-no-deletions)
-- [How Ratings Work](#how-ratings-work)
-- [Getting More Positive Reviews](#getting-more-positive-reviews)
-- [Handling Negative Reviews](#handling-negative-reviews)
-- [Frequently Asked Questions](#frequently-asked-questions)
-- [Useful links](#useful-links)
+- [How Reviews Work](#how-reviews-work)
+- [Protection Against Fakes](#protection-against-fakes)
+- [Improving Your Score](#improving-your-score)
+- [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|054-Dealer-Packages]]
+- [[Next step|054-Dealer-FAQ]]
 
 ---
 
-## 🎯 What this page covers
+## ⭐ How Reviews Work
 
-- **Policy**: Why you cannot remove "Unfair" reviews.
-- **Strategy**: Diluting negative reviews with positive ones.
-- **Recovery**: How to reply publicly to save face.
+Buyers cannot just leave a review for a random showroom.
+**Prerequisite**: A verified interaction must happen first.
 
----
+The system allows a review ONLY if the user has:
+1.  **Called** you (via the "Call" button).
+2.  **WhatsApped** you (via the "WhatsApp" button).
+3.  **Chatted** with you (at least one message sent).
 
-## 🔒 The Hard Truth (No Deletions)
-
-**You cannot delete, hide, or report a review.**
-
-Even if you think a review is unfair or from a competitor, the system does not have a "Report" button for dealers.
-*   **Why?**: To ensure total transparency for buyers.
-*   **Consequence**: You must treat every customer perfectly, because one mistake stays on your profile forever.
+**Context**: The review is always linked to a specific **Car**, not just the showroom generally. The user usually selects which car they inquired about.
 
 ---
 
-## ⭐ How Ratings Work
+## 🛡️ Protection Against Fakes
 
-Your score is a simple average of all stars received.
-*   **Impact**: Buyers filter by "4 Stars & Up". If you drop below 4.0, your cars disappear from their search.
+We aggressively protect dealers from spam and competitor attacks.
 
----
-
-## 📈 Getting More Positive Reviews
-
-Since you cannot remove bad reviews, your only defense is to **outnumber** them with good ones.
-
-### The "QR Code" Strategy
-*   **Action**: Ask happy customers to review you *before* they leave the showroom.
-*   **Script**: "If you are happy with the car, please give us 5 stars now. It helps us a lot."
-
-### The "Sold" Volume
-*   The more you sell, the more chances you have for positive ratings. High volume dilutes the occasional angry customer.
+1.  **No Random Reviews**: Since interaction is required, bots cannot mass-review you.
+2.  **Reporting**: If you receive a malicious review from a competitor, you can report it to Support. We investigate the chat logs/call records to verify the claim.
 
 ---
-
-## 🩹 Handling Negative Reviews
-
-If you get a 1-star review:
-1.  **Do Not Fight**: You cannot remove it. Fighting in comments makes you look worse.
-2.  **Reply Professionally**:
-    *   "We are sorry you felt this way. Please contact the manager at 050-XXXXXXX to resolve this."
-3.  **Bury It**: Quickly get 3-5 positive reviews to push the negative one down the list.
-
----
-
-## ❓ Frequently Asked Questions
-
-### Q: Can I pay to remove a review?
-**A:** No.
-
-### Q: What if a competitor attacks me?
-**A:** You cannot stop them. Focus on getting verified sales reviews from real customers to prove your quality.
-
 ---
 
 ## 🔗 Useful links
 
-- [Dealer Dashboard](https://auto.ae/dashboard)
+- [My Reputation](https://auto.ae/reputation)
 
 ---
 
 ## 📚 Related pages
 
-- [[Showrooms – Dealer Best Practices|049-Dealer-Best-Practices]]
-- [[Showrooms – Dealer Packages|054-Dealer-Packages]]
+- [[Showrooms – Handling Leads|052-Handling-Leads]]
+- [[Showrooms – Verified Showrooms|047-Verified-Showrooms]]
 
 ---
 
 ## ➡️ Next step
 
-Now that you know the risks, let's talk about the rewards: Promotion.
+Ready to grow? Check the FAQ.
 
-- [[Showrooms – Dealer Packages|054-Dealer-Packages]]
+- [[Showrooms – Dealer FAQ|054-Dealer-FAQ]]
 
 ---
 

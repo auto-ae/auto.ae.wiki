@@ -2,7 +2,7 @@
 
 ## ℹ️ Overview
 
-To be successful on AUTO.AE, dealers should follow standards for listing quality and responsiveness. High-quality listings sell faster and reduce questions from buyers.
+To be successful on AUTO.AE, dealers should follow standards for listing quality. **Moderation is strict**: listings that violate these rules will be rejected immediately.
 
 ---
 
@@ -11,7 +11,7 @@ To be successful on AUTO.AE, dealers should follow standards for listing quality
 - [Photos](#photos)
 - [Description & Contact](#description--contact)
 - [Managing Activity](#managing-activity)
-- [Common Mistakes](#common-mistakes)
+- [Common Rejection Reasons](#common-rejection-reasons)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|050-Uploading-Inventory]]
@@ -26,25 +26,29 @@ You can upload up to 40 photos. Buyers expect to see the full condition of the c
 1.  **Exterior**: Front, Back, Both Sides, and corners.
 2.  **Interior**: Dashboard, Driver Seat, Rear Seats.
 3.  **Details**: Odometer (Mileage), Screen, Tires, Engine Bay.
-4.  **Documents**: Service history book (if available).
 
-**Rules**:
-*   Do not use screenshots.
-*   Do not use heavy watermarks that cover the car.
-*   Do not use stock/catalog images.
+**Rules (Strict):**
+*   ❌ **No Documents**: Do not upload photos of service books, ownership cards, or IDs. Moderation will reject them.
+*   ❌ **No Screenshots**: Upload original files only.
+*   ❌ **No Heavy Watermarks**: Logos are okay, but do not cover the car.
 
 ---
 
 ## ✍️ Description & Contact
 
-Since buyers look to the **Description** for contact info, make it clear.
+The description is for the **Car Details** only.
 
 ### What to write
 *   **Car Details**: Specs, Condition, Warranty status.
-*   **Contact Info**: Explicitly write "Call [Number]" or "Visit [Website]" in the text.
 *   **Languages**: Mention if you speak English, Arabic, or Russian.
 
-**Note**: AUTO.AE auto-translates descriptions, but writing simple, clear sentences helps the translation accuracy.
+### ⛔ What NOT to write (Rejected)
+*   **No Phone Numbers**: Do NOT write your number in the text.
+*   **No Websites**: Do NOT write URLs.
+*   **No Prices**: Do NOT write the price in the description.
+*   **No Addresses**: Do NOT write your location.
+
+> **Why?** There are specific fields for Price, Location, and Contact Info in your profile. Filling them in the description causes automatic rejection.
 
 ---
 
@@ -52,16 +56,21 @@ Since buyers look to the **Description** for contact info, make it clear.
 
 Keep your inventory fresh.
 *   **Refresh**: Use the "Refresh" button to bump ads to the top.
-*   **Update Sold**: Mark cars as "Sold" immediately. This builds your "Sold Count" stat, which buyers check for reliability.
+*   **Update Sold**: Mark cars as "Sold" immediately. This builds your "Sold Count" stat.
 *   **Don't Re-Post**: Deleting and re-uploading the same car deletes your view history and is considered spam.
 
 ---
 
-## ⚠️ Common Mistakes
+## ⚠️ Common Rejection Reasons
 
-1.  **Wrong Category**: Listing a sedan as an SUV.
-2.  **Price Manipulation**: Entering "1 AED" or "Downpayment" price. You must enter the **Total Cash Price**.
-3.  **Ignoring the Description**: Leaving it blank means the buyer doesn't know how to call you (if you hid the button) or the specific terms of the sale.
+If your listing is not approved, check these common errors:
+
+1.  **Wrong Category**: Listing a sedan as an SUV. This will not pass moderation.
+2.  **Price Manipulation**:
+    *   Minimum price is **4 digits**.
+    *   You cannot enter "1 AED", "0", or a "Downpayment" amount.
+    *   You must enter the full **Total Cash Price**.
+3.  **Contact Info in Description**: Writing your phone number in the text field is strictly prohibited.
 
 ---
 
@@ -79,6 +88,8 @@ Keep your inventory fresh.
 ---
 
 ## ➡️ Next step
+
+Ready to upload?
 
 - [[Showrooms – Uploading Inventory|050-Uploading-Inventory]]
 

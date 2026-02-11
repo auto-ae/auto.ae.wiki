@@ -53,7 +53,7 @@ Standard transfer fee (approx 120 AED) + Innovation fee + Knowledge fee. The tot
 
 ## Next step
 
-- [[Showrooms – Showroom Profiles|045-Showroom-Profiles]]
+- [[Showrooms – Showroom Dealers|045-Finding-Dealers]]
 
 ## Last updated
 

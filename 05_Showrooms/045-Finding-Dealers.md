@@ -1,0 +1,74 @@
+# 🏢 Showrooms – Finding Dealers
+
+## ℹ️ Overview
+
+Looking for a specific car or just browsing? You can find dealers by location or name.
+
+---
+
+## 📑 Table of contents
+
+- [By Location (Country & City)](#by-location-country--city)
+- [By Name (Search)](#by-name-search)
+- [Visual example](#visual-example)
+- [Related pages](#related-pages)
+- [[Next step|046-Showroom-Profiles]]
+
+---
+
+## 📍 By Location (Country & City)
+
+AUTO.AE operates across the Gulf. You can filter showrooms by:
+
+*   **Country**: UAE, KSA, Qatar, Oman.
+*   **City**: Dubai, Sharjah, Abu Dhabi, etc.
+
+
+
+---
+
+## 🔍 By Name (Search)
+
+If you know the dealer's name, type it in the search bar.
+
+*   **Smart Search**: If you don't remember the exact name, type what you recall. The system will show **similar options**.
+    *   *Example*: Typing "Albwan" might show you "Al Bwan Motors".
+
+---
+
+## 🖼️ Visual example
+
+<div align="center">
+
+![Dealer Search Filters](images/showroom_search.png)
+<br>
+*Figure 1: simple filters by Country and City help you find local showrooms.*
+
+</div>
+
+---
+
+## 🔗 Useful links
+
+- [Find Dealers](https://auto.ae/dealers)
+
+---
+
+## 📚 Related pages
+
+- [[Showrooms – Showroom Profiles|046-Showroom-Profiles]]
+- [[Showrooms – Verified Showrooms|047-Verified-Showrooms]]
+
+---
+
+## ➡️ Next step
+
+Found a dealer? Let's verify their profile.
+
+- [[Showrooms – Showroom Profiles|046-Showroom-Profiles]]
+
+---
+
+## 🕒 Last updated
+
+February 2026
