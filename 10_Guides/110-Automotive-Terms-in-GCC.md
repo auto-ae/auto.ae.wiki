@@ -36,7 +36,7 @@ Regional slang and official terms.
 </div>
 
 ## Useful links
-- [GCC Specs Guide](https://auto.ae/guides/gcc)
+- [GCC Specs Guide](https://auto.ae/blog/car/)
 
 ## Related pages
 

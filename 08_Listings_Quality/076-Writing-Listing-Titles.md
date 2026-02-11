@@ -2,7 +2,7 @@
 
 ## Overview
 
-5. On AUTO.AE, titles are **auto-generated** from the VIN or selected model. You cannot manually write a catchy title like "Cheap Camry in Dubai".
+On AUTO.AE, titles are **auto-generated** from the VIN or selected model. You cannot manually write a catchy title like "Cheap Camry in Dubai".
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -52,7 +52,7 @@
 - **Wrong Year**: Using the registration year (2023) instead of the model year (2022). The VIN determines the Model Year.
 
 ## Useful links
-- [Sell My Car](https://auto.ae/sale/add)
+- [Sell My Car](https://auto.ae/sale/car/all/)
 
 ## Related pages
 

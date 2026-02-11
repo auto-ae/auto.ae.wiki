@@ -21,10 +21,10 @@ Quick answers to why your ad was rejected or how to improve it.
 Likely due to low resolution, blurry content, or watermarks. We want clean visuals for our users.
 
 ### Can I include my phone number in the description?
-Yes, but it's redundant. Use the dedicated "Mobile Number" field so users can click-to-call.
+No. Contact information must be placed in the dedicated fields only. Including phone numbers in the description may lead to rejection.
 
-### How many ads can I post for free?
-It depends on the category. Usually, private sellers get 1 free car slot. Dealers need a package.
+### How many ads can I post?
+Private sellers can post ads. Dealers operate on a paid listing model (5 AED per listing + 2 AED/day).
 
 ## Visual example
 
@@ -45,7 +45,7 @@ It depends on the category. Usually, private sellers get 1 free car slot. Dealer
 - **Keyword Stuffing**: Listing "Toyota Camry Honda Nissan BMW" to appear in all searches is banned and will result in account suspension.
 
 ## Useful links
-- [Rules & Policies](https://auto.ae/rules)
+- [AUTO.AE Support](https://auto.ae/sale/car/all/)
 
 ## Related pages
 

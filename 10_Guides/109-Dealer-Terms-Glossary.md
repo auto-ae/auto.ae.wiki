@@ -32,7 +32,7 @@ Industry terms used by showrooms.
 </div>
 
 ## Useful links
-- [Dealer Portal](https://auto.ae/dealer)
+- [Dealer Portal](https://auto.ae/showrooms/all/)
 
 ## Related pages
 

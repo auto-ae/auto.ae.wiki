@@ -24,7 +24,7 @@ Trust is earned through good service. Buyers rely on your ratings and reviews to
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Verified User** | Someone who has linked their UAE Pass or verified phone number. |
+| **Verified User** | A user who has verified their phone number. |
 | **Trust** | Trust on AUTO.AE is built on **Reviews**. There is no specific "Badge". Always check the seller's star rating. |
 
 ## Step-by-step guide
@@ -45,14 +45,14 @@ Trust is earned through good service. Buyers rely on your ratings and reviews to
 
 ## Important tips
 
-- **Response Rate**: Answering chats creates a "Responsive" tag on your profile, which is part of the Trust score.
+- **Reviews**: Positive reviews from buyers increase trust in your profile.
 
 ## Common mistakes
 
-- **Misleading Info**: One confirmed report of a fake odometer roll-back can permanently strip your trusted status.
+- **Misleading Info**: Confirmed reports of fraud or dishonesty can result in account action.
 
 ## Useful links
-- [Trust & Safety](https://auto.ae/safety)
+- [AUTO.AE](https://auto.ae)
 
 ## Related pages
 

@@ -51,7 +51,7 @@ Leads come from three main channels:
 
 ## 🔗 Useful links
 
-- [My Leads](https://auto.ae/leads)
+- [My Leads](https://auto.ae/sale/my/)
 
 ---
 

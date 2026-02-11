@@ -50,7 +50,7 @@ If you know the dealer's name, type it in the search bar.
 
 ## 🔗 Useful links
 
-- [Find Dealers](https://auto.ae/dealers)
+- [Find Dealers](https://auto.ae/showrooms/all/)
 
 ---
 

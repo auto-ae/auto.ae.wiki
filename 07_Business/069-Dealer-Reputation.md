@@ -43,7 +43,7 @@ We aggressively protect dealers from spam and competitor attacks.
 
 ## 🔗 Useful links
 
-- [My Reputation](https://auto.ae/reputation)
+- [My Reputation](https://auto.ae/showrooms/all/)
 
 ---
 

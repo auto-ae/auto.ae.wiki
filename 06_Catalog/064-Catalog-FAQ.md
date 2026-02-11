@@ -53,7 +53,7 @@ Common questions about how we organize the car data.
 
 ## 🔗 Useful links
 
-- [Contact Support](https://auto.ae/support)
+- [Contact Support](https://auto.ae/sale/car/all/)
 
 ---
 

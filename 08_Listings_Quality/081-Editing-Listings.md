@@ -52,7 +52,7 @@ Need to lower the price or add a new photo? You can edit your live listing at an
 - **Changing the car**: You cannot edit a listing to sell a *different* car. You must delete and create a new one.
 
 ## Useful links
-- [My Dashboard](https://auto.ae/dashboard)
+- [My Dashboard](https://auto.ae/sale/my/)
 
 ## Related pages
 

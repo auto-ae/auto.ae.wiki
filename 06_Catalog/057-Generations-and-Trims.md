@@ -83,7 +83,7 @@ This is the most powerful tool for value. It lists every version of the car sold
 
 ## 🔗 Useful links
 
-- [Car Catalog](https://auto.ae/catalog)
+- [Car Catalog](https://auto.ae/catalog/)
 
 ---
 

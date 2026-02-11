@@ -45,7 +45,7 @@ No, we are a marketplace connecting buyers and sellers. We do not own the invent
 - **Thinking we are the seller**: Please contact the phone number on the listing, not the app support, to inquire about a car.
 
 ## Useful links
-- [About Us](https://auto.ae/about)
+- [About Us](https://auto.ae/sale/car/all/)
 
 ## Related pages
 

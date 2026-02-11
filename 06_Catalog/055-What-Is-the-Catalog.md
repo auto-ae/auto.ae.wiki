@@ -66,7 +66,7 @@ Below the brands, you see the most trending cars in the **GCC**.
 
 ## 🔗 Useful links
 
-- [Car Catalog](https://auto.ae/catalog)
+- [Car Catalog](https://auto.ae/catalog/)
 
 ---
 

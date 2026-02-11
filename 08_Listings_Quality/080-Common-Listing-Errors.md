@@ -52,7 +52,7 @@ Avoid these mistakes to prevent your listing from being rejected or ignored.
 - **All Caps**: WRITING LIKE THIS IS SCREAMING. It looks unprofessional and spammy.
 
 ## Useful links
-- [Content Policy](https://auto.ae/policy)
+- [Add Listing](https://auto.ae/sale/car/all/)
 
 ## Related pages
 

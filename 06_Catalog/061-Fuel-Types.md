@@ -56,7 +56,7 @@ In the **Specifications** tab, look for these tags:
 
 ## 🔗 Useful links
 
-- [Car Catalog](https://auto.ae/catalog)
+- [Car Catalog](https://auto.ae/catalog/)
 
 ---
 

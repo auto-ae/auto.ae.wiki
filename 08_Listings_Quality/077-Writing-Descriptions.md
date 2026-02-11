@@ -52,7 +52,7 @@ The description is your chance to tell the car's story. Buyers want to know hist
 - **"Call for details"**: This is a lazy description. Buyers will skip your ad for one that has information.
 
 ## Useful links
-- [Writing Tips](https://auto.ae/tips/selling)
+- [Add Listing](https://auto.ae/sale/car/all/)
 
 ## Related pages
 

@@ -61,7 +61,7 @@ Before handing over any money:
 
 ## 🔗 Useful links
 
-- [AUTO.AE Safety Guide](https://auto.ae/safety)
+- [AUTO.AE Safety Guide](https://auto.ae/sale/car/all/)
 - [Dubai Police Cybercrime](https://www.dubaipolice.gov.ae)
 
 ---

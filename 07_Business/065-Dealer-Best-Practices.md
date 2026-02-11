@@ -76,7 +76,7 @@ If your listing is not approved, check these common errors:
 
 ## 🔗 Useful links
 
-- [Photo Guidelines](https://auto.ae/guidelines/photos)
+- [Photo Guidelines](https://auto.ae/blog/car/)
 
 ---
 

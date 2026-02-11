@@ -60,7 +60,7 @@ Here is what the icons mean:
 
 ## 🔗 Useful links
 
-- [Car Specs](https://auto.ae/catalog)
+- [Car Specs](https://auto.ae/catalog/)
 
 ---
 

@@ -87,7 +87,7 @@ Changing key data triggers a quick re-check (usually minutes):
 
 ## 🔗 Useful links
 
-- [My Dashboard](https://auto.ae/dashboard)
+- [My Dashboard](https://auto.ae/sale/my/)
 
 ---
 

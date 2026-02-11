@@ -46,7 +46,7 @@ Connecting with a plate seller is direct. Unlike car dealers who might have rece
 
 ## 🔗 Useful links
 
-- [Safety Tips](https://auto.ae/safety)
+- [Safety Tips](https://auto.ae/sale/car/all/)
 
 ---
 

@@ -58,7 +58,7 @@ The **"Sold"** tab is your best proof of legitimacy. A dealer with 50+ sold cars
 
 ## 🔗 Useful links
 
-- [Trust & Safety](https://auto.ae/safety)
+- [Trust & Safety](https://auto.ae/sale/car/all/)
 
 ---
 

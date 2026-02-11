@@ -2,7 +2,7 @@
 
 ## Overview
 
-Great photos sell cars. Listings with 10+ high-quality photos get 3x more views than those with poor images.
+Great photos sell cars. Listings with high-quality photos attract significantly more views.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -53,7 +53,7 @@ Great photos sell cars. Listings with 10+ high-quality photos get 3x more views 
 - **Screenshots**: Never upload a screenshot of a photo on your phone. It ruins the quality. Upload the original file.
 
 ## Useful links
-- [Add Listing](https://auto.ae/sale/add)
+- [Add Listing](https://auto.ae/sale/car/all/)
 
 ## Related pages
 

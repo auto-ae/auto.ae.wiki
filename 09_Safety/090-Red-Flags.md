@@ -51,7 +51,7 @@ Learn to spot the warning signs before you even make contact.
 - **Ignoring Gut Feeling**: If something feels "off", it usually is. Trust your instincts.
 
 ## Useful links
-- [Safety Data](https://auto.ae/safety)
+- [Safety Data](https://auto.ae/sale/car/all/)
 
 ## Related pages
 

@@ -53,7 +53,7 @@ Before you hand over any money, run through this final checklist.
 - **Falling in Love**: Don't fall in love with the car until you own it. Stay objective.
 
 ## Useful links
-- [Safety Center](https://auto.ae/safety)
+- [Safety Center](https://auto.ae/sale/car/all/)
 
 ## Related pages
 

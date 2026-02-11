@@ -43,7 +43,7 @@ This is the best way to reach the main office or manager if you are not calling 
 
 ## 🔗 Useful links
 
-- [Safety Tips](https://auto.ae/safety)
+- [Safety Tips](https://auto.ae/sale/car/all/)
 
 ---
 

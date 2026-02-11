@@ -52,7 +52,7 @@ While you technically can skip some fields, incomplete listings are highly likel
 - **Miles vs KM**: American cars show Miles. 100,000 Miles = 160,000 KM. Make sure you enter the correct unit.
 
 ## Useful links
-- [Listing Rules](https://auto.ae/rules)
+- [Add Listing](https://auto.ae/sale/car/all/)
 
 ## Related pages
 

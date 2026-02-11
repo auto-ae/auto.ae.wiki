@@ -25,13 +25,13 @@ Price it right, and it sells in days. Price it wrong, and it sits for months.
 | Term | Definition |
 | :--- | :--- |
 | **Market Value** | The average price similar cars are actually selling for (not just listed for). |
-| **POEA** | Price On Enquiry Application (Call for Price). Only recommended for ultra-rare hypercars. |
+| **POEA** | Price On Enquiry Application (Call for Price). Used when the seller prefers to discuss the price directly. |
 
 ## Step-by-step guide
 
 1. **Research**: Search for your exact model on AUTO.AE and see what others are asking.
-2. **Account for Condition**: If yours is cleaner or has lower mileage, add 5-10%. If it has accidents, subtract 15-20%.
-3. **Set a Strategy**: Price slightly higher to allow room for negotiation (e.g., list at 52k to sell at 50k).
+2. **Account for Condition**: Consider your car's condition and mileage compared to similar listings.
+3. **Set a Price**: Enter the total cash price in the dedicated Price field.
 
 ## Visual example
 
@@ -45,19 +45,19 @@ Price it right, and it sells in days. Price it wrong, and it sits for months.
 
 ## Important tips
 
-- **Filters**: Users filter by price ranges (e.g., 50k-70k). If you price at 71k, you miss the 70k buyers. Pricing at 69,500 might get more views.
+- **Filters**: Users filter by price ranges. Make sure your price falls within the range that your target buyers are searching.
 
 ## Common mistakes
 
 - **Emotional Pricing**: "I loved this car" adds zero value to the buyer. Price based on the clear metal and rubber reality.
 
 ## Useful links
-- [Car Valuation](https://auto.ae/valuation)
+- [Sell My Car](https://auto.ae/sale/car/all/)
 
 ## Related pages
 
 - [[Buying – Managing Your Budget|018-Managing-Your-Budget]]
-- [[Listings Quality – Edited Listings|071-Edited-Listings]]
+- [[Listings Quality – Editing Listings|081-Editing-Listings]]
 
 ## Next step
 

@@ -64,7 +64,7 @@ Once you add cars (e.g., Range Rover vs S-Class vs Land Cruiser), open the Compa
 
 ## 🔗 Useful links
 
-- [Compare Cars](https://auto.ae/compare)
+- [Compare Cars](https://auto.ae/compare/cars/)
 
 ---
 

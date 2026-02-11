@@ -52,7 +52,7 @@ Keeping your car happy in the heat prevents costly breakdowns.
 - **Skipping Transmission Fluid**: "Lifetime Oil" is a myth in this climate. Change it every 60k-80k km.
 
 ## Useful links
-- [Service Partners](https://auto.ae/service)
+- [Service Partners](https://auto.ae/sale/car/all/)
 
 ## Related pages
 

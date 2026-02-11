@@ -54,7 +54,7 @@ The catalog often groups these, but the technical specs reveal the truth:
 
 ## 🔗 Useful links
 
-- [Catalog Filters](https://auto.ae/catalog)
+- [Catalog Filters](https://auto.ae/catalog/)
 
 ---
 

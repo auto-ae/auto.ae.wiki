@@ -52,7 +52,7 @@ Meeting a stranger to view a car requires common sense safety measures.
 - **Carrying Cash**: Do not bring large amounts of cash to the first viewing. Inspect first, pay later at the RTA.
 
 ## Useful links
-- [Viewing Tips](https://auto.ae/tips/viewing)
+- [Viewing Tips](https://auto.ae/blog/car/)
 
 ## Related pages
 

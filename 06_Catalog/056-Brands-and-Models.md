@@ -57,7 +57,7 @@ On every model card, you see a price range.
 
 ## 🔗 Useful links
 
-- [All Brands](https://auto.ae/catalog)
+- [All Brands](https://auto.ae/catalog/)
 
 ---
 

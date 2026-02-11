@@ -58,7 +58,7 @@ You can tap the **"Subscribe"** (Follow) button on any profile.
 
 ## 🔗 Useful links
 
-- [Browse Showrooms](https://auto.ae/dealers)
+- [Browse Showrooms](https://auto.ae/showrooms/all/)
 
 ---
 

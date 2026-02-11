@@ -76,7 +76,7 @@ To sell faster, you can boost your ad. **Promo duration is 5 days**.
 
 ## 🔗 Useful links
 
-- [Dealer Support](https://auto.ae/support)
+- [Dealer Support](https://auto.ae/sale/car/all/)
 
 ---
 

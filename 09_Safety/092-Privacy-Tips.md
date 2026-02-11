@@ -52,7 +52,7 @@ Keep your personal data safe while browsing and negotiating.
 - **Posting Home Location**: When pinning your car, pin a nearby landmark (e.g., Mosque or Grocery), never your exact villa gate.
 
 ## Useful links
-- [Privacy Policy](https://auto.ae/privacy)
+- [Privacy Policy](https://auto.ae/sale/car/all/)
 
 ## Related pages
 

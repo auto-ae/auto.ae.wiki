@@ -52,7 +52,7 @@ Knowing who you are dealing with is the first line of defense. AUTO.AE provides 
 - **Trusting "Dr/Pilot" Titles**: Scammers often use respectable titles like "Doctor" or "Pilot" to gain trust. ignore titles; verify facts.
 
 ## Useful links
-- [Verification Guide](https://auto.ae/help/verification)
+- [Verification Guide](https://auto.ae/sale/car/all/)
 
 ## Related pages
 

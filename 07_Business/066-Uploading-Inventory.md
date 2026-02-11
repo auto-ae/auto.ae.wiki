@@ -72,7 +72,7 @@ You don't have to publish immediately.
 
 ## 🔗 Useful links
 
-- [Add New Listing](https://auto.ae/sale/add)
+- [Add New Listing](https://auto.ae/sale/car/all/)
 
 ---
 

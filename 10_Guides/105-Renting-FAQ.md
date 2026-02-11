@@ -45,7 +45,7 @@ Credit card deposits take 14-30 days to release (to account for late fines).
 - **Speeding Fines**: Fines in rentals often come with an "admin fee" added by the agency (e.g., +50 AED per fine).
 
 ## Useful links
-- [Rental Rules](https://auto.ae/rent)
+- [Rental Rules](https://auto.ae/rent/car/)
 
 ## Related pages
 

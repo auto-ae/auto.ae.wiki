@@ -45,7 +45,7 @@ Yes, we have a active marketplace for plates.
 - **Overpricing**: Just because it's an "old plate" doesn't mean it's worth millions unless the number sequence is special.
 
 ## Useful links
-- [Plate Market](https://auto.ae/sale/vrp)
+- [Plate Market](https://auto.ae/sale/vrp/)
 
 ## Related pages
 

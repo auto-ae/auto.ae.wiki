@@ -57,7 +57,7 @@ Why buy a popular model?
 
 ## 🔗 Useful links
 
-- [Top Popular Models](https://auto.ae/catalog)
+- [Top Popular Models](https://auto.ae/catalog/)
 
 ---
 

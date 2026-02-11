@@ -53,7 +53,7 @@ The Gulf climate is extreme. 50°C summers and dust storms require cars built to
 - **Buying American Specs for "Cheap"**: You save money upfront, but the resell value is lower and you might overheat in July.
 
 ## Useful links
-- [Climate Guide](https://auto.ae/guides/climate)
+- [Climate Guide](https://auto.ae/blog/car/)
 
 ## Related pages
 

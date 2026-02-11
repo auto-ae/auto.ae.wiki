@@ -31,7 +31,7 @@ Help us keep the community clean. If you see a scam, a fake ad, or offensive con
 
 1. **Find Link**: On every listing page, there is a "Report" button (often under the contact options).
 2. **Select Reason**: Choosing the right reason (e.g., "Wrong Category" vs "Fraud") speeds up the fix.
-3. **Submit**: Our team (human + AI) reviews reports 24/7.
+3. **Submit**: Our moderation team reviews reports and takes action.
 
 ## Visual example
 
@@ -52,7 +52,7 @@ Help us keep the community clean. If you see a scam, a fake ad, or offensive con
 - **Reporting Sold cars as Fraud**: If a car is sold but still up, report it as "Sold/Unavailable", not "Scam".
 
 ## Useful links
-- [Community Guidelines](https://auto.ae/community)
+- [AUTO.AE Support](https://auto.ae/sale/car/all/)
 
 ## Related pages
 

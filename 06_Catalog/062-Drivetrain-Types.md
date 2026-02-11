@@ -53,7 +53,7 @@ The Catalog distinguishes these clearly in the **"Drive Type"** tag.
 
 ## 🔗 Useful links
 
-- [Car Catalog](https://auto.ae/catalog)
+- [Car Catalog](https://auto.ae/catalog/)
 
 ---
 
