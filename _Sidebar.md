@@ -59,12 +59,16 @@
 - [Finding Dealers](046-Finding-Dealers)
 - [Verified Showrooms](047-Verified-Showrooms)
 - [Contacting Showrooms](048-Contacting-Showrooms)
+- [Dealer FAQ](049-Dealer-FAQ)
+
+### AUTO.AE for Business
 - [Dealer Best Practices](065-Dealer-Best-Practices)
 - [Uploading Inventory](066-Uploading-Inventory)
 - [Managing Listings](067-Managing-Listings)
 - [Handling Leads](068-Handling-Leads)
 - [Dealer Reputation](069-Dealer-Reputation)
-- [Dealer FAQ](070-Dealer-Packages)
+- [Dealer Packages](070-Dealer-Packages)
+- [Business FAQ](071-Business-FAQ)
 
 ### Catalog
 - [What Is the Catalog](055-What-Is-the-Catalog)
