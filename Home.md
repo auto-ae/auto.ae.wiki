@@ -74,7 +74,7 @@ Access the full power of AUTO.AE on your mobile device.
 ### 🏢 Showrooms
 - [[Showroom Profiles|045-Showroom-Profiles]]
 - [[Finding Dealers|046-Finding-Dealers]]
-- [[Verified Showrooms|047-Verified-Showrooms]]
+- [[Trustworthy Showrooms|047-Verified-Showrooms]]
 - [[Contacting Showrooms|048-Contacting-Showrooms]]
 - [[Dealer FAQ|049-Dealer-FAQ]]
 

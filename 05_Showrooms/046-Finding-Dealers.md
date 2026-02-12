@@ -57,7 +57,7 @@ If you know the dealer's name, type it in the search bar.
 ## 📚 Related pages
 
 - [[Showrooms – Showroom Profiles|045-Showroom-Profiles]]
-- [[Showrooms – Verified Showrooms|047-Verified-Showrooms]]
+- [[Showrooms – Trustworthy Showrooms|047-Verified-Showrooms]]
 
 ---
 

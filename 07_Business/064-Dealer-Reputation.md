@@ -50,7 +50,7 @@ We aggressively protect dealers from spam and competitor attacks.
 ## 📚 Related pages
 
 - [[Showrooms – Handling Leads|063-Handling-Leads]]
-- [[Showrooms – Verified Showrooms|047-Verified-Showrooms]]
+- [[Showrooms – Trustworthy Showrooms|047-Verified-Showrooms]]
 
 ---
 

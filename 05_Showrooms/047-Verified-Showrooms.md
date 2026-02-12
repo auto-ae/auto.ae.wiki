@@ -1,46 +1,39 @@
-# 🏢 Showrooms – Verified Showrooms
+# 🏢 Showrooms – Trustworthy Showrooms
 
 ## ℹ️ Overview
 
-Verification adds a layer of trust. While we don't audit finances, we do check if the business physically exists.
+There is no official "Verified" badge on AUTO.AE. Instead, you can evaluate a showroom's reliability through reviews, listing quality, and their track record. This page explains how to tell a trustworthy dealer from a risky one.
 
 ---
 
 ## 📑 Table of contents
 
-- [What does "Verified" mean?](#what-does-verified-mean)
-- [How to verify a dealer](#how-to-verify-a-dealer)
-- [Red Flags](#red-flags)
+- [How to evaluate a showroom](#how-to-evaluate-a-showroom)
+- [Visual example](#visual-example)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
 - [[Next step|048-Contacting-Showrooms]]
 
 ---
 
-## ✅ What does "Verified" mean?
+## ✅ How to evaluate a showroom
 
-A Verified Showroom has proven:
-1.  **Identity**: The owner has submitted personal identification.
-2.  **Location**: We have confirmed their physical presence in a known automotive market.
+### 1. Reviews and ratings
+Check the showroom's **reviews** on their profile page. Real buyer feedback is the most reliable indicator of quality. Look for patterns — consistent positive reviews suggest good service.
 
----
+### 2. The Sold counter
+The **"Sold"** tab is your best proof of legitimacy. A dealer with many sold cars has a proven track record. A dealer with zero sold cars and only one listing might be brand new or a private flipper.
 
-## 🕵️ How to verify a dealer yourself
+### 3. Listing quality
+Trustworthy showrooms tend to have:
+*   **High-quality photos** — multiple angles, good lighting.
+*   **Complete descriptions** — accurate specs that match the photos.
+*   **Realistic pricing** — no misleading "call for price" or suspiciously low numbers.
 
-### 1. Physical Location (The Map)
-Go to the profile and verify the location.
-*   **Real Dealer**: Located in a designated car market or commercial area.
+### 4. Physical location
+Go to the showroom profile and check the map.
+*   **Trustworthy**: Located in a designated car market or commercial area.
 *   **Suspicious**: Location pins in residential areas or random spots.
-
-### 2. The Sold Counter
-The **"Sold"** tab is your best proof of legitimacy. A dealer with 50+ sold cars has a track record. A dealer with 0 sold cars and 1 listing might be new or a private flipper.
-
----
-
-## 🚩 Red Flags (Run Away)
-
-1.  **"Personal Account"**: If a seller claims to be a showroom but is using a "Private Seller" account to avoid fees.
-2.  **Odd Phone Numbers**: Established showrooms usually have a standard mobile number (starts with 05 / +971). Be wary of unfamiliar international numbers.
 
 ---
 
@@ -48,9 +41,9 @@ The **"Sold"** tab is your best proof of legitimacy. A dealer with 50+ sold cars
 
 <div align="center">
 
-![Verified Showroom/Dealer Listing](images/listing_showroom_dealer.png)
+![Showroom Profile with Reviews](images/045_showroom_card.png)
 <br>
-*Figure 1: Look for the Blue Checkmark and a high 'Sold' count.*
+*Figure 1: Check the showroom's reviews, sold count, and listing quality to evaluate trust.*
 
 </div>
 
@@ -58,14 +51,14 @@ The **"Sold"** tab is your best proof of legitimacy. A dealer with 50+ sold cars
 
 ## 🔗 Useful links
 
-- [Trust & Safety](https://auto.ae/sale/car/all/)
+- [Browse All Showrooms](https://auto.ae/showrooms/all/)
 
 ---
 
 ## 📚 Related pages
 
 - [[Showrooms – Showroom Profiles|045-Showroom-Profiles]]
-- [[Showrooms – Dealer Reputation|064-Dealer-Reputation]]
+- [[Business – Dealer Reputation|064-Dealer-Reputation]]
 
 ---
 

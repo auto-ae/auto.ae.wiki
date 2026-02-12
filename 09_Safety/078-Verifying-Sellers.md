@@ -56,7 +56,7 @@ Knowing who you are dealing with is the first line of defense. AUTO.AE provides 
 
 ## Related pages
 
-- [[Showrooms – Verified Showrooms|047-Verified-Showrooms]]
+- [[Showrooms – Trustworthy Showrooms|047-Verified-Showrooms]]
 - [[Safety – Document Checks|081-Document-Checks]]
 
 ## Next step

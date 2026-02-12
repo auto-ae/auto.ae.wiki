@@ -71,9 +71,9 @@ You can tap the **"Subscribe"** (Follow) button on any profile.
 
 ## ➡️ Next step
 
-Some showrooms are "Verified". What does that mean?
+How do you know if a showroom is trustworthy? Check reviews and track record.
 
-- [[Showrooms – Verified Showrooms|047-Verified-Showrooms]]
+- [[Showrooms – Trustworthy Showrooms|047-Verified-Showrooms]]
 
 ---
 
