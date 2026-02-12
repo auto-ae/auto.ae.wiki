@@ -189,7 +189,7 @@ While AUTO.AE does not guarantee transactions, buyers can protect themselves by:
 - [[Platform – Marketplace Overview|003-AUTO.AE-Marketplace-Overview]]
 - [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
 - [[Buying – Deposits and Payments|020-Deposits-and-Payments]]
-- [[Safety – Verifying Sellers|086-Verifying-Sellers]]
+- [[Safety – Verifying Sellers|078-Verifying-Sellers]]
 
 ---
 

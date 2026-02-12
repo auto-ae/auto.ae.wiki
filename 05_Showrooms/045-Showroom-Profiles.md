@@ -65,7 +65,7 @@ You can tap the **"Subscribe"** (Follow) button on any profile.
 ## 📚 Related pages
 
 - [[Showrooms – Finding Dealers|046-Finding-Dealers]]
-- [[Showrooms – Dealer Reputation|069-Dealer-Reputation]]
+- [[Showrooms – Dealer Reputation|064-Dealer-Reputation]]
 
 ---
 

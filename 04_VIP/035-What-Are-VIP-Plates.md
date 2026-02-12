@@ -64,7 +64,7 @@ The code determines the generation of the plate.
 The fewer the digits, the higher the price.
 - **1-Digit (1-9)**: The "Royal" tier. Prices range from AED 10M to 50M+.
 - **2-Digits (10-99)**: The "Ultra-High Net Worth" tier. Prices from AED 1M to 10M.
-- **3-Digits (100-999)**: The "CEO" tier. Prices from AED 50k to 500k+.
+- **3-Digits (053-999)**: The "CEO" tier. Prices from AED 50k to 500k+.
 - **4-Digits (1000-9999)**: The entry-level VIP. Common patterns (X000, XYXY) trade well.
 - **5-Digits**: Generally standard, unless they are "Super Specials" (e.g., 88888, 12345).
 

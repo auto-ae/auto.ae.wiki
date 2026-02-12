@@ -65,7 +65,7 @@ The **"Sold"** tab is your best proof of legitimacy. A dealer with 50+ sold cars
 ## 📚 Related pages
 
 - [[Showrooms – Showroom Profiles|045-Showroom-Profiles]]
-- [[Showrooms – Dealer Reputation|069-Dealer-Reputation]]
+- [[Showrooms – Dealer Reputation|064-Dealer-Reputation]]
 
 ---
 

@@ -50,7 +50,7 @@ If the seller has enabled it, you will see a **"Delivery to You"** badge in the 
 
 - **Availability**: Not all sellers offer this. It depends on their logistics.
 - **Cost**: This is **not always free**.
-    - Some sellers charge a fee (e.g., 100-200 AED) depending on distance.
+    - Some sellers charge a fee (e.g., 053-200 AED) depending on distance.
     - Some offer *free delivery* if you rent for a long period (e.g., 30+ days).
 - **Action**: Always ask the seller in the chat: *"Is delivery to [Your Hotel] free, or is there a fee?"*
 

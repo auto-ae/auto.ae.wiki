@@ -9,7 +9,7 @@ Common questions buyers have about showrooms and dealers on AUTO.AE.
 ## 📑 Table of contents
 
 - [Related pages](#related-pages)
-- [[Next step|055-What-Is-the-Catalog]]
+- [[Next step|050-What-Is-the-Catalog]]
 
 ---
 
@@ -28,7 +28,7 @@ Common questions buyers have about showrooms and dealers on AUTO.AE.
 
 ## ➡️ Next step
 
-- [[Catalog – What Is the Catalog|055-What-Is-the-Catalog]]
+- [[Catalog – What Is the Catalog|050-What-Is-the-Catalog]]
 
 ---
 
