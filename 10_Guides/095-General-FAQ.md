@@ -26,15 +26,7 @@ Yes, available on iOS and Android.
 ### Do you sell cars directly?
 No, we are a marketplace connecting buyers and sellers. We do not own the inventory.
 
-## Visual example
 
-<div align="center">
-
-![Platform Overview](images/catalog_view_example.png)
-
-<p><em>Figure 1: Browse Cars, Bikes, Plates, and more from the main menu.</em></p>
-
-</div>
 
 ## Important tips
 

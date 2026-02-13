@@ -18,38 +18,29 @@ On AUTO.AE, titles are **auto-generated** from the VIN or selected model. You ca
 ## What this page covers
 
 - Generated format: Year Make Model Trim
-- Correcting Trim Levels
-- Special Editions
+- Importance of correct Trim/Generation selection
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
 | **Trim** | The specific version (e.g., GXR, VXR, GR Sport). |
-| **Specs** | Regional specification (GCC vs American vs Canadian). |
+| **Specifications** | Regional specification (GCC vs American vs Canadian). |
 
 ## Step-by-step guide
 
-1. **Enter VIN**: This auto-fills the specs.
-2. **Edit Anything**: Before you hit "Publish", you can edit any field (Model, Year, Trim) if the auto-filled info is incorrect.
-3. **Trim**: Select the specific Trim (e.g., *740d xDrive M Sport Pro*). Buyers often call on ads that include detailed specifications.
+1. **Select Make & Model**: Choose the correct brand and model series.
+2. **Review Auto-Title**: The platform automatically generates the title based on your selection.
+3. **Select Trim/Generation**: Ensure you pick the precise version (e.g., *740d xDrive M Sport Pro*), as this is part of the title.
 
 ## Visual example
 
 <div align="center">
 
-![Listing Page Title Example](images/listing_page.png)
+![Auto-generated Title](images/listing_title_generation.png)
 
-<p><em>Figure 1: The title is the bold header. It must match the car exactly.</em></p>
+<p><em>Figure 1: The title is automatically created from your selections.</em></p>
 
 </div>
-
-## Important tips
-
-- **No Clickbait**: Do not write "LOOK!!!" or "BEST PRICE" in the title. These are removed by moderators. Keep it professional.
-
-## Common mistakes
-
-- **Wrong Year**: Using the registration year (2023) instead of the model year (2022). The VIN determines the Model Year.
 
 ## Useful links
 - [Sell My Car](https://auto.ae/sale/car/all/)

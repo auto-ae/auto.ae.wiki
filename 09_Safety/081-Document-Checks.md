@@ -33,16 +33,6 @@ Paperwork proves ownership. Don't buy a car that the seller doesn't legally own.
 2. **Check ID**: Does the seller's Emirates ID name match the Mulkiya owner name?
 3. **Loan Status**: Ask if the car is "Bank Finance" or "Cash".
 
-## Visual example
-
-<div align="center">
-
-![Document Requirements Example](images/rental_conditions.png)
-
-<p><em>Figure 1: Ensure you and the seller hava valid IDs. (Example shows ID/License check logic).</em></p>
-
-</div>
-
 ## Important tips
 
 - **Power of Attorney**: If the seller is NOT the owner but has a "Power of Attorney", read the document carefully. It must specifically allow "Selling Vehicle".

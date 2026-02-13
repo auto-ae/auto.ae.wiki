@@ -33,15 +33,7 @@ EVs are taking over. With DEWA chargers everywhere, owning one is easier than ev
 2. **Real Range**: Subtract 20% from the advertised WLTP range for AC usage in summer.
 3. **Public Charging**: Get a DEWA Green Charger card.
 
-## Visual example
 
-<div align="center">
-
-![Engine Options showing Electric info](images/052_trims_list.png)
-
-<p><em>Figure 1: Look for 'Battery Capacity' (kWh) and 'Range' in specifications.</em></p>
-
-</div>
 
 ## Important tips
 

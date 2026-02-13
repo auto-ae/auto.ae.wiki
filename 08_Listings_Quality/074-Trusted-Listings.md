@@ -29,17 +29,16 @@ Trust is earned through good service. Buyers rely on your ratings and reviews to
 
 ## Step-by-step guide
 
-1. **Verify ID**: Upload necessary documents in your profile.
-2. **Complete Profile**: Add a photo and confirm email.
-3. **Good History**: Sell cars without getting reported for scams or no-shows.
+1. **Complete Profile**: Add a photo and confirm email.
+2. **Good History**: Sell cars without getting reported for scams or no-shows.
 
 ## Visual example
 
 <div align="center">
 
-![Verified Showroom/Dealer Listing](images/listing_showroom_dealer.png)
+![Verified Showroom Reviews](images/showroom_reviews.png)
 
-<p><em>Figure 1: Always check the Star Rating and read comments before trusting a seller.</em></p>
+<p><em>Figure 1: always check the Star Rating and read comments before trusting a seller.</em></p>
 
 </div>
 

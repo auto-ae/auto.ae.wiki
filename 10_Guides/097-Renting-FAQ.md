@@ -26,15 +26,7 @@ Most rentals forbid crossing borders. You need special insurance and NOC paper t
 ### Deposit return time?
 Credit card deposits take 14-30 days to release (to account for late fines).
 
-## Visual example
 
-<div align="center">
-
-![Rental Listing Example](images/rental_listing_page.png)
-
-<p><em>Figure 1: Check the 'Mileage Limit' and 'Insurance' section on the rental ad.</em></p>
-
-</div>
 
 ## Important tips
 

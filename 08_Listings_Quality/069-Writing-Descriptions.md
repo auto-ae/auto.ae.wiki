@@ -37,7 +37,7 @@ The description is your chance to tell the car's story. Buyers want to know hist
 
 <div align="center">
 
-![Listing Specs and Description](images/listing_specs.png)
+![AI Description Generator](images/listing_description_ai.png)
 
 <p><em>Figure 1: Use bullet points in your description for readability.</em></p>
 

@@ -37,7 +37,7 @@ Keep your personal data safe while browsing and negotiating.
 
 <div align="center">
 
-![Contact Options](images/listing_contact_options.png)
+![Contact Options](images/013_specs.png)
 
 <p><em>Figure 1: You can choose to Chat, Call, or WhatsApp. Chat is the most private option.</em></p>
 

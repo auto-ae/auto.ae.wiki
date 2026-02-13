@@ -37,7 +37,7 @@ A summary for buyers to ensure a safe purchase journey.
 
 <div align="center">
 
-![Car Specs Check](images/catalog_specs_main.png)
+![Car Specs Check](images/013_photos.png)
 
 <p><em>Figure 1: Use the specs list to verify the car has the features claimed (e.g., Navigation, Leather).</em></p>
 

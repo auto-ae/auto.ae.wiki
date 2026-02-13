@@ -25,15 +25,7 @@ Regional slang and official terms.
 ### W
 - **Wasta**: Connections/Influence. (Joking: "You need Wasta to get that plate number").
 
-## Visual example
 
-<div align="center">
-
-![Specs Visual](images/catalog_specs_main.png)
-
-<p><em>Figure 1: Understanding regional specs ensures you buy the right car.</em></p>
-
-</div>
 
 ## Useful links
 - [GCC Specs Guide](https://auto.ae/blog/car/)

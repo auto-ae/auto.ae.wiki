@@ -37,7 +37,7 @@ The classic dilemma. Efficiency and handling (Sedan) vs Presence and Utility (SU
 
 <div align="center">
 
-![Comparison Tool View](images/catalog_comparison_view.png)
+![Comparison Tool View](../images/catalog_comparison_view.png)
 
 <p><em>Figure 1: Put them side-by-side. You might find a Crossover offers the best of both worlds.</em></p>
 

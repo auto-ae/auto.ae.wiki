@@ -37,9 +37,9 @@ Meeting a stranger to view a car requires common sense safety measures.
 
 <div align="center">
 
-![Listing Map Location](images/listing_map.png)
+![Safe Meeting Spot](../images/safe_meeting_spot.png)
 
-<p><em>Figure 1: Check the map pin before you go. Ensure it's in a safe, accessible area.</em></p>
+<p><em>Figure 1: Verified showrooms or public locations are the safest places to meet.</em></p>
 
 </div>
 

@@ -21,15 +21,7 @@ Industry terms used by showrooms.
 ### V
 - **VAT**: Value Added Tax (5%). Applied to dealer commissions and service fees.
 
-## Visual example
 
-<div align="center">
-
-![Dealer Dashboard Terms](images/my_ads_dashboard.png)
-
-<p><em>Figure 1: Dealers use specific metrics like 'Leads' and 'Impressions'.</em></p>
-
-</div>
 
 ## Useful links
 - [Dealer Portal](https://auto.ae/showrooms/all/)

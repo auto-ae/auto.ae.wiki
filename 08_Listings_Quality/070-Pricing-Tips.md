@@ -31,11 +31,7 @@ Price it right, and it sells in days. Price it wrong, and it sits for months.
 
 1. **Research**: Search for your exact model on AUTO.AE and see what others are asking.
 2. **Account for Condition**: Consider your car's condition and mileage compared to similar listings.
-3. **Set a Price**: Enter the total cash price. **AED** is default, but the platform supports multiple currencies.
-
-<div align="center">
-<img src="images/currency_list.png" width="200" alt="Currency Options">
-</div>
+3. **Set a Price**: Enter the total cash price in the dedicated Price field.
 
 ## Visual example
 

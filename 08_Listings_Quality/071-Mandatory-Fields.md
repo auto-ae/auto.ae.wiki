@@ -44,7 +44,7 @@ While you technically can skip some fields, incomplete listings are highly likel
 
 <div align="center">
 
-![Mandatory Specs Fields](images/listing_specs_main.png)
+![Mandatory Specs Fields](images/listing_form_specs.png)
 
 <p><em>Figure 1: Complete all fields. Blank fields can lower your listing's search ranking.</em></p>
 

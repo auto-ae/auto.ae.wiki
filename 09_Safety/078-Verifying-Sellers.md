@@ -37,9 +37,9 @@ Knowing who you are dealing with is the first line of defense. There is no offic
 
 <div align="center">
 
-![Seller Profile](images/listing_showroom_dealer.png)
+![Seller Profile](images/showroom_reviews.png)
 
-<p><em>Figure 1: Check the seller's reviews, sold count, and listing quality to evaluate trust.</em></p>
+<p><em>Figure 1: Check the seller's reviews to evaluate trust.</em></p>
 
 </div>
 

@@ -26,16 +26,6 @@ No. Contact information must be placed in the dedicated fields only. Including p
 ### How many ads can I post?
 Private sellers can post ads. Dealers operate on a paid listing model (5 AED per listing + 2 AED/day).
 
-## Visual example
-
-<div align="center">
-
-![Listing Contact Area](images/listing_contact.png)
-
-<p><em>Figure 1: Contact details are automatically displayed. No need to spam them in the title.</em></p>
-
-</div>
-
 ## Important tips
 
 - **Links**: Do not post links to other websites in your description. They will be blocked.

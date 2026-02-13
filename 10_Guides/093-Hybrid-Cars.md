@@ -32,15 +32,7 @@ The perfect middle ground. Save fuel without Range Anxiety.
 2. **Battery Test**: If buying used, check the text "Hybrid Battery Health". Replacements are expensive.
 3. **Tax Benefits**: Some emirates offer free parking or Salik tags for eco-friendly cars.
 
-## Visual example
 
-<div align="center">
-
-![Hybrid Specs Example](images/catalog_specs_main.png)
-
-<p><em>Figure 1: Check fuel economy ratings. Best-in-class hybrids achieve under 5.0 L/100km.</em></p>
-
-</div>
 
 ## Important tips
 

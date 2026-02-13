@@ -26,15 +26,6 @@ If all documents are ready, the RTA process takes about 20-30 minutes.
 ### Can I buy without a Residence Visa?
 Generally no. You need an Emirates ID to register a car. However, you can export a car without a visa.
 
-## Visual example
-
-<div align="center">
-
-![Listing Specs Check](images/listing_specs.png)
-
-<p><em>Figure 1: Review all specs and finance options before committing.</em></p>
-
-</div>
 
 ## Important tips
 

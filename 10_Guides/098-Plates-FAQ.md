@@ -26,15 +26,7 @@ The ownership certificate expires annually if not attached to a car.
 ### Can I sell my plate here?
 Yes, we have a active marketplace for plates.
 
-## Visual example
 
-<div align="center">
-
-![VIP Plate Listing](images/vip_listing_page.png)
-
-<p><em>Figure 1: Plate listings show the Code and Number clearly.</em></p>
-
-</div>
 
 ## Important tips
 

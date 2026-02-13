@@ -32,16 +32,6 @@ Learn to spot the warning signs before you even make contact.
 2. **Reverse Search**: If the photo looks perfect, try Google Lens. If it appears on a US dealership site, it's a scam.
 3. **Listen**: Specific stories like "I won this car in a lottery" or "I am a diplomat" are usually fake.
 
-## Visual example
-
-<div align="center">
-
-![Price Display Context](images/listing_price_fixed.png)
-
-<p><em>Figure 1: Always check if the price makes sense. Extremely low prices are the biggest red flag.</em></p>
-
-</div>
-
 ## Important tips
 
 - **VIN Check**: If they refuse to give the VIN, they are hiding an accident history.

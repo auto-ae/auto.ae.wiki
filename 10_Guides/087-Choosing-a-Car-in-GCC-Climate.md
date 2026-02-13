@@ -37,7 +37,7 @@ The Gulf climate is extreme. 50°C summers and dust storms require cars built to
 
 <div align="center">
 
-![Spec Sheet showing GCC](images/catalog_specs_main.png)
+![Spec Sheet showing GCC](../images/listing_specs_main.png)
 
 <p><em>Figure 1: The spec sheet will explicitly state 'Regional Spec: GCC'. Look for this line.</em></p>
 

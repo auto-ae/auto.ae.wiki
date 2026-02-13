@@ -34,15 +34,7 @@ Decode the jargon used in car ads.
 ### W
 - **Warranty**: Guarantee that the car will be repaired if it breaks down. Advertised with validity (Year/Month) and mileage limit.
 
-## Visual example
 
-<div align="center">
-
-![Listing Specs Terms](images/catalog_specs_categories.png)
-
-<p><em>Figure 1: Many terms appear in the standard features list.</em></p>
-
-</div>
 
 ## Useful links
 - [Catalog](https://auto.ae/catalog/)

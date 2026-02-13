@@ -34,16 +34,6 @@ The transaction is the most critical moment. Ensure your money is safe until own
 2. **RTA**: Go to the RTA/Tasjeel center.
 3. **Pay**: Hand over the payment **ONLY** when the RTA officer asks the seller to sign the transfer papers.
 
-## Visual example
-
-<div align="center">
-
-![Chat Negotiation](images/vip_dealer_chat.png)
-
-<p><em>Figure 1: Discuss payment methods clearly in the chat before meeting.</em></p>
-
-</div>
-
 ## Important tips
 
 - **No Online Transfers**: Do not "wire" money to a bank account before meeting. Reversing these transfers is very difficult.

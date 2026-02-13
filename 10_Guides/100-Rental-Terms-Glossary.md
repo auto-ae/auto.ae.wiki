@@ -24,15 +24,7 @@ Terms specifically used in rental contracts.
 ### S
 - **Salve**: Often a typo for "Salik" (Toll gate). Look for toll charges.
 
-## Visual example
 
-<div align="center">
-
-![Rental Terms Example](images/rental_listing_page.png)
-
-<p><em>Figure 1: Terms like 'Mileage' and 'Deposit' are standard fields.</em></p>
-
-</div>
 
 ## Useful links
 - [Rent a Car](https://auto.ae/rent/car/)

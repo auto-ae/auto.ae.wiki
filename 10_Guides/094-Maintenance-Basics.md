@@ -33,15 +33,7 @@ Keeping your car happy in the heat prevents costly breakdowns.
 2. **Check Tyres**: Hot asphalt destroys tires. Check pressure monthly.
 3. **Listen**: Unusual squeaks or rattles are early warnings. Don't turn up the radio to ignore them.
 
-## Visual example
 
-<div align="center">
-
-![Listing Specs - Service History](images/listing_specs.png)
-
-<p><em>Figure 1: A 'Full Service History' usually means the owner followed the maintenance schedule perfectly.</em></p>
-
-</div>
 
 ## Important tips
 

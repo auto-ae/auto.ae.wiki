@@ -38,7 +38,7 @@ Before you hand over any money, run through this final checklist.
 
 <div align="center">
 
-![Safe Status](images/showroom_following_state.png)
+![Safe Status](images/showroom_profile_trusted.png)
 
 <p><em>Figure 1: Only proceed when you are confident and following a trusted process.</em></p>
 
