@@ -29,9 +29,16 @@ While you technically can skip some fields, incomplete listings are highly likel
 
 ## Step-by-step guide
 
-1. **Fill Basics**: Kilometers, Color, Doors.
-2. **Specs**: Be truthful. Do not mark an American Import as GCC Specs. This is fraud.
-3. **Location**: Pin the car's location (City/Area).
+1. **Fill Basics**: Make, Model, Year, Generation, Body Type.
+2. **Specs**: Engine, Drivetrain, Transmission, Modification.
+3. **Details**: Steering Wheel (Left/Right), Body Color, Interior Color.
+4. **Specs Accuracy**: Be truthful. Do not mark an American Import as GCC Specs. This is fraud.
+6. **Location**: Select Country, City, and pin the exact location on the map.
+7. **Contacts**: Verify your phone number, set call times (e.g., 09:00 - 20:00), and enable **WhatsApp** and **AUTO.AE Chat** to reach more buyers.
+
+<div align="center">
+<img src="images/listing_contact_options.png" width="400" alt="Contact Settings">
+</div>
 
 ## Visual example
 
@@ -43,9 +50,9 @@ While you technically can skip some fields, incomplete listings are highly likel
 
 </div>
 
-## Important tips
-
-- **VIN**: While optional for some private sellers, adding the VIN boosts trust significantly and unlocks history reports.
+- **Regional Specs**: Crucial! Select correctly: GCC, American, Canadian, European, Japanese, Korean, Chinese, or Australian.
+- **Warranty**: If applicable, specify if the warranty is valid (Year/Month) and the mileage limit (km).
+- **VIN**: **Required** for all listings. It is stored in encrypted form and **not shown** to the public, ensuring your privacy while verifying the car.
 
 ## Common mistakes
 

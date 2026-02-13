@@ -56,7 +56,7 @@ The perfect middle ground. Save fuel without Range Anxiety.
 ## Related pages
 
 - [[Guides – Electric Cars Basics|092-Electric-Cars-Basics]]
-- [[Catalog – Fuel Types|056-Fuel-Types]]
+- [[Catalog – Fuel Types|061-Fuel-Types]]
 
 ## Next step
 

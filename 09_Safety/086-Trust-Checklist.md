@@ -58,7 +58,7 @@ Before you hand over any money, run through this final checklist.
 ## Related pages
 
 - [[Safety – Common Scams|077-Common-Scams]]
-- [[Buying – Closing the Deal|019-Closing-the-Deal]]
+- [[Safety – Buyer Safety|085-Buyer-Safety]]
 
 ## Next step
 

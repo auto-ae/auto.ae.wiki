@@ -45,7 +45,8 @@ The description is your chance to tell the car's story. Buyers want to know hist
 
 ## Important tips
 
-- **Language & Length**: You have up to **5000 characters**. English and Arabic are both supported and welcomed.
+- **AI Generator**: Stuck? Use the built-in **AI Description Generator**. You can choose the tone (e.g., Neutral) and focus to automatically write a professional description.
+- **Language & Length**: You have up to **5000 characters**. English and Arabic are both supported.
 
 ## Common mistakes
 

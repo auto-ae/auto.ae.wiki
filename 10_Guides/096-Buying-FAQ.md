@@ -49,8 +49,8 @@ Generally no. You need an Emirates ID to register a car. However, you can export
 
 ## Related pages
 
-- [[Buying – Closing the Deal|019-Closing-the-Deal]]
-- [[Buying – Required Documents|043-Required-Documents]]
+- [[Safety – Payment Safety|080-Payment-Safety]]
+- [[Safety – Document Checks|081-Document-Checks]]
 
 ## Next step
 

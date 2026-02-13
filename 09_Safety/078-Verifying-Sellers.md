@@ -2,7 +2,7 @@
 
 ## Overview
 
-Knowing who you are dealing with is the first line of defense. AUTO.AE provides tools to check seller credibility.
+Knowing who you are dealing with is the first line of defense. There is no official "Verified" badge on AUTO.AE — you evaluate sellers through their reviews, listing quality, and track record.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,29 +17,29 @@ Knowing who you are dealing with is the first line of defense. AUTO.AE provides 
 
 ## What this page covers
 
-- Verified Badges
-- Account Age
-- User Reviews
+- How to evaluate a seller
+- Reviews and ratings
+- Account age and activity
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Verified Badge** | The user has submitted ID (Emirates ID or Trade License) that matches their account. |
+| **Reviews** | Feedback left by previous buyers. The best indicator of a seller's reliability. |
 | **Member Since** | Shows how long the user has been active. Long-term users are generally safer. |
 
 ## Step-by-step guide
 
-1. **Open Profile**: Click the seller's name.
-2. **Check Badge**: Look for the Blue Tick (Verified).
-3. **Read Reviews**: See what other buyers experienced.
+1. **Open Profile**: Click the seller's name on the listing page.
+2. **Read Reviews**: See what other buyers experienced — look for patterns in positive and negative feedback.
+3. **Check Activity**: A seller with many sold cars and consistent positive reviews is more trustworthy than one with no history.
 
 ## Visual example
 
 <div align="center">
 
-![Verified Dealer Listing](images/listing_showroom_dealer.png)
+![Seller Profile](images/listing_showroom_dealer.png)
 
-<p><em>Figure 1: Trusted sellers display a verification badge clearly on their listings.</em></p>
+<p><em>Figure 1: Check the seller's reviews, sold count, and listing quality to evaluate trust.</em></p>
 
 </div>
 
@@ -49,10 +49,10 @@ Knowing who you are dealing with is the first line of defense. AUTO.AE provides 
 
 ## Common mistakes
 
-- **Trusting "Dr/Pilot" Titles**: Scammers often use respectable titles like "Doctor" or "Pilot" to gain trust. ignore titles; verify facts.
+- **Trusting appearance alone**: A polished listing doesn't guarantee an honest seller. Always read the reviews.
 
 ## Useful links
-- [Verification Guide](https://auto.ae/sale/car/all/)
+- [Browse Cars for Sale](https://auto.ae/sale/car/all/)
 
 ## Related pages
 
@@ -65,4 +65,4 @@ Knowing who you are dealing with is the first line of defense. AUTO.AE provides 
 
 ## Last updated
 
-January 2026
+February 2026

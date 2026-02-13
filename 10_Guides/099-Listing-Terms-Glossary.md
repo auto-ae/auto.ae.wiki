@@ -20,10 +20,19 @@ Decode the jargon used in car ads.
 - **FSH**: Full Service History.
 
 ### G
-- **GCC Specs**: Gulf Cooperation Council specifications.
+- **GCC Specs**: Gulf Cooperation Council specifications. Other common specs include American, Canadian, European, Japanese, Korean, Chinese, and Australian.
+
+### M
+- **Mulkiya**: Vehicle Registration Card (UAE).
 
 ### O
-- **O.N.O**: Or Nearest Offer. Price is negotiable.
+- **Odometer**: The total distance a car has traveled, shown in kilometers.
+
+### T
+- **Trim**: The specific version of a model (e.g., S-Line, AMG, M Sport).
+
+### W
+- **Warranty**: Guarantee that the car will be repaired if it breaks down. Advertised with validity (Year/Month) and mileage limit.
 
 ## Visual example
 

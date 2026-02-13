@@ -2,7 +2,7 @@
 
 ## Overview
 
-Need to lower the price or add a new photo? You can edit your live listing at any time.
+Need to lower the price or add a new photo? Here's what you can and cannot change after your listing is approved.
 
 ## Table of contents
 - [What this page covers](#what-this-page-covers)
@@ -17,21 +17,48 @@ Need to lower the price or add a new photo? You can edit your live listing at an
 
 ## What this page covers
 
-- Changing Price
-- Updating Photos
-- Refreshing status
+- What you can change freely
+- What triggers re-moderation
+- What cannot be changed at all
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Under Review** | After editing, your ad might briefly go into review to ensure no policy violations (e.g., changing a Toyota to a Ferrari). |
-| **Boost** | Paying to promote the ad. This is separate from editing content. |
+| **Re-moderation** | When you edit certain fields, the listing goes back to the moderation queue for review before going live again. |
+| **Core Specs** | Make, Model, Drivetrain, and other fundamental characteristics that cannot be changed after approval. |
 
 ## Step-by-step guide
 
-1. **Dashboard**: Go to "My Ads".
-2. **Edit**: Select the pencil icon. You can update the **Price** and **Currency** (AED/USD/EUR) anytime.
-3. **Save**: Make your changes and hit "Update".
+1. **Dashboard**: Go to [My Ads](https://auto.ae/sale/my/).
+2. **Edit**: Select the pencil icon on the listing card.
+3. **Make changes**: See the rules below for what is allowed.
+
+### ✅ Price — no re-moderation
+You can change the price at any time. The update goes live instantly without re-moderation.
+
+### ⚠️ Photos, description, color — re-moderation required
+If you update photos, the description, or the color, the listing will be sent for **re-moderation** before going live again.
+
+### ❌ Core specs — cannot be changed
+After approval, you **cannot change** the make, model, drivetrain, and other fundamental specifications. If these are wrong, you must delete the listing and create a new one.
+
+## Promoting your listing
+
+You can speed up the sale using paid tools directly from your dashboard:
+
+### Stickers (Free options)
+Select up to **3 stickers** to highlight key selling points (e.g., *Bargain, Urgent, One owner, GCC Specs, Under warranty*).
+
+### Packages (Paid boost)
+- **Plus (80 AED)**: Highlight price, Refresh ad. Valud for 1 day.
+- **Deluxe (140 AED)**: All Plus features + **Large photo** and **Special Offers** placement.
+- **Ultimate (200 AED)**: All Deluxe features + **Pin at the top** of search results. Maximum visibility.
+
+*Note: Prices and features are subject to change. Check the promotion page for the latest offers.*
+
+<div align="center">
+![Promoting Packages](images/speed_up_sale_packages.png)
+</div>
 
 ## Visual example
 
@@ -49,10 +76,10 @@ Need to lower the price or add a new photo? You can edit your live listing at an
 
 ## Common mistakes
 
-- **Changing the car**: You cannot edit a listing to sell a *different* car. You must delete and create a new one.
+- **Trying to change the car**: You cannot edit a listing to sell a *different* car. Delete and create a new one.
 
 ## Useful links
-- [My Dashboard](https://auto.ae/sale/my/)
+- [My Ads Dashboard](https://auto.ae/sale/my/)
 
 ## Related pages
 
@@ -65,4 +92,4 @@ Need to lower the price or add a new photo? You can edit your live listing at an
 
 ## Last updated
 
-January 2026
+February 2026

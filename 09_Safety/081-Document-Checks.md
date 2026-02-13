@@ -57,7 +57,7 @@ Paperwork proves ownership. Don't buy a car that the seller doesn't legally own.
 
 ## Related pages
 
-- [[Buying – Required Documents|043-Required-Documents]]
+- [[Safety – Payment Safety|080-Payment-Safety]]
 - [[Safety – Red Flags|082-Red-Flags]]
 
 ## Next step

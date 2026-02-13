@@ -56,7 +56,7 @@ A summary for buyers to ensure a safe purchase journey.
 
 ## Related pages
 
-- [[Buying – Car Inspection Guide|020-Car-Inspection-Guide]]
+- [[Safety – Trust Checklist|086-Trust-Checklist]]
 - [[Safety – Safe Meetings|079-Safe-Meetings]]
 
 ## Next step

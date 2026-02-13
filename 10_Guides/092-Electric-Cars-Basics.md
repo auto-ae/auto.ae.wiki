@@ -37,7 +37,7 @@ EVs are taking over. With DEWA chargers everywhere, owning one is easier than ev
 
 <div align="center">
 
-![Engine Options showing Electric info](images/catalog_engine_options.png)
+![Engine Options showing Electric info](images/052_trims_list.png)
 
 <p><em>Figure 1: Look for 'Battery Capacity' (kWh) and 'Range' in specifications.</em></p>
 
@@ -56,7 +56,7 @@ EVs are taking over. With DEWA chargers everywhere, owning one is easier than ev
 
 ## Related pages
 
-- [[Catalog – Fuel Types|056-Fuel-Types]]
+- [[Catalog – Fuel Types|061-Fuel-Types]]
 - [[Guides – Hybrid Cars|093-Hybrid-Cars]]
 
 ## Next step

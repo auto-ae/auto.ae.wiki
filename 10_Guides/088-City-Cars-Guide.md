@@ -37,7 +37,7 @@ Dubai and Sharjah traffic can be intense. A city car saves you fuel, time, and p
 
 <div align="center">
 
-![Car Dimensions Specs](images/catalog_specs_dimensions.png)
+![Car Dimensions Specs](images/052_trims_list.png)
 
 <p><em>Figure 1: Check Length and Width. Smaller footprints mean easier parking.</em></p>
 
@@ -56,7 +56,7 @@ Dubai and Sharjah traffic can be intense. A city car saves you fuel, time, and p
 
 ## Related pages
 
-- [[Catalog – Fuel Types|056-Fuel-Types]]
+- [[Catalog – Fuel Types|061-Fuel-Types]]
 - [[Guides – SUV vs Sedan|091-SUV-vs-Sedan]]
 
 ## Next step

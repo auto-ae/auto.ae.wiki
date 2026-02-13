@@ -37,7 +37,7 @@ Commuting between Dubai and Abu Dhabi? You need stability, silence, and range.
 
 <div align="center">
 
-![Fuel Economy Specs](images/catalog_engine_options.png)
+![Fuel Economy Specs](images/052_trims_list.png)
 
 <p><em>Figure 1: Look for 'Highway MPG' or low 'L/100km' figures for long commutes.</em></p>
 
@@ -56,7 +56,7 @@ Commuting between Dubai and Abu Dhabi? You need stability, silence, and range.
 
 ## Related pages
 
-- [[Catalog – Drivetrain Types|057-Drivetrain-Types]]
+- [[Catalog – Drivetrain Types|062-Drivetrain-Types]]
 - [[Guides – Maintenance Basics|094-Maintenance-Basics]]
 
 ## Next step

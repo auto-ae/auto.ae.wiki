@@ -17,15 +17,15 @@ Trust is earned through good service. Buyers rely on your ratings and reviews to
 
 ## What this page covers
 
-- Verification requirements
-- Identity checks
-- Score calculation
+- What makes a listing trustworthy
+- Reviews and ratings
+- Listing quality indicators
 
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Verified User** | A user who has verified their phone number. |
-| **Trust** | Trust on AUTO.AE is built on **Reviews**. There is no specific "Badge". Always check the seller's star rating. |
+| **Reviews** | Feedback from previous buyers — the best indicator of a trustworthy seller. |
+| **Promoted Listing** | A listing with paid promotion shows a green icon. This means the seller invested in visibility, but always verify quality independently. |
 
 ## Step-by-step guide
 
@@ -52,7 +52,7 @@ Trust is earned through good service. Buyers rely on your ratings and reviews to
 - **Misleading Info**: Confirmed reports of fraud or dishonesty can result in account action.
 
 ## Useful links
-- [AUTO.AE](https://auto.ae)
+- [Browse Cars for Sale](https://auto.ae/sale/car/all/)
 
 ## Related pages
 

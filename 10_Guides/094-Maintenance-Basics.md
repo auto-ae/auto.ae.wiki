@@ -57,7 +57,7 @@ Keeping your car happy in the heat prevents costly breakdowns.
 ## Related pages
 
 - [[Listings Quality – Writing Descriptions|069-Writing-Descriptions]]
-- [[Buying – Car Inspection Guide|020-Car-Inspection-Guide]]
+- [[Guides – Choosing a Car in GCC Climate|087-Choosing-a-Car-in-GCC-Climate]]
 
 ## Next step
 

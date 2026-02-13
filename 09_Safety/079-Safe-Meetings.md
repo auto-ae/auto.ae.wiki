@@ -56,8 +56,8 @@ Meeting a stranger to view a car requires common sense safety measures.
 
 ## Related pages
 
-- [[Buying – Car Inspection Guide|020-Car-Inspection-Guide]]
 - [[Safety – Buyer Safety|085-Buyer-Safety]]
+- [[Safety – Payment Safety|080-Payment-Safety]]
 
 ## Next step
 

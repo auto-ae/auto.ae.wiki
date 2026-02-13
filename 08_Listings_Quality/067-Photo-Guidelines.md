@@ -30,8 +30,13 @@ Great photos sell cars. Listings with high-quality photos attract significantly 
 ## Step-by-step guide
 
 1. **Clean the Car**: Wash the exterior and declutter the interior.
-2. **Find Light**: Shoot during the day, preferably morning or late afternoon (Golden Hour). Avoid harsh noon sun or dark garages.
-3. **Landscape Mode**: Always shoot horizontally (phone sideways), not vertically.
+2. **Technical Requirements**:
+    - **Formats**: JPG, JPEG, PNG, WEBP, HEIC, AVIF.
+    - **Max Size**: 30MB per photo.
+    - **Aspect Ratio**: 4:3 is recommended.
+    - **Quantity**: Minimum 1 photo, maximum 40 photos.
+3. **Find Light**: Shoot during the day, preferably morning or late afternoon (Golden Hour). Avoid harsh noon sun or dark garages.
+4. **Landscape Mode**: Always shoot horizontally (phone sideways), not vertically.
 
 ## Visual example
 

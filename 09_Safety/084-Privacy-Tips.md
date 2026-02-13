@@ -57,7 +57,7 @@ Keep your personal data safe while browsing and negotiating.
 ## Related pages
 
 - [[Safety – Safe Meetings|079-Safe-Meetings]]
-- [[Safety – Account Security|074-Account-Security]]
+- [[Safety – Buyer Safety|085-Buyer-Safety]]
 
 ## Next step
 

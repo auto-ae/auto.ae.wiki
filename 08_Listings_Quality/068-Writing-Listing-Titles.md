@@ -31,7 +31,7 @@ On AUTO.AE, titles are **auto-generated** from the VIN or selected model. You ca
 
 1. **Enter VIN**: This auto-fills the specs.
 2. **Edit Anything**: Before you hit "Publish", you can edit any field (Model, Year, Trim) if the auto-filled info is incorrect.
-3. **Trim**: You may need to select the specific Trim (e.g., GXR) to complete the title.
+3. **Trim**: Select the specific Trim (e.g., *740d xDrive M Sport Pro*). Buyers often call on ads that include detailed specifications.
 
 ## Visual example
 
