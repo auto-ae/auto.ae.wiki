@@ -10,8 +10,6 @@ Specific questions about the purchase process.
 - [Step-by-step guide](#step-by-step-guide)
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|097-Renting-FAQ]]
 
@@ -26,6 +24,15 @@ If all documents are ready, the RTA process takes about 20-30 minutes.
 ### Can I buy without a Residence Visa?
 Generally no. You need an Emirates ID to register a car. However, you can export a car without a visa.
 
+## Visual example
+
+<div align="center">
+
+![Buying Specs Check](images/listing_specs_main.png)
+
+<p><em>Figure 1: Always check the specs before proceeding with purchase.</em></p>
+
+</div>
 
 ## Important tips
 
@@ -36,7 +43,7 @@ Generally no. You need an Emirates ID to register a car. However, you can export
 - **Forgetting Salik Tag**: Don't drive out of the RTA without buying a Salik tag. You will get fined immediately under the first gate.
 
 ## Useful links
-- [Buying Guide](https://auto.ae/sale/car/all/)
+- [Buying Guide](https://auto.ae/help)
 
 ## Related pages
 
@@ -49,4 +56,4 @@ Generally no. You need an Emirates ID to register a car. However, you can export
 
 ## Last updated
 
-January 2026
+February 2026

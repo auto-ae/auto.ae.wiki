@@ -1,4 +1,4 @@
-# 💼 AUTO.AE for Business – Uploading Inventory
+﻿# 💼 AUTO.AE for Business – Uploading Inventory
 
 ## ℹ️ Overview
 
@@ -66,13 +66,13 @@ You don't have to publish immediately.
 
 ## ❌ Feature Clarifications (What NOT to look for)
 
-*   **No CSV/Bulk Upload**: We do not currently support XML/CSV feeds. All listings must be added via the dealer portal.
+*   **No CSV/Bulk Upload**: We do not currently support XML/CSV feeds. All listings must be added via the [dealer portal](https://auto.ae/sale/my/).
 
 ---
 
 ## 🔗 Useful links
 
-- [Add New Listing](https://auto.ae/sale/car/all/)
+- [Add New Listing](https://auto.ae/place-ad)
 
 ---
 
@@ -94,3 +94,5 @@ You hit "Submit". What happens next?
 ## 🕒 Last updated
 
 February 2026
+
+

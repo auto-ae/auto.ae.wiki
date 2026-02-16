@@ -1,4 +1,4 @@
-# 🏗️ Platform – Supported Countries and Currencies
+﻿# 🏗️ Platform – Supported Countries and Currencies
 
 ## ℹ️ Overview
 
@@ -77,7 +77,7 @@ Country selection is done through the **Filters** panel on the search results pa
 
 ### Step-by-step
 
-1. **Open the marketplace**: Navigate to "Buy a Car," "Rent a Car," or "Buy a License Plate."
+1. **Open the marketplace**: Navigate to "[Buy a Car](https://auto.ae/sale/car/all/)," "[Rent a Car](https://auto.ae/rent/car/)," or "Buy a License Plate."
 2. **Open Filters**: Click on the Filters button to expand the filter panel.
 3. **Find Country filter**: Scroll to the location/country section.
 4. **Select country**: Check the checkbox next to the country you want to browse. You can select multiple countries.
@@ -188,3 +188,5 @@ Now that you understand the geographic scope and currency options, learn about l
 ## 🕒 Last updated
 
 February 2026
+
+

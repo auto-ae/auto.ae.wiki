@@ -1,4 +1,4 @@
-# 🏗️ Platform – How AUTO.AE Works
+﻿# 🏗️ Platform – How AUTO.AE Works
 
 ## ℹ️ Overview
 
@@ -105,7 +105,7 @@ Request the seller to call you back. You enter your preferred time and phone num
 AUTO.AE facilitates the connection but does not participate in the financial transaction. Here is how a typical deal unfolds:
 
 ### Step 1: Discovery
-Buyer searches the platform, applies filters, and finds a suitable vehicle.
+Buyer [searches the platform](https://auto.ae/sale/car/all/), applies filters, and finds a suitable vehicle.
 
 ### Step 2: Contact
 Buyer logs in and uses Call, Chat, or WhatsApp to contact the seller. Initial negotiations happen here—price, condition, viewing appointment.
@@ -204,3 +204,5 @@ Now that you understand how AUTO.AE connects buyers and sellers, learn about the
 ## 🕒 Last updated
 
 February 2026
+
+

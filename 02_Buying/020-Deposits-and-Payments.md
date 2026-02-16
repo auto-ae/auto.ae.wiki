@@ -1,4 +1,4 @@
-# 🛒 Buying – Deposits and Payments
+﻿# 🛒 Buying – Deposits and Payments
 
 ## ℹ️ Overview
 
@@ -42,7 +42,7 @@ This guide explains:
 A common scam involves a "seller" asking for a 1,000 AED deposit to "hold the car" because "many people are calling."
 - **Rule**: Never transfer money to confirm a viewing.
 - **Risk**: If you send a deposit online to a stranger, consider it lost. They will often block you immediately.
-- **Exception**: Dealerships may ask for a deposit to reserve a car while organizing finance. This is safe **only** if you get a stamped receipt and visit their physical showroom.
+- **Exception**: [Dealerships](https://auto.ae/showrooms/all/) may ask for a deposit to reserve a car while organizing finance. This is safe **only** if you get a stamped receipt and visit their physical showroom.
 
 ---
 
@@ -101,3 +101,5 @@ You are almost ready. Before you go, review the most frequent errors buyers make
 ## 🕒 Last updated
 
 February 2026
+
+

@@ -1,4 +1,4 @@
-# 👑 VIP – What Are VIP Plates
+﻿# 👑 VIP – What Are VIP Plates
 
 ## ℹ️ Overview
 
@@ -40,7 +40,7 @@ In Dubai and Abu Dhabi, VIP plates function similarly to **digital gold** or **B
 - **Liquidity**: A well-priced plate (e.g., a 3-digit number) can be sold within hours.
 - **Inflation Hedge**: Unlike currency, the supply of "low numbers" is strictly fixed. There are only nine "1-digit" numbers per code.
 
-Many investors perform a "flip": buying a plate at a government auction (Emirates Auction or RTA) and reselling it on the secondary market (like AUTO.AE) for a profit.
+Many investors perform a "flip": buying a plate at a government auction (Emirates Auction or RTA) and reselling it on the secondary market (like [AUTO.AE](https://auto.ae/sale/vrp/)) for a profit.
 
 ---
 
@@ -166,3 +166,5 @@ Now that you understand the value, let's learn how to find and filter these plat
 ## 🕒 Last updated
 
 February 2026
+
+

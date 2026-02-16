@@ -1,4 +1,4 @@
-# 📚 Guides – Long Trip Cars
+﻿# 📚 Guides – Long Trip Cars
 
 ## Overview
 
@@ -10,8 +10,6 @@ Commuting between Dubai and Abu Dhabi? You need stability, silence, and range.
 - [Step-by-step guide](#step-by-step-guide)
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|090-Family-Cars]]
 
@@ -30,16 +28,16 @@ Commuting between Dubai and Abu Dhabi? You need stability, silence, and range.
 ## Step-by-step guide
 
 1. **Check Tank Size**: A 60L tank goes further than a 40L tank. Fewer stops.
-2. **Test Drive at 120**: Take the car to highway speeds to check wind noise.
+2. **Test Drive at 120**: Take the car to [highway speeds](https://auto.ae/sale/car/all/) to check wind noise.
 3. **Seat Comfort**: Can you sit in it for 90 minutes without back pain?
 
 ## Visual example
 
 <div align="center">
 
-![Fuel Economy Specs](images/052_trims_list.png)
+![Fuel Economy and Specs](images/listing_specs_main.png)
 
-<p><em>Figure 1: Look for 'Highway MPG' or low 'L/100km' figures for long commutes.</em></p>
+<p><em>Figure 1: Look for 'Highway MPG' or low 'L/100km' figures in the specs for long commutes.</em></p>
 
 </div>
 
@@ -52,6 +50,7 @@ Commuting between Dubai and Abu Dhabi? You need stability, silence, and range.
 - **City Cars for Highway**: A Kia Picanto is great for Dubai Marina, but terrifying/exhausting at 140km/h on E11.
 
 ## Useful links
+- [Search Highway Cruisers](https://auto.ae/sale/car/all/)
 - [Commuter Guide](https://auto.ae/blog/car/)
 
 ## Related pages
@@ -65,4 +64,4 @@ Commuting between Dubai and Abu Dhabi? You need stability, silence, and range.
 
 ## Last updated
 
-January 2026
+February 2026

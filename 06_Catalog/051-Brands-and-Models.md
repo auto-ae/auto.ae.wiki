@@ -1,8 +1,8 @@
-# 📖 Catalog – Brands and Models
+﻿# 📖 Catalog – Brands and Models
 
 ## ℹ️ Overview
 
-Finding the right car starts with the Brand (Make) and Model. The Catalog organizes these by popularity to help you see what's hot in the market.
+Finding the right car starts with the Brand (Make) and Model. The [Catalog](https://auto.ae/catalog/) organizes these by popularity to help you see what's hot in the market.
 
 ---
 
@@ -80,3 +80,5 @@ You picked a model (e.g. Patrol). Now, which **Generation** do you want? The Y62
 ## 🕒 Last updated
 
 February 2026
+
+

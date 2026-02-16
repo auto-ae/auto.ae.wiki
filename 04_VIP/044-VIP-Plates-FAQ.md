@@ -1,4 +1,4 @@
-# 👑 VIP – VIP Plates FAQ
+﻿# 👑 VIP – VIP Plates FAQ
 
 ## Overview
 
@@ -58,3 +58,5 @@ Standard transfer fee (approx 120 AED) + Innovation fee + Knowledge fee. The tot
 ## Last updated
 
 January 2026
+
+

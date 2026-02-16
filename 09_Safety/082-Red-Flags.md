@@ -1,4 +1,4 @@
-# 🛡️ Safety – Red Flags
+﻿# 🛡️ Safety – Red Flags
 
 ## Overview
 
@@ -10,8 +10,6 @@ Learn to spot the warning signs before you even make contact.
 - [Step-by-step guide](#step-by-step-guide)
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|083-Reporting-Fraud]]
 
@@ -32,6 +30,16 @@ Learn to spot the warning signs before you even make contact.
 2. **Reverse Search**: If the photo looks perfect, try Google Lens. If it appears on a US dealership site, it's a scam.
 3. **Listen**: Specific stories like "I won this car in a lottery" or "I am a diplomat" are usually fake.
 
+## Visual example
+
+<div align="center">
+
+![Reporting Red Flags](images/report_dialog.png)
+
+<p><em>Figure 1: Use the Report button if you spot these red flags.</em></p>
+
+</div>
+
 ## Important tips
 
 - **VIN Check**: If they refuse to give the VIN, they are hiding an accident history.
@@ -41,7 +49,7 @@ Learn to spot the warning signs before you even make contact.
 - **Ignoring Gut Feeling**: If something feels "off", it usually is. Trust your instincts.
 
 ## Useful links
-- [Safety Data](https://auto.ae/sale/car/all/)
+- [Safety Data](https://auto.ae/help)
 
 ## Related pages
 

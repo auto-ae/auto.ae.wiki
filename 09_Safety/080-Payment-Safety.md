@@ -1,4 +1,4 @@
-# 🛡️ Safety – Payment Safety
+﻿# 🛡️ Safety – Payment Safety
 
 ## Overview
 
@@ -10,8 +10,6 @@ The transaction is the most critical moment. Ensure your money is safe until own
 - [Step-by-step guide](#step-by-step-guide)
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|081-Document-Checks]]
 
@@ -34,6 +32,16 @@ The transaction is the most critical moment. Ensure your money is safe until own
 2. **RTA**: Go to the RTA/Tasjeel center.
 3. **Pay**: Hand over the payment **ONLY** when the RTA officer asks the seller to sign the transfer papers.
 
+## Visual example
+
+<div align="center">
+
+![Safe Payment Context](images/listing_title_generation.png)
+
+<p><em>Figure 1: Agree on the price in the chat, then meet at RTA.</em></p>
+
+</div>
+
 ## Important tips
 
 - **No Online Transfers**: Do not "wire" money to a bank account before meeting. Reversing these transfers is very difficult.
@@ -44,7 +52,7 @@ The transaction is the most critical moment. Ensure your money is safe until own
 
 ## Useful links
 - [RTA Payment Guide](https://www.rta.ae)
-- [Safe Payment Guide](https://auto.ae/sale/car/all/)
+- [Safe Payment Guide](https://auto.ae/help)
 
 ## Related pages
 

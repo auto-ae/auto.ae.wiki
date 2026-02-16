@@ -1,4 +1,4 @@
-# 🏗️ Platform – What is AUTO.AE
+﻿# 🏗️ Platform – What is AUTO.AE
 
 ## ℹ️ Overview
 
@@ -50,22 +50,22 @@ This introductory guide explains the structure of the AUTO.AE platform:
 
 The top navigation bar provides access to six core areas of the platform. These are always visible regardless of which page you are on.
 
-### 1. Buy a Car
+### 1. [Buy a Car](https://auto.ae/sale/car/all/)
 The primary marketplace for purchasing vehicles. This section contains listings from both private sellers and professional showrooms. Users can filter by Make, Model, Body Type, Year, Price, and condition (New or Used).
 
-### 2. Rent a Car
+### 2. [Rent a Car](https://auto.ae/rent/car/)
 A dedicated section for vehicle rentals. Listings here are from **rental companies and showrooms only** (private individuals cannot list rentals). Prices are displayed per day, and users can contact providers directly to negotiate longer rental periods.
 
-### 3. Buy a License Plate
+### 3. [Buy a License Plate](https://auto.ae/sale/vrp/)
 The UAE has a unique market for vehicle registration plates (also called "VIP plates" or "fancy numbers"). This section allows users to browse and purchase plates from different emirates. Plates are categorized by emirate code (Dubai, Abu Dhabi, Sharjah, etc.) and number length.
 
-### 4. Showrooms
+### 4. [Showrooms](https://auto.ae/showrooms/all/)
 A directory of professional car dealerships registered on the platform. Each showroom has a dedicated profile page displaying their full inventory, location on the map, contact information, working hours, and customer reviews.
 
-### 5. Catalog
+### 5. [Catalog](https://auto.ae/catalog/)
 A research tool for exploring vehicle specifications. The Catalog is not a marketplace—it does not show cars for sale. Instead, it provides technical data about makes, models, generations, and trim levels. Users can compare different cars side-by-side and research specifications before searching the marketplace.
 
-### 6. Blog
+### 6. [Blog](https://auto.ae/blog/car/)
 The platform's content hub featuring automotive news, market analysis, buying guides, and platform announcements. Articles are published in both English and Arabic.
 
 ---

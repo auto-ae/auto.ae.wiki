@@ -2,7 +2,7 @@
 
 ## ℹ️ Overview
 
-While AUTO.AE verifies showrooms, you may occasionally encounter listings that seem incorrect or suspicious. If a dealer behaves unethically, acts like a scammer, or violates platform rules, you have a direct line to the Support team via the **Report** button.
+While [AUTO.AE](https://auto.ae/rent/car/) verifies [showrooms](https://auto.ae/showrooms/all/), you may occasionally encounter listings that seem incorrect or suspicious. If a dealer behaves unethically, acts like a scammer, or violates platform rules, you have a direct line to the Support team via the **Report** button.
 
 ---
 
@@ -50,7 +50,7 @@ You should flag a listing if you encounter any of the following:
 
 If you see something wrong, do not just ignore it. Help keep the community safe:
 
-1.  **Click "Report"**: Look for the Report button/icon on the listing page.
+1.  **Click "Report"**: Look for the Report button/icon on the [listing page](https://auto.ae/rent/car/).
 2.  **Select a Reason**: Choose the most accurate tag from the dropdown menu (e.g., "Scammers" or "Incorrect price").
 3.  **Other Reason**: If your issue isn't listed, select **"Other reason"** and write a specific explanation of what happened.
     - *Example*: "Dealer refused to return deposit after 30 days."
@@ -95,3 +95,4 @@ Safety first, but accidents happen. What should you do if you scratch the car?
 ## 🕒 Last updated
 
 February 2026
+

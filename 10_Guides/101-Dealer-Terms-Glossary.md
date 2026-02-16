@@ -8,6 +8,7 @@ Industry terms used by showrooms.
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Visual example](#visual-example)
+- [Related pages](#related-pages)
 - [[Next step|102-Automotive-Terms-in-GCC]]
 
 ## Glossary
@@ -21,10 +22,18 @@ Industry terms used by showrooms.
 ### V
 - **VAT**: Value Added Tax (5%). Applied to dealer commissions and service fees.
 
+## Visual example
 
+<div align="center">
+
+![Showroom Profile](images/showroom_profile_trusted.png)
+
+<p><em>Figure 1: Verified dealers are transparent about fees and terms.</em></p>
+
+</div>
 
 ## Useful links
-- [Dealer Portal](https://auto.ae/showrooms/all/)
+- [Dealer Portal](https://auto.ae/sale/my/)
 
 ## Related pages
 
@@ -36,4 +45,4 @@ Industry terms used by showrooms.
 
 ## Last updated
 
-January 2026
+February 2026

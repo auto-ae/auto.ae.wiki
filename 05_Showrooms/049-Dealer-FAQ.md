@@ -1,8 +1,8 @@
-# 🏢 Showrooms – Dealer FAQ
+﻿# 🏢 Showrooms – Dealer FAQ
 
 ## ℹ️ Overview
 
-Common questions buyers have about showrooms and dealers on AUTO.AE. If you're looking for answers about how dealerships work on the platform, this page covers the essentials.
+Common questions buyers have about showrooms and dealers on [AUTO.AE](https://auto.ae/showrooms/all/). If you're looking for answers about how dealerships work on the platform, this page covers the essentials.
 
 ---
 
@@ -81,3 +81,5 @@ Explore the Catalog to research car models, specs, and prices.
 ## 🕒 Last updated
 
 February 2026
+
+

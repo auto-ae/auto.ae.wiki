@@ -1,8 +1,8 @@
-# 👑 VIP – Selling Your Own Plate
+﻿# 👑 VIP – Selling Your Own Plate
 
 ## ℹ️ Overview
 
- AUTO.AE is the leading marketplace for selling your VIP plate directly to buyers without paying commission to auction houses.
+ [AUTO.AE](https://auto.ae/sale/vrp/) is the leading marketplace for selling your VIP plate directly to buyers without paying commission to auction houses.
 
 The process is simple: You list the plate, chat with buyers, and meet them at the RTA.
 
@@ -111,3 +111,5 @@ The VIP section is complete! Next, we look at managing your profile.
 ## 🕒 Last updated
 
 February 2026
+
+

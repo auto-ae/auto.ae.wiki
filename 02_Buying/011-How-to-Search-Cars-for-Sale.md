@@ -1,4 +1,4 @@
-# 🛒 Buying – How to Search Cars for Sale
+﻿# 🛒 Buying – How to Search Cars for Sale
 
 ## ℹ️ Overview
 
@@ -39,7 +39,7 @@ This guide provides a high-level overview of the search tools:
 
 ## 🔍 Universal Search
 
-No matter where you are on the site (Home, Catalog, Blog, or Rent), the search bar is always available at the top of the page. You can type anything into it:
+No matter where you are on the site (Home, Catalog, Blog, or Rent), the [search bar](https://auto.ae/sale/car/all/) is always available at the top of the page. You can type anything into it:
 - A car model (e.g., "Land Cruiser")
 - A showroom name
 
@@ -76,7 +76,7 @@ _(A detailed breakdown of every filter option is covered in the next page, [[012
 
 ## 📋 Search Results
 
-Once you apply your filters, the results are displayed as a list of "Listing Cards."
+Once you apply your [filters](https://auto.ae/sale/car/all/), the results are displayed as a list of "Listing Cards."
 
 ### The Listing Card
 Each card gives you the essential information at a glance so you can decide if you want to click for more details.
@@ -141,3 +141,5 @@ Learn exactly what each filter option does and how to use them effectively.
 ## 🕒 Last updated
 
 February 2026
+
+

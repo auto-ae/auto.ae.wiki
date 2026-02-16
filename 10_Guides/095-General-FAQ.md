@@ -1,4 +1,4 @@
-# 📚 Guides – General FAQ
+﻿# 📚 Guides – General FAQ
 
 ## Overview
 
@@ -10,8 +10,6 @@ Answers to the most common questions about the AUTO.AE platform.
 - [Step-by-step guide](#step-by-step-guide)
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|096-Buying-FAQ]]
 
@@ -26,7 +24,15 @@ Yes, available on iOS and Android.
 ### Do you sell cars directly?
 No, we are a marketplace connecting buyers and sellers. We do not own the inventory.
 
+## Visual example
 
+<div align="center">
+
+![Fuel consumption Toyota Land Cruiser](images/toyota_land_cruiser_fuel.png)
+
+<p><em>Figure 1: The interface is designed for easy navigation.</em></p>
+
+</div>
 
 ## Important tips
 
@@ -37,7 +43,7 @@ No, we are a marketplace connecting buyers and sellers. We do not own the invent
 - **Thinking we are the seller**: Please contact the phone number on the listing, not the app support, to inquire about a car.
 
 ## Useful links
-- [About Us](https://auto.ae/sale/car/all/)
+- [About Us](https://auto.ae/about)
 
 ## Related pages
 
@@ -50,4 +56,4 @@ No, we are a marketplace connecting buyers and sellers. We do not own the invent
 
 ## Last updated
 
-January 2026
+February 2026

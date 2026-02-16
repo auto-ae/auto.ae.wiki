@@ -1,8 +1,8 @@
-# 🔑 Renting – Daily vs Long-Term Rentals
+﻿# 🔑 Renting – Daily vs Long-Term Rentals
 
 ## ℹ️ Overview
 
-On AUTO.AE, "Long-Term Rental" offers **maximum flexibility**. It is a seamless booking process that automatically applies a **cheaper daily rate**. The system uses **Dynamic Pricing Tiers**: the longer you rent, the less you pay per day.
+On [AUTO.AE](https://auto.ae/rent/car/), "Long-Term Rental" offers **maximum flexibility**. It is a seamless booking process that automatically applies a **cheaper daily rate**. The system uses **Dynamic Pricing Tiers**: the longer you rent, the less you pay per day.
 
 ---
 
@@ -113,3 +113,5 @@ The price is right, but are you covered? Let's check insurance options.
 ## 🕒 Last updated
 
 February 2026
+
+

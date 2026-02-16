@@ -1,4 +1,4 @@
-# 🏗️ Platform – Languages and Localization
+﻿# 🏗️ Platform – Languages and Localization
 
 ## ℹ️ Overview
 
@@ -146,3 +146,5 @@ Now that you have localized the interface, learn how to adjust currency settings
 ## 🕒 Last updated
 
 February 2026
+
+

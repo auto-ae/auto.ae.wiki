@@ -1,8 +1,8 @@
-# 🔑 Renting – Searching Rental Cars
+﻿# 🔑 Renting – Searching Rental Cars
 
 ## ℹ️ Overview
 
-Finding the right rental car on AUTO.AE is fast and flexible. Unlike buying, where you search by "Price", in renting you search by **Time**. The dates you select directly influence the cars available and the daily rate you pay.
+Finding the right rental car on [AUTO.AE](https://auto.ae/rent/car/) is fast and flexible. Unlike buying, where you search by "Price", in renting you search by **Time**. The dates you select directly influence the cars available and the daily rate you pay.
 
 ---
 
@@ -39,7 +39,7 @@ This guide explains:
 
 ## 📅 Step 1: Select Dates (Crucial)
 
-Before looking at cars, click on the **"Rental Dates"** calendar.
+Before looking at cars, click on the **"[Rental Dates](https://auto.ae/rent/car/)"** calendar.
 - **Why?**: Prices change based on duration. A car might cost **200 AED/day** for a 1-day rental but **100 AED/day** for a 7-day rental.
 - **Availability**: Some cars have minimum booking periods (e.g., "Minimum 2 days"). Selecting dates filters out cars you cannot book.
 - **Action**: Select your Start Date and End Date to see the true final price.
@@ -111,3 +111,5 @@ You found a car. Now let's examine the listing details to understand what's incl
 ## 🕒 Last updated
 
 February 2026
+
+

@@ -1,8 +1,8 @@
-# 🔑 Renting – Rental Listing Page
+﻿# 🔑 Renting – Rental Listing Page
 
 ## ℹ️ Overview
 
-The Rental Listing Page is where you verify if you *can* rent the car (Conditions) and how much it will really cost (Booking Calculation). It contains critical information about driver requirements, insurance, and delivery options.
+The [Rental Listing Page](https://auto.ae/rent/car/) is where you verify if you *can* rent the car (Conditions) and how much it will really cost (Booking Calculation). It contains critical information about driver requirements, insurance, and delivery options.
 
 ---
 
@@ -123,3 +123,5 @@ Let's dive deeper into the difference between Daily and Long-Term rentals and wh
 ## 🕒 Last updated
 
 February 2026
+
+

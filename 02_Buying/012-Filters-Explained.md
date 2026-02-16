@@ -1,8 +1,8 @@
-# 🛒 Buying – Filters Explained
+﻿# 🛒 Buying – Filters Explained
 
 ## ℹ️ Overview
 
-To find the perfect car among thousands of listings, AUTO.AE offers a comprehensive set of filters. You can click the **Filters** button to expand the full panel. This page explains every available option.
+To find the perfect car among thousands of listings, AUTO.AE offers a comprehensive set of [filters](https://auto.ae/sale/car/all/). You can click the **Filters** button to expand the full panel. This page explains every available option.
 
 ---
 
@@ -136,3 +136,5 @@ Once you have filtered the list and clicked on a car, learn what information is 
 ## 🕒 Last updated
 
 February 2026
+
+

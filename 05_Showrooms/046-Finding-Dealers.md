@@ -1,4 +1,4 @@
-# 🏢 Showrooms – Finding Dealers
+﻿# 🏢 Showrooms – Finding Dealers
 
 ## ℹ️ Overview
 
@@ -18,7 +18,7 @@ Looking for a specific car or just browsing? You can find dealers by location or
 
 ## 📍 By Location (Country & City)
 
-AUTO.AE operates across the Gulf. You can filter showrooms by:
+AUTO.AE operates across the Gulf. You can filter [showrooms](https://auto.ae/showrooms/all/) by:
 
 *   **Country**: UAE, KSA, Qatar, Oman.
 *   **City**: Dubai, Sharjah, Abu Dhabi, etc.
@@ -72,3 +72,5 @@ Found a dealer? Let's verify their profile.
 ## 🕒 Last updated
 
 February 2026
+
+

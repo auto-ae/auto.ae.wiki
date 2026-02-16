@@ -1,4 +1,4 @@
-# 🏗️ Platform – Currencies and Price Display
+﻿# 🏗️ Platform – Currencies and Price Display
 
 ## ℹ️ Overview
 
@@ -140,3 +140,5 @@ Learn about the mobile experience and how to access AUTO.AE on your phone.
 ## 🕒 Last updated
 
 February 2026
+
+

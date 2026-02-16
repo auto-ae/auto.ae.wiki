@@ -8,6 +8,7 @@ Decode the jargon used in car ads.
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Visual example](#visual-example)
+- [Related pages](#related-pages)
 - [[Next step|100-Rental-Terms-Glossary]]
 
 ## Glossary
@@ -34,7 +35,15 @@ Decode the jargon used in car ads.
 ### W
 - **Warranty**: Guarantee that the car will be repaired if it breaks down. Advertised with validity (Year/Month) and mileage limit.
 
+## Visual example
 
+<div align="center">
+
+![Listing Specs Glossary](images/listing_specs_main.png)
+
+<p><em>Figure 1: Accurate terms help buyers filter and find your car.</em></p>
+
+</div>
 
 ## Useful links
 - [Catalog](https://auto.ae/catalog/)
@@ -50,4 +59,4 @@ Decode the jargon used in car ads.
 
 ## Last updated
 
-January 2026
+February 2026

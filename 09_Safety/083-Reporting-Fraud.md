@@ -1,4 +1,4 @@
-# 🛡️ Safety – Reporting Fraud
+﻿# 🛡️ Safety – Reporting Fraud
 
 ## Overview
 
@@ -46,14 +46,14 @@ Taking action helps protect the entire community. Reporting is anonymous and eff
 
 ## Important tips
 
-- **Chat Evidence**: We can review chat logs for safety purposes. If the conversation happened on WhatsApp, take screenshots and email them to support@auto.ae.
+- **Chat Evidence**: We can review chat logs for safety purposes. If the conversation happened on WhatsApp, take screenshots and email them to [help@auto.ae](mailto:help@auto.ae).
 
 ## Common mistakes
 
 - **Confronting the Scammer**: Don't tell them "I reported you". Just report and block.
 
 ## Useful links
-- [Support](https://auto.ae/sale/car/all/)
+- [Support](https://auto.ae/contact-us)
 
 ## Related pages
 
@@ -67,3 +67,5 @@ Taking action helps protect the entire community. Reporting is anonymous and eff
 ## Last updated
 
 January 2026
+
+

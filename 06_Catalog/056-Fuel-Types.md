@@ -1,4 +1,4 @@
-# 📖 Catalog – Fuel Types
+﻿# 📖 Catalog – Fuel Types
 
 ## ℹ️ Overview
 
@@ -78,3 +78,5 @@ How does the power get to the wheels?
 ## 🕒 Last updated
 
 February 2026
+
+

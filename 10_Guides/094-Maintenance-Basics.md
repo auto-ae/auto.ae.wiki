@@ -1,4 +1,4 @@
-# 📚 Guides – Maintenance Basics
+﻿# 📚 Guides – Maintenance Basics
 
 ## Overview
 
@@ -10,8 +10,6 @@ Keeping your car happy in the heat prevents costly breakdowns.
 - [Step-by-step guide](#step-by-step-guide)
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|095-General-FAQ]]
 
@@ -33,7 +31,15 @@ Keeping your car happy in the heat prevents costly breakdowns.
 2. **Check Tyres**: Hot asphalt destroys tires. Check pressure monthly.
 3. **Listen**: Unusual squeaks or rattles are early warnings. Don't turn up the radio to ignore them.
 
+## Visual example
 
+<div align="center">
+
+![Car Specs Condition](images/listing_specs_main.png)
+
+<p><em>Figure 1: A well-maintained car usually has 'Full Service History' mentions.</em></p>
+
+</div>
 
 ## Important tips
 
@@ -44,7 +50,8 @@ Keeping your car happy in the heat prevents costly breakdowns.
 - **Skipping Transmission Fluid**: "Lifetime Oil" is a myth in this climate. Change it every 60k-80k km.
 
 ## Useful links
-- [Service Partners](https://auto.ae/sale/car/all/)
+- [Search Service Centers](https://auto.ae/showrooms/all/)
+- [Service Partners](https://auto.ae/showrooms/all/)
 
 ## Related pages
 
@@ -57,4 +64,4 @@ Keeping your car happy in the heat prevents costly breakdowns.
 
 ## Last updated
 
-January 2026
+February 2026

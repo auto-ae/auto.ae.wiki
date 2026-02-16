@@ -1,8 +1,8 @@
-# 🛒 Buying – Test Drive Checklist
+﻿# 🛒 Buying – Test Drive Checklist
 
 ## ℹ️ Overview
 
-A test drive is not just about seeing if the car runs; it is a stress test to reveal hidden mechanical issues. In the UAE, where cars face extreme heat and high highway speeds, a 5-minute drive around the block is insufficient. You need to verify the cooling system, high-speed stability, and transmission health under load.
+A test drive is not just about seeing if the [car](https://auto.ae/sale/car/all/) runs; it is a stress test to reveal hidden mechanical issues. In the UAE, where cars face extreme heat and high highway speeds, a 5-minute drive around the block is insufficient. You need to verify the cooling system, high-speed stability, and transmission health under load.
 
 ---
 
@@ -103,3 +103,5 @@ The car drives perfectly. You are ready to buy. How do you pay safely?
 ## 🕒 Last updated
 
 February 2026
+
+

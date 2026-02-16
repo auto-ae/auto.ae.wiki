@@ -1,4 +1,4 @@
-# 🛡️ Safety – Document Checks
+﻿# 🛡️ Safety – Document Checks
 
 ## Overview
 
@@ -10,8 +10,6 @@ Paperwork proves ownership. Don't buy a car that the seller doesn't legally own.
 - [Step-by-step guide](#step-by-step-guide)
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|082-Red-Flags]]
 
@@ -33,6 +31,16 @@ Paperwork proves ownership. Don't buy a car that the seller doesn't legally own.
 2. **Check ID**: Does the seller's Emirates ID name match the Mulkiya owner name?
 3. **Loan Status**: Ask if the car is "Bank Finance" or "Cash".
 
+## Visual example
+
+<div align="center">
+
+![VIN Check](images/listing_specs_main.png)
+
+<p><em>Figure 1: Verify the VIN and specs against the official documents.</em></p>
+
+</div>
+
 ## Important tips
 
 - **Power of Attorney**: If the seller is NOT the owner but has a "Power of Attorney", read the document carefully. It must specifically allow "Selling Vehicle".
@@ -42,7 +50,7 @@ Paperwork proves ownership. Don't buy a car that the seller doesn't legally own.
 - **Buying from "My Cousin"**: If the seller says "It's my cousin's car", walk away unless the cousin is standing right there with ID.
 
 ## Useful links
-- [Trust Center](https://auto.ae/sale/car/all/)
+- [Trust Center](https://auto.ae/help)
 - [MOI Open Data](https://moi.gov.ae)
 
 ## Related pages

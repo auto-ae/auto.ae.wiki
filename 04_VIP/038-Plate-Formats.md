@@ -1,10 +1,10 @@
-# 👑 VIP – Plate Formats
+﻿# 👑 VIP – Plate Formats
 
 ## ℹ️ Overview
 
 License plates in the UAE are not just random numbers; they are distinct assets with specific visual identities. Each Emirate has its own set of rules, colors, and logos. Moreover, the "Design" is often part of the asset itself.
 
-When you buy a plate on AUTO.AE, you are purchasing the specific combination displayed in the listing. This page breaks down the different formats, designs, and categories you will encounter.
+When you buy a plate on [AUTO.AE](https://auto.ae/sale/vrp/), you are purchasing the specific combination displayed in the listing. This page breaks down the different formats, designs, and categories you will encounter.
 
 ---
 
@@ -160,3 +160,5 @@ Found the perfect design/number? Now we need to talk to the seller.
 ## 🕒 Last updated
 
 February 2026
+
+

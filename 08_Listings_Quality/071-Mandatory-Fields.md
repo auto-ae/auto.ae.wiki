@@ -1,44 +1,39 @@
-# 📸 Listings Quality – Mandatory Fields
+﻿# 📸 Listings Quality – Mandatory Fields
 
 ## Overview
 
-While you technically can skip some fields, incomplete listings are highly likely to be **rejected** by our moderation team.
+A listing is made up of **Mandatory** and **Optional** fields. 
+Filling mandatory fields ensures your car appears in search results. 
+Filling optional fields increases buyer trust and makes your listing stand out.
 
 ## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
+- [Mandatory Fields](#mandatory-fields)
+- [Optional Fields](#optional-fields)
+- [Why it matters](#why-it-matters)
 - [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|072-Common-Listing-Errors]]
 
-## What this page covers
+## Mandatory Fields
+**Why?** These define the filters. If you miss these, buyers cannot find your car.
 
-- Mileage
-- Regional Specs
-- Transmission
+1.  **Car Details**: Make, Model, Year, Body Type, Trim/Version.
+2.  **Specs**: Transmission, Specs (GCC/Import), Fuel Type.
+3.  **Mileage**: Accurate Odometer reading (KM/Miles).
+4.  **Price**: A realistic selling price.
+5.  **Photos**: Minimum 1 key photo (Front/Side).
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Regional Specs** | Crucial! GCC Specs (built for Gulf), American Specs (Import), Japanese Specs (Import). |
-| **Odometer** | The total distance traveled in Kilometers. |
+## Optional Fields
+**Why?** Buyers want details. A "full" listing sells faster than an empty one.
 
-## Step-by-step guide
+1.  **VIN**: Highly recommended for history checks (increases trust).
+2.  **Description**: Your chance to explain the condition, modifications, or history.
+3.  **Features**: Sunroof, Leather Seats, Navigation, etc. (Checkboxes).
+4.  **Service History**: "Full Service History" badge adds significant value.
 
-1. **Fill Basics**: Make, Model, Year, Generation, Body Type.
-2. **Specs**: Engine, Drivetrain, Transmission, Modification.
-3. **Details**: Steering Wheel (Left/Right), Body Color, Interior Color.
-4. **Specs Accuracy**: Be truthful. Do not mark an American Import as GCC Specs. This is fraud.
-6. **Location**: Select Country, City, and pin the exact location on the map.
-7. **Contacts**: Verify your phone number, set call times (e.g., 09:00 - 20:00), and enable **WhatsApp** and **AUTO.AE Chat** to reach more buyers.
-
-<div align="center">
-<img src="images/listing_contact_options.png" width="400" alt="Contact Settings">
-</div>
+## Why it matters
+*   **Mandatory**: Without "Year: 2020", someone searching for "2020+" will never see your ad.
+*   **Optional**: Without "Sunroof", someone searching for "Sunroof" might filter you out, or choose a competitor who *did* tick the box.
 
 ## Visual example
 
@@ -49,17 +44,6 @@ While you technically can skip some fields, incomplete listings are highly likel
 <p><em>Figure 1: Complete all fields. Blank fields can lower your listing's search ranking.</em></p>
 
 </div>
-
-- **Regional Specs**: Crucial! Select correctly: GCC, American, Canadian, European, Japanese, Korean, Chinese, or Australian.
-- **Warranty**: If applicable, specify if the warranty is valid (Year/Month) and the mileage limit (km).
-- **VIN**: **Required** for all listings. It is stored in encrypted form and **not shown** to the public, ensuring your privacy while verifying the car.
-
-## Common mistakes
-
-- **Miles vs KM**: American cars show Miles. 100,000 Miles = 160,000 KM. Make sure you enter the correct unit.
-
-## Useful links
-- [Add Listing](https://auto.ae/sale/car/all/)
 
 ## Related pages
 
@@ -72,4 +56,4 @@ While you technically can skip some fields, incomplete listings are highly likel
 
 ## Last updated
 
-January 2026
+February 2026

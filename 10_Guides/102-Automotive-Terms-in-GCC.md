@@ -8,6 +8,7 @@ Regional slang and official terms.
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Visual example](#visual-example)
+- [Related pages](#related-pages)
 - [[Next step|001-What-is-AUTO.AE]]
 
 ## Glossary
@@ -25,7 +26,15 @@ Regional slang and official terms.
 ### W
 - **Wasta**: Connections/Influence. (Joking: "You need Wasta to get that plate number").
 
+## Visual example
 
+<div align="center">
+
+![GCC Specs Term](images/listing_specs_main.png)
+
+<p><em>Figure 1: Knowing the terms helps you navigate the market like a pro.</em></p>
+
+</div>
 
 ## Useful links
 - [GCC Specs Guide](https://auto.ae/blog/car/)
@@ -40,4 +49,4 @@ Regional slang and official terms.
 
 ## Last updated
 
-January 2026
+February 2026

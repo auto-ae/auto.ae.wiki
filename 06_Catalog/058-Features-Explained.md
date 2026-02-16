@@ -1,4 +1,4 @@
-# 📖 Catalog – Features Explained
+﻿# 📖 Catalog – Features Explained
 
 ## ℹ️ Overview
 
@@ -18,7 +18,7 @@ In the Catalog, technical specifications are organized into easy-to-read **Tags*
 
 ## 🏷️ The Specifications Tags System
 
-When you select the **Specifications** tab, you see a row of filter buttons at the top. Each button opens a detailed data table below.
+When you select the [**Specifications**](https://auto.ae/catalog/) tab, you see a row of filter buttons at the top. Each button opens a detailed data table below.
 
 ### How to use it:
 1.  **Scan**: Look for the button that interests you (e.g., "Fuel consumption", "Engine").
@@ -82,3 +82,5 @@ Any questions? Check the FAQ.
 ## 🕒 Last updated
 
 February 2026
+
+

@@ -1,8 +1,8 @@
-# 📖 Catalog – What Is the Catalog
+﻿# 📖 Catalog – What Is the Catalog
 
 ## ℹ️ Overview
 
-The AUTO.AE Catalog is your research hub. It is separate from the "Cars for Sale" section. Here, you find technical data, price ranges, and model histories.
+The [AUTO.AE Catalog](https://auto.ae/catalog/) is your research hub. It is separate from the "Cars for Sale" section. Here, you find technical data, price ranges, and model histories.
 
 ---
 
@@ -84,3 +84,5 @@ Learn how to navigate the specific models.
 ## 🕒 Last updated
 
 February 2026
+
+

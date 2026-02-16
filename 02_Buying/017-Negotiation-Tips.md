@@ -1,4 +1,4 @@
-# 🛒 Buying – Negotiation Tactics
+﻿# 🛒 Buying – Negotiation Tactics
 
 ## ℹ️ Overview
 
@@ -57,7 +57,7 @@ If you find minor issues (scratch, worn tires, or missing service history), you 
 
 ## 📉 Understanding Low Prices
 
-If a car is listed significantly cheaper than others in the market, be cautious.
+If a car is listed significantly cheaper than others in the [market](https://auto.ae/sale/car/all/), be cautious.
 - **Hidden Damage**: A low price often indicates the car was previously in an accident (American salvage title) or has high mileage.
 - **Urgency**: Sometimes a seller is leaving the country and needs a quick sale.
 - **Advice**: Never assume a low price is a "deal" until you have verified the VIN and history.
@@ -104,3 +104,5 @@ The price is agreed. Now, how do you officially transfer ownership and pay?
 ## 🕒 Last updated
 
 February 2026
+
+

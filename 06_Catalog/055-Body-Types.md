@@ -1,4 +1,4 @@
-# 📖 Catalog – Body Types
+﻿# 📖 Catalog – Body Types
 
 ## ℹ️ Overview
 
@@ -77,3 +77,5 @@ Does it run on Petrol or Battery?
 ## 🕒 Last updated
 
 February 2026
+
+

@@ -1,4 +1,4 @@
-# 📖 Catalog – Comparing Models
+﻿# 📖 Catalog – Comparing Models
 
 ## ℹ️ Overview
 
@@ -32,7 +32,7 @@ Use this to compare **models** side-by-side based on technical specifications fr
 Use this to compare **specific ads** — real cars with real prices from real sellers.
 
 ### How to add:
-*   While browsing **Cars for Sale**, click the **"Compare" button** on any listing card.
+*   While browsing [**Cars for Sale**](https://auto.ae/sale/car/all/), click the **"Compare" button** on any listing card.
 *   Add multiple listings to your comparison bucket.
 *   **Limit**: You can add an **unlimited** number of cars to compare.
 
@@ -85,3 +85,5 @@ See which models are the most popular in the GCC market.
 ## 🕒 Last updated
 
 February 2026
+
+

@@ -1,4 +1,4 @@
-# 🛒 Buying – What to Check Before Buying
+﻿# 🛒 Buying – What to Check Before Buying
 
 ## ℹ️ Overview
 
@@ -64,7 +64,7 @@ Below the specs, the **Features Individual** section details the car's equipment
 
 ## ⭐ Step 3: Analyze Seller Reviews
 
-Seller reviews provide insight into the dealer's or individual's history.
+[Seller reviews](https://auto.ae/showrooms/all/) provide insight into the dealer's or individual's history.
 - **High Rating (4.5 - 5.0)**: Usually indicates a reliable seller with happy customers.
 - **Low Rating**: proceed with extreme caution. Read the specific complaints (e.g., "Car had hidden issues").
 - **No Reviews**: Absence of reviews is **not always bad**. It often means:
@@ -122,3 +122,5 @@ For used cars, checking the VIN (Vehicle Identification Number) is the next leve
 ## 🕒 Last updated
 
 February 2026
+
+

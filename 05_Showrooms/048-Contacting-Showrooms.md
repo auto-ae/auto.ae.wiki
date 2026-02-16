@@ -1,4 +1,4 @@
-# 🏢 Showrooms – Contacting Showrooms
+﻿# 🏢 Showrooms – Contacting Showrooms
 
 ## ℹ️ Overview
 
@@ -30,7 +30,7 @@ When you are looking at a specific car, you will see contact buttons at the bott
 
 ## 🏬 Method 2: From the Profile
 
-If you are on the main **Showroom Page**, look at the **Header**.
+If you are on the main [Showroom Page](https://auto.ae/showrooms/all/), look at the **Header**.
 
 1.  **Click the Phone Icon**: It is usually next to the logo or name.
 2.  **Pop-Up Opens**:
@@ -65,3 +65,5 @@ Now you know how to reach them. Let's look at how good dealers behave.
 ## 🕒 Last updated
 
 February 2026
+
+

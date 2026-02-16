@@ -1,4 +1,4 @@
-# 🏗️ Platform – Marketplace Overview
+﻿# 🏗️ Platform – Marketplace Overview
 
 ## ℹ️ Overview
 
@@ -53,12 +53,12 @@ The top navigation bar provides access to six core sections:
 
 | Section | Description |
 | :--- | :--- |
-| **Buy a Car** | Marketplace for purchasing new and used vehicles. |
-| **Rent a Car** | Marketplace for daily car rentals from licensed companies. |
-| **Buy a License Plate** | Marketplace for UAE vehicle registration plates. |
-| **Showrooms** | Directory of professional car dealerships. |
-| **Catalog** | Technical database of car makes, models, and generations. |
-| **Blog** | Community content platform for car enthusiasts. |
+| **[Buy a Car](https://auto.ae/sale/car/all/)** | Marketplace for purchasing new and used vehicles. |
+| **[Rent a Car](https://auto.ae/rent/car/)** | Marketplace for daily car rentals from licensed companies. |
+| **[Buy a License Plate](https://auto.ae/sale/vrp/)** | Marketplace for UAE vehicle registration plates. |
+| **[Showrooms](https://auto.ae/showrooms/all/)** | Directory of professional car dealerships. |
+| **[Catalog](https://auto.ae/catalog/)** | Technical database of car makes, models, and generations. |
+| **[Blog](https://auto.ae/blog/car/)** | Community content platform for car enthusiasts. |
 
 <div align="center">
 
@@ -321,3 +321,5 @@ Now that you understand what the marketplace offers, learn about the geographic 
 ## 🕒 Last updated
 
 February 2026
+
+

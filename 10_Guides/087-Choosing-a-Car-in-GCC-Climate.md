@@ -1,4 +1,4 @@
-# 📚 Guides – Choosing a Car in GCC Climate
+﻿# 📚 Guides – Choosing a Car in GCC Climate
 
 ## Overview
 
@@ -10,8 +10,6 @@ The Gulf climate is extreme. 50°C summers and dust storms require cars built to
 - [Step-by-step guide](#step-by-step-guide)
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|088-City-Cars-Guide]]
 
@@ -29,7 +27,7 @@ The Gulf climate is extreme. 50°C summers and dust storms require cars built to
 
 ## Step-by-step guide
 
-1. **Filter Search**: Always select "GCC Specs" in the filter.
+1. **Filter Search**: Always [select "GCC Specs"](https://auto.ae/sale/car/all/) in the filter.
 2. **Check AC**: During a test drive, park in the sun for 10 mins and see if the AC keeps up.
 3. **Inspect Paint**: Sun damage (fading clear coat) is common on roofs and hoods.
 
@@ -37,9 +35,9 @@ The Gulf climate is extreme. 50°C summers and dust storms require cars built to
 
 <div align="center">
 
-![Spec Sheet showing GCC](../images/listing_specs_main.png)
+![Spec Sheet showing GCC](images/listing_specs_main.png)
 
-<p><em>Figure 1: The spec sheet will explicitly state 'Regional Spec: GCC'. Look for this line.</em></p>
+<p><em>Figure 1: The specifications sheet will explicitly state 'Regional Spec: GCC'. Look for this line.</em></p>
 
 </div>
 
@@ -53,6 +51,7 @@ The Gulf climate is extreme. 50°C summers and dust storms require cars built to
 - **Buying American Specs for "Cheap"**: You save money upfront, but the resell value is lower and you might overheat in July.
 
 ## Useful links
+- [Search GCC Specs Cars](https://auto.ae/sale/car/all/)
 - [Climate Guide](https://auto.ae/blog/car/)
 
 ## Related pages
@@ -66,4 +65,4 @@ The Gulf climate is extreme. 50°C summers and dust storms require cars built to
 
 ## Last updated
 
-January 2026
+February 2026

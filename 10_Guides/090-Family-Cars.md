@@ -1,4 +1,4 @@
-# 📚 Guides – Family Cars
+﻿# 📚 Guides – Family Cars
 
 ## Overview
 
@@ -10,8 +10,6 @@ Safety and Space. The top priorities for your loved ones.
 - [Step-by-step guide](#step-by-step-guide)
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|091-SUV-vs-Sedan]]
 
@@ -30,14 +28,14 @@ Safety and Space. The top priorities for your loved ones.
 ## Step-by-step guide
 
 1. **Count ISOFIX**: Some cars only have 2, others have 3 or 4.
-2. **Stroller Test**: Bring your stroller to the viewing and try to put it in the trunk.
+2. **Stroller Test**: Bring your stroller to the [viewing](https://auto.ae/sale/car/all/) and try to put it in the trunk.
 3. **Rear AC**: In UAE, rear AC vents are non-negotiable for kids in the back.
 
 ## Visual example
 
 <div align="center">
 
-![Listing Features List](images/listing_features.png)
+![Listing Features List](images/family_car_features_full.png)
 
 <p><em>Figure 1: Scan the features list for 'Rear AC', 'ISOFIX', and 'Airbags'.</em></p>
 
@@ -52,7 +50,8 @@ Safety and Space. The top priorities for your loved ones.
 - **Ignoring Airbags**: Ensure the car has Curtain Airbags that protect the rear passengers, not just the front.
 
 ## Useful links
-- [Safety Ratings](https://auto.ae/sale/car/all/)
+- [Search Family SUVs](https://auto.ae/sale/car/all/)
+- [Safety Ratings](https://auto.ae/blog/car/)
 
 ## Related pages
 
@@ -65,4 +64,4 @@ Safety and Space. The top priorities for your loved ones.
 
 ## Last updated
 
-January 2026
+February 2026

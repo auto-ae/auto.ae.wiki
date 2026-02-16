@@ -1,4 +1,4 @@
-# 🛡️ Safety – Safe Meetings
+﻿# 🛡️ Safety – Safe Meetings
 
 ## Overview
 
@@ -10,8 +10,6 @@ Meeting a stranger to view a car requires common sense safety measures.
 - [Step-by-step guide](#step-by-step-guide)
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|080-Payment-Safety]]
 
@@ -37,9 +35,9 @@ Meeting a stranger to view a car requires common sense safety measures.
 
 <div align="center">
 
-![Safe Meeting Spot](../images/safe_meeting_spot.png)
+![Safe Meeting Spot](images/safe_meeting_spot.png)
 
-<p><em>Figure 1: Verified showrooms or public locations are the safest places to meet.</em></p>
+<p><em>Figure 1: Check the map pin before you go. Ensure it's in a safe, accessible area.</em></p>
 
 </div>
 
@@ -50,9 +48,6 @@ Meeting a stranger to view a car requires common sense safety measures.
 ## Common mistakes
 
 - **Carrying Cash**: Do not bring large amounts of cash to the first viewing. Inspect first, pay later at the RTA.
-
-## Useful links
-- [Viewing Tips](https://auto.ae/blog/car/)
 
 ## Related pages
 
@@ -65,4 +60,6 @@ Meeting a stranger to view a car requires common sense safety measures.
 
 ## Last updated
 
-January 2026
+February 2026
+
+

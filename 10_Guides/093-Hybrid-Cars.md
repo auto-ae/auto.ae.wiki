@@ -1,4 +1,4 @@
-# 📚 Guides – Hybrid Cars
+﻿# 📚 Guides – Hybrid Cars
 
 ## Overview
 
@@ -10,8 +10,6 @@ The perfect middle ground. Save fuel without Range Anxiety.
 - [Step-by-step guide](#step-by-step-guide)
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|094-Maintenance-Basics]]
 
@@ -29,10 +27,18 @@ The perfect middle ground. Save fuel without Range Anxiety.
 ## Step-by-step guide
 
 1. **Driving usage**: Lots of city driving? Hybrid is perfect. Mostly highway? Diesel or efficient Petrol might be similar.
-2. **Battery Test**: If buying used, check the text "Hybrid Battery Health". Replacements are expensive.
+2. **Battery Test**: If [buying used](https://auto.ae/sale/car/all/), check the text "Hybrid Battery Health". Replacements are expensive.
 3. **Tax Benefits**: Some emirates offer free parking or Salik tags for eco-friendly cars.
 
+## Visual example
 
+<div align="center">
+
+![Hybrid Specs Example](images/listing_specs_main.png)
+
+<p><em>Figure 1: Hybrids will be listed under 'Fuel Type: Hybrid' in the specs.</em></p>
+
+</div>
 
 ## Important tips
 
@@ -43,6 +49,7 @@ The perfect middle ground. Save fuel without Range Anxiety.
 - **Ignoring Battery Age**: Hybrid batteries degrade after 10-12 years. Factor a replacement cost (5k-10k AED) into the price of older hybrids.
 
 ## Useful links
+- [Search Hybrid Cars](https://auto.ae/sale/car/all/)
 - [Green Mobility](https://auto.ae/catalog/)
 
 ## Related pages
@@ -56,4 +63,4 @@ The perfect middle ground. Save fuel without Range Anxiety.
 
 ## Last updated
 
-January 2026
+February 2026

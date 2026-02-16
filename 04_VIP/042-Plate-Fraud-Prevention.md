@@ -1,4 +1,4 @@
-# 👑 VIP – Plate Fraud Prevention
+﻿# 👑 VIP – Plate Fraud Prevention
 
 ## ℹ️ Overview
 
@@ -55,7 +55,7 @@ Before handing over any money:
 1.  **Meet at RTA**: Only transact inside the government center.
 2.  **Verify Ownership**: Ask the officer to confirm the seller's ID matches the plate owner.
 3.  **No "Links"**: Do not click on "Payment Links" sent via WhatsApp.
-4.  **Check Reviews**: Look at the seller's profile on AUTO.AE for community feedback.
+4.  **Check Reviews**: Look at the seller's profile on [AUTO.AE](https://auto.ae/showrooms/all/) for community feedback.
 
 ---
 
@@ -84,3 +84,5 @@ Prepare your paperwork for the big day.
 ## 🕒 Last updated
 
 February 2026
+
+

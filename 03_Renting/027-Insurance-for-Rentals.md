@@ -1,8 +1,8 @@
-# 🔑 Renting – Insurance for Rentals
+﻿# 🔑 Renting – Insurance for Rentals
 
 ## ℹ️ Overview
 
-While all rental cars in the UAE must have basic insurance by law, the specific coverage details (like Excess amounts or Full Coverage options) are **not mandatory fields** on the AUTO.AE listing page. Sellers may mention them in the description, but often you need to clarify this directly.
+While all rental cars in the UAE must have basic insurance by law, the specific coverage details (like Excess amounts or Full Coverage options) are **not mandatory fields** on the [AUTO.AE listing page](https://auto.ae/rent/car/). Sellers may mention them in the description, but often you need to clarify this directly.
 
 ---
 
@@ -97,3 +97,5 @@ Insurance often ties into your Deposit (which covers the Excess). Let's see how 
 ## 🕒 Last updated
 
 February 2026
+
+

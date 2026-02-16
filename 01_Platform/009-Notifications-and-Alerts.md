@@ -1,4 +1,4 @@
-# 🏗️ Platform – Notifications and Alerts
+﻿# 🏗️ Platform – Notifications and Alerts
 
 ## ℹ️ Overview
 
@@ -67,7 +67,7 @@ The platform sends notifications for specific events. You will receive alerts fo
 One of the most powerful features for buyers is **Saved Search Alerts**. Instead of manually refreshing the page, you can let the platform notify you when a matching car appears.
 
 ### How to set up
-1.  Perform a search with your desired criteria (e.g., "Toyota Land Cruiser, 2022+, White").
+1.  Perform a [search](https://auto.ae/sale/car/all/) with your desired criteria (e.g., "Toyota Land Cruiser, 2022+, White").
 2.  Click the **"Subscribe"** or **Bell icon** button on the search results page.
 3.  Configure your alert preferences.
 
@@ -123,3 +123,5 @@ If you need help or have questions that aren't answered here, learn how to conta
 ## 🕒 Last updated
 
 February 2026
+
+

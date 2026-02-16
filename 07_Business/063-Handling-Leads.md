@@ -1,8 +1,8 @@
-# 💼 AUTO.AE for Business – Handling Leads
+﻿# 💼 AUTO.AE for Business – Handling Leads
 
 ## ℹ️ Overview
 
-Getting the lead is half the battle. Closing the deal requires speed and professionalism. AUTO.AE provides tools to manage your conversations efficiently.
+Getting the lead is half the battle. Closing the deal requires speed and professionalism. [AUTO.AE](https://auto.ae/sale/my/) provides tools to manage your conversations efficiently.
 
 ---
 
@@ -73,3 +73,5 @@ Closing deals builds your reputation. How do ratings work?
 ## 🕒 Last updated
 
 February 2026
+
+

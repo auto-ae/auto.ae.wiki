@@ -1,8 +1,8 @@
-# 💼 AUTO.AE for Business – Dealer Best Practices
+﻿# 💼 AUTO.AE for Business – Dealer Best Practices
 
 ## ℹ️ Overview
 
-To be successful on AUTO.AE, dealers should follow standards for listing quality. **Moderation is strict**: listings that violate these rules will be rejected immediately.
+To be successful on [AUTO.AE](https://auto.ae/sale/my/), dealers should follow standards for listing quality. **Moderation is strict**: listings that violate these rules will be rejected immediately.
 
 ---
 
@@ -98,3 +98,5 @@ Ready to upload?
 ## 🕒 Last updated
 
 February 2026
+
+

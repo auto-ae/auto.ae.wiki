@@ -1,4 +1,4 @@
-# 👑 VIP – Required Documents
+﻿# 👑 VIP – Required Documents
 
 ## ℹ️ Overview
 
@@ -33,7 +33,7 @@ You are the one receiving the asset. You need:
 2.  **Traffic File (TC Number)**:
     - If you already own a car in this Emirate, you have one.
     - If not, you can open one at the center instantly using your Emirates ID and Visa.
-    - *Note*: Your Visa usually initiates only the Traffic File of the *same* Emirate. (e.g., Dubai Visa -> Dubai TC No). Buying a plate in another Emirate may require opening a "Non-Resident" file which has specific rules.
+    - *Note*: Your Visa usually initiates only the Traffic File of the *same* Emirate. (e.g., Dubai Visa -> Dubai TC No). [Buying a plate](https://auto.ae/sale/vrp/) in another Emirate may require opening a "Non-Resident" file which has specific rules.
 3.  **Payment Method**: Cash or Manager's Cheque.
 
 ---
@@ -82,3 +82,5 @@ Ready to sell your own investment?
 ## 🕒 Last updated
 
 February 2026
+
+

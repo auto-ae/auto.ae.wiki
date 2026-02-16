@@ -1,4 +1,4 @@
-# 💼 AUTO.AE for Business – Dealer Reputation
+﻿# 💼 AUTO.AE for Business – Dealer Reputation
 
 ## ℹ️ Overview
 
@@ -43,7 +43,7 @@ We aggressively protect dealers from spam and competitor attacks.
 
 ## 🔗 Useful links
 
-- [My Reputation](https://auto.ae/showrooms/all/)
+- [My Reputation](https://auto.ae/sale/my/)
 
 ---
 
@@ -65,3 +65,5 @@ Ready to grow? Check the FAQ.
 ## 🕒 Last updated
 
 February 2026
+
+

@@ -1,4 +1,4 @@
-# 👑 VIP – Plate Transfer Basics
+﻿# 👑 VIP – Plate Transfer Basics
 
 ## ℹ️ Overview
 
@@ -107,3 +107,5 @@ Understanding how the price is determined.
 ## 🕒 Last updated
 
 February 2026
+
+

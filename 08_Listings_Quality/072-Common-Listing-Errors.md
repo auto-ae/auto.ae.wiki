@@ -1,58 +1,37 @@
-# 📸 Listings Quality – Common Listing Errors
+﻿# 📸 Listings Quality – Common Listing Errors
 
 ## Overview
 
-Avoid these mistakes to prevent your listing from being rejected or ignored.
+The most common mistakes are **Technical Inaccuracies**. 
+Do not guess specs. If you are unsure, check your registration card (Mulkiya) or VIN.
 
 ## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
+- [Critical Errors](#critical-errors-dont-do-this)
+- [Non-Technical Errors](#non-technical-errors)
 - [Related pages](#related-pages)
 - [[Next step|073-Editing-Listings]]
 
-## What this page covers
+## Critical Errors (Don't do this)
 
-- Wrong Category
-- Duplicate Ads
-- Forbidden Content
+### 1. Wrong Transmission
+*   **Mistake**: Selecting "Automatic" for a CVT or Robot transmission.
+*   **Why**: Buyers looking for a specific driving feel will be disappointed or angry.
 
-## Key concepts explained
-| Term | Definition |
-| :--- | :--- |
-| **Duplicate** | Posting the same car twice to get more views. This is banned. |
-| **Watermarks** | Professional dealer logos are **allowed**. However, messy text overlays that obscure the car are discouraged. |
+### 2. Incorrect Engine/Modification
+*   **Mistake**: Listing a `2.0L` engine as `4.0L`, or `V6` as `V8`.
+*   **Why**: This dramatically changes the value. It looks like a scam attempt.
 
-## Step-by-step guide
+### 3. Wrong Generation
+*   **Mistake**: Selecting the newer shape (e.g., 2024 model shape) for a late 2023 car that is actually the previous generation.
+*   **Why**: The "Shape" (Generation) is often more important to buyers than the Year itself.
 
-1. **Check Category**: Don't put a "Number Plate" in the "Cars" section.
-2. **Clean Photos**: Ensure no watermarks or heavy filters.
-3. **One Account**: Do not use multiple accounts to post the same car.
+### 4. Guessing Specs
+*   **Rule**: Never mark features "at random".
+*   If your car doesn't have "Cooled Seats", don't tick it just to look good. Buyers will verify and report you.
 
-## Visual example
-
-<div align="center">
-
-![Listing Process Start](images/add_listing_step1.png)
-
-<p><em>Figure 1: Start correctly by selecting the right category and VIN.</em></p>
-
-</div>
-
-## Important tips
-
-- **Sold Cars**: If it's sold, mark it sold. Don't leave it up to "collect leads". Users hate this.
-
-## Common mistakes
-
-- **All Caps**: WRITING LIKE THIS IS SCREAMING. It looks unprofessional and spammy.
-
-## Useful links
-- [Add Listing](https://auto.ae/sale/car/all/)
+## Non-Technical Errors
+*   **Duplicate Listings**: Don't post the same car twice to "boost" visibility. It will be banned.
+*   **Sold Cars**: If it's sold, mark it sold immediately. Don't leave it up to "collect leads".
 
 ## Related pages
 
@@ -65,4 +44,6 @@ Avoid these mistakes to prevent your listing from being rejected or ignored.
 
 ## Last updated
 
-January 2026
+February 2026
+
+

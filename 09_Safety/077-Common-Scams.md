@@ -1,4 +1,4 @@
-# 🛡️ Safety – Common Scams
+﻿# 🛡️ Safety – Common Scams
 
 ## Overview
 
@@ -52,7 +52,7 @@ The UAE is safe, but online scammers exist everywhere. Learn the patterns to pro
 - **Moving to WhatsApp too fast**: Scammers try to get you off the app to avoid detection. Be cautious if they refuse to use the in-app chat.
 
 ## Useful links
-- [Safety Center](https://auto.ae/sale/car/all/)
+- [Safety Center](https://auto.ae/help)
 
 ## Related pages
 
@@ -66,3 +66,5 @@ The UAE is safe, but online scammers exist everywhere. Learn the patterns to pro
 ## Last updated
 
 January 2026
+
+

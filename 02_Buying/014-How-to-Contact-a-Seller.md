@@ -1,4 +1,4 @@
-# 🛒 Buying – How to Contact a Seller
+﻿# 🛒 Buying – How to Contact a Seller
 
 ## ℹ️ Overview
 
@@ -57,7 +57,7 @@ Under the car description, you will see a section called **"Ask the seller in ch
 To protect privacy and prevent spam, phone numbers are not displayed openly.
 
 ### How to call
-1.  **Click "Call Now"**: On the listing page, click the green phone button.
+1.  **Click "Call Now"**: On the [listing page](https://auto.ae/sale/car/all/), click the green phone button.
 2.  **Popup Menu**: A menu will appear showing the seller's details with a **Hidden Number**.
 3.  **Reveal**: Click the red **"Show phone"** button.
 4.  **Dial**: The real number is now visible and clickable. on Mobile, this will launch your phone's dialer.
@@ -132,3 +132,5 @@ You have contacted the seller. Now, what should you verify before closing the de
 ## 🕒 Last updated
 
 February 2026
+
+

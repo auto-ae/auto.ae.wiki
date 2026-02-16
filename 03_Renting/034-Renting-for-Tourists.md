@@ -1,8 +1,8 @@
-# 🔑 Renting – Renting for Tourists
+﻿# 🔑 Renting – Renting for Tourists
 
 ## ℹ️ Overview
 
-Visitors to the UAE can easily rent cars on AUTO.AE, provided they have the correct documents. The rules depend heavily on where your driving license was issued. If you are missing an **International Driving Permit (IDP)**, many showrooms on the platform can help you obtain one quickly.
+Visitors to the UAE can easily rent cars on [AUTO.AE](https://auto.ae/rent/car/), provided they have the correct documents. The rules depend heavily on where your driving license was issued. If you are missing an **International Driving Permit (IDP)**, many [showrooms](https://auto.ae/showrooms/all/) on the platform can help you obtain one quickly.
 
 ---
 
@@ -100,3 +100,5 @@ You have mastered Buying and Renting. Now, are you ready to sell?
 ## 🕒 Last updated
 
 February 2026
+
+

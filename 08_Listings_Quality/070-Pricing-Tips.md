@@ -1,4 +1,4 @@
-# 📸 Listings Quality – Pricing Tips
+﻿# 📸 Listings Quality – Pricing Tips
 
 ## Overview
 
@@ -29,7 +29,7 @@ Price it right, and it sells in days. Price it wrong, and it sits for months.
 
 ## Step-by-step guide
 
-1. **Research**: Search for your exact model on AUTO.AE and see what others are asking.
+1. **Research**: Search for your exact model on [AUTO.AE](https://auto.ae/sale/car/all/) and see what others are asking.
 2. **Account for Condition**: Consider your car's condition and mileage compared to similar listings.
 3. **Set a Price**: Enter the total cash price in the dedicated Price field.
 
@@ -52,7 +52,7 @@ Price it right, and it sells in days. Price it wrong, and it sits for months.
 - **Emotional Pricing**: "I loved this car" adds zero value to the buyer. Price based on the clear metal and rubber reality.
 
 ## Useful links
-- [Sell My Car](https://auto.ae/sale/car/all/)
+- [Sell My Car](https://auto.ae/place-ad)
 
 ## Related pages
 
@@ -66,3 +66,5 @@ Price it right, and it sells in days. Price it wrong, and it sits for months.
 ## Last updated
 
 January 2026
+
+

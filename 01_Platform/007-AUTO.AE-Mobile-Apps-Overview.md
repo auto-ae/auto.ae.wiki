@@ -1,4 +1,4 @@
-# 🏗️ Platform – AUTO.AE Mobile Apps Overview
+﻿# 🏗️ Platform – AUTO.AE Mobile Apps Overview
 
 ## ℹ️ Overview
 
@@ -125,3 +125,5 @@ Compare the website and mobile app experience in more detail.
 ## 🕒 Last updated
 
 February 2026
+
+

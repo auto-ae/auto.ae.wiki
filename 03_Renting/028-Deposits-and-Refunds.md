@@ -1,4 +1,4 @@
-# 🔑 Renting – Deposits and Refunds
+﻿# 🔑 Renting – Deposits and Refunds
 
 ## ℹ️ Overview
 
@@ -38,7 +38,7 @@ This guide explains:
 ## 💳 How Deposits Work (Transfer vs Block)
 
 When you see "Security Deposit: 1,000 AED", understand this:
-- **It is typically a Transfer**: You pay this amount to the showroom (via Cash, Card, or Crypto). It is not just "frozen" on your account; you hand it over.
+- **It is typically a Transfer**: You pay this amount to the [showroom](https://auto.ae/showrooms/all/) (via Cash, Card, or Crypto). It is not just "frozen" on your account; you hand it over.
 - **It is Refundable**: The showroom holds this money for a specific period (usually 14–30 days) to check for RTA fines.
 
 *Note: The method of payment (Cash/Card) doesn't strictly matter for the rental itself — sellers accept what they prefer.*
@@ -103,3 +103,5 @@ The car is yours, the deposit is paid. Now, how far can you drive?
 ## 🕒 Last updated
 
 February 2026
+
+

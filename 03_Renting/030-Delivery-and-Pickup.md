@@ -2,7 +2,7 @@
 
 ## ℹ️ Overview
 
-Once you have booked the car, you need to get the keys. Sellers on AUTO.AE typically offer two options: you can visit their showroom to pick up the car yourself, or—if the seller offers it—have the car delivered to your location.
+Once you have booked the car, you need to get the keys. Sellers on [AUTO.AE](https://auto.ae/rent/car/) typically offer two options: you can visit their showroom to pick up the car yourself, or—if the seller offers it—have the car delivered to your location.
 
 ---
 
@@ -20,7 +20,7 @@ Once you have booked the car, you need to get the keys. Sellers on AUTO.AE typic
 
 | Term | Definition |
 | :--- | :--- |
-| **Self Pick-up** | You visit the showroom location to collect the car yourself. This is usually free. |
+| **Self Pick-up** | You visit the [showroom](https://auto.ae/showrooms/all/) location to collect the car yourself. This is usually free. |
 | **Delivery to You** | The seller brings the car to your specified location (hotel/home). Fees may apply. |
 | **Airport Delivery** | A service where the car is delivered to you at the airport terminal upon arrival. |
 
@@ -93,3 +93,4 @@ You have the car. Before you drive off, you must sign a contract. What should be
 ## 🕒 Last updated
 
 February 2026
+

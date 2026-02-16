@@ -1,8 +1,8 @@
-# 🔑 Renting – How Car Rentals Work
+﻿# 🔑 Renting – How Car Rentals Work
 
 ## ℹ️ Overview
 
-Renting on AUTO.AE allows you to book vehicles ranging from budget-friendly sedans to luxury supercars directly from **verified rental companies and showrooms**. The process is transparent: you see exactly what you pay for based on the duration.
+Renting on [AUTO.AE](https://auto.ae/rent/car/) allows you to book vehicles ranging from budget-friendly sedans to luxury supercars directly from **verified rental companies and showrooms**. The process is transparent: you see exactly what you pay for based on the duration.
 > [!IMPORTANT]
 > **Private individuals cannot list cars for rent.** All rental listings are from licensed businesses.
 
@@ -41,7 +41,7 @@ This guide explains:
 
 ## 🔄 How to Rent (The Process)
 
-1.  **Search**: Filter by car type (Economy, Sport, Luxury) or specific dates.
+1.  **[Search](https://auto.ae/rent/car/)**: Filter by car type (Economy, Sport, Luxury) or specific dates.
 2.  **Contact**: Chat with the seller to confirm availability and ask questions.
 3.  **Select Dates**: Choose your exact rental period (Start Date to End Date).
 4.  **Reserve**: Confirm the booking.
@@ -130,3 +130,5 @@ Now that you understand the pricing logic, let's learn how to find the perfect c
 ## 🕒 Last updated
 
 February 2026
+
+

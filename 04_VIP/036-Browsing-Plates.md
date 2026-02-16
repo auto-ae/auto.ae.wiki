@@ -1,8 +1,8 @@
-# 💎 VIP Plates – Browsing Plates
+﻿# 💎 VIP Plates – Browsing Plates
 
 ## ℹ️ Overview
 
-Finding the perfect plate is different from finding a car. The search is precise and number-focused.
+Finding the [perfect plate](https://auto.ae/sale/vrp/) is different from finding a car. The search is precise and number-focused.
 
 ---
 
@@ -74,3 +74,5 @@ Found a number you like? Check the listing details.
 ## 🕒 Last updated
 
 February 2026
+
+

@@ -1,4 +1,4 @@
-# 📸 Listings Quality – Writing Descriptions
+﻿# 📸 Listings Quality – Writing Descriptions
 
 ## Overview
 
@@ -45,7 +45,7 @@ The description is your chance to tell the car's story. Buyers want to know hist
 
 ## Important tips
 
-- **AI Generator**: Stuck? Use the built-in **AI Description Generator**. You can choose the tone (e.g., Neutral) and focus to automatically write a professional description.
+- **AI Generator**: Stuck? Use the built-in [**AI Description Generator**](https://auto.ae/place-ad). You can choose the tone (e.g., Neutral) and focus to automatically write a professional description.
 - **Language & Length**: You have up to **5000 characters**. English and Arabic are both supported.
 
 ## Common mistakes
@@ -53,7 +53,7 @@ The description is your chance to tell the car's story. Buyers want to know hist
 - **"Call for details"**: This is a lazy description. Buyers will skip your ad for one that has information.
 
 ## Useful links
-- [Add Listing](https://auto.ae/sale/car/all/)
+- [Add Listing](https://auto.ae/place-ad)
 
 ## Related pages
 
@@ -67,3 +67,5 @@ The description is your chance to tell the car's story. Buyers want to know hist
 ## Last updated
 
 January 2026
+
+

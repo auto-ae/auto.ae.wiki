@@ -1,4 +1,4 @@
-# 🛡️ Safety – Buyer Safety
+﻿# 🛡️ Safety – Buyer Safety
 
 ## Overview
 
@@ -52,7 +52,7 @@ A summary for buyers to ensure a safe purchase journey.
 - **Skipping Inspection**: "It looks clean" is not an inspection. A clean car can have a blown head gasket.
 
 ## Useful links
-- [Buyer Guide](https://auto.ae/sale/car/all/)
+- [Buyer Guide](https://auto.ae/help)
 
 ## Related pages
 
@@ -66,3 +66,5 @@ A summary for buyers to ensure a safe purchase journey.
 ## Last updated
 
 January 2026
+
+

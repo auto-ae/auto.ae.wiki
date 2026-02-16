@@ -1,4 +1,4 @@
-# 📖 Catalog – Generations and Trims
+﻿# 📖 Catalog – Generations and Trims
 
 ## ℹ️ Overview
 
@@ -77,7 +77,7 @@ This is the most powerful tool for value. It lists every version of the car sold
 *   **Price**: The estimated market price range for each trim.
 *   **Currently Available**: How many are for sale right now.
 
-**Tip**: If a trim (e.g., "WorkMate") shows "no offers", it means none are currently listed on AUTO.AE.
+**Tip**: If a trim (e.g., "WorkMate") shows "no offers", it means none are currently listed on [AUTO.AE](https://auto.ae/sale/car/all/).
 
 ---
 
@@ -105,3 +105,5 @@ Found the right Trim? Compare it.
 ## 🕒 Last updated
 
 February 2026
+
+

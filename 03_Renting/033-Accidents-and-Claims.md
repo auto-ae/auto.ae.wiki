@@ -1,4 +1,4 @@
-# 🔑 Renting – Accidents and Claims
+﻿# 🔑 Renting – Accidents and Claims
 
 ## ℹ️ Overview
 
@@ -37,7 +37,7 @@ This guide explains:
 
 ## 🚗 Pre-Existing Damage
 
-If a rental car has been in an accident previously or has existing bodywork issues, the seller **should indicate this** in the description or show it in the photos.
+If a [rental car](https://auto.ae/rent/car/) has been in an accident previously or has existing bodywork issues, the seller **should indicate this** in the description or show it in the photos.
 - **Your Job**: Always inspect the car before accepting the keys. If you see a scratch that isn't marked, tell the seller immediately so you aren't blamed for it later.
 
 ---
@@ -93,3 +93,5 @@ Almost done! A dedicated summary for our international visitors.
 ## 🕒 Last updated
 
 February 2026
+
+

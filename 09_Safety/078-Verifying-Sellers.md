@@ -1,4 +1,4 @@
-# 🛡️ Safety – Verifying Sellers
+﻿# 🛡️ Safety – Verifying Sellers
 
 ## Overview
 
@@ -24,7 +24,7 @@ Knowing who you are dealing with is the first line of defense. There is no offic
 ## Key concepts explained
 | Term | Definition |
 | :--- | :--- |
-| **Reviews** | Feedback left by previous buyers. The best indicator of a seller's reliability. |
+| **Reviews** | Feedback left by previous buyers on [Showrooms](https://auto.ae/showrooms/all/). The best indicator of a seller's reliability. |
 | **Member Since** | Shows how long the user has been active. Long-term users are generally safer. |
 
 ## Step-by-step guide
@@ -66,3 +66,5 @@ Knowing who you are dealing with is the first line of defense. There is no offic
 ## Last updated
 
 February 2026
+
+

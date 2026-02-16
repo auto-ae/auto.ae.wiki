@@ -1,4 +1,4 @@
-# 📖 Catalog – Catalog FAQ
+﻿# 📖 Catalog – Catalog FAQ
 
 ## ℹ️ Overview
 
@@ -19,7 +19,7 @@ Common questions about how we organize the car data.
 ## 🎯 Accuracy & Sources
 
 ### Q: Where do you get these specs?
-**A:** We source data from official manufacturer specifications for the GCC market. Our data reflects the actual cars sold in the region.
+**A:** We source data from official manufacturer [specifications](https://auto.ae/catalog/) for the GCC market. Our data reflects the actual cars sold in the region.
 
 ### Q: Why is the price a range?
 **A:** The "Price" in the catalog (e.g., 20k - 50k) is dynamic. It is calculated live based on the *actual listings* currently on the site.
@@ -75,3 +75,5 @@ You have mastered the Catalog. Now let's learn how to create a high-quality list
 ## 🕒 Last updated
 
 February 2026
+
+

@@ -1,4 +1,4 @@
-# 🛒 Buying – Dealer vs Private Seller
+﻿# 🛒 Buying – Dealer vs Private Seller
 
 ## ℹ️ Overview
 
@@ -73,7 +73,7 @@ A direct transaction between two individuals.
 
 ## 📊 Comparison Table
 
-| Feature | Showroom (Dealer) | Private Seller |
+| Feature | [Showroom (Dealer)](https://auto.ae/showrooms/all/) | Private Seller |
 | :--- | :--- | :--- |
 | **Warranty** | Often Included | None |
 | **VAT (Tax)** | **+5% Applicable** | **0% (Usually)** |
@@ -118,3 +118,5 @@ The Buying section is complete. Now, let's look at the **Renting** vertical.
 ## 🕒 Last updated
 
 February 2026
+
+

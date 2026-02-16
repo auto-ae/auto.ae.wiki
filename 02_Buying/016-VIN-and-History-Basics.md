@@ -1,8 +1,8 @@
-# 🛒 Buying – VIN and History Basics
+﻿# 🛒 Buying – VIN and History Basics
 
 ## ℹ️ Overview
 
-The **Vehicle Identification Number (VIN)** is a unique 17-character code that acts as a car's fingerprint. On AUTO.AE, the VIN is **not publicly displayed** on the listing page to protect the seller's privacy. However, obtaining and checking this number is a critical step before purchase to reveal the car's true history, including accidents, odometer rollbacks, and theft records.
+The **Vehicle Identification Number (VIN)** is a unique 17-character code that acts as a car's fingerprint. On AUTO.AE, the VIN is **not publicly displayed** on the [listing page](https://auto.ae/sale/car/all/) to protect the seller's privacy. However, obtaining and checking this number is a critical step before purchase to reveal the car's true history, including accidents, odometer rollbacks, and theft records.
 
 ---
 
@@ -102,3 +102,5 @@ You have the info and the history looks okay. Now it is time to discuss the pric
 ## 🕒 Last updated
 
 February 2026
+
+

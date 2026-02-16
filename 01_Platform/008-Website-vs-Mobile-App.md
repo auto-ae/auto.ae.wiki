@@ -1,4 +1,4 @@
-# 🏗️ Platform – Website vs Mobile App
+﻿# 🏗️ Platform – Website vs Mobile App
 
 ## ℹ️ Overview
 
@@ -44,7 +44,7 @@ We have designed the platform ensuring you miss nothing, regardless of device.
 
 | Feature | 📱 Mobile App | 💻 Website |
 | :--- | :--- | :--- |
-| **Search & Filters** | ✅ Full Access | ✅ Full Access |
+| **[Search & Filters](https://auto.ae/sale/car/all/)** | ✅ Full Access | ✅ Full Access |
 | **Chat** | ✅ Native Chat | ✅ Web Chat |
 | **Notifications** | ✅ App Push | ✅ Web Push |
 | **Video Listings** | ✅ Vertical View | ✅ Compatible View |
@@ -120,3 +120,5 @@ Learn how to manage the notifications you receive from both the app and website.
 ## 🕒 Last updated
 
 February 2026
+
+

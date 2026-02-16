@@ -10,8 +10,6 @@ Questions about VIP Number Plates.
 - [Step-by-step guide](#step-by-step-guide)
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|099-Listing-Terms-Glossary]]
 
@@ -26,7 +24,15 @@ The ownership certificate expires annually if not attached to a car.
 ### Can I sell my plate here?
 Yes, we have a active marketplace for plates.
 
+## Visual example
 
+<div align="center">
+
+![VIP Plate Listing](images/listing_title_generation.png)
+
+<p><em>Figure 1: Plate listings show the Code and Number clearly.</em></p>
+
+</div>
 
 ## Important tips
 
@@ -50,4 +56,4 @@ Yes, we have a active marketplace for plates.
 
 ## Last updated
 
-January 2026
+February 2026

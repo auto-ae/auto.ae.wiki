@@ -1,8 +1,8 @@
-# 📖 Catalog – Drivetrain Types
+﻿# 📖 Catalog – Drivetrain Types
 
 ## ℹ️ Overview
 
-The "Drive Type" tag in the Catalog tells you which wheels power the car. This is critical for performance and off-road capability.
+The "Drive Type" tag in the [Catalog](https://auto.ae/catalog/) tells you which wheels power the car. This is critical for performance and off-road capability.
 
 ---
 
@@ -75,3 +75,5 @@ Explore the tech features (Cameras, Sensors, etc).
 ## 🕒 Last updated
 
 February 2026
+
+

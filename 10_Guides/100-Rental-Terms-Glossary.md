@@ -8,6 +8,7 @@ Terms specifically used in rental contracts.
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Visual example](#visual-example)
+- [Related pages](#related-pages)
 - [[Next step|101-Dealer-Terms-Glossary]]
 
 ## Glossary
@@ -24,7 +25,15 @@ Terms specifically used in rental contracts.
 ### S
 - **Salve**: Often a typo for "Salik" (Toll gate). Look for toll charges.
 
+## Visual example
 
+<div align="center">
+
+![Rental Terms Example](images/listing_title_generation.png)
+
+<p><em>Figure 1: Terms like 'Mileage' and 'Deposit' are standard fields.</em></p>
+
+</div>
 
 ## Useful links
 - [Rent a Car](https://auto.ae/rent/car/)
@@ -39,4 +48,4 @@ Terms specifically used in rental contracts.
 
 ## Last updated
 
-January 2026
+February 2026

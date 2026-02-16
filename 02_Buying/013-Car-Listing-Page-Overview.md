@@ -1,8 +1,8 @@
-# 🛒 Buying – Car Listing Page Overview
+﻿# 🛒 Buying – Car Listing Page Overview
 
 ## ℹ️ Overview
 
-When you click on any car in the search results, you reach the **Detailed Listing Page**. This page contains every piece of information available about the vehicle, the seller, and the purchase terms. It is designed to be transparent and comprehensive.
+When you click on any car in the [search results](https://auto.ae/sale/car/all/), you reach the **Detailed Listing Page**. This page contains every piece of information available about the vehicle, the seller, and the purchase terms. It is designed to be transparent and comprehensive.
 
 ---
 
@@ -54,7 +54,7 @@ Immediately below the gallery is the main header.
 - **Title**: The full name of the car (e.g., **"Rolls-Royce Cullinan Black Badge"**).
 - **Price**: The asking price in your **Display Currency**.
 - **Original Price**: If your display currency differs from the seller's listing currency, the original price is shown for reference.
-- **Actions**: Buttons to Share the listing, Favorite it, or Compare it.
+- **Actions**: Buttons to Share the listing, Favorite it, or [Compare it](https://auto.ae/compare/cars/).
 
 ---
 
@@ -158,3 +158,5 @@ Now that you know what's on the page, learn the best ways to initiate contact an
 ## 🕒 Last updated
 
 February 2026
+
+

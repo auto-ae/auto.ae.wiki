@@ -1,4 +1,4 @@
-# 📚 Guides – Electric Cars Basics
+﻿# 📚 Guides – Electric Cars Basics
 
 ## Overview
 
@@ -10,8 +10,6 @@ EVs are taking over. With DEWA chargers everywhere, owning one is easier than ev
 - [Step-by-step guide](#step-by-step-guide)
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|093-Hybrid-Cars]]
 
@@ -33,7 +31,15 @@ EVs are taking over. With DEWA chargers everywhere, owning one is easier than ev
 2. **Real Range**: Subtract 20% from the advertised WLTP range for AC usage in summer.
 3. **Public Charging**: Get a DEWA Green Charger card.
 
+## Visual example
 
+<div align="center">
+
+![Electric Car Specs](images/listing_specs_main.png)
+
+<p><em>Figure 1: Check the 'Fuel Type' and 'Range' in the specifications.</em></p>
+
+</div>
 
 ## Important tips
 
@@ -44,6 +50,7 @@ EVs are taking over. With DEWA chargers everywhere, owning one is easier than ev
 - **Buying Gray Market**: Some Chinese EVs imported unofficially cannot be charged at public stations because they have the wrong plug type (GB/T vs Type 2/CCS2).
 
 ## Useful links
+- [Search Electric Cars](https://auto.ae/sale/car/all/)
 - [EV Charging Map](https://auto.ae/catalog/)
 
 ## Related pages
@@ -57,4 +64,4 @@ EVs are taking over. With DEWA chargers everywhere, owning one is easier than ev
 
 ## Last updated
 
-January 2026
+February 2026

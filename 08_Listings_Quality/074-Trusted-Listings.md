@@ -1,4 +1,4 @@
-# 📸 Listings Quality – Trusted Listings
+﻿# 📸 Listings Quality – Trusted Listings
 
 ## Overview
 
@@ -65,3 +65,5 @@ Trust is earned through good service. Buyers rely on your ratings and reviews to
 ## Last updated
 
 January 2026
+
+

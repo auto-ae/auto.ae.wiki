@@ -1,4 +1,4 @@
-# 🛡️ Safety – Privacy Tips
+﻿# 🛡️ Safety – Privacy Tips
 
 ## Overview
 
@@ -52,7 +52,7 @@ Keep your personal data safe while browsing and negotiating.
 - **Posting Home Location**: When pinning your car, pin a nearby landmark (e.g., Mosque or Grocery), never your exact villa gate.
 
 ## Useful links
-- [Privacy Policy](https://auto.ae/sale/car/all/)
+- [Privacy Policy](https://auto.ae/terms/privacy)
 
 ## Related pages
 
@@ -66,3 +66,5 @@ Keep your personal data safe while browsing and negotiating.
 ## Last updated
 
 January 2026
+
+

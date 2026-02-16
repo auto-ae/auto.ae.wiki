@@ -1,8 +1,8 @@
-# 🛒 Buying – Inspection Checklist
+﻿# 🛒 Buying – Inspection Checklist
 
 ## ℹ️ Overview
 
-A thorough physical inspection is your best defense against buying a problematic vehicle. While photos on AUTO.AE can look perfect, they rarely show the full story. This checklist is designed to help you methodically examine the car **in person**, section by section. In the UAE climate, specific attention must be paid to components affected by extreme heat and sand, such as rubber seals, cooling systems, and tires.
+A thorough physical inspection is your best defense against buying a problematic vehicle. While photos on [AUTO.AE](https://auto.ae/sale/car/all/) can look perfect, they rarely show the full story. This checklist is designed to help you methodically examine the car **in person**, section by section. In the UAE climate, specific attention must be paid to components affected by extreme heat and sand, such as rubber seals, cooling systems, and tires.
 
 ---
 
@@ -143,3 +143,5 @@ The car looks good while parked. Now it is time to take it out on the road.
 ## 🕒 Last updated
 
 February 2026
+
+

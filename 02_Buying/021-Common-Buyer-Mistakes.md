@@ -1,8 +1,8 @@
-# 🛒 Buying – Common Buyer Mistakes
+﻿# 🛒 Buying – Common Buyer Mistakes
 
 ## ℹ️ Overview
 
-The UAE car market is unique. The combination of extreme climate ("always summer"), a high volume of imported salvage cars, and a transient population creates specific pitfalls for new buyers. Avoiding these common mistakes can save you thousands of Dirhams and countless headaches.
+The UAE [car market](https://auto.ae/sale/car/all/) is unique. The combination of extreme climate ("always summer"), a high volume of imported salvage cars, and a transient population creates specific pitfalls for new buyers. Avoiding these common mistakes can save you thousands of Dirhams and countless headaches.
 
 ---
 
@@ -43,7 +43,7 @@ In a country where it is summer all year round, ignoring the climate's impact is
 
 ### 1. "AC is just low gas"
 
-**Mistake**: Seller says the AC is weak because it "just needs gas."
+**Mistake**: [Seller](https://auto.ae/showrooms/all/) says the AC is weak because it "just needs gas."
 
 **Reality**: If the gas is low, there is a leak. In the UAE, AC compressors fail often due to constant use. Fixing an AC system can cost 2,000–5,000 AED.
 
@@ -124,3 +124,5 @@ Should you buy from a dealer or a private owner? Let's weigh the pros and cons.
 ## 🕒 Last updated
 
 February 2026
+
+

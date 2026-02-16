@@ -1,4 +1,4 @@
-# 🏗️ Platform – Contact and Support
+﻿# 🏗️ Platform – Contact and Support
 
 ## ℹ️ Overview
 
@@ -38,7 +38,7 @@ We are here to help.
 
 1. **Self-Help**: Search this Wiki first. 90% of answers are here.
 2. **Chat**: Use the bubble in the bottom right corner (9am-6pm).
-3. **Email**: support@auto.ae (24/7).
+3. **Email**: help@auto.ae (24/7).
 
 ## 🖼️ Visual example
 
@@ -72,3 +72,5 @@ We are here to help.
 ## 🕒 Last updated
 
 January 2026
+
+

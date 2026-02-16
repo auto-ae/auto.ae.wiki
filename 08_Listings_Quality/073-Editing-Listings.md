@@ -1,4 +1,4 @@
-# 📸 Listings Quality – Editing Listings
+﻿# 📸 Listings Quality – Editing Listings
 
 ## Overview
 
@@ -8,10 +8,9 @@ Need to lower the price or add a new photo? Here's what you can and cannot chang
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
 - [Step-by-step guide](#step-by-step-guide)
+- [Promoting your listing](#promoting-your-listing)
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
 - [Related pages](#related-pages)
 - [[Next step|074-Trusted-Listings]]
 
@@ -46,18 +45,20 @@ After approval, you **cannot change** the make, model, drivetrain, and other fun
 
 You can speed up the sale using paid tools directly from your dashboard:
 
-### Stickers (Free options)
-Select up to **3 stickers** to highlight key selling points (e.g., *Bargain, Urgent, One owner, GCC Specs, Under warranty*).
+### Stickers
+Select up to [**3 stickers**](https://auto.ae/sale/my/) to highlight key selling points (e.g., *Bargain, Urgent, One owner, GCC Specs, Under warranty*).
+*   **Validity**: Stickers have no expiration date (they remain until the listing is removed).
+*   **Price**: Paid feature.
 
 ### Packages (Paid boost)
-- **Plus (80 AED)**: Highlight price, Refresh ad. Valud for 1 day.
-- **Deluxe (140 AED)**: All Plus features + **Large photo** and **Special Offers** placement.
-- **Ultimate (200 AED)**: All Deluxe features + **Pin at the top** of search results. Maximum visibility.
+- **Plus (80 AED)**: Highlight price, Refresh ad. Valid for **5 days**.
+- **Deluxe (140 AED)**: All Plus features + **Large photo** and **Special Offers** placement. Valid for **5 days**.
+- **Ultimate (200 AED)**: All Deluxe features + **Pin at the top** of search results. Maximum visibility. Valid for **5 days**.
 
 *Note: Prices and features are subject to change. Check the promotion page for the latest offers.*
 
 <div align="center">
-![Promoting Packages](images/speed_up_sale_packages.png)
+![Promoting Packages](images/054_promo.png)
 </div>
 
 ## Visual example
@@ -78,9 +79,6 @@ Select up to **3 stickers** to highlight key selling points (e.g., *Bargain, Urg
 
 - **Trying to change the car**: You cannot edit a listing to sell a *different* car. Delete and create a new one.
 
-## Useful links
-- [My Ads Dashboard](https://auto.ae/sale/my/)
-
 ## Related pages
 
 - [[Listings Quality – Pricing Tips|070-Pricing-Tips]]
@@ -93,3 +91,5 @@ Select up to **3 stickers** to highlight key selling points (e.g., *Bargain, Urg
 ## Last updated
 
 February 2026
+
+

@@ -1,8 +1,8 @@
-# 💎 VIP Plates – Plate Listing Page
+﻿# 💎 VIP Plates – Plate Listing Page
 
 ## ℹ️ Overview
 
-A Plate Listing is simple. It shows the number, the code, and the price. There are no "interior photos" or "mileage" checks.
+A [Plate Listing](https://auto.ae/sale/vrp/) is simple. It shows the number, the code, and the price. There are no "interior photos" or "mileage" checks.
 
 ---
 
@@ -78,3 +78,5 @@ Ready to make an offer?
 ## 🕒 Last updated
 
 February 2026
+
+
