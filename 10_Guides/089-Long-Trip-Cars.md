@@ -55,7 +55,7 @@ Commuting between Dubai and Abu Dhabi? You need stability, silence, and range.
 
 ## Related pages
 
-- [[Catalog – Drivetrain Types|062-Drivetrain-Types]]
+- [[Catalog – Drivetrain Types|057-Drivetrain-Types]]
 - [[Guides – Maintenance Basics|094-Maintenance-Basics]]
 
 ## Next step

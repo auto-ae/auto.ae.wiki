@@ -100,7 +100,7 @@ The platform makes it easy to start this conversation without being awkward.
 
 The price is agreed. Now, how do you officially transfer ownership and pay?
 
-- [[Buying – Finalizing the Deal|018-Finalizing-the-Deal]]
+- [[Buying – Finalizing the Deal|018-Inspection-Checklist]]
 
 ---
 

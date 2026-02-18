@@ -314,7 +314,7 @@ The top header bar provides quick access to account features and site-wide tools
 - [[Platform – Supported GCC Countries|004-Supported-GCC-Countries]]
 - [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
 - [[Renting – How Car Rentals Work|023-How-Car-Rentals-Work]]
-- [[Plates – License Plates Overview|041-License-Plates-Overview]]
+- [[Plates – License Plates Overview|035-What-Are-VIP-Plates]]
 
 ---
 

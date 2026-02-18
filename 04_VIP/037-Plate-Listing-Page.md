@@ -70,7 +70,7 @@ You will see "Call" or "WhatsApp" buttons.
 
 Ready to make an offer?
 
-- [[VIP Plates – Negotiating Plate Prices|038-Negotiating-Plate-Prices]]
+- [[VIP Plates – Negotiating Plate Prices|041-Plate-Pricing-Factors]]
 
 ---
 

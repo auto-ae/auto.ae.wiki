@@ -90,7 +90,7 @@ To sell faster, you can boost your ad. **Promo duration is 5 days**.
 
 This concludes the Showroom Section. Return to main guide?
 
-- [[Introduction|001-Welcome-to-AutoAE]]
+- [[Introduction|001-What-is-AUTO.AE]]
 
 ---
 

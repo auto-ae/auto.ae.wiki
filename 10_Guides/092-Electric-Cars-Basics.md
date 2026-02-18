@@ -55,7 +55,7 @@ EVs are taking over. With DEWA chargers everywhere, owning one is easier than ev
 
 ## Related pages
 
-- [[Catalog – Fuel Types|061-Fuel-Types]]
+- [[Catalog – Fuel Types|056-Fuel-Types]]
 - [[Guides – Hybrid Cars|093-Hybrid-Cars]]
 
 ## Next step

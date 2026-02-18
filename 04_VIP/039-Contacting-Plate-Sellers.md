@@ -52,7 +52,7 @@ Connecting with a plate seller is direct. Unlike car dealers who might have rece
 ## 📚 Related pages
 
 - [[VIP Plates – Plate Transfer Basics|040-Plate-Transfer-Basics]]
-- [[VIP Plates – Negotiating Plate Prices|038-Negotiating-Plate-Prices]]
+- [[VIP Plates – Negotiating Plate Prices|041-Plate-Pricing-Factors]]
 
 ---
 

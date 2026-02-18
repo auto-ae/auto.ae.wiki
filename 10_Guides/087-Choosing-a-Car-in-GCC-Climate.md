@@ -56,7 +56,7 @@ The Gulf climate is extreme. 50°C summers and dust storms require cars built to
 
 ## Related pages
 
-- [[Catalog – Popular Models in GCC|059-Popular-Models-in-GCC]]
+- [[Catalog – Popular Models in GCC|054-Popular-Models-in-GCC]]
 - [[Listings Quality – Mandatory Fields|071-Mandatory-Fields]]
 
 ## Next step

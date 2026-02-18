@@ -55,7 +55,7 @@ Dubai and Sharjah traffic can be intense. A city car saves you fuel, time, and p
 
 ## Related pages
 
-- [[Catalog – Fuel Types|061-Fuel-Types]]
+- [[Catalog – Fuel Types|056-Fuel-Types]]
 - [[Guides – SUV vs Sedan|091-SUV-vs-Sedan]]
 
 ## Next step

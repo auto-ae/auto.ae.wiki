@@ -115,7 +115,7 @@ A direct transaction between two individuals.
 
 The Buying section is complete. Now, let's look at the **Renting** vertical.
 
-- [[Renting – Rent a Car Overview|030-Rent-a-Car-Overview]]
+- [[Renting – Rent a Car Overview|023-How-Car-Rentals-Work]]
 
 ---
 

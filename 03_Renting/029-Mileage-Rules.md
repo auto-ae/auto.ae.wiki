@@ -69,7 +69,7 @@ If the description is empty or doesn't mention kilometers:
 ## 📚 Related pages
 
 - [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
-- [[Renting – Delivery and Pick-up|030-Delivery-and-Pick-up]]
+- [[Renting – Delivery and Pick-up|030-Delivery-and-Pickup]]
 
 ---
 
@@ -77,7 +77,7 @@ If the description is empty or doesn't mention kilometers:
 
 Once you know how far you can drive, let's figure out how to get the car.
 
-- [[Renting – Delivery and Pick-up|030-Delivery-and-Pick-up]]
+- [[Renting – Delivery and Pick-up|030-Delivery-and-Pickup]]
 
 ---
 

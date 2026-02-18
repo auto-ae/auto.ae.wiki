@@ -56,7 +56,7 @@ Safety and Space. The top priorities for your loved ones.
 ## Related pages
 
 - [[Guides – SUV vs Sedan|091-SUV-vs-Sedan]]
-- [[Catalog – Body Types|060-Body-Types]]
+- [[Catalog – Body Types|055-Body-Types]]
 
 ## Next step
 

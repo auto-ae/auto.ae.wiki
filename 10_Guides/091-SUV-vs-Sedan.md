@@ -56,7 +56,7 @@ The classic dilemma. Efficiency and handling (Sedan) vs Presence and Utility (SU
 
 ## Related pages
 
-- [[Catalog – Body Types|060-Body-Types]]
+- [[Catalog – Body Types|055-Body-Types]]
 - [[Guides – Family Cars|090-Family-Cars]]
 
 ## Next step

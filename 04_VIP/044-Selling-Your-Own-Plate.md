@@ -104,7 +104,7 @@ Since there is no bidding, how do you set the right price?
 
 The VIP section is complete! Next, we look at managing your profile.
 
-- [[Profile – Account Dashboard|045-Account-Dashboard]]
+- [[Profile – Account Dashboard|045-Showroom-Profiles]]
 
 ---
 

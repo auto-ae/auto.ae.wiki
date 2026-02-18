@@ -15,7 +15,7 @@ Visitors to the UAE can easily rent cars on [AUTO.AE](https://auto.ae/rent/car/)
 - [Payment Tips for Tourists](#-payment-tips-for-tourists)
 - [Visual Example](#-visual-example)
 - [Related pages](#-related-pages)
-- [[Next section|040-Selling-intro]]
+- [[Next section|035-What-Are-VIP-Plates]]
 
 ## 🔑 Key concepts explained
 
@@ -88,7 +88,7 @@ As mentioned in the Deposit section:
 ## 📚 Related pages
 
 - [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
-- [[Renting – Delivery and Pick-up|030-Delivery-and-Pick-up]]
+- [[Renting – Delivery and Pick-up|030-Delivery-and-Pickup]]
 
 ---
 
@@ -96,7 +96,7 @@ As mentioned in the Deposit section:
 
 You have mastered Buying and Renting. Now, are you ready to sell?
 
-- [[Selling – Introduction|040-Selling-intro]]
+- [[Selling – Introduction|035-What-Are-VIP-Plates]]
 
 ---
 
