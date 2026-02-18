@@ -8,7 +8,7 @@ Looking for a specific car or just browsing? You can find dealers by location or
 
 ## 📑 Table of contents
 
-- [By Location (Country & City)](#-by-location-country--city)
+- [By Location (Country & City)](#by-location-country--city)
 - [By Name (Search)](#-by-name-search)
 - [Visual example](#-visual-example)
 - [Related pages](#-related-pages)

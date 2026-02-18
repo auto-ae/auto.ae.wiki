@@ -9,8 +9,8 @@ Once your ads are live, the work isn't done. The [Showroom Dashboard](https://au
 ## 📑 Table of contents
 
 - [The Dashboard Tabs](#-the-dashboard-tabs)
-- [Performance & Analytics](#-performance--analytics)
-- [Editing Rules](#-editing-rules)
+- [Performance & Analytics](#performance--analytics)
+- [Editing Rules](#editing-rules)
 - [Common Rejection Reasons](#-common-rejection-reasons)
 - [Useful links](#-useful-links)
 - [Related pages](#-related-pages)

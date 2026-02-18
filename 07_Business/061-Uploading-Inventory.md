@@ -9,8 +9,8 @@ The inventory upload process is the heart of your dealership's operation. A smoo
 ## 📑 Table of contents
 
 - [Step 1: VIN Entry](#-step-1-vin-entry)
-- [Step 2: Car Details & Mileage](#-step-2-car-details--mileage)
-- [Step 3: Photos & Video](#-step-3-photos--video)
+- [Step 2: Car Details & Mileage](#step-2-car-details--mileage)
+- [Step 3: Photos & Video](#step-3-photos--video)
 - [Drafts](#-drafts)
 - [Useful links](#-useful-links)
 - [Related pages](#-related-pages)

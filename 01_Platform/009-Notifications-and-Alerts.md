@@ -13,7 +13,7 @@ Notifications are delivered via push alerts on the mobile app and can also be ma
 - [What this page covers](#-what-this-page-covers)
 - [Types of notifications](#-types-of-notifications)
 - [Search alerts](#-search-alerts)
-- [Managing alerts](#-managing-alerts)
+- [Managing alerts](#managing-alerts)
 - [Visual example](#-visual-example)
 - [Important tips](#-important-tips)
 - [Common mistakes](#-common-mistakes)

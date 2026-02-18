@@ -9,7 +9,7 @@ A [Showroom Profile](https://auto.ae/showrooms/all/) is the dealer's digital hea
 ## 📑 Table of contents
 
 - [Profile Features](#-profile-features)
-- [The Inventory (Cars & Plates)](#-the-inventory-cars--plates)
+- [The Inventory (Cars & Plates)](#the-inventory-cars--plates)
 - [Following a Showroom](#-following-a-showroom)
 - [Visual example](#-visual-example)
 - [Related pages](#-related-pages)

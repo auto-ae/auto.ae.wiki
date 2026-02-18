@@ -10,7 +10,7 @@ A **Security Deposit** is a standard requirement for most car rentals in the UAE
 
 - [What this page covers](#-what-this-page-covers)
 - [How Deposits Work (Transfer vs Block)](#-how-deposits-work-transfer-vs-block)
-- [Refund Process & Fines](#-refund-process--fines)
+- [Refund Process & Fines](#refund-process--fines)
 - [Advice for Tourists](#-advice-for-tourists)
 - [Visual Examples](#-visual-examples)
 - [Related pages](#-related-pages)

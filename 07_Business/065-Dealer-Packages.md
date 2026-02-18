@@ -8,7 +8,7 @@ Common questions about payments, account management, and promotions.
 
 ## 📑 Table of contents
 
-- [Pricing & Payments](#-pricing--payments)
+- [Pricing & Payments](#pricing--payments)
 - [Promotion Plans](#-promotion-plans)
 - [Account Management](#-account-management)
 - [Visual example](#-visual-example)

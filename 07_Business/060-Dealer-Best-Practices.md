@@ -9,7 +9,7 @@ To be successful on [AUTO.AE](https://auto.ae/sale/my/), dealers should follow s
 ## 📑 Table of contents
 
 - [Photos](#-photos)
-- [Description & Contact](#-description--contact)
+- [Description & Contact](#description--contact)
 - [Managing Activity](#-managing-activity)
 - [Common Rejection Reasons](#-common-rejection-reasons)
 - [Useful links](#-useful-links)

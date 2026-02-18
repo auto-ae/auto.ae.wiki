@@ -9,7 +9,7 @@ Connecting with a plate seller is direct. Unlike car dealers who might have rece
 ## 📑 Table of contents
 
 - [Contact Methods](#-contact-methods)
-- [Safety & Privacy](#-safety--privacy)
+- [Safety & Privacy](#safety--privacy)
 - [Visual example](#-visual-example)
 - [Related pages](#-related-pages)
 - [Next step](#-next-step)

@@ -5,11 +5,11 @@
 Decode the jargon used in car ads.
 
 ## Table of contents
-- [What this page covers](#-what-this-page-covers)
-- [Key concepts explained](#-key-concepts-explained)
-- [Visual example](#-visual-example)
-- [Related pages](#-related-pages)
-- [Next step](#-next-step)
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Visual example](#visual-example)
+- [Related pages](#related-pages)
+- [Next step](#next-step)
 
 ## Glossary
 

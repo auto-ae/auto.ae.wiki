@@ -15,7 +15,7 @@ This localization allows users to navigate the marketplace, use filters, and man
 - [Supported languages](#-supported-languages)
 - [How to switch language](#-how-to-switch-language)
 - [Interface vs. User Content](#-interface-vs-user-content)
-- [Arabic layout (RTL)](#-arabic-layout-rtl)
+- [Arabic layout (RTL)](#arabic-layout-rtl)
 - [Visual examples](#-visual-examples)
 - [Important tips](#-important-tips)
 - [Common mistakes](#-common-mistakes)

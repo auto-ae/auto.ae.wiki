@@ -20,7 +20,7 @@ This page provides an overview of everything available on the platform and expla
 - [Catalog](#-catalog)
 - [Blog](#-blog)
 - [Header tools](#-header-tools)
-- [Visual examples](#-visual-examples)
+- [Visual examples](#visual-examples)
 - [Important tips](#-important-tips)
 - [Common mistakes](#-common-mistakes)
 - [Related pages](#-related-pages)

@@ -8,8 +8,8 @@ Common questions about how we organize the car data.
 
 ## 📑 Table of contents
 
-- [Accuracy & Sources](#-accuracy--sources)
-- [Generations & Years](#-generations--years)
+- [Accuracy & Sources](#accuracy--sources)
+- [Generations & Years](#generations--years)
 - [Missing Data](#-missing-data)
 - [Report Issues](#-report-issues)
 - [Next step](#-next-step)

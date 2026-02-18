@@ -5,15 +5,15 @@
 On AUTO.AE, titles are **auto-generated** from the VIN or selected model. You cannot manually write a catchy title like "Cheap Camry in Dubai".
 
 ## Table of contents
-- [What this page covers](#-what-this-page-covers)
-- [Key concepts explained](#-key-concepts-explained)
-- [Step-by-step guide](#-step-by-step-guide)
-- [Visual example](#-visual-example)
-- [Important tips](#-important-tips)
-- [Common mistakes](#-common-mistakes)
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
+- [Important tips](#important-tips)
+- [Common mistakes](#common-mistakes)
 - [Useful links](#-useful-links)
-- [Related pages](#-related-pages)
-- [Next step](#-next-step)
+- [Related pages](#related-pages)
+- [Next step](#next-step)
 
 ## What this page covers
 

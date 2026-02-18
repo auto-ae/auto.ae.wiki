@@ -11,7 +11,7 @@ The UAE [car market](https://auto.ae/sale/car/all/) is unique. The combination o
 - [What this page covers](#-what-this-page-covers)
 - [The "Summer" Factor](#-the-summer-factor)
 - [The "Lady Driven" Myth](#-the-lady-driven-myth)
-- [Imported Specs Trap](#-imported-specs-trap)
+- [Imported Specs Trap](#imported-specs-trap)
 - [Process Errors](#-process-errors)
 - [Visual example](#-visual-example)
 - [Related pages](#-related-pages)

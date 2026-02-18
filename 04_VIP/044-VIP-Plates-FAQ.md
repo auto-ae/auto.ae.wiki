@@ -5,14 +5,14 @@
 Common questions about buying, selling, and owning distinguished number plates.
 
 ## Table of contents
-- [What this page covers](#-what-this-page-covers)
-- [Key concepts explained](#-key-concepts-explained)
-- [Step-by-step guide](#-step-by-step-guide)
-- [Important tips](#-important-tips)
-- [Common mistakes](#-common-mistakes)
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Step-by-step guide](#step-by-step-guide)
+- [Important tips](#important-tips)
+- [Common mistakes](#common-mistakes)
 - [Useful links](#-useful-links)
-- [Related pages](#-related-pages)
-- [Next step](#-next-step)
+- [Related pages](#related-pages)
+- [Next step](#next-step)
 
 ## Q&A
 

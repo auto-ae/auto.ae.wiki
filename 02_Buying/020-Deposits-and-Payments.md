@@ -11,9 +11,9 @@ Financial security is the most critical part of the car buying process. In the U
 - [What this page covers](#-what-this-page-covers)
 - [The Truth About Deposits](#-the-truth-about-deposits)
 - [Safe Payment Methods](#-safe-payment-methods)
-- [The Manager's Cheque](#-the-managers-cheque)
+- [The Manager's Cheque](#the-managers-cheque)
 - [The RTA Handover Protocol](#-the-rta-handover-protocol)
-- [Visual example](#-visual-example)
+- [Visual example](#visual-example)
 - [Related pages](#-related-pages)
 - [Next step](#-next-step)
 

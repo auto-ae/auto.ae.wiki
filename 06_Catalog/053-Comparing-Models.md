@@ -8,8 +8,8 @@ Can't decide between a Nissan Patrol and a Toyota Land Cruiser? AUTO.AE offers t
 
 ## 📑 Table of contents
 
-- [How to Compare](#-how-to-compare)
-- [The Comparison Table](#-the-comparison-table)
+- [How to Compare](#how-to-compare)
+- [The Comparison Table](#the-comparison-table)
 - [Visual example](#-visual-example)
 - [Related pages](#-related-pages)
 - [Next step](#-next-step)

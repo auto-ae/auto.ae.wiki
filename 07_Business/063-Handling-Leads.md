@@ -11,7 +11,7 @@ Getting the lead is half the battle. Closing the deal requires speed and profess
 - [Lead Sources](#-lead-sources)
 - [Best Practices](#-best-practices)
 - [Common Scenarios](#-common-scenarios)
-- [Visual example](#-visual-example)
+- [Visual example](#visual-example)
 - [Related pages](#-related-pages)
 - [Next step](#-next-step)
 

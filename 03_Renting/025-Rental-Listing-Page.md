@@ -9,10 +9,10 @@ The [Rental Listing Page](https://auto.ae/rent/car/) is where you verify if you 
 ## 📑 Table of contents
 
 - [What this page covers](#-what-this-page-covers)
-- [1. Pricing & Tariffs](#-1-pricing--tariffs)
+- [1. Pricing & Tariffs](#1-pricing--tariffs)
 - [2. Booking Widget](#-2-booking-widget)
 - [3. Rental Conditions (Important)](#-3-rental-conditions-important)
-- [4. Features & Specs](#-4-features--specs)
+- [4. Features & Specs](#4-features--specs)
 - [5. Visual Tour](#-5-visual-tour)
 - [Related pages](#-related-pages)
 - [Next step](#-next-step)

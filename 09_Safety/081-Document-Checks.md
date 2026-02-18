@@ -5,13 +5,13 @@
 Paperwork proves ownership. Don't buy a car that the seller doesn't legally own.
 
 ## Table of contents
-- [What this page covers](#-what-this-page-covers)
-- [Key concepts explained](#-key-concepts-explained)
-- [Step-by-step guide](#-step-by-step-guide)
-- [Visual example](#-visual-example)
-- [Important tips](#-important-tips)
-- [Related pages](#-related-pages)
-- [Next step](#-next-step)
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Step-by-step guide](#step-by-step-guide)
+- [Visual example](#visual-example)
+- [Important tips](#important-tips)
+- [Related pages](#related-pages)
+- [Next step](#next-step)
 
 ## What this page covers
 

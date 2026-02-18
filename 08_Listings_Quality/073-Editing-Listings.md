@@ -5,14 +5,14 @@
 Need to lower the price or add a new photo? Here's what you can and cannot change after your listing is approved.
 
 ## Table of contents
-- [What this page covers](#-what-this-page-covers)
-- [Key concepts explained](#-key-concepts-explained)
-- [Step-by-step guide](#-step-by-step-guide)
-- [Promoting your listing](#-promoting-your-listing)
-- [Visual example](#-visual-example)
-- [Important tips](#-important-tips)
-- [Related pages](#-related-pages)
-- [Next step](#-next-step)
+- [What this page covers](#what-this-page-covers)
+- [Key concepts explained](#key-concepts-explained)
+- [Step-by-step guide](#step-by-step-guide)
+- [Promoting your listing](#promoting-your-listing)
+- [Visual example](#visual-example)
+- [Important tips](#important-tips)
+- [Related pages](#related-pages)
+- [Next step](#next-step)
 
 ## What this page covers
 

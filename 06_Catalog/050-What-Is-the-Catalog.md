@@ -10,7 +10,7 @@ The [AUTO.AE Catalog](https://auto.ae/catalog/) is your research hub. It is sepa
 
 - [What this page covers](#-what-this-page-covers)
 - [The Main Page Structure](#-the-main-page-structure)
-- [Key Features](#-key-features)
+- [Key Features](#key-features)
 - [Visual example](#-visual-example)
 - [Related pages](#-related-pages)
 - [Next step](#-next-step)

@@ -9,7 +9,7 @@ Before committing to a purchase, it is essential to verify that the car matches 
 ## 📑 Table of contents
 
 - [What this page covers](#-what-this-page-covers)
-- [Step 1: Verify Specifications](#-step-1-verify-specifications)
+- [Step 1: Verify Specifications](#step-1-verify-specifications)
 - [Step 2: Check Feature List](#-step-2-check-feature-list)
 - [Step 3: Analyze Seller Reviews](#-step-3-analyze-seller-reviews)
 - [Step 4: Ask the Right Questions](#-step-4-ask-the-right-questions)

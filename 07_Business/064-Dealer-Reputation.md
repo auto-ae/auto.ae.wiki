@@ -10,8 +10,8 @@ Your reputation is your most valuable asset. On AUTO.AE, trust is built through 
 
 - [How Reviews Work](#-how-reviews-work)
 - [Protection Against Fakes](#-protection-against-fakes)
-- [Improving Your Score](#-improving-your-score)
-- [Visual example](#-visual-example)
+- [Improving Your Score](#improving-your-score)
+- [Visual example](#visual-example)
 - [Related pages](#-related-pages)
 - [Next step](#-next-step)
 

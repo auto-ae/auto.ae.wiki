@@ -11,10 +11,10 @@ When you buy a plate on [AUTO.AE](https://auto.ae/sale/vrp/), you are purchasing
 ## 📑 Table of contents
 
 - [What this page covers](#-what-this-page-covers)
-- [Design Mechanics (What You Buy)](#-design-mechanics-what-you-buy)
+- [Design Mechanics (What You Buy)](#design-mechanics-what-you-buy)
 - [Plate Categories](#-plate-categories)
 - [Visual Gallery](#-visual-gallery)
-- [Special Logos (The "Colored" Plates)](#-special-logos-the-colored-plates)
+- [Special Logos (The "Colored" Plates)](#special-logos-the-colored-plates)
 - [Short vs Long Plates](#-short-vs-long-plates)
 - [Step-by-step Guide](#-step-by-step-guide)
 - [Common Mistakes](#-common-mistakes)

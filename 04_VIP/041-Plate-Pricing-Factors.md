@@ -13,7 +13,7 @@ Understanding these factors is crucial before you buy or sell.
 - [What this page covers](#-what-this-page-covers)
 - [The 3 Main Factors](#-the-3-main-factors)
 - [Example Comparison](#-example-comparison)
-- [Regional Differences](#-regional-differences)
+- [Regional Differences](#regional-differences)
 - [Verification & Value](#-verification-value)
 - [Common Mistakes](#-common-mistakes)
 - [Useful links](#-useful-links)
