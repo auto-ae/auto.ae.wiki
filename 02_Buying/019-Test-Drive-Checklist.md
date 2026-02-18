@@ -1,23 +1,23 @@
 # 🛒 Buying – Test Drive Checklist
 
-## ℹ Overview
+## ℹ️ Overview
 
 A test drive is not just about seeing if the [car](https://auto.ae/sale/car/all/) runs; it is a stress test to reveal hidden mechanical issues. In the UAE, where cars face extreme heat and high highway speeds, a 5-minute drive around the block is insufficient. You need to verify the cooling system, high-speed stability, and transmission health under load.
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [What this page covers](#what-this-page-covers)
-- [Before You Moves](#before-you-move)
-- [City Driving (Low Speed)](#city-driving-low-speed)
-- [Highway Driving (High Speed)](#highway-driving-high-speed)
-- [The Braking Test](#the-braking-test)
-- [Visual example](#visual-example)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [Before You Moves](#-before-you-move)
+- [City Driving (Low Speed)](#-city-driving-low-speed)
+- [Highway Driving (High Speed)](#-highway-driving-high-speed)
+- [The Braking Test](#-the-braking-test)
+- [Visual example](#-visual-example)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
-## Key concepts explained
+## 🔑 Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -27,7 +27,7 @@ A test drive is not just about seeing if the [car](https://auto.ae/sale/car/all/
 
 ---
 
-## What this page covers
+## 🎯 What this page covers
 
 This guide details the specific maneuvers to perform:
 - **Cold Start**: Checking for smoke and rattling noises.
@@ -37,7 +37,7 @@ This guide details the specific maneuvers to perform:
 
 ---
 
-## Before You Move
+## 🛑 Before You Move
 
 Don't drive away immediately.
 1.  **Cold Start Check**: Ask the seller to touch the hood. It should be cool. Start the engine and listen for immediate rattles (chain tensioners) or ticking (lifters).
@@ -46,7 +46,7 @@ Don't drive away immediately.
 
 ---
 
-## City Driving (Low Speed)
+## 🏙️ City Driving (Low Speed)
 
 Find a road with speed bumps and traffic.
 - **Speed Bumps**: Drive over bumps with the windows down. Listen for "clunks" or squeaks. Low-speed clunking usually means worn control arm bushings or ball joints.
@@ -55,7 +55,7 @@ Find a road with speed bumps and traffic.
 
 ---
 
-## Highway Driving (High Speed)
+## 🛣️ Highway Driving (High Speed)
 
 You **must** take the car to a highway (e.g., Sheikh Zayed Road or Al Khail Road).
 - **The "Vibration Zone"**: Accelerate to **100–120 km/h**.
@@ -66,7 +66,7 @@ You **must** take the car to a highway (e.g., Sheikh Zayed Road or Al Khail Road
 
 ---
 
-## The Braking Test
+## 🛑 The Braking Test
 
 Ensure the road is clear behind you.
 - **Hands-off Braking**: On a straight road, loosely hold the wheel and brake moderately. The car should stop straight. If it pulls to the left or right, a caliper is stuck or alignment is off.
@@ -74,7 +74,7 @@ Ensure the road is clear behind you.
 
 ---
 
-## Visual example
+## 🖼️ Visual example
 
 <div align="center">
 
@@ -85,17 +85,17 @@ Ensure the road is clear behind you.
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 
-## Related pages
+## 📚 Related pages
 
 - [[Buying – Inspection Checklist|018-Inspection-Checklist]]
 - [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
 
 ---
 
-## Next step
+## ➡️ Next step
 
 The car drives perfectly. You are ready to buy. How do you pay safely?
 
@@ -103,7 +103,7 @@ The car drives perfectly. You are ready to buy. How do you pay safely?
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

@@ -5,15 +5,15 @@
 Keep your personal data safe while browsing and negotiating.
 
 ## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [Key concepts explained](#-key-concepts-explained)
+- [Step-by-step guide](#-step-by-step-guide)
+- [Visual example](#-visual-example)
+- [Important tips](#-important-tips)
+- [Common mistakes](#-common-mistakes)
+- [Useful links](#-useful-links)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
 ## What this page covers
 
@@ -51,7 +51,7 @@ Keep your personal data safe while browsing and negotiating.
 
 - **Posting Home Location**: When pinning your car, pin a nearby landmark (e.g., Mosque or Grocery), never your exact villa gate.
 
-## Useful links
+## 🔗 Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 
 ## Related pages

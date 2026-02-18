@@ -1,23 +1,23 @@
 # 🔑 Renting – Renting for Tourists
 
-## ℹ Overview
+## ℹ️ Overview
 
 Visitors to the UAE can easily rent cars on [AUTO.AE](https://auto.ae/rent/car/), provided they have the correct documents. The rules depend heavily on where your driving license was issued. If you are missing an **International Driving Permit (IDP)**, many [showrooms](https://auto.ae/showrooms/all/) on the platform can help you obtain one quickly.
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [What this page covers](#what-this-page-covers)
-- [Essential Documents](#essential-documents)
-- [The IDP (International Driving Permit)](#the-idp-international-driving-permit)
-- [Can the Showroom Help?](#can-the-showroom-help)
-- [Payment Tips for Tourists](#payment-tips-for-tourists)
-- [Visual Example](#visual-example)
-- [Related pages](#related-pages)
+- [What this page covers](#-what-this-page-covers)
+- [Essential Documents](#-essential-documents)
+- [The IDP (International Driving Permit)](#-the-idp-international-driving-permit)
+- [Can the Showroom Help?](#-can-the-showroom-help)
+- [Payment Tips for Tourists](#-payment-tips-for-tourists)
+- [Visual Example](#-visual-example)
+- [Related pages](#-related-pages)
 - [[Next section|040-Selling-intro]]
 
-## Key concepts explained
+## 🔑 Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -27,7 +27,7 @@ Visitors to the UAE can easily rent cars on [AUTO.AE](https://auto.ae/rent/car/)
 
 ---
 
-## What this page covers
+## 🎯 What this page covers
 
 This guide explains:
 - The 4 documents every tourist needs.
@@ -37,7 +37,7 @@ This guide explains:
 
 ---
 
-## Essential Documents
+## 📄 Essential Documents
 
 When you book a car, you will need to upload/present:
 1.  **Passport** (Original).
@@ -47,14 +47,14 @@ When you book a car, you will need to upload/present:
 
 ---
 
-## The IDP (International Driving Permit)
+## 🌍 The IDP (International Driving Permit)
 
 - **Exempt Countries**: If you have a license from the GCC, USA, UK, EU, Australia, Canada, etc., you *might* not need an IDP. You can drive with your home license.
 - **Required**: For most other countries (e.g., Russia, China, India), an IDP is mandatory by UAE law.
 
 ---
 
-## Can the Showroom Help?
+## 🤝 Can the Showroom Help?
 
 **Yes.** If you arrived in Dubai without an IDP, do not panic.
 - **Ask the Seller**: Many rental listings on AUTO.AE offer **"Tourist Driver License Assistance"**.
@@ -63,7 +63,7 @@ When you book a car, you will need to upload/present:
 
 ---
 
-## Payment Tips for Tourists
+## 💳 Payment Tips for Tourists
 
 As mentioned in the Deposit section:
 - **Pay Security Deposit by Credit Card**: This is the safest way to ensure you get your money back after you leave the country.
@@ -71,7 +71,7 @@ As mentioned in the Deposit section:
 
 ---
 
-## Visual Example
+## 🖼️ Visual Example
 
 <div align="center">
 
@@ -82,17 +82,17 @@ As mentioned in the Deposit section:
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Rent a Car](https://auto.ae/rent/car/)
 
-## Related pages
+## 📚 Related pages
 
 - [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
 - [[Renting – Delivery and Pick-up|030-Delivery-and-Pick-up]]
 
 ---
 
-## Next section
+## ➡️ Next section
 
 You have mastered Buying and Renting. Now, are you ready to sell?
 
@@ -100,7 +100,7 @@ You have mastered Buying and Renting. Now, are you ready to sell?
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

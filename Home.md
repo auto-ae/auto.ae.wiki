@@ -2,7 +2,7 @@
 
 The official documentation and guide for the [AUTO.AE](https://auto.ae) marketplace.
 
-## Download the App
+## 📱 Download the App
 
 Access the full power of AUTO.AE on your mobile device.
 
@@ -12,14 +12,14 @@ Access the full power of AUTO.AE on your mobile device.
 | **Google Play (Android)** | [Get it on Google Play](https://play.google.com/store/apps/details?id=ae.auto.app) |
 | **App Gallery (Huawei)** | [Explore it on AppGallery](https://appgallery.huawei.com/app/C123456789) |
 
-## Start Here
+## 🚀 Start Here
 - [[What is AUTO.AE|001-What-is-AUTO.AE]]
 - [[How AUTO.AE Works|002-How-AUTO.AE-Works]]
 - [[Common Scams|077-Common-Scams]]
 
-## Sections
+## 📂 Sections
 
-### Platform
+### 🏗️ Platform
 - [[What is AUTO.AE|001-What-is-AUTO.AE]]
 - [[How AUTO.AE Works|002-How-AUTO.AE-Works]]
 - [[AUTO.AE Marketplace Overview|003-AUTO.AE-Marketplace-Overview]]
@@ -31,7 +31,7 @@ Access the full power of AUTO.AE on your mobile device.
 - [[Notifications and Alerts|009-Notifications-and-Alerts]]
 - [[Contact and Support|010-Contact-and-Support]]
 
-### Buying Cars
+### 🛒 Buying Cars
 - [[How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
 - [[Filters Explained|012-Filters-Explained]]
 - [[Car Listing Page Overview|013-Car-Listing-Page-Overview]]
@@ -45,7 +45,7 @@ Access the full power of AUTO.AE on your mobile device.
 - [[Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
 - [[Dealer vs Private Seller|022-Dealer-vs-Private-Seller]]
 
-### Renting Cars
+### 🔑 Renting Cars
 - [[How Car Rentals Work|023-How-Car-Rentals-Work]]
 - [[Searching Rental Cars|024-Searching-Rental-Cars]]
 - [[Rental Listing Page|025-Rental-Listing-Page]]
@@ -59,7 +59,7 @@ Access the full power of AUTO.AE on your mobile device.
 - [[Accidents and Claims|033-Accidents-and-Claims]]
 - [[Renting for Tourists|034-Renting-for-Tourists]]
 
-### VIP Plates
+### 💎 VIP Plates
 - [[What Are VIP Plates|035-What-Are-VIP-Plates]]
 - [[Browsing Plates|036-Browsing-Plates]]
 - [[Plate Listing Page|037-Plate-Listing-Page]]
@@ -71,14 +71,14 @@ Access the full power of AUTO.AE on your mobile device.
 - [[Required Documents|043-Required-Documents]]
 - [[VIP Plates FAQ|044-VIP-Plates-FAQ]]
 
-### Showrooms
+### 🏢 Showrooms
 - [[Showroom Profiles|045-Showroom-Profiles]]
 - [[Finding Dealers|046-Finding-Dealers]]
 - [[Trustworthy Showrooms|047-Verified-Showrooms]]
 - [[Contacting Showrooms|048-Contacting-Showrooms]]
 - [[Dealer FAQ|049-Dealer-FAQ]]
 
-### Catalog
+### 📚 Catalog
 - [[What Is the Catalog|050-What-Is-the-Catalog]]
 - [[Brands and Models|051-Brands-and-Models]]
 - [[Generations and Trims|052-Generations-and-Trims]]
@@ -90,7 +90,7 @@ Access the full power of AUTO.AE on your mobile device.
 - [[Features Explained|058-Features-Explained]]
 - [[Catalog FAQ|059-Catalog-FAQ]]
 
-### AUTO.AE for Business
+### 💼 AUTO.AE for Business
 - [[Dealer Best Practices|060-Dealer-Best-Practices]]
 - [[Uploading Inventory|061-Uploading-Inventory]]
 - [[Managing Listings|062-Managing-Listings]]
@@ -99,7 +99,7 @@ Access the full power of AUTO.AE on your mobile device.
 - [[Dealer Packages|065-Dealer-Packages]]
 - [[Business FAQ|066-Business-FAQ]]
 
-### Listings Quality
+### ✅ Listings Quality
 - [[Photo Guidelines|067-Photo-Guidelines]]
 - [[Writing Listing Titles|068-Writing-Listing-Titles]]
 - [[Writing Descriptions|069-Writing-Descriptions]]
@@ -111,7 +111,7 @@ Access the full power of AUTO.AE on your mobile device.
 - [[Reporting Issues|075-Reporting-Issues]]
 - [[Listing Rules FAQ|076-Listing-Rules-FAQ]]
 
-### Safety & Trust
+### 🛡️ Safety & Trust
 - [[Common Scams|077-Common-Scams]]
 - [[Verifying Sellers|078-Verifying-Sellers]]
 - [[Safe Meetings|079-Safe-Meetings]]
@@ -123,7 +123,7 @@ Access the full power of AUTO.AE on your mobile device.
 - [[Buyer Safety|085-Buyer-Safety]]
 - [[Trust Checklist|086-Trust-Checklist]]
 
-### Guides & Glossary
+### 📖 Guides & Glossary
 - [[Choosing a Car in GCC Climate|087-Choosing-a-Car-in-GCC-Climate]]
 - [[City Cars Guide|088-City-Cars-Guide]]
 - [[Long Trip Cars|089-Long-Trip-Cars]]
@@ -143,7 +143,7 @@ Access the full power of AUTO.AE on your mobile device.
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Catalog](https://auto.ae/catalog/)
 

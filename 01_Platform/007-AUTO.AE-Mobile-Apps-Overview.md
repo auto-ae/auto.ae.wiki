@@ -1,6 +1,6 @@
 # 🏗️ Platform – AUTO.AE Mobile Apps Overview
 
-## ℹ Overview
+## ℹ️ Overview
 
 The AUTO.AE experience is fully available on mobile devices through our native applications. Whether you are buying, selling, renting, or researching, the mobile app offers the complete functionality of the platform in your pocket.
 
@@ -8,18 +8,18 @@ We support all major mobile ecosystems: **iOS**, **Android**, and **Huawei**.
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [What this page covers](#what-this-page-covers)
-- [Supported platforms](#supported-platforms)
-- [Download links](#download-links)
-- [Universal QR Code](#universal-qr-code)
-- [Functionality](#functionality)
-- [Visual previews](#visual-previews)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [Supported platforms](#-supported-platforms)
+- [Download links](#-download-links)
+- [Universal QR Code](#-universal-qr-code)
+- [Functionality](#-functionality)
+- [Visual previews](#-visual-previews)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
-## Key concepts explained
+## 🔑 Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -29,7 +29,7 @@ We support all major mobile ecosystems: **iOS**, **Android**, and **Huawei**.
 
 ---
 
-## What this page covers
+## 🎯 What this page covers
 
 This guide provides:
 - Direct download links for Apple App Store, Google Play, and Huawei AppGallery.
@@ -38,7 +38,7 @@ This guide provides:
 
 ---
 
-## Supported platforms
+## 📱 Supported platforms
 
 The AUTO.AE app is optimized for all devices.
 
@@ -50,7 +50,7 @@ The AUTO.AE app is optimized for all devices.
 
 ---
 
-## Download links
+## ⬇️ Download links
 
 You can download the app directly from your device's official store:
 
@@ -60,7 +60,7 @@ You can download the app directly from your device's official store:
 
 ---
 
-## Universal QR Code
+## 🔳 Universal QR Code
 
 Scan this code with your phone's camera to go directly to the download page for your device.
 
@@ -73,7 +73,7 @@ Scan this code with your phone's camera to go directly to the download page for 
 
 ---
 
-## Functionality
+## 🚀 Functionality
 
 The mobile app provides **identical functionality** to the desktop website. There are no missing features. You can:
 - specificy search filters and browse listings.
@@ -86,7 +86,7 @@ Everything you can do on the web, you can do in the app.
 
 ---
 
-## Visual previews
+## 🖼️ Visual previews
 
 <div align="center">
 
@@ -107,18 +107,18 @@ Everything you can do on the web, you can do in the app.
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Rent a Car](https://auto.ae/rent/car/)
 
-## Related pages
+## 📚 Related pages
 
 - [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
 - [[Platform – Languages and Localization|005-Languages-and-Localization]]
 
 ---
 
-## Next step
+## ➡️ Next step
 
 Compare the website and mobile app experience in more detail.
 
@@ -126,7 +126,7 @@ Compare the website and mobile app experience in more detail.
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

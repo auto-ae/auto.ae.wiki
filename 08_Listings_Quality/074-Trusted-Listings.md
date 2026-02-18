@@ -5,15 +5,15 @@
 Trust is earned through good service. Buyers rely on your ratings and reviews to decide if you are safe to deal with.
 
 ## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [Key concepts explained](#-key-concepts-explained)
+- [Step-by-step guide](#-step-by-step-guide)
+- [Visual example](#-visual-example)
+- [Important tips](#-important-tips)
+- [Common mistakes](#-common-mistakes)
+- [Useful links](#-useful-links)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
 ## What this page covers
 
@@ -50,7 +50,7 @@ Trust is earned through good service. Buyers rely on your ratings and reviews to
 
 - **Misleading Info**: Confirmed reports of fraud or dishonesty can result in account action.
 
-## Useful links
+## 🔗 Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [My Ads](https://auto.ae/sale/my/)
 

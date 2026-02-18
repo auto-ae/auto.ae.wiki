@@ -5,13 +5,13 @@
 Safety and Space. The top priorities for your loved ones.
 
 ## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [Key concepts explained](#-key-concepts-explained)
+- [Step-by-step guide](#-step-by-step-guide)
+- [Visual example](#-visual-example)
+- [Important tips](#-important-tips)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
 ## What this page covers
 
@@ -49,7 +49,7 @@ Safety and Space. The top priorities for your loved ones.
 
 - **Ignoring Airbags**: Ensure the car has Curtain Airbags that protect the rear passengers, not just the front.
 
-## Useful links
+## 🔗 Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Catalog](https://auto.ae/catalog/)
 

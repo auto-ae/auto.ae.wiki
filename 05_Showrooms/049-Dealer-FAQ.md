@@ -1,21 +1,21 @@
 # 🏢 Showrooms – Dealer FAQ
 
-## ℹ Overview
+## ℹ️ Overview
 
 Common questions buyers have about showrooms and dealers on [AUTO.AE](https://auto.ae/showrooms/all/). If you're looking for answers about how dealerships work on the platform, this page covers the essentials.
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [Questions about Showrooms](#questions-about-showrooms)
-- [Visual example](#visual-example)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [Questions about Showrooms](#-questions-about-showrooms)
+- [Visual example](#-visual-example)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
 ---
 
-## Questions about Showrooms
+## ❓ Questions about Showrooms
 
 ### Q: How do I know if a showroom is trustworthy?
 Check the showroom's **reviews** and overall rating on their profile page. High-quality service, accurate listings, and positive buyer feedback are the best indicators of a reliable dealer. You can also visit the showroom in person — all legitimate dealers have a physical location listed on their profile.
@@ -43,7 +43,7 @@ Use the [Showrooms](https://auto.ae/showrooms/all/) page. You can browse all reg
 
 ---
 
-## Visual example
+## 🖼️ Visual example
 
 <div align="center">
 
@@ -55,13 +55,13 @@ Use the [Showrooms](https://auto.ae/showrooms/all/) page. You can browse all reg
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Showrooms](https://auto.ae/showrooms/all/)
 
 ---
 
-## Related pages
+## 📚 Related pages
 
 - [[Showrooms – Showroom Profiles|045-Showroom-Profiles]]
 - [[Showrooms – Finding Dealers|046-Finding-Dealers]]
@@ -70,7 +70,7 @@ Use the [Showrooms](https://auto.ae/showrooms/all/) page. You can browse all reg
 
 ---
 
-## Next step
+## ➡️ Next step
 
 Explore the Catalog to research car models, specs, and prices.
 
@@ -78,7 +78,7 @@ Explore the Catalog to research car models, specs, and prices.
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

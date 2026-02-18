@@ -7,12 +7,12 @@ Filling mandatory fields ensures your car appears in search results.
 Filling optional fields increases buyer trust and makes your listing stand out.
 
 ## Table of contents
-- [Mandatory Fields](#mandatory-fields)
-- [Optional Fields](#optional-fields)
-- [Why it matters](#why-it-matters)
-- [Visual example](#visual-example)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [Mandatory Fields](#-mandatory-fields)
+- [Optional Fields](#-optional-fields)
+- [Why it matters](#-why-it-matters)
+- [Visual example](#-visual-example)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
 ## Mandatory Fields
 **Why?** These define the filters. If you miss these, buyers cannot find your car.
@@ -47,7 +47,7 @@ Filling optional fields increases buyer trust and makes your listing stand out.
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [My Ads](https://auto.ae/sale/my/)
 

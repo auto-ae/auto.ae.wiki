@@ -1,22 +1,22 @@
 # 💎 VIP Plates – Contacting Plate Sellers
 
-## ℹ Overview
+## ℹ️ Overview
 
 Connecting with a plate seller is direct. Unlike car dealers who might have receptionists, plate sellers are often private investors.
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [Contact Methods](#contact-methods)
-- [Safety & Privacy](#safety--privacy)
-- [Visual example](#visual-example)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [Contact Methods](#-contact-methods)
+- [Safety & Privacy](#-safety--privacy)
+- [Visual example](#-visual-example)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
 ---
 
-## Contact Methods
+## 📞 Contact Methods
 
 1.  **WhatsApp**: The most common method. Sellers prefer async communication.
 2.  **Call**: Direct line to the seller.
@@ -24,7 +24,7 @@ Connecting with a plate seller is direct. Unlike car dealers who might have rece
 
 ---
 
-## Safety & Privacy
+## 🛡️ Safety & Privacy
 
 *   **No Call Masking**: [AUTO.AE](https://auto.ae/sale/vrp/) does **not** hide your number. When you call, the seller sees your real caller ID.
 *   **Caller ID**: Be professional. Plate sellers are high-net-worth individuals.
@@ -32,7 +32,7 @@ Connecting with a plate seller is direct. Unlike car dealers who might have rece
 
 ---
 
-## Visual example
+## 🖼️ Visual example
 
 <div align="center">
 
@@ -44,19 +44,19 @@ Connecting with a plate seller is direct. Unlike car dealers who might have rece
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Buy a License Plate](https://auto.ae/sale/vrp/)
 
 ---
 
-## Related pages
+## 📚 Related pages
 
 - [[VIP Plates – Plate Transfer Basics|040-Plate-Transfer-Basics]]
 - [[VIP Plates – Negotiating Plate Prices|038-Negotiating-Plate-Prices]]
 
 ---
 
-## Next step
+## ➡️ Next step
 
 You agreed on a price. Now, how do you transfer ownership?
 
@@ -64,7 +64,7 @@ You agreed on a price. Now, how do you transfer ownership?
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

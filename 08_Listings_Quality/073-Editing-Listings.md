@@ -5,14 +5,14 @@
 Need to lower the price or add a new photo? Here's what you can and cannot change after your listing is approved.
 
 ## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Promoting your listing](#promoting-your-listing)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [Key concepts explained](#-key-concepts-explained)
+- [Step-by-step guide](#-step-by-step-guide)
+- [Promoting your listing](#-promoting-your-listing)
+- [Visual example](#-visual-example)
+- [Important tips](#-important-tips)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
 ## What this page covers
 
@@ -32,13 +32,13 @@ Need to lower the price or add a new photo? Here's what you can and cannot chang
 2. **Edit**: Select the pencil icon on the listing card.
 3. **Make changes**: See the rules below for what is allowed.
 
-### Price — no re-moderation
+### ✅ Price — no re-moderation
 You can change the price at any time. The update goes live instantly without re-moderation.
 
-### Photos, description, color — re-moderation required
+### ⚠️ Photos, description, color — re-moderation required
 If you update photos, the description, or the color, the listing will be sent for **re-moderation** before going live again.
 
-### Core specs — cannot be changed
+### ❌ Core specs — cannot be changed
 After approval, you **cannot change** the make, model, drivetrain, and other fundamental specifications. If these are wrong, you must delete the listing and create a new one.
 
 ## Promoting your listing
@@ -81,7 +81,7 @@ Select up to [**3 stickers**](https://auto.ae/sale/my/) to highlight key selling
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [My Ads](https://auto.ae/sale/my/)
 
 ## Related pages

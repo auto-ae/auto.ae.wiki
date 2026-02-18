@@ -1,23 +1,23 @@
 # 🛒 Buying – Deposits and Payments
 
-## ℹ Overview
+## ℹ️ Overview
 
 Financial security is the most critical part of the car buying process. In the UAE market, huge sums turn into "scams" when buyers transfer money too early or use insecure methods. The golden rule of car buying in Dubai is simple: **No money changes hands until the car is at the RTA.**
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [What this page covers](#what-this-page-covers)
-- [The Truth About Deposits](#the-truth-about-deposits)
-- [Safe Payment Methods](#safe-payment-methods)
-- [The Manager's Cheque](#the-managers-cheque)
-- [The RTA Handover Protocol](#the-rta-handover-protocol)
-- [Visual example](#visual-example)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [The Truth About Deposits](#-the-truth-about-deposits)
+- [Safe Payment Methods](#-safe-payment-methods)
+- [The Manager's Cheque](#-the-managers-cheque)
+- [The RTA Handover Protocol](#-the-rta-handover-protocol)
+- [Visual example](#-visual-example)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
-## Key concepts explained
+## 🔑 Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -27,7 +27,7 @@ Financial security is the most critical part of the car buying process. In the U
 
 ---
 
-## What this page covers
+## 🎯 What this page covers
 
 This guide explains:
 - Why you should avoid "booking deposits".
@@ -37,7 +37,7 @@ This guide explains:
 
 ---
 
-## The Truth About Deposits
+## 🚫 The Truth About Deposits
 
 A common scam involves a "seller" asking for a 1,000 AED deposit to "hold the car" because "many people are calling."
 - **Rule**: Never transfer money to confirm a viewing.
@@ -46,7 +46,7 @@ A common scam involves a "seller" asking for a 1,000 AED deposit to "hold the ca
 
 ---
 
-## Safe Payment Methods
+## 💳 Safe Payment Methods
 
 ### 1. Cash (AED)
 - **Pros**: Instant, universally accepted, great for negotiation.
@@ -66,7 +66,7 @@ This is the standard for high-value transactions in the UAE.
 
 ---
 
-## The RTA Handover Protocol
+## 🤝 The RTA Handover Protocol
 
 Do not pay in the parking lot. Do not pay at the inspection bay. Follow this sequence:
 
@@ -81,17 +81,17 @@ Do not pay in the parking lot. Do not pay at the inspection bay. Follow this seq
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 
-## Related pages
+## 📚 Related pages
 
 - [[Buying – Inspection Checklist|018-Inspection-Checklist]]
 - [[Buying – Common Buyer Mistakes|021-Common-Buyer-Mistakes]]
 
 ---
 
-## Next step
+## ➡️ Next step
 
 You are almost ready. Before you go, review the most frequent errors buyers make to ensure you haven't missed anything.
 
@@ -99,7 +99,7 @@ You are almost ready. Before you go, review the most frequent errors buyers make
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

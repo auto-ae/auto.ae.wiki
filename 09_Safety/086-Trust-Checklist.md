@@ -5,15 +5,15 @@
 Before you hand over any money, run through this final checklist.
 
 ## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [Key concepts explained](#-key-concepts-explained)
+- [Step-by-step guide](#-step-by-step-guide)
+- [Visual example](#-visual-example)
+- [Important tips](#-important-tips)
+- [Common mistakes](#-common-mistakes)
+- [Useful links](#-useful-links)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
 ## What this page covers
 
@@ -52,7 +52,7 @@ Before you hand over any money, run through this final checklist.
 
 - **Falling in Love**: Don't fall in love with the car until you own it. Stay objective.
 
-## Useful links
+## 🔗 Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Showrooms](https://auto.ae/showrooms/all/)
 

@@ -5,11 +5,11 @@
 Industry terms used by showrooms.
 
 ## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Visual example](#visual-example)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [Key concepts explained](#-key-concepts-explained)
+- [Visual example](#-visual-example)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
 ## Glossary
 
@@ -32,7 +32,7 @@ Industry terms used by showrooms.
 
 </div>
 
-## Useful links
+## 🔗 Useful links
 - [Showrooms](https://auto.ae/showrooms/all/)
 - [My Ads](https://auto.ae/sale/my/)
 

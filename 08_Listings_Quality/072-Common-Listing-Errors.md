@@ -6,10 +6,10 @@ The most common mistakes are **Technical Inaccuracies**.
 Do not guess specs. If you are unsure, check your registration card (Mulkiya) or VIN.
 
 ## Table of contents
-- [Critical Errors](#critical-errors-dont-do-this)
-- [Non-Technical Errors](#non-technical-errors)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [Critical Errors](#-critical-errors-dont-do-this)
+- [Non-Technical Errors](#-non-technical-errors)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
 ## Critical Errors (Don't do this)
 
@@ -35,7 +35,7 @@ Do not guess specs. If you are unsure, check your registration card (Mulkiya) or
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [My Ads](https://auto.ae/sale/my/)
 

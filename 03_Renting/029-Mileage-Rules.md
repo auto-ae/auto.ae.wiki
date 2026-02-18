@@ -1,21 +1,21 @@
 # 🔑 Renting – Mileage Rules
 
-## ℹ Overview
+## ℹ️ Overview
 
 Unlike Price or Deposit, the **Mileage Limit** (how many kilometers you can drive per day) is not a standard field displayed on every listing. While most [rentals](https://auto.ae/rent/car/) in the UAE do have limits in the final contract, sellers rarely explicitly list them on the app unless they put it in the **Description**.
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [What this page covers](#what-this-page-covers)
-- [Where to Find Mileage Limits](#where-to-find-mileage-limits)
-- [If No Limit is Listed](#if-no-limit-is-listed)
-- [Visual Example](#visual-example)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [Where to Find Mileage Limits](#-where-to-find-mileage-limits)
+- [If No Limit is Listed](#-if-no-limit-is-listed)
+- [Visual Example](#-visual-example)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
-## Key concepts explained
+## 🔑 Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -25,7 +25,7 @@ Unlike Price or Deposit, the **Mileage Limit** (how many kilometers you can driv
 
 ---
 
-## What this page covers
+## 🎯 What this page covers
 
 This guide explains:
 - Why you won't find a "Mileage" filter.
@@ -34,7 +34,7 @@ This guide explains:
 
 ---
 
-## Where to Find Mileage Limits
+## 🔍 Where to Find Mileage Limits
 
 Since there is no dedicated "Mileage" box in the interface, you must look at the **Description** text provided by the seller.
 
@@ -43,7 +43,7 @@ Since there is no dedicated "Mileage" box in the interface, you must look at the
 
 ---
 
-## If No Limit is Listed
+## 🤷 If No Limit is Listed
 
 If the description is empty or doesn't mention kilometers:
 1.  **Don't assume it's unlimited.**
@@ -52,7 +52,7 @@ If the description is empty or doesn't mention kilometers:
 
 ---
 
-## Visual Example
+## 🖼️ Visual Example
 
 <div align="center">
 
@@ -63,17 +63,17 @@ If the description is empty or doesn't mention kilometers:
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Rent a Car](https://auto.ae/rent/car/)
 
-## Related pages
+## 📚 Related pages
 
 - [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
 - [[Renting – Delivery and Pick-up|030-Delivery-and-Pick-up]]
 
 ---
 
-## Next step
+## ➡️ Next step
 
 Once you know how far you can drive, let's figure out how to get the car.
 
@@ -81,7 +81,7 @@ Once you know how far you can drive, let's figure out how to get the car.
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

@@ -5,15 +5,15 @@
 Help us keep the community clean. If you see a scam, a fake ad, or offensive content, report it.
 
 ## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [Key concepts explained](#-key-concepts-explained)
+- [Step-by-step guide](#-step-by-step-guide)
+- [Visual example](#-visual-example)
+- [Important tips](#-important-tips)
+- [Common mistakes](#-common-mistakes)
+- [Useful links](#-useful-links)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
 ## What this page covers
 
@@ -51,7 +51,7 @@ Help us keep the community clean. If you see a scam, a fake ad, or offensive con
 
 - **Reporting Sold cars as Fraud**: If a car is sold but still up, report it as "Sold/Unavailable", not "Scam".
 
-## Useful links
+## 🔗 Useful links
 - [My Ads](https://auto.ae/sale/my/)
 
 ## Related pages

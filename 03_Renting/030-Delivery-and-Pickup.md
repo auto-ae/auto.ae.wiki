@@ -1,22 +1,22 @@
 # 🔑 Renting Delivery and Pick-up
 
-## ℹ Overview
+## ℹ️ Overview
 
 Once you have booked the car, you need to get the keys. Sellers on [AUTO.AE](https://auto.ae/rent/car/) typically offer two options: you can visit their showroom to pick up the car yourself, or—if the seller offers it—have the car delivered to your location.
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [What this page covers](#what-this-page-covers)
-- [Option 1: Self Pick-up](#option-1-self-pick-up)
-- [Option 2: Delivery Services](#option-2-delivery-services)
-- [Airport Delivery](#airport-delivery)
-- [Visual Example](#visual-example)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [Option 1: Self Pick-up](#-option-1-self-pick-up)
+- [Option 2: Delivery Services](#-option-2-delivery-services)
+- [Airport Delivery](#-airport-delivery)
+- [Visual Example](#-visual-example)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
-## Key concepts explained
+## 🔑 Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -26,7 +26,7 @@ Once you have booked the car, you need to get the keys. Sellers on [AUTO.AE](htt
 
 ---
 
-## What this page covers
+## 🎯 What this page covers
 
 This guide explains:
 - How to check if delivery is available.
@@ -35,7 +35,7 @@ This guide explains:
 
 ---
 
-## Option 1: Self Pick-up
+## 🚶 Option 1: Self Pick-up
 
 Every listing shows the **Showroom Location** on the map.
 - **Process**: You go to the showroom, sign the papers, and drive away.
@@ -44,7 +44,7 @@ Every listing shows the **Showroom Location** on the map.
 
 ---
 
-## Option 2: Delivery Services
+## 🚚 Option 2: Delivery Services
 
 If the seller has enabled it, you will see a **"Delivery to You"** badge in the listing.
 
@@ -56,7 +56,7 @@ If the seller has enabled it, you will see a **"Delivery to You"** badge in the 
 
 ---
 
-## Airport Delivery
+## ✈️ Airport Delivery
 
 Great for tourists landing in Dubai or Abu Dhabi.
 - **"Airport Delivery" badge**: Means the seller can bring the car to the terminal.
@@ -64,7 +64,7 @@ Great for tourists landing in Dubai or Abu Dhabi.
 
 ---
 
-## Visual Example
+## 🖼️ Visual Example
 
 <div align="center">
 
@@ -75,17 +75,17 @@ Great for tourists landing in Dubai or Abu Dhabi.
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Rent a Car](https://auto.ae/rent/car/)
 
-## Related pages
+## 📚 Related pages
 
 - [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
 - [[Renting – Rental Agreement Basics|031-Rental-Agreement-Basics]]
 
 ---
 
-## Next step
+## ➡️ Next step
 
 You have the car. Before you drive off, you must sign a contract. What should be in it?
 
@@ -93,7 +93,7 @@ You have the car. Before you drive off, you must sign a contract. What should be
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

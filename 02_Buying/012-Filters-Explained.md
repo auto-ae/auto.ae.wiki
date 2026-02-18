@@ -1,24 +1,24 @@
 # 🛒 Buying – Filters Explained
 
-## ℹ Overview
+## ℹ️ Overview
 
 To find the perfect car among thousands of listings, AUTO.AE offers a comprehensive set of [filters](https://auto.ae/sale/car/all/). You can click the **Filters** button to expand the full panel. This page explains every available option.
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [What this page covers](#what-this-page-covers)
-- [Essential Filters](#essential-filters)
-- [Technical Specifications](#technical-specifications)
-- [Condition and History](#condition-and-history)
-- [Seller and Status](#seller-and-status)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [Essential Filters](#-essential-filters)
+- [Technical Specifications](#-technical-specifications)
+- [Condition and History](#-condition-and-history)
+- [Seller and Status](#-seller-and-status)
+- [Visual example](#-visual-example)
+- [Important tips](#-important-tips)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
-## Key concepts explained
+## 🔑 Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -28,7 +28,7 @@ To find the perfect car among thousands of listings, AUTO.AE offers a comprehens
 
 ---
 
-## What this page covers
+## 🎯 What this page covers
 
 This guide details the functionality of every filter in the search panel:
 - **Identity**: Make, Model, Generation.
@@ -37,7 +37,7 @@ This guide details the functionality of every filter in the search panel:
 
 ---
 
-## Essential Filters
+## 🏎️ Essential Filters
 
 These are the most commonly used filters to narrow down your search quickly.
 
@@ -58,7 +58,7 @@ These are the most commonly used filters to narrow down your search quickly.
 
 ---
 
-## Technical Specifications
+## ⚙️ Technical Specifications
 
 For buyers who care about performance and physical attributes.
 
@@ -77,7 +77,7 @@ For buyers who care about performance and physical attributes.
 
 ---
 
-## Condition and History
+## 📉 Condition and History
 
 Filters that help determine the car's state and usage.
 
@@ -88,7 +88,7 @@ Filters that help determine the car's state and usage.
 
 ---
 
-## Seller and Status
+## 👤 Seller and Status
 
 - **All / Showroom / Private person**: Choose who you want to buy from.
     - **Showroom**: Professional dealers.
@@ -98,7 +98,7 @@ Filters that help determine the car's state and usage.
 
 ---
 
-## Visual example
+## 🖼️ Visual example
 
 <div align="center">
 
@@ -109,7 +109,7 @@ Filters that help determine the car's state and usage.
 
 ---
 
-## Important tips
+## ⚠️ Important tips
 
 - **Regional Specs**: If you live in the UAE, staying with **GCC Specs** is the safest choice for resale value and cooling performance.
 - **Export Only**: Be careful. If you see a cheap car, check if "Export only" is tagged. You cannot drive these on UAE roads.
@@ -117,10 +117,10 @@ Filters that help determine the car's state and usage.
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 
-## Related pages
+## 📚 Related pages
 
 - [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
 - [[Buying – Car Listing Page Overview|013-Car-Listing-Page-Overview]]
@@ -128,7 +128,7 @@ Filters that help determine the car's state and usage.
 
 ---
 
-## Next step
+## ➡️ Next step
 
 Once you have filtered the list and clicked on a car, learn what information is presented on the detailed listing page.
 
@@ -136,7 +136,7 @@ Once you have filtered the list and clicked on a car, learn what information is 
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

@@ -1,22 +1,22 @@
 # 📖 Catalog – Fuel Types
 
-## ℹ Overview
+## ℹ️ Overview
 
 The energy source of your car affects your wallet and your range. The Catalog tracks consumption and tank size for every model.
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [Fuel Options](#fuel-options)
-- [Understanding Consumption](#understanding-consumption)
-- [Visual example](#visual-example)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [Fuel Options](#-fuel-options)
+- [Understanding Consumption](#-understanding-consumption)
+- [Visual example](#-visual-example)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
 ---
 
-## Fuel Options
+## ⛽ Fuel Options
 
 *   **Petrol (Gasoline)**: The most common fuel type in the UAE.
 *   **Hybrid (HEV)**: Uses a small battery to save fuel in traffic (e.g., Camry Hybrid). No plug needed.
@@ -25,7 +25,7 @@ The energy source of your car affects your wallet and your range. The Catalog tr
 
 ---
 
-## Understanding Consumption
+## 📉 Understanding Consumption
 
 In the **Specifications** tab, look for these tags:
 
@@ -42,7 +42,7 @@ In the **Specifications** tab, look for these tags:
 
 ---
 
-## Visual example
+## 🖼️ Visual example
 
 <div align="center">
 
@@ -54,19 +54,19 @@ In the **Specifications** tab, look for these tags:
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Catalog](https://auto.ae/catalog/)
 
 ---
 
-## Related pages
+## 📚 Related pages
 
 - [[Catalog – Drivetrain Types|057-Drivetrain-Types]]
 - [[Catalog – Features Explained|058-Features-Explained]]
 
 ---
 
-## Next step
+## ➡️ Next step
 
 How does the power get to the wheels?
 
@@ -74,7 +74,7 @@ How does the power get to the wheels?
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

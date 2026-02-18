@@ -1,23 +1,23 @@
 # 🛒 Buying – How to Search Cars for Sale
 
-## ℹ Overview
+## ℹ️ Overview
 
 Searching on AUTO.AE is designed to be universal and accessible from anywhere. The search bar is present on every page, allowing you to find cars or showrooms instantly. For more specific needs, the platform offers a powerful filter system and quick-access categories.
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [What this page covers](#what-this-page-covers)
-- [Universal Search](#universal-search)
-- [Quick Filters](#quick-filters)
-- [Advanced Search](#advanced-search)
-- [Search Results](#search-results)
-- [Visual examples](#visual-examples)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [Universal Search](#-universal-search)
+- [Quick Filters](#-quick-filters)
+- [Advanced Search](#-advanced-search)
+- [Search Results](#-search-results)
+- [Visual examples](#-visual-examples)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
-## Key concepts explained
+## 🔑 Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -27,7 +27,7 @@ Searching on AUTO.AE is designed to be universal and accessible from anywhere. T
 
 ---
 
-## What this page covers
+## 🎯 What this page covers
 
 This guide provides a high-level overview of the search tools:
 - Using the universal search bar.
@@ -37,7 +37,7 @@ This guide provides a high-level overview of the search tools:
 
 ---
 
-## Universal Search
+## 🔍 Universal Search
 
 No matter where you are on the site (Home, Catalog, Blog, or Rent), the [search bar](https://auto.ae/sale/car/all/) is always available at the top of the page. You can type anything into it:
 - A car model (e.g., "Land Cruiser")
@@ -47,7 +47,7 @@ It serves as the fastest way to jump to what you need.
 
 ---
 
-## Quick Filters
+## ⚡ Quick Filters
 
 On the homepage or main search section, you can quickly narrow down the market without setting complex parameters.
 
@@ -59,7 +59,7 @@ Below the brand list, you will find "Price Chips" that act as quick budget filte
 
 ---
 
-## Advanced Search
+## 🎛️ Advanced Search
 
 For a precise search, the detailed filter panel allows you to specify exact criteria. You can combine multiple parameters to find your specific dream car.
 
@@ -74,7 +74,7 @@ _(A detailed breakdown of every filter option is covered in the next page, [[012
 
 ---
 
-## Search Results
+## 📋 Search Results
 
 Once you apply your [filters](https://auto.ae/sale/car/all/), the results are displayed as a list of "Listing Cards."
 
@@ -92,7 +92,7 @@ Clicking anywhere on the card opens the full **Listing Page** with all photos an
 
 ---
 
-## Visual examples
+## 🖼️ Visual examples
 
 <div align="center">
 
@@ -122,11 +122,11 @@ Clicking anywhere on the card opens the full **Listing Page** with all photos an
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Catalog](https://auto.ae/catalog/)
 
-## Related pages
+## 📚 Related pages
 
 - [[Buying – Filters Explained|012-Filters-Explained]]
 - [[Buying – Car Listing Page Overview|013-Car-Listing-Page-Overview]]
@@ -134,7 +134,7 @@ Clicking anywhere on the card opens the full **Listing Page** with all photos an
 
 ---
 
-## Next step
+## ➡️ Next step
 
 Learn exactly what each filter option does and how to use them effectively.
 
@@ -142,7 +142,7 @@ Learn exactly what each filter option does and how to use them effectively.
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

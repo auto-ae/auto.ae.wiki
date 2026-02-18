@@ -1,23 +1,23 @@
 # 💎 VIP Plates – Plate Listing Page
 
-## ℹ Overview
+## ℹ️ Overview
 
 A [Plate Listing](https://auto.ae/sale/vrp/) is simple. It shows the number, the code, and the price. There are no "interior photos" or "mileage" checks.
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [The Generated Image](#the-generated-image)
-- [Key Information](#key-information)
-- [Contact Buttons Logic](#contact-buttons-logic)
-- [Visual example](#visual-example)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [The Generated Image](#-the-generated-image)
+- [Key Information](#-key-information)
+- [Contact Buttons Logic](#-contact-buttons-logic)
+- [Visual example](#-visual-example)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
 ---
 
-## The Generated Image
+## 🖼️ The Generated Image
 
 **Important**: Sellers do **NOT** upload photos of plates.
 *   The system **automatically generates** a digital preview of the plate based on the Emirate and Number entered.
@@ -25,7 +25,7 @@ A [Plate Listing](https://auto.ae/sale/vrp/) is simple. It shows the number, the
 
 ---
 
-## Key Information
+## 🔑 Key Information
 
 1.  **Emirate & Code**: e.g., "Dubai Code A".
 2.  **The Number**: e.g., "88888".
@@ -34,7 +34,7 @@ A [Plate Listing](https://auto.ae/sale/vrp/) is simple. It shows the number, the
 
 ---
 
-## Contact Buttons Logic
+## 📞 Contact Buttons Logic
 
 You will see "Call" or "WhatsApp" buttons.
 *   **On the Listing Page**: Always visible.
@@ -42,7 +42,7 @@ You will see "Call" or "WhatsApp" buttons.
 
 ---
 
-## Visual example
+## 🖼️ Visual example
 
 <div align="center">
 
@@ -54,19 +54,19 @@ You will see "Call" or "WhatsApp" buttons.
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Buy a License Plate](https://auto.ae/sale/vrp/)
 
 ---
 
-## Related pages
+## 📚 Related pages
 
 - [[VIP Plates – Contacting Plate Sellers|039-Contacting-Plate-Sellers]]
 - [[VIP Plates – Browsing Plates|036-Browsing-Plates]]
 
 ---
 
-## Next step
+## ➡️ Next step
 
 Ready to make an offer?
 
@@ -74,7 +74,7 @@ Ready to make an offer?
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

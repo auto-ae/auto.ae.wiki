@@ -1,24 +1,24 @@
 # 💼 AUTO.AE for Business – Dealer Best Practices
 
-## ℹ Overview
+## ℹ️ Overview
 
 To be successful on [AUTO.AE](https://auto.ae/sale/my/), dealers should follow standards for listing quality. **Moderation is strict**: listings that violate these rules will be rejected immediately.
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [Photos](#photos)
-- [Description & Contact](#description--contact)
-- [Managing Activity](#managing-activity)
-- [Common Rejection Reasons](#common-rejection-reasons)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [Photos](#-photos)
+- [Description & Contact](#-description--contact)
+- [Managing Activity](#-managing-activity)
+- [Common Rejection Reasons](#-common-rejection-reasons)
+- [Useful links](#-useful-links)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
 ---
 
-## Photos
+## 📷 Photos
 
 You can upload up to 40 photos. Buyers expect to see the full condition of the car.
 
@@ -34,7 +34,7 @@ You can upload up to 40 photos. Buyers expect to see the full condition of the c
 
 ---
 
-## Description & Contact
+## ✍️ Description & Contact
 
 The description is for the **Car Details** only.
 
@@ -42,7 +42,7 @@ The description is for the **Car Details** only.
 *   **Car Details**: Specs, Condition, Warranty status.
 *   **Languages**: Mention if you speak English, Arabic, or Russian.
 
-### What NOT to write (Rejected)
+### ⛔ What NOT to write (Rejected)
 *   **No Phone Numbers**: Do NOT write your number in the text.
 *   **No Websites**: Do NOT write URLs.
 *   **No Prices**: Do NOT write the price in the description.
@@ -52,7 +52,7 @@ The description is for the **Car Details** only.
 
 ---
 
-## Managing Activity
+## 🔄 Managing Activity
 
 Keep your inventory fresh.
 *   **Refresh**: Use the "Refresh" button to bump ads to the top.
@@ -61,7 +61,7 @@ Keep your inventory fresh.
 
 ---
 
-## Common Rejection Reasons
+## ⚠️ Common Rejection Reasons
 
 If your listing is not approved, check these common errors:
 
@@ -74,20 +74,20 @@ If your listing is not approved, check these common errors:
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Showrooms](https://auto.ae/showrooms/all/)
 - [My Ads](https://auto.ae/sale/my/)
 
 ---
 
-## Related pages
+## 📚 Related pages
 
 - [[Showrooms – Uploading Inventory|061-Uploading-Inventory]]
 - [[Showrooms – Managing Listings|062-Managing-Listings]]
 
 ---
 
-## Next step
+## ➡️ Next step
 
 Ready to upload?
 
@@ -95,7 +95,7 @@ Ready to upload?
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

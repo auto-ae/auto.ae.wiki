@@ -1,25 +1,25 @@
 # 🏗️ Platform – Contact and Support
 
-## ℹ Overview
+## ℹ️ Overview
 
 If you have a question, issue, or need assistance with the AUTO.AE platform, this page explains how to get help.
 
 ---
 
-## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [How to get help](#how-to-get-help)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+## 📑 Table of contents
+- [What this page covers](#-what-this-page-covers)
+- [Key concepts explained](#-key-concepts-explained)
+- [How to get help](#-how-to-get-help)
+- [Visual example](#-visual-example)
+- [Important tips](#-important-tips)
+- [Common mistakes](#-common-mistakes)
+- [Useful links](#-useful-links)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
 ---
 
-## Key concepts explained
+## 🔑 Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -28,14 +28,14 @@ If you have a question, issue, or need assistance with the AUTO.AE platform, thi
 
 ---
 
-## What this page covers
+## 🎯 What this page covers
 
 - The official support channel for AUTO.AE.
 - How to write an effective support request.
 
 ---
 
-## How to get help
+## 📝 How to get help
 
 ### Step 1: Search this Wiki first
 
@@ -55,7 +55,7 @@ This is the only official support contact. Include the following in your message
 
 ---
 
-## Visual example
+## 🖼️ Visual example
 
 <div align="center">
 
@@ -67,7 +67,7 @@ This is the only official support contact. Include the following in your message
 
 ---
 
-## Important tips
+## ⚠️ Important tips
 
 - **Always attach screenshots**: A picture of the error or the listing in question helps us resolve your issue faster.
 - **Check spam folder**: Our reply might end up in your spam or promotions folder. Add `help@auto.ae` to your contacts.
@@ -75,14 +75,14 @@ This is the only official support contact. Include the following in your message
 
 ---
 
-## Common mistakes
+## ❌ Common mistakes
 
 - **Not searching the Wiki first**: Most questions about [filters](https://auto.ae/sale/car/all/), [catalog](https://auto.ae/catalog/), or [listing rules](https://auto.ae/sale/my/) are already documented here.
 - **Sending vague emails**: "It doesn't work" without context is hard to investigate. Always describe what you were doing, what happened, and what you expected.
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Rent a Car](https://auto.ae/rent/car/)
 - [Buy a License Plate](https://auto.ae/sale/vrp/)
@@ -94,14 +94,14 @@ This is the only official support contact. Include the following in your message
 
 ---
 
-## Related pages
+## 📚 Related pages
 
 - [[Guides – General FAQ|095-General-FAQ]]
 - [[Safety – Reporting Fraud|083-Reporting-Fraud]]
 
 ---
 
-## Next step
+## ➡️ Next step
 
 Ready to start browsing? Learn how to search for cars on the platform.
 
@@ -109,6 +109,6 @@ Ready to start browsing? Learn how to search for cars on the platform.
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026

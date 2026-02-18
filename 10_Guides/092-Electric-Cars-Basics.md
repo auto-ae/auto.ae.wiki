@@ -5,13 +5,13 @@
 EVs are taking over. With DEWA chargers everywhere, owning one is easier than ever.
 
 ## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [Key concepts explained](#-key-concepts-explained)
+- [Step-by-step guide](#-step-by-step-guide)
+- [Visual example](#-visual-example)
+- [Important tips](#-important-tips)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
 ## What this page covers
 
@@ -49,7 +49,7 @@ EVs are taking over. With DEWA chargers everywhere, owning one is easier than ev
 
 - **Buying Gray Market**: Some Chinese EVs imported unofficially cannot be charged at public stations because they have the wrong plug type (GB/T vs Type 2/CCS2).
 
-## Useful links
+## 🔗 Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Catalog](https://auto.ae/catalog/)
 

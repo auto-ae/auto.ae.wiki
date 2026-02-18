@@ -1,6 +1,6 @@
 # 👑 VIP – Selling Your Own Plate
 
-## ℹ Overview
+## ℹ️ Overview
 
  [AUTO.AE](https://auto.ae/sale/vrp/) is the leading marketplace for selling your VIP plate directly to buyers without paying commission to auction houses.
 
@@ -8,21 +8,21 @@ The process is simple: You list the plate, chat with buyers, and meet them at th
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [What this page covers](#what-this-page-covers)
-- [How to Post an Ad](#how-to-post-an-ad)
-- [Pricing Strategy](#pricing-strategy)
-- [Visual Guide](#visual-guide)
-- [Step-by-step Guide](#step-by-step-guide)
-- [Common Mistakes](#common-mistakes)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [How to Post an Ad](#-how-to-post-an-ad)
+- [Pricing Strategy](#-pricing-strategy)
+- [Visual Guide](#-visual-guide)
+- [Step-by-step Guide](#-step-by-step-guide)
+- [Common Mistakes](#-common-mistakes)
+- [Useful links](#-useful-links)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
 ---
 
-## What this page covers
+## 🎯 What this page covers
 
 - **The Menu**: Finding the hidden "Licence Plates" option.
 - **The Form**: Key details like Code and Number.
@@ -30,7 +30,7 @@ The process is simple: You list the plate, chat with buyers, and meet them at th
 
 ---
 
-## How to Post an Ad
+## 📝 How to Post an Ad
 
 To sell a plate, you do not use the standard "Sell my car" flow. You must select the specific category.
 
@@ -47,7 +47,7 @@ To sell a plate, you do not use the standard "Sell my car" flow. You must select
 
 ---
 
-## Visual Guide
+## 🖼️ Visual Guide
 
 Here is exactly where to find the option.
 
@@ -61,7 +61,7 @@ Here is exactly where to find the option.
 
 ---
 
-## Pricing Strategy
+## 💰 Pricing Strategy
 
 Since there is no bidding, how do you set the right price?
 - **Research**: Search for similar plates on the site (e.g., if selling 5-digits, filter by 5-digits).
@@ -70,7 +70,7 @@ Since there is no bidding, how do you set the right price?
 
 ---
 
-## Step-by-step Guide
+## 🛍️ Step-by-step Guide
 
 1.  **Login**: You must have an account.
 2.  **Post**: Follow the steps above.
@@ -80,27 +80,27 @@ Since there is no bidding, how do you set the right price?
 
 ---
 
-## Common Mistakes
+## ⚠️ Common Mistakes
 
 - **Listing under "Used Car"**: Some users mistakenly list plates as a "Car" with 0 km mileage. This makes it hard for buyers to find. Always use the "Licence Plates" category.
 - **Uploading blurry photos**: A clear digital representation or a clean photo of the physical plate works best.
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Buy a License Plate](https://auto.ae/sale/vrp/)
 - [My Ads](https://auto.ae/sale/my/)
 
 ---
 
-## Related pages
+## 📚 Related pages
 
 - [[VIP – Plate Pricing Factors|041-Plate-Pricing-Factors]]
 - [[VIP – Required Documents|043-Required-Documents]]
 
 ---
 
-## Next step
+## ➡️ Next step
 
 The VIP section is complete! Next, we look at managing your profile.
 
@@ -108,7 +108,7 @@ The VIP section is complete! Next, we look at managing your profile.
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

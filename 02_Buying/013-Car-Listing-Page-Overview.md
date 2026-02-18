@@ -1,25 +1,25 @@
 # 🛒 Buying – Car Listing Page Overview
 
-## ℹ Overview
+## ℹ️ Overview
 
 When you click on any car in the [search results](https://auto.ae/sale/car/all/), you reach the **Detailed Listing Page**. This page contains every piece of information available about the vehicle, the seller, and the purchase terms. It is designed to be transparent and comprehensive.
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [What this page covers](#what-this-page-covers)
-- [Visual Gallery](#visual-gallery)
-- [Key Information & Price](#key-information--price)
-- [Specifications & Ownership](#specifications--ownership)
-- [Contact & Seller Info](#contact--seller-info)
-- [Description & Features](#description--features)
-- [Location & Map](#location--map)
-- [Visual examples](#visual-examples)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [Visual Gallery](#-visual-gallery)
+- [Key Information & Price](#-key-information--price)
+- [Specifications & Ownership](#-specifications--ownership)
+- [Contact & Seller Info](#-contact--seller-info)
+- [Description & Features](#-description--features)
+- [Location & Map](#-location--map)
+- [Visual examples](#-visual-examples)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
-## Key concepts explained
+## 🔑 Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -29,7 +29,7 @@ When you click on any car in the [search results](https://auto.ae/sale/car/all/)
 
 ---
 
-## What this page covers
+## 🎯 What this page covers
 
 This guide breaks down the listing page structure:
 - Where to find photos and videos.
@@ -39,7 +39,7 @@ This guide breaks down the listing page structure:
 
 ---
 
-## Visual Gallery
+## 📸 Visual Gallery
 
 At the top of the page, you will find the media gallery.
 - **Photos**: High-resolution images of the exterior, interior, and details.
@@ -48,7 +48,7 @@ At the top of the page, you will find the media gallery.
 
 ---
 
-## Key Information & Price
+## 📝 Key Information & Price
 
 Immediately below the gallery is the main header.
 - **Title**: The full name of the car (e.g., **"Rolls-Royce Cullinan Black Badge"**).
@@ -58,7 +58,7 @@ Immediately below the gallery is the main header.
 
 ---
 
-## Specifications & Ownership
+## ⚙️ Specifications & Ownership
 
 This section is divided into two columns: **Specifications** (Vehicle Tech) and **Ownership** (History).
 
@@ -76,7 +76,7 @@ This section is divided into two columns: **Specifications** (Vehicle Tech) and 
 
 ---
 
-## Contact & Seller Info
+## 📞 Contact & Seller Info
 
 This block allows you to get in touch with the seller.
 
@@ -96,7 +96,7 @@ This block allows you to get in touch with the seller.
 
 ---
 
-## Description & Features
+## 📄 Description & Features
 
 ### Description
 The seller's written text describing the car's condition, history, and unique selling points.
@@ -108,14 +108,14 @@ An accordion menu expanding on specific equipment:
 
 ---
 
-## Location & Map
+## 📍 Location & Map
 
 - **Showrooms**: A map widget displays the exact physical location of the dealership in the UAE. You can open this in Google Maps for navigation.
 - **Private Sellers**: A map is displayed if the seller specified their address when adding the listing.
 
 ---
 
-## Visual examples
+## 🖼️ Visual examples
 
 <div align="center">
 
@@ -139,11 +139,11 @@ An accordion menu expanding on specific equipment:
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Catalog](https://auto.ae/catalog/)
 
-## Related pages
+## 📚 Related pages
 
 - [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
 - [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
@@ -151,7 +151,7 @@ An accordion menu expanding on specific equipment:
 
 ---
 
-## Next step
+## ➡️ Next step
 
 Now that you know what's on the page, learn the best ways to initiate contact and start the buying process.
 
@@ -159,7 +159,7 @@ Now that you know what's on the page, learn the best ways to initiate contact an
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

@@ -1,22 +1,22 @@
 # 📖 Catalog – Body Types
 
-## ℹ Overview
+## ℹ️ Overview
 
 Cars come in many shapes. On AUTO.AE, you can filter by body type when searching for cars **for sale** or **for rent**. The Catalog itself only filters by make and model, but understanding body types helps you search smarter.
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [Common Body Types](#common-body-types)
-- [SUV vs Crossover](#suv-vs-crossover)
-- [Visual example](#visual-example)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [Common Body Types](#-common-body-types)
+- [SUV vs Crossover](#-suv-vs-crossover)
+- [Visual example](#-visual-example)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
 ---
 
-## Common Body Types
+## 🚗 Common Body Types
 
 When searching for cars on the **Buy** or **Rent** pages, you can filter by body type:
 *   **Sedan**: 4-door, separate trunk (e.g., Camry, Accord). Good for highway stability.
@@ -27,7 +27,7 @@ When searching for cars on the **Buy** or **Rent** pages, you can filter by body
 
 ---
 
-## SUV vs Crossover
+## 🚙 SUV vs Crossover
 
 The catalog often groups these, but the technical specs reveal the truth:
 
@@ -40,7 +40,7 @@ The catalog often groups these, but the technical specs reveal the truth:
 
 ---
 
-## Visual example
+## 🖼️ Visual example
 
 <div align="center">
 
@@ -52,20 +52,20 @@ The catalog often groups these, but the technical specs reveal the truth:
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Catalog](https://auto.ae/catalog/)
 
 ---
 
-## Related pages
+## 📚 Related pages
 
 - [[Catalog – Drivetrain Types|057-Drivetrain-Types]]
 - [[Guides – SUV vs Sedan|091-SUV-vs-Sedan]]
 
 ---
 
-## Next step
+## ➡️ Next step
 
 Does it run on Petrol or Battery?
 
@@ -73,7 +73,7 @@ Does it run on Petrol or Battery?
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

@@ -1,31 +1,31 @@
 # 👑 VIP – Required Documents
 
-## ℹ Overview
+## ℹ️ Overview
 
 To ensure a smooth transfer at the RTA, you must have the correct documents ready. Missing a single ID can delay the deal or cause it to fall through.
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [What this page covers](#what-this-page-covers)
-- [For Buyers](#for-buyers)
-- [For Sellers](#for-sellers)
-- [Company Transfers](#company-transfers)
-- [Useful links](#useful-links)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [For Buyers](#-for-buyers)
+- [For Sellers](#-for-sellers)
+- [Company Transfers](#-company-transfers)
+- [Useful links](#-useful-links)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
 ---
 
-## What this page covers
+## 🎯 What this page covers
 
 - **Individual Requirements**: Emirates ID and Traffic File.
 - **Corporate Requirements**: Trade License.
 
 ---
 
-## For Buyers
+## 👤 For Buyers
 
 You are the one receiving the asset. You need:
 
@@ -38,7 +38,7 @@ You are the one receiving the asset. You need:
 
 ---
 
-## For Sellers
+## 🏷️ For Sellers
 
 You are giving up the asset. You need:
 
@@ -50,7 +50,7 @@ You are giving up the asset. You need:
 
 ---
 
-## Company Transfers
+## 🏢 Company Transfers
 
 If buying/selling under a company name:
 1.  **Trade License Copy**: Valid.
@@ -59,18 +59,18 @@ If buying/selling under a company name:
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Buy a License Plate](https://auto.ae/sale/vrp/)
 
 ---
 
-## Related pages
+## 📚 Related pages
 
 - [[VIP – Plate Transfer Basics|040-Plate-Transfer-Basics]]
 
 ---
 
-## Next step
+## ➡️ Next step
 
 Ready to sell your own investment?
 
@@ -78,7 +78,7 @@ Ready to sell your own investment?
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

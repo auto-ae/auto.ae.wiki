@@ -1,22 +1,22 @@
 # 🔑 Renting – Insurance for Rentals
 
-## ℹ Overview
+## ℹ️ Overview
 
 While all rental cars in the UAE must have basic insurance by law, the specific coverage details (like Excess amounts or Full Coverage options) are **not mandatory fields** on the [AUTO.AE listing page](https://auto.ae/rent/car/). Sellers may mention them in the description, but often you need to clarify this directly.
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [What this page covers](#what-this-page-covers)
-- [Standard UAE Insurance](#standard-uae-insurance)
-- [Where to Find Insurance Info](#where-to-find-insurance-info)
-- [What to Ask the Seller](#what-to-ask-the-seller)
-- [Visual Example](#visual-example)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [Standard UAE Insurance](#-standard-uae-insurance)
+- [Where to Find Insurance Info](#-where-to-find-insurance-info)
+- [What to Ask the Seller](#-what-to-ask-the-seller)
+- [Visual Example](#-visual-example)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
-## Key concepts explained
+## 🔑 Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -26,7 +26,7 @@ While all rental cars in the UAE must have basic insurance by law, the specific 
 
 ---
 
-## What this page covers
+## 🎯 What this page covers
 
 This guide explains:
 - The baseline insurance required by UAE law (RTA).
@@ -35,7 +35,7 @@ This guide explains:
 
 ---
 
-## Standard UAE Insurance
+## 🛡️ Standard UAE Insurance
 
 By regulation, rental cars in the UAE typically come with **Comprehensive Insurance** (Basic).
 - **What it covers**: Damages to the car if you have a "Green" police report (you are not at fault).
@@ -46,7 +46,7 @@ By regulation, rental cars in the UAE typically come with **Comprehensive Insura
 
 ---
 
-## Where to Find Insurance Info
+## 🔍 Where to Find Insurance Info
 
 Since insurance details are **optional** for sellers to fill out:
 1.  **Check the Description**: Some sellers write "Full Insurance Included" or "Excess 1000 AED" in the text description.
@@ -56,7 +56,7 @@ Since insurance details are **optional** for sellers to fill out:
 
 ---
 
-## What to Ask the Seller
+## 🗣️ What to Ask the Seller
 
 Before you click "Book Now", use the **Chat** or **WhatsApp** button to ask:
 
@@ -68,7 +68,7 @@ Before you click "Book Now", use the **Chat** or **WhatsApp** button to ask:
 
 ---
 
-## Visual Example
+## 🖼️ Visual Example
 
 <div align="center">
 
@@ -79,17 +79,17 @@ Before you click "Book Now", use the **Chat** or **WhatsApp** button to ask:
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Rent a Car](https://auto.ae/rent/car/)
 
-## Related pages
+## 📚 Related pages
 
 - [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
 - [[Renting – Accidents and Claims|033-Accidents-and-Claims]]
 
 ---
 
-## Next step
+## ➡️ Next step
 
 Insurance often ties into your Deposit (which covers the Excess). Let's see how Deposits work.
 
@@ -97,7 +97,7 @@ Insurance often ties into your Deposit (which covers the Excess). Let's see how 
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

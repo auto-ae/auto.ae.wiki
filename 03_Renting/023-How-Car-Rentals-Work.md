@@ -1,6 +1,6 @@
 # 🔑 Renting – How Car Rentals Work
 
-## ℹ Overview
+## ℹ️ Overview
 
 Renting on [AUTO.AE](https://auto.ae/rent/car/) allows you to book vehicles ranging from budget-friendly sedans to luxury supercars directly from **verified rental companies and showrooms**. The process is transparent: you see exactly what you pay for based on the duration.
 > [!IMPORTANT]
@@ -8,18 +8,18 @@ Renting on [AUTO.AE](https://auto.ae/rent/car/) allows you to book vehicles rang
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [What this page covers](#what-this-page-covers)
-- [How to Rent (The Process)](#how-to-rent-the-process)
-- [Pricing Logic Explained](#pricing-logic-explained)
-- [Rental Duration Rules](#rental-duration-rules)
-- [Deposits and Documents](#deposits-and-documents)
-- [Visual Examples](#visual-examples)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [How to Rent (The Process)](#-how-to-rent-the-process)
+- [Pricing Logic Explained](#-pricing-logic-explained)
+- [Rental Duration Rules](#-rental-duration-rules)
+- [Deposits and Documents](#-deposits-and-documents)
+- [Visual Examples](#-visual-examples)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
-## Key concepts explained
+## 🔑 Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -29,7 +29,7 @@ Renting on [AUTO.AE](https://auto.ae/rent/car/) allows you to book vehicles rang
 
 ---
 
-## What this page covers
+## 🎯 What this page covers
 
 This guide explains:
 - The simple workflow: Search -> Contact -> Book.
@@ -39,7 +39,7 @@ This guide explains:
 
 ---
 
-## How to Rent (The Process)
+## 🔄 How to Rent (The Process)
 
 1.  **[Search](https://auto.ae/rent/car/)**: Filter by car type (Economy, Sport, Luxury) or specific dates.
 2.  **Contact**: Chat with the seller to confirm availability and ask questions.
@@ -50,14 +50,14 @@ This guide explains:
 
 ---
 
-## Pricing Logic Explained
+## 💸 Pricing Logic Explained
 
 AUTO.AE uses a **Dynamic Daily Rate**. You pay for each day of use, but the **daily price decreases** as your rental duration increases (depending on the seller's specific tariffs).
 
 **Example Calculation:**
 - **Longer = Cheaper**: A car might cost **200 AED/day** for a 1-day rental but only **100 AED/day** if you book for a week.
 
-### Tariff Limits & Gaps
+### ⚠️ Tariff Limits & Gaps
 - **Max Limits**: If a tariff is set to "1–10 days", you cannot book that car for 11 days unless a "11+" tariff exists.
 - **Sequential Tariffs**: Discounts are strictly sequential (e.g., 1-2 days, 3-7 days, 8+ days). There are no gaps between tiers.
 - **Tip**: If the car's maximum rental duration is limited (e.g., up to 10 days) but you need it for 20, contact the owner in chat and try to book for two consecutive periods.
@@ -66,7 +66,7 @@ You can adjust the rental duration with flexible steps up to 29+ days. The syste
 
 ---
 
-## Rental Duration Rules
+## ⏳ Rental Duration Rules
 
 Sellers set specific rules for how long a car can be rented (Tariff Limits).
 - **Minimum/Maximum Limits**:
@@ -79,7 +79,7 @@ Sellers set specific rules for how long a car can be rented (Tariff Limits).
 
 ---
 
-## Deposits and Documents
+## 📝 Deposits and Documents
 
 ### The "No Deposit" Option
 Paying a security deposit is not always required.
@@ -92,7 +92,7 @@ Paying a security deposit is not always required.
 
 ---
 
-## Visual Examples
+## 🖼️ Visual Examples
 
 <div align="center">
 
@@ -112,18 +112,18 @@ Paying a security deposit is not always required.
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Rent a Car](https://auto.ae/rent/car/)
 - [Showrooms](https://auto.ae/showrooms/all/)
 
-## Related pages
+## 📚 Related pages
 
 - [[Renting – Searching Rental Cars|024-Searching-Rental-Cars]]
 - [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
 
 ---
 
-## Next step
+## ➡️ Next step
 
 Now that you understand the pricing logic, let's learn how to find the perfect car efficiently.
 
@@ -131,7 +131,7 @@ Now that you understand the pricing logic, let's learn how to find the perfect c
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

@@ -1,23 +1,23 @@
 # 🔑 Renting – Searching Rental Cars
 
-## ℹ Overview
+## ℹ️ Overview
 
 Finding the right rental car on [AUTO.AE](https://auto.ae/rent/car/) is fast and flexible. Unlike buying, where you search by "Price", in renting you search by **Time**. The dates you select directly influence the cars available and the daily rate you pay.
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [What this page covers](#what-this-page-covers)
-- [Step 1: Select Dates (Crucial)](#step-1-select-dates-crucial)
-- [Step 2: Choose Category](#step-2-choose-category)
-- [Step 3: Advanced Filters](#step-3-advanced-filters)
-- [Sorting by Price](#sorting-by-price)
-- [Visual Examples](#visual-examples)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [Step 1: Select Dates (Crucial)](#-step-1-select-dates-crucial)
+- [Step 2: Choose Category](#-step-2-choose-category)
+- [Step 3: Advanced Filters](#-step-3-advanced-filters)
+- [Sorting by Price](#-sorting-by-price)
+- [Visual Examples](#-visual-examples)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
-## Key concepts explained
+## 🔑 Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -27,7 +27,7 @@ Finding the right rental car on [AUTO.AE](https://auto.ae/rent/car/) is fast and
 
 ---
 
-## What this page covers
+## 🎯 What this page covers
 
 This guide explains:
 - Why selecting specific dates is the first step.
@@ -37,7 +37,7 @@ This guide explains:
 
 ---
 
-## Step 1: Select Dates (Crucial)
+## 📅 Step 1: Select Dates (Crucial)
 
 Before looking at cars, click on the **"[Rental Dates](https://auto.ae/rent/car/)"** calendar.
 - **Why?**: Prices change based on duration. A car might cost **200 AED/day** for a 1-day rental but **100 AED/day** for a 7-day rental.
@@ -46,7 +46,7 @@ Before looking at cars, click on the **"[Rental Dates](https://auto.ae/rent/car/
 
 ---
 
-## Step 2: Choose Category
+## 🏎️ Step 2: Choose Category
 
 AUTO.AE organizes rentals into clear segments to match your needs:
 - **Economy**: Cheap, fuel-efficient daily drivers (e.g., Toyota Yaris, Kia Pegas).
@@ -57,7 +57,7 @@ AUTO.AE organizes rentals into clear segments to match your needs:
 
 ---
 
-## Step 3: Advanced Filters
+## 🔍 Step 3: Advanced Filters
 
 Click **"All filters"** to narrow down the 500+ offers:
 - **No Deposit**: Check this to see cars that do not require credit card blocking.
@@ -65,7 +65,7 @@ Click **"All filters"** to narrow down the 500+ offers:
 
 ---
 
-## Sorting by Price
+## 💰 Sorting by Price
 
 Use the **Price Chips** (Quick Filters) at the top of the search results:
 - Click **"up to 150 AED"** or **"up to 500 AED"** to instantly see cars within your daily budget.
@@ -73,7 +73,7 @@ Use the **Price Chips** (Quick Filters) at the top of the search results:
 
 ---
 
-## Visual Examples
+## 🖼️ Visual Examples
 
 <div align="center">
 
@@ -93,17 +93,17 @@ Use the **Price Chips** (Quick Filters) at the top of the search results:
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Rent a Car](https://auto.ae/rent/car/)
 
-## Related pages
+## 📚 Related pages
 
 - [[Renting – How Car Rentals Work|023-How-Car-Rentals-Work]]
 - [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
 
 ---
 
-## Next step
+## ➡️ Next step
 
 You found a car. Now let's examine the listing details to understand what's included.
 
@@ -111,7 +111,7 @@ You found a car. Now let's examine the listing details to understand what's incl
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

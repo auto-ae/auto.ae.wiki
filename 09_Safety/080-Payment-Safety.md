@@ -5,13 +5,13 @@
 The transaction is the most critical moment. Ensure your money is safe until ownership is transferred.
 
 ## Table of contents
-- [What this page covers](#what-this-page-covers)
-- [Key concepts explained](#key-concepts-explained)
-- [Step-by-step guide](#step-by-step-guide)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [Key concepts explained](#-key-concepts-explained)
+- [Step-by-step guide](#-step-by-step-guide)
+- [Visual example](#-visual-example)
+- [Important tips](#-important-tips)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
 ## What this page covers
 
@@ -50,7 +50,7 @@ The transaction is the most critical moment. Ensure your money is safe until own
 
 - **Paying Blindly**: Paying a deposit is acceptable **IF** you have verified the seller. Check their reviews, ask for a video walk-around in the chat, and ensure they are reputable. If they have 0 reviews and refuse to video chat, do not pay.
 
-## Useful links
+## 🔗 Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 
 ## Related pages

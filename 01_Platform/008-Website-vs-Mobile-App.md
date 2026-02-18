@@ -1,6 +1,6 @@
 # 🏗️ Platform – Website vs Mobile App
 
-## ℹ Overview
+## ℹ️ Overview
 
 A common question users have is: *"Do I need the app if I can just use the website?"*
 
@@ -8,18 +8,18 @@ The short answer is: **The functionality is identical.** You can Access Video Li
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [What this page covers](#what-this-page-covers)
-- [Feature Parity](#feature-parity)
-- [Why use the Mobile App?](#why-use-the-mobile-app)
-- [Why use the Website?](#why-use-the-website)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [Feature Parity](#-feature-parity)
+- [Why use the Mobile App?](#-why-use-the-mobile-app)
+- [Why use the Website?](#-why-use-the-website)
+- [Visual example](#-visual-example)
+- [Important tips](#-important-tips)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
-## Key concepts explained
+## 🔑 Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -29,7 +29,7 @@ The short answer is: **The functionality is identical.** You can Access Video Li
 
 ---
 
-## What this page covers
+## 🎯 What this page covers
 
 This guide explains:
 - Confirmation that all features (Video Listings, Notifications, Chat) work on both platforms.
@@ -38,7 +38,7 @@ This guide explains:
 
 ---
 
-## Feature Parity
+## ⚖️ Feature Parity
 
 We have designed the platform ensuring you miss nothing, regardless of device.
 
@@ -52,7 +52,7 @@ We have designed the platform ensuring you miss nothing, regardless of device.
 
 ---
 
-## Why use the Mobile App?
+## 📱 Why use the Mobile App?
 
 The App is optimized for **speed and convenience while on the move**.
 
@@ -70,7 +70,7 @@ No need to open a browser and type a URL. Tap the icon, and you are instantly in
 
 ---
 
-## Why use the Website?
+## 💻 Why use the Website?
 
 The Website is optimized for **deep research and management**.
 
@@ -84,7 +84,7 @@ If you are a dealer managing 50+ listings, the desktop interface allows for fast
 
 ---
 
-## Visual example
+## 🖼️ Visual example
 
 <div align="center">
 
@@ -95,25 +95,25 @@ If you are a dealer managing 50+ listings, the desktop interface allows for fast
 
 ---
 
-## Important tips
+## ⚠️ Important tips
 
 - **Seamless Sync**: Your account, favorites, and chat history sync instantly. You can start searching on the App during your commute and finish the deal on your Laptop when you get home.
 - **Web Push**: If you prefer the website but want alerts, make sure to "Allow Notifications" when your browser asks.
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Catalog](https://auto.ae/catalog/)
 
-## Related pages
+## 📚 Related pages
 
 - [[Platform – AUTO.AE Mobile Apps Overview|007-AUTO.AE-Mobile-Apps-Overview]]
 - [[Platform – Notifications and Alerts|009-Notifications-and-Alerts]]
 
 ---
 
-## Next step
+## ➡️ Next step
 
 Learn how to manage the notifications you receive from both the app and website.
 
@@ -121,7 +121,7 @@ Learn how to manage the notifications you receive from both the app and website.
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

@@ -1,6 +1,6 @@
 # 🏗️ Platform – Notifications and Alerts
 
-## ℹ Overview
+## ℹ️ Overview
 
 AUTO.AE uses a comprehensive notification system to keep you updated on your marketplace activities. Whether you are buying, selling, or just browsing, notifications help you never miss a new listing, a reply, or a critical update about your account.
 
@@ -8,19 +8,19 @@ Notifications are delivered via push alerts on the mobile app and can also be ma
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [What this page covers](#what-this-page-covers)
-- [Types of notifications](#types-of-notifications)
-- [Search alerts](#search-alerts)
-- [Managing alerts](#managing-alerts)
-- [Visual example](#visual-example)
-- [Important tips](#important-tips)
-- [Common mistakes](#common-mistakes)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [Types of notifications](#-types-of-notifications)
+- [Search alerts](#-search-alerts)
+- [Managing alerts](#-managing-alerts)
+- [Visual example](#-visual-example)
+- [Important tips](#-important-tips)
+- [Common mistakes](#-common-mistakes)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
-## Key concepts explained
+## 🔑 Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -30,7 +30,7 @@ Notifications are delivered via push alerts on the mobile app and can also be ma
 
 ---
 
-## What this page covers
+## 🎯 What this page covers
 
 This guide explains:
 - The 5 main types of notifications you will receive.
@@ -39,7 +39,7 @@ This guide explains:
 
 ---
 
-## Types of notifications
+## 🔔 Types of notifications
 
 The platform sends notifications for specific events. You will receive alerts for:
 
@@ -62,7 +62,7 @@ The platform sends notifications for specific events. You will receive alerts fo
 
 ---
 
-## Search alerts
+## 🔎 Search alerts
 
 One of the most powerful features for buyers is **Saved Search Alerts**. Instead of manually refreshing the page, you can let the platform notify you when a matching car appears.
 
@@ -79,7 +79,7 @@ You can customize how often you want to be notified:
 
 ---
 
-## Visual example
+## 🖼️ Visual example
 
 <div align="center">
 
@@ -90,26 +90,26 @@ You can customize how often you want to be notified:
 
 ---
 
-## Important tips
+## ⚠️ Important tips
 
 - **Moderation Feeback**: If you receive a rejection notification, open it to see the specific reason (e.g., "Blurry photos") so you can fix it.
 - **Instant Alerts**: Use "Instant" alerts for highly liquid cars (like Camrys or Land Cruisers) where good deals sell in minutes. Note that you only receive these **if you have subscribed** to a specific search with matching criteria.
 
 ---
 
-## Common mistakes
+## ❌ Common mistakes
 
 - **Ignoring Finance Alerts**: If you miss a "Renewal Error" notification, your premium ad might get **downgraded to a standard free ad**. It will not disappear completely, but it will lose its premium features (coloring, pinning) and visibility boost.
 - **Over-subscribing**: If you subscribe to "All Toyotas" with "Instant" alerts, you will be overwhelmed. Be specific with your filters (e.g., "Toyota Supra" only).
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Rent a Car](https://auto.ae/rent/car/)
 - [My Ads](https://auto.ae/sale/my/)
 
-## Related pages
+## 📚 Related pages
 
 - [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
 - [[Platform – AUTO.AE Mobile Apps Overview|007-AUTO.AE-Mobile-Apps-Overview]]
@@ -117,7 +117,7 @@ You can customize how often you want to be notified:
 
 ---
 
-## Next step
+## ➡️ Next step
 
 If you need help or have questions that aren't answered here, learn how to contact support.
 
@@ -125,7 +125,7 @@ If you need help or have questions that aren't answered here, learn how to conta
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

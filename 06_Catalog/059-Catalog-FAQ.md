@@ -1,22 +1,22 @@
 # 📖 Catalog – Catalog FAQ
 
-## ℹ Overview
+## ℹ️ Overview
 
 Common questions about how we organize the car data.
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [Accuracy & Sources](#accuracy--sources)
-- [Generations & Years](#generations--years)
-- [Missing Data](#missing-data)
-- [Report Issues](#report-issues)
-- [Next step](#next-step)
+- [Accuracy & Sources](#-accuracy--sources)
+- [Generations & Years](#-generations--years)
+- [Missing Data](#-missing-data)
+- [Report Issues](#-report-issues)
+- [Next step](#-next-step)
 
 ---
 
-## Accuracy & Sources
+## 🎯 Accuracy & Sources
 
 ### Q: Where do you get these specs?
 **A:** We source data from official manufacturer [specifications](https://auto.ae/catalog/) for the GCC market. Our data reflects the actual cars sold in the region.
@@ -27,7 +27,7 @@ Common questions about how we organize the car data.
 
 ---
 
-## Generations & Years
+## 📅 Generations & Years
 
 ### Q: Why do I see two "2024" Land Cruisers?
 **A:** Sometimes a new shape comes out (300 Series), but the old shape (70 Series) is still being sold as new. Check the **Generation Card** photos to be sure which one you are researching.
@@ -37,34 +37,34 @@ Common questions about how we organize the car data.
 
 ---
 
-## Missing Data
+## ❓ Missing Data
 
 ### Q: I can't find a specific trim (e.g., "Grand Touring").
 **A:** Some import trims (US Spec) differ from GCC trims. Try looking at the "Specifications" tab to match the features (Engine/Options) rather than relying solely on the badge name.
 
 ---
 
-## Report Issues
+## 📢 Report Issues
 
 ### Q: The horsepower listed is wrong!
 **A:** If you spot an error, please contact our Support team. We will review and correct the data.
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Catalog](https://auto.ae/catalog/)
 - [Compare Cars](https://auto.ae/compare/cars/)
 
 ---
 
-## Related pages
+## 📚 Related pages
 
 - [[Catalog – What Is the Catalog|050-What-Is-the-Catalog]]
 - [[Catalog – Generations and Trims|052-Generations-and-Trims]]
 
 ---
 
-## Next step
+## ➡️ Next step
 
 You have mastered the Catalog. Now let's learn how to create a high-quality listing.
 
@@ -72,7 +72,7 @@ You have mastered the Catalog. Now let's learn how to create a high-quality list
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

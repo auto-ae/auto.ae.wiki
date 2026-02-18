@@ -1,22 +1,22 @@
 # 🔑 Renting – Deposits and Refunds
 
-## ℹ Overview
+## ℹ️ Overview
 
 A **Security Deposit** is a standard requirement for most car rentals in the UAE. It acts as a safety net for "post-rental" charges that might appear after you return the car, specifically **Traffic Fines** (Speeding, Salik tolls).
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [What this page covers](#what-this-page-covers)
-- [How Deposits Work (Transfer vs Block)](#how-deposits-work-transfer-vs-block)
-- [Refund Process & Fines](#refund-process--fines)
-- [Advice for Tourists](#advice-for-tourists)
-- [Visual Examples](#visual-examples)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [How Deposits Work (Transfer vs Block)](#-how-deposits-work-transfer-vs-block)
+- [Refund Process & Fines](#-refund-process--fines)
+- [Advice for Tourists](#-advice-for-tourists)
+- [Visual Examples](#-visual-examples)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
-## Key concepts explained
+## 🔑 Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -26,7 +26,7 @@ A **Security Deposit** is a standard requirement for most car rentals in the UAE
 
 ---
 
-## What this page covers
+## 🎯 What this page covers
 
 This guide explains:
 - Why the deposit is usually a **payment/transfer**, not just a card block.
@@ -35,7 +35,7 @@ This guide explains:
 
 ---
 
-## How Deposits Work (Transfer vs Block)
+## 💳 How Deposits Work (Transfer vs Block)
 
 When you see "Security Deposit: 1,000 AED", understand this:
 - **It is typically a Transfer**: You pay this amount to the [showroom](https://auto.ae/showrooms/all/) (via Cash, Card, or Crypto). It is not just "frozen" on your account; you hand it over.
@@ -45,7 +45,7 @@ When you see "Security Deposit: 1,000 AED", understand this:
 
 ---
 
-## Refund Process & Fines
+## 🔄 Refund Process & Fines
 
 Traffic fines in the UAE (camera flashes) can take a few days or weeks to appear in the system.
 1.  **You return the car**: The rental ends.
@@ -59,7 +59,7 @@ If there are no fines, you get the **full amount** back.
 
 ---
 
-## Advice for Tourists
+## ✈️ Advice for Tourists
 
 If you are visiting the UAE typically for a short stay:
 - **Use a Card for Deposit**: Even if you pay rent in crypto or cash, try to pay the deposit by card.
@@ -69,7 +69,7 @@ If you are visiting the UAE typically for a short stay:
 
 ---
 
-## Visual Examples
+## 🖼️ Visual Examples
 
 <div align="center">
 
@@ -85,17 +85,17 @@ If you are visiting the UAE typically for a short stay:
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Rent a Car](https://auto.ae/rent/car/)
 
-## Related pages
+## 📚 Related pages
 
 - [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
 - [[Renting – Mileage Rules|029-Mileage-Rules]]
 
 ---
 
-## Next step
+## ➡️ Next step
 
 The car is yours, the deposit is paid. Now, how far can you drive?
 
@@ -103,7 +103,7 @@ The car is yours, the deposit is paid. Now, how far can you drive?
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 

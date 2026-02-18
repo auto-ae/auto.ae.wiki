@@ -1,22 +1,22 @@
 # 🔑 Renting – Daily vs Long-Term Rentals
 
-## ℹ Overview
+## ℹ️ Overview
 
 On [AUTO.AE](https://auto.ae/rent/car/), "Long-Term Rental" offers **maximum flexibility**. It is a seamless booking process that automatically applies a **cheaper daily rate**. The system uses **Dynamic Pricing Tiers**: the longer you rent, the less you pay per day.
 
 ---
 
-## Table of contents
+## 📑 Table of contents
 
-- [What this page covers](#what-this-page-covers)
-- [How Price Tiers Work](#how-price-tiers-work)
-- [Example: Short vs Long Term](#example-short-vs-long-term)
-- [Booking Calculation](#booking-calculation)
-- [Visual Examples](#visual-examples)
-- [Related pages](#related-pages)
-- [Next step](#next-step)
+- [What this page covers](#-what-this-page-covers)
+- [How Price Tiers Work](#-how-price-tiers-work)
+- [Example: Short vs Long Term](#-example-short-vs-long-term)
+- [Booking Calculation](#-booking-calculation)
+- [Visual Examples](#-visual-examples)
+- [Related pages](#-related-pages)
+- [Next step](#-next-step)
 
-## Key concepts explained
+## 🔑 Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -26,7 +26,7 @@ On [AUTO.AE](https://auto.ae/rent/car/), "Long-Term Rental" offers **maximum fle
 
 ---
 
-## What this page covers
+## 🎯 What this page covers
 
 This guide explains:
 - How to unlock lower daily rates (e.g., 2,000 AED instead of 2,400 AED).
@@ -35,7 +35,7 @@ This guide explains:
 
 ---
 
-## How Price Tiers Work
+## 📉 How Price Tiers Work
 
 Every car listing shows its specific **Tariffs**. These are ranges of days set by the seller.
 - **Short Term (High Rate)**: usually 1-2 days. The basic price.
@@ -46,7 +46,7 @@ Every car listing shows its specific **Tariffs**. These are ranges of days set b
 
 ---
 
-## Example: Short vs Long Term
+## 🧮 Example: Short vs Long Term
 
 Let's look at a real example (Mercedes G63 AMG):
 
@@ -64,7 +64,7 @@ By booking for 26 days, you automatically fall into the "8—28 days" tier, savi
 
 ---
 
-## Booking Calculation
+## 📝 Booking Calculation
 
 When you select your dates in the calendar (e.g., February 4 to March 2), the system:
 1.  Counts the total days (e.g., 26 days).
@@ -75,7 +75,7 @@ You can adjust the end date by just one or two days to see if you can jump into 
 
 ---
 
-## Visual Examples
+## 🖼️ Visual Examples
 
 <div align="center">
 
@@ -95,17 +95,17 @@ You can adjust the end date by just one or two days to see if you can jump into 
 
 ---
 
-## Useful links
+## 🔗 Useful links
 - [Rent a Car](https://auto.ae/rent/car/)
 
-## Related pages
+## 📚 Related pages
 
 - [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
 - [[Renting – Insurance for Rentals|027-Insurance-for-Rentals]]
 
 ---
 
-## Next step
+## ➡️ Next step
 
 The price is right, but are you covered? Let's check insurance options.
 
@@ -113,7 +113,7 @@ The price is right, but are you covered? Let's check insurance options.
 
 ---
 
-## Last updated
+## 🕒 Last updated
 
 February 2026
 
