@@ -1,6 +1,6 @@
 # 🔑 Renting – Searching Rental Cars
 
-## ℹ️ Overview
+## ℹ Overview
 
 Finding the right rental car on [AUTO.AE](https://auto.ae/rent/car/) is fast and flexible. Unlike buying, where you search by "Price", in renting you search by **Time**. The dates you select directly influence the cars available and the daily rate you pay.
 
@@ -46,7 +46,7 @@ Before looking at cars, click on the **"[Rental Dates](https://auto.ae/rent/car/
 
 ---
 
-## 🏎️ Step 2: Choose Category
+## 🏎 Step 2: Choose Category
 
 AUTO.AE organizes rentals into clear segments to match your needs:
 - **Economy**: Cheap, fuel-efficient daily drivers (e.g., Toyota Yaris, Kia Pegas).
@@ -73,7 +73,7 @@ Use the **Price Chips** (Quick Filters) at the top of the search results:
 
 ---
 
-## 🖼️ Visual Examples
+## 🖼 Visual Examples
 
 <div align="center">
 
@@ -103,7 +103,7 @@ Use the **Price Chips** (Quick Filters) at the top of the search results:
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 You found a car. Now let's examine the listing details to understand what's included.
 

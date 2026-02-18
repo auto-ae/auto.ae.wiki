@@ -1,6 +1,6 @@
 # 🏗️ Platform – Languages and Localization
 
-## ℹ️ Overview
+## ℹ Overview
 
 AUTO.AE is a multilingual platform designed to serve the diverse population of the UAE and the wider region. The platform offers full interface support in three major languages: **English**, **Arabic**, and **Russian**.
 
@@ -43,7 +43,7 @@ This guide explains:
 
 ---
 
-## 🗣️ Supported languages
+## 🗣 Supported languages
 
 The platform currently supports:
 
@@ -93,7 +93,7 @@ When you switch to **Arabic**, the specific layout of the website changes to res
 
 ---
 
-## 🖼️ Visual examples
+## 🖼 Visual examples
 
 <div align="center">
 
@@ -114,7 +114,7 @@ When you switch to **Arabic**, the specific layout of the website changes to res
 
 ---
 
-## ⚠️ Important tips
+## ⚠ Important tips
 
 - **Seller Communication**: While the interface and description are translated, the seller usually speaks the language of their location (often English or Arabic in UAE). If you chat, you may need to speak a common language.
 - **Search Logic**: Use standard Latin characters for brand names (e.g., "Toyota") even if using the Arabic interface, as complex Arabic spellings might not always match the standardized database keys efficiently.
@@ -138,7 +138,7 @@ When you switch to **Arabic**, the specific layout of the website changes to res
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Now that you have localized the interface, learn how to adjust currency settings for price display.
 

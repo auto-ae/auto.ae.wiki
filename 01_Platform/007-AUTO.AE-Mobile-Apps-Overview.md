@@ -1,6 +1,6 @@
 # 🏗️ Platform – AUTO.AE Mobile Apps Overview
 
-## ℹ️ Overview
+## ℹ Overview
 
 The AUTO.AE experience is fully available on mobile devices through our native applications. Whether you are buying, selling, renting, or researching, the mobile app offers the complete functionality of the platform in your pocket.
 
@@ -50,7 +50,7 @@ The AUTO.AE app is optimized for all devices.
 
 ---
 
-## ⬇️ Download links
+## ⬇ Download links
 
 You can download the app directly from your device's official store:
 
@@ -86,7 +86,7 @@ Everything you can do on the web, you can do in the app.
 
 ---
 
-## 🖼️ Visual previews
+## 🖼 Visual previews
 
 <div align="center">
 
@@ -118,7 +118,7 @@ Everything you can do on the web, you can do in the app.
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Compare the website and mobile app experience in more detail.
 

@@ -1,6 +1,6 @@
 # 🏗️ Platform – How AUTO.AE Works
 
-## ℹ️ Overview
+## ℹ Overview
 
 AUTO.AE operates as a **direct-connection marketplace**. The platform provides the technology and infrastructure for buyers and sellers to find each other, but it does not participate in the actual transaction. All negotiations, payments, and ownership transfers happen directly between the parties involved.
 
@@ -131,7 +131,7 @@ Once sold, the seller marks the listing as "Sold" or deletes it. This removes it
 
 ---
 
-## 🛡️ Warranty and guarantees
+## 🛡 Warranty and guarantees
 
 ### Platform guarantees
 AUTO.AE does not provide any warranty on vehicles. The platform is a venue for connection, not a party to the sale. If there is a problem with the vehicle after purchase, the buyer's recourse is with the seller, not with AUTO.AE.
@@ -154,7 +154,7 @@ While AUTO.AE does not guarantee transactions, buyers can protect themselves by:
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -166,7 +166,7 @@ While AUTO.AE does not guarantee transactions, buyers can protect themselves by:
 
 ---
 
-## ⚠️ Important tips
+## ⚠ Important tips
 
 - **Authorization required**: You must be logged in to contact sellers. Creating an account is free and takes under a minute.
 - **Verify before transfer**: Never send money based solely on photos. Always inspect the vehicle in person.
@@ -197,7 +197,7 @@ While AUTO.AE does not guarantee transactions, buyers can protect themselves by:
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Now that you understand how AUTO.AE connects buyers and sellers, learn about the different types of listings and seller categories in the Marketplace Overview.
 

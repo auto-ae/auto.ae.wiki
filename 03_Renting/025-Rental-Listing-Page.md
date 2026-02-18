@@ -1,6 +1,6 @@
 # 🔑 Renting – Rental Listing Page
 
-## ℹ️ Overview
+## ℹ Overview
 
 The [Rental Listing Page](https://auto.ae/rent/car/) is where you verify if you *can* rent the car (Conditions) and how much it will really cost (Booking Calculation). It contains critical information about driver requirements, insurance, and delivery options.
 
@@ -50,7 +50,7 @@ At the top of the listing, you will see a "Tiered" pricing structure.
 
 ---
 
-## 🗓️ 2. Booking Widget
+## 🗓 2. Booking Widget
 
 On the right side (or bottom on mobile), the **Booking Widget** allows you to:
 1.  **Change Dates**: Click the pencil icon or date range to adjust your rental period.
@@ -73,7 +73,7 @@ Scroll down to the **"Conditions for Rent this Car"** section. You **must** meet
 
 ---
 
-## ⚙️ 4. Features & Specs
+## ⚙ 4. Features & Specs
 
 - **Gallery**: Swipe through high-quality photos. Look for the green **"No Deposit"** badge on the main photo if applicable.
 - **Specs**: Basic info like Horsepower (HP), Drivetrain (AWD), and Seats.
@@ -81,7 +81,7 @@ Scroll down to the **"Conditions for Rent this Car"** section. You **must** meet
 
 ---
 
-## 🖼️ 5. Visual Tour
+## 🖼 5. Visual Tour
 
 <div align="center">
 
@@ -115,7 +115,7 @@ Scroll down to the **"Conditions for Rent this Car"** section. You **must** meet
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Let's dive deeper into the difference between Daily and Long-Term rentals and why "Long-Term" isn't always a fixed contract.
 

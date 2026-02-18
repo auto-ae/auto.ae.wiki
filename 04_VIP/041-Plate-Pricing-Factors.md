@@ -1,6 +1,6 @@
 # 👑 VIP – Plate Pricing Factors
 
-## ℹ️ Overview
+## ℹ Overview
 
 Why does one number plate cost 15,000 AED and another 285,000 AED? Pricing in the VIP market is determined by a mix of objective rarity and subjective demand.
 
@@ -57,7 +57,7 @@ This is true! A purely repetitive 5-digit number is visually stronger than a ran
 
 ---
 
-## ⚖️ Example Comparison
+## ⚖ Example Comparison
 
 Here is a real marker example from [AUTO.AE](https://auto.ae/sale/vrp/) to illustrate the difference.
 
@@ -99,7 +99,7 @@ Unlike a Toyota Camry with a "Blue Book" value, plates are subjective assets.
 
 ---
 
-## ⚠️ Common Mistakes
+## ⚠ Common Mistakes
 
 - **Comparing Apples to Oranges**: Comparing a **Motorcycle** plate price to a **Private Car** plate price. They are different markets.
 - **Ignoring the Code**: "1212" with Code A is worth much more than "1212" with Code W.
@@ -118,7 +118,7 @@ Unlike a Toyota Camry with a "Blue Book" value, plates are subjective assets.
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Protecting your money during the deal.
 

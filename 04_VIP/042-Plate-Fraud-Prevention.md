@@ -1,6 +1,6 @@
 # 👑 VIP – Plate Fraud Prevention
 
-## ℹ️ Overview
+## ℹ Overview
 
 The VIP plate market involves high-value assets and significant cash transactions. While the RTA transfer process is secure, the *negotiation phase* is where scams can happen.
 
@@ -71,7 +71,7 @@ Before handing over any money:
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Prepare your paperwork for the big day.
 

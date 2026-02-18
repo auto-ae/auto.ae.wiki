@@ -1,6 +1,6 @@
 # 💎 VIP Plates – Browsing Plates
 
-## ℹ️ Overview
+## ℹ Overview
 
 Finding the [perfect plate](https://auto.ae/sale/vrp/) is different from finding a car. The search is precise and number-focused.
 
@@ -27,7 +27,7 @@ You cannot search for "part of a number".
 
 ---
 
-## 🌪️ Filtering Options
+## 🌪 Filtering Options
 
 Once you search or browse, you can filter by:
 1.  **Emirate**: Dubai, Abu Dhabi, Sharjah, etc.
@@ -38,7 +38,7 @@ Once you search or browse, you can filter by:
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -62,7 +62,7 @@ Once you search or browse, you can filter by:
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Found a number you like? Check the listing details.
 

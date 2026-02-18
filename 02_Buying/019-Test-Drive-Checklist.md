@@ -1,6 +1,6 @@
 # 🛒 Buying – Test Drive Checklist
 
-## ℹ️ Overview
+## ℹ Overview
 
 A test drive is not just about seeing if the [car](https://auto.ae/sale/car/all/) runs; it is a stress test to reveal hidden mechanical issues. In the UAE, where cars face extreme heat and high highway speeds, a 5-minute drive around the block is insufficient. You need to verify the cooling system, high-speed stability, and transmission health under load.
 
@@ -46,7 +46,7 @@ Don't drive away immediately.
 
 ---
 
-## 🏙️ City Driving (Low Speed)
+## 🏙 City Driving (Low Speed)
 
 Find a road with speed bumps and traffic.
 - **Speed Bumps**: Drive over bumps with the windows down. Listen for "clunks" or squeaks. Low-speed clunking usually means worn control arm bushings or ball joints.
@@ -55,7 +55,7 @@ Find a road with speed bumps and traffic.
 
 ---
 
-## 🛣️ Highway Driving (High Speed)
+## 🛣 Highway Driving (High Speed)
 
 You **must** take the car to a highway (e.g., Sheikh Zayed Road or Al Khail Road).
 - **The "Vibration Zone"**: Accelerate to **100–120 km/h**.
@@ -74,7 +74,7 @@ Ensure the road is clear behind you.
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -95,7 +95,7 @@ Ensure the road is clear behind you.
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 The car drives perfectly. You are ready to buy. How do you pay safely?
 

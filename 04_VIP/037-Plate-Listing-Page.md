@@ -1,6 +1,6 @@
 # 💎 VIP Plates – Plate Listing Page
 
-## ℹ️ Overview
+## ℹ Overview
 
 A [Plate Listing](https://auto.ae/sale/vrp/) is simple. It shows the number, the code, and the price. There are no "interior photos" or "mileage" checks.
 
@@ -17,7 +17,7 @@ A [Plate Listing](https://auto.ae/sale/vrp/) is simple. It shows the number, the
 
 ---
 
-## 🖼️ The Generated Image
+## 🖼 The Generated Image
 
 **Important**: Sellers do **NOT** upload photos of plates.
 *   The system **automatically generates** a digital preview of the plate based on the Emirate and Number entered.
@@ -42,7 +42,7 @@ You will see "Call" or "WhatsApp" buttons.
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -66,7 +66,7 @@ You will see "Call" or "WhatsApp" buttons.
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Ready to make an offer?
 

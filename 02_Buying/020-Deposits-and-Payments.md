@@ -1,6 +1,6 @@
 # 🛒 Buying – Deposits and Payments
 
-## ℹ️ Overview
+## ℹ Overview
 
 Financial security is the most critical part of the car buying process. In the UAE market, huge sums turn into "scams" when buyers transfer money too early or use insecure methods. The golden rule of car buying in Dubai is simple: **No money changes hands until the car is at the RTA.**
 
@@ -91,7 +91,7 @@ Do not pay in the parking lot. Do not pay at the inspection bay. Follow this seq
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 You are almost ready. Before you go, review the most frequent errors buyers make to ensure you haven't missed anything.
 

@@ -1,6 +1,6 @@
 # 💎 VIP Plates – Contacting Plate Sellers
 
-## ℹ️ Overview
+## ℹ Overview
 
 Connecting with a plate seller is direct. Unlike car dealers who might have receptionists, plate sellers are often private investors.
 
@@ -24,7 +24,7 @@ Connecting with a plate seller is direct. Unlike car dealers who might have rece
 
 ---
 
-## 🛡️ Safety & Privacy
+## 🛡 Safety & Privacy
 
 *   **No Call Masking**: [AUTO.AE](https://auto.ae/sale/vrp/) does **not** hide your number. When you call, the seller sees your real caller ID.
 *   **Caller ID**: Be professional. Plate sellers are high-net-worth individuals.
@@ -32,7 +32,7 @@ Connecting with a plate seller is direct. Unlike car dealers who might have rece
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -56,7 +56,7 @@ Connecting with a plate seller is direct. Unlike car dealers who might have rece
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 You agreed on a price. Now, how do you transfer ownership?
 

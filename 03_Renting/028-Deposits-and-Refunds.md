@@ -1,6 +1,6 @@
 # 🔑 Renting – Deposits and Refunds
 
-## ℹ️ Overview
+## ℹ Overview
 
 A **Security Deposit** is a standard requirement for most car rentals in the UAE. It acts as a safety net for "post-rental" charges that might appear after you return the car, specifically **Traffic Fines** (Speeding, Salik tolls).
 
@@ -59,7 +59,7 @@ If there are no fines, you get the **full amount** back.
 
 ---
 
-## ✈️ Advice for Tourists
+## ✈ Advice for Tourists
 
 If you are visiting the UAE typically for a short stay:
 - **Use a Card for Deposit**: Even if you pay rent in crypto or cash, try to pay the deposit by card.
@@ -69,7 +69,7 @@ If you are visiting the UAE typically for a short stay:
 
 ---
 
-## 🖼️ Visual Examples
+## 🖼 Visual Examples
 
 <div align="center">
 
@@ -95,7 +95,7 @@ If you are visiting the UAE typically for a short stay:
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 The car is yours, the deposit is paid. Now, how far can you drive?
 

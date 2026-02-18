@@ -1,6 +1,6 @@
 # 📖 Catalog – Fuel Types
 
-## ℹ️ Overview
+## ℹ Overview
 
 The energy source of your car affects your wallet and your range. The Catalog tracks consumption and tank size for every model.
 
@@ -42,7 +42,7 @@ In the **Specifications** tab, look for these tags:
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -66,7 +66,7 @@ In the **Specifications** tab, look for these tags:
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 How does the power get to the wheels?
 

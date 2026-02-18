@@ -1,6 +1,6 @@
 # 👑 VIP – Required Documents
 
-## ℹ️ Overview
+## ℹ Overview
 
 To ensure a smooth transfer at the RTA, you must have the correct documents ready. Missing a single ID can delay the deal or cause it to fall through.
 
@@ -38,7 +38,7 @@ You are the one receiving the asset. You need:
 
 ---
 
-## 🏷️ For Sellers
+## 🏷 For Sellers
 
 You are giving up the asset. You need:
 
@@ -70,7 +70,7 @@ If buying/selling under a company name:
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Ready to sell your own investment?
 

@@ -1,6 +1,6 @@
 # 🛒 Buying – How to Search Cars for Sale
 
-## ℹ️ Overview
+## ℹ Overview
 
 Searching on AUTO.AE is designed to be universal and accessible from anywhere. The search bar is present on every page, allowing you to find cars or showrooms instantly. For more specific needs, the platform offers a powerful filter system and quick-access categories.
 
@@ -59,7 +59,7 @@ Below the brand list, you will find "Price Chips" that act as quick budget filte
 
 ---
 
-## 🎛️ Advanced Search
+## 🎛 Advanced Search
 
 For a precise search, the detailed filter panel allows you to specify exact criteria. You can combine multiple parameters to find your specific dream car.
 
@@ -92,7 +92,7 @@ Clicking anywhere on the card opens the full **Listing Page** with all photos an
 
 ---
 
-## 🖼️ Visual examples
+## 🖼 Visual examples
 
 <div align="center">
 
@@ -134,7 +134,7 @@ Clicking anywhere on the card opens the full **Listing Page** with all photos an
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Learn exactly what each filter option does and how to use them effectively.
 

@@ -1,6 +1,6 @@
 # 🔑 Renting – Mileage Rules
 
-## ℹ️ Overview
+## ℹ Overview
 
 Unlike Price or Deposit, the **Mileage Limit** (how many kilometers you can drive per day) is not a standard field displayed on every listing. While most [rentals](https://auto.ae/rent/car/) in the UAE do have limits in the final contract, sellers rarely explicitly list them on the app unless they put it in the **Description**.
 
@@ -52,7 +52,7 @@ If the description is empty or doesn't mention kilometers:
 
 ---
 
-## 🖼️ Visual Example
+## 🖼 Visual Example
 
 <div align="center">
 
@@ -73,7 +73,7 @@ If the description is empty or doesn't mention kilometers:
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Once you know how far you can drive, let's figure out how to get the car.
 

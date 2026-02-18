@@ -1,6 +1,6 @@
 # 🔑 Renting Safety & Reporting Scams
 
-## ℹ️ Overview
+## ℹ Overview
 
 While [AUTO.AE](https://auto.ae/rent/car/) verifies [showrooms](https://auto.ae/showrooms/all/), you may occasionally encounter listings that seem incorrect or suspicious. If a dealer behaves unethically, acts like a scammer, or violates platform rules, you have a direct line to the Support team via the **Report** button.
 
@@ -66,7 +66,7 @@ Once you submit a report:
 
 ---
 
-## 🖼️ Visual Example
+## 🖼 Visual Example
 
 <div align="center">
 
@@ -87,7 +87,7 @@ Once you submit a report:
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Safety first, but accidents happen. What should you do if you scratch the car?
 

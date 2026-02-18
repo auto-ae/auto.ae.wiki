@@ -1,6 +1,6 @@
 # 🛒 Buying – Dealer vs Private Seller
 
-## ℹ️ Overview
+## ℹ Overview
 
 When searching for a car on AUTO.AE, you will encounter two distinct types of sellers: **Professional Showrooms** (Dealers) and **Private Owners**. Each offers a completely different buying experience. Understanding the pros and cons of each is vital, especially in the UAE market where regulations and pricing vary significantly between them.
 
@@ -84,7 +84,7 @@ A direct transaction between two individuals.
 
 ---
 
-## 🖼️ Visual comparison
+## 🖼 Visual comparison
 
 <div align="center">
 
@@ -111,7 +111,7 @@ A direct transaction between two individuals.
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 The Buying section is complete. Now, let's look at the **Renting** vertical.
 

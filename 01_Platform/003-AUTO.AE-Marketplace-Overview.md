@@ -1,6 +1,6 @@
 # 🏗️ Platform – Marketplace Overview
 
-## ℹ️ Overview
+## ℹ Overview
 
 The AUTO.AE marketplace is a comprehensive automotive platform that brings together multiple services under one roof. Unlike traditional classifieds that focus only on car sales, AUTO.AE offers a full ecosystem covering vehicle purchases, rentals, license plate trading, showroom discovery, technical research, and community content.
 
@@ -222,7 +222,7 @@ Click on any brand or model to view detailed specifications, generations, and a 
 
 ---
 
-## ✍️ Blog
+## ✍ Blog
 
 A community content platform called "Car Owners' Blog" where users can share automotive content, ask questions, and read articles.
 
@@ -256,7 +256,7 @@ The blog is organized into 12 categories:
 
 ---
 
-## 🛠️ Header tools
+## 🛠 Header tools
 
 The top header bar provides quick access to account features and site-wide tools.
 
@@ -283,7 +283,7 @@ The top header bar provides quick access to account features and site-wide tools
 
 ---
 
-## ⚠️ Important tips
+## ⚠ Important tips
 
 - **Catalog ≠ Marketplace**: The Catalog shows specifications only. To buy a car, use "Buy a Car."
 - **Showroom profiles**: Always check a showroom's rating and reviews before visiting.
@@ -318,7 +318,7 @@ The top header bar provides quick access to account features and site-wide tools
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Now that you understand what the marketplace offers, learn about the geographic scope and regional specifications.
 

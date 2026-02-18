@@ -1,6 +1,6 @@
 # 👑 VIP – Plate Transfer Basics
 
-## ℹ️ Overview
+## ℹ Overview
 
 The transfer of ownership for a number plate is a government-regulated process. Since AUTO.AE connects you directly with the seller, the final legal exchange happens offline at an official center (like RTA in Dubai).
 
@@ -30,7 +30,7 @@ This ensures both parties are protected: the buyer receives the number, and the 
 
 ---
 
-## 🏛️ The Transfer Process
+## 🏛 The Transfer Process
 
 To officially move a number plate from the Seller's name to the Buyer's name, you must follow this procedure:
 
@@ -64,7 +64,7 @@ Since this is a high-value transaction (often 50k - 1M+ AED), security is paramo
 
 ---
 
-## 🛍️ Step-by-step Guide
+## 🛍 Step-by-step Guide
 
 1.  **Clear Fines**: The seller must pay off any traffic fines linked to that plate code.
 2.  **Visit Center**: Go to a main center (e.g., Tasjeel Al Barsha, Al Manara).
@@ -75,7 +75,7 @@ Since this is a high-value transaction (often 50k - 1M+ AED), security is paramo
 
 ---
 
-## ⚠️ Common Mistakes
+## ⚠ Common Mistakes
 
 - **Forgetting the "Code"**: Ensure the transfer paper specifies the exact Code + Number you agreed on.
 - **Wrong Emirate Visa**: Trying to buy an Abu Dhabi plate with a Dubai Visa *without* opening an Abu Dhabi traffic file first. (You *can* open a file, but you need to do that step first).
@@ -94,7 +94,7 @@ Since this is a high-value transaction (often 50k - 1M+ AED), security is paramo
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Understanding how the price is determined.
 

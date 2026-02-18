@@ -1,6 +1,6 @@
 # 🏢 Showrooms – Trustworthy Showrooms
 
-## ℹ️ Overview
+## ℹ Overview
 
 There is no official "Verified" badge on AUTO.AE. Instead, you can evaluate a showroom's reliability through reviews, listing quality, and their track record. This page explains how to tell a trustworthy dealer from a risky one.
 
@@ -37,7 +37,7 @@ Go to the showroom profile and check the map.
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -61,7 +61,7 @@ Go to the showroom profile and check the map.
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Found a trusted dealer? Contact them.
 

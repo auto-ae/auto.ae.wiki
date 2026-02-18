@@ -1,6 +1,6 @@
 # 🏢 Showrooms – Showroom Profiles
 
-## ℹ️ Overview
+## ℹ Overview
 
 A [Showroom Profile](https://auto.ae/showrooms/all/) is the dealer's digital headquarters. It displays their brand, their reputation, and their entire stock in one place.
 
@@ -44,7 +44,7 @@ You can tap the **"Subscribe"** (Follow) button on any profile.
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -69,7 +69,7 @@ You can tap the **"Subscribe"** (Follow) button on any profile.
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 How do you know if a showroom is trustworthy? Check reviews and track record.
 

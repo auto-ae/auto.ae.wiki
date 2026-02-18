@@ -1,6 +1,6 @@
 # 🔑 Renting Delivery and Pick-up
 
-## ℹ️ Overview
+## ℹ Overview
 
 Once you have booked the car, you need to get the keys. Sellers on [AUTO.AE](https://auto.ae/rent/car/) typically offer two options: you can visit their showroom to pick up the car yourself, or—if the seller offers it—have the car delivered to your location.
 
@@ -56,7 +56,7 @@ If the seller has enabled it, you will see a **"Delivery to You"** badge in the 
 
 ---
 
-## ✈️ Airport Delivery
+## ✈ Airport Delivery
 
 Great for tourists landing in Dubai or Abu Dhabi.
 - **"Airport Delivery" badge**: Means the seller can bring the car to the terminal.
@@ -64,7 +64,7 @@ Great for tourists landing in Dubai or Abu Dhabi.
 
 ---
 
-## 🖼️ Visual Example
+## 🖼 Visual Example
 
 <div align="center">
 
@@ -85,7 +85,7 @@ Great for tourists landing in Dubai or Abu Dhabi.
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 You have the car. Before you drive off, you must sign a contract. What should be in it?
 

@@ -1,6 +1,6 @@
 # 🏢 Showrooms – Finding Dealers
 
-## ℹ️ Overview
+## ℹ Overview
 
 Looking for a specific car or just browsing? You can find dealers by location or name.
 
@@ -34,7 +34,7 @@ If you know the dealer's name, type it in the search bar.
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -59,7 +59,7 @@ If you know the dealer's name, type it in the search bar.
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Found a dealer? Let's verify their profile.
 

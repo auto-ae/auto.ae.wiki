@@ -1,6 +1,6 @@
 # 📖 Catalog – Features Explained
 
-## ℹ️ Overview
+## ℹ Overview
 
 In the Catalog, technical specifications are organized into easy-to-read **Tags**. This allows you to quickly scan the capabilities of any car.
 
@@ -16,7 +16,7 @@ In the Catalog, technical specifications are organized into easy-to-read **Tags*
 
 ---
 
-## 🏷️ The Specifications Tags System
+## 🏷 The Specifications Tags System
 
 When you select the [**Specifications**](https://auto.ae/catalog/) tab, you see a row of filter buttons at the top. Each button opens a detailed data table below.
 
@@ -35,7 +35,7 @@ Here is what the icons mean:
 *   **Wheelbase**: Longer wheelbase usually means more legroom.
 *   **Clearance**: High clearance (200mm+) is needed for off-roading.
 
-### 2. ⚙️ Performance
+### 2. ⚙ Performance
 *   **Engine**: Displays configuration (e.g., V6, V8) and Displacement (e.g., 5.6L).
 *   **Acceleration**: 0-100 km/h time.
 *   **Transmission**: Automatic (AT), Manual (MT), or CVT.
@@ -46,7 +46,7 @@ Here is what the icons mean:
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -70,7 +70,7 @@ Here is what the icons mean:
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Any questions? Check the FAQ.
 

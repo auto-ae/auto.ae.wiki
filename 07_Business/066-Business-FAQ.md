@@ -1,6 +1,6 @@
 # 💼 AUTO.AE for Business – FAQ
 
-## ℹ️ Overview
+## ℹ Overview
 
 Common questions from dealers and [showroom managers](https://auto.ae/sale/my/) about working with AUTO.AE. This covers account management, listing operations, moderation, and technical issues.
 
@@ -57,7 +57,7 @@ Reach out to AUTO.AE support via the contact options on the platform.
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -84,7 +84,7 @@ Reach out to AUTO.AE support via the contact options on the platform.
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Learn how to take better photos for your listings.
 

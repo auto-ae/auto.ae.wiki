@@ -1,6 +1,6 @@
 # 🛒 Buying – Filters Explained
 
-## ℹ️ Overview
+## ℹ Overview
 
 To find the perfect car among thousands of listings, AUTO.AE offers a comprehensive set of [filters](https://auto.ae/sale/car/all/). You can click the **Filters** button to expand the full panel. This page explains every available option.
 
@@ -37,7 +37,7 @@ This guide details the functionality of every filter in the search panel:
 
 ---
 
-## 🏎️ Essential Filters
+## 🏎 Essential Filters
 
 These are the most commonly used filters to narrow down your search quickly.
 
@@ -58,7 +58,7 @@ These are the most commonly used filters to narrow down your search quickly.
 
 ---
 
-## ⚙️ Technical Specifications
+## ⚙ Technical Specifications
 
 For buyers who care about performance and physical attributes.
 
@@ -98,7 +98,7 @@ Filters that help determine the car's state and usage.
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -109,7 +109,7 @@ Filters that help determine the car's state and usage.
 
 ---
 
-## ⚠️ Important tips
+## ⚠ Important tips
 
 - **Regional Specs**: If you live in the UAE, staying with **GCC Specs** is the safest choice for resale value and cooling performance.
 - **Export Only**: Be careful. If you see a cheap car, check if "Export only" is tagged. You cannot drive these on UAE roads.
@@ -128,7 +128,7 @@ Filters that help determine the car's state and usage.
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Once you have filtered the list and clicked on a car, learn what information is presented on the detailed listing page.
 

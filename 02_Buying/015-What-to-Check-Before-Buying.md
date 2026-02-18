@@ -1,6 +1,6 @@
 # 🛒 Buying – What to Check Before Buying
 
-## ℹ️ Overview
+## ℹ Overview
 
 Before committing to a purchase, it is essential to verify that the car matches your expectations and that the seller is trustworthy. The AUTO.AE platform provides three key layers of information to help you decide: **Specifications**, **Features**, and **Seller Reviews**.
 
@@ -53,7 +53,7 @@ The **Specifications** block acts as the car's "passport". Always cross-referenc
 
 ---
 
-## 🛠️ Step 2: Check Feature List
+## 🛠 Step 2: Check Feature List
 
 Below the specs, the **Features Individual** section details the car's equipment. This is where you verify "luxuries" and specific options.
 - **Expand Categories**: Click the arrow `˅` on categories like **Safety** or **Multimedia**.
@@ -74,7 +74,7 @@ Below the specs, the **Features Individual** section details the car's equipment
 
 ---
 
-## 🗣️ Step 4: Ask the Right Questions
+## 🗣 Step 4: Ask the Right Questions
 
 If the listing looks good but you have doubts, use the Chat or Call function to ask directly.
 - **Documents**: "Do you have the RTA passing paper?" or "Is the title clear?"
@@ -83,7 +83,7 @@ If the listing looks good but you have doubts, use the Chat or Call function to 
 
 ---
 
-## 🖼️ Visual examples
+## 🖼 Visual examples
 
 <div align="center">
 
@@ -115,7 +115,7 @@ If the listing looks good but you have doubts, use the Chat or Call function to 
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 For used cars, checking the VIN (Vehicle Identification Number) is the next level of security.
 

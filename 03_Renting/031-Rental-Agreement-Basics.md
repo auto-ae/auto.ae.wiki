@@ -1,6 +1,6 @@
 # 🔑 Renting – Rental Agreement Basics
 
-## ℹ️ Overview
+## ℹ Overview
 
 Before you take the keys, you will sign a formal **Rental Agreement**. This is the most important document in the process. It defines exactly when you get your deposit back, the condition of the car, and your responsibilities.
 
@@ -62,7 +62,7 @@ The contract **must** specify the deadline for your deposit refund.
 
 ---
 
-## 🖼️ Visual Example
+## 🖼 Visual Example
 
 <div align="center">
 
@@ -83,7 +83,7 @@ The contract **must** specify the deadline for your deposit refund.
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 The contract is clear, but are you safe? Let's check common red flags to avoid.
 

@@ -1,6 +1,6 @@
 # 💼 AUTO.AE for Business – Managing Listings
 
-## ℹ️ Overview
+## ℹ Overview
 
 Once your ads are live, the work isn't done. The [Showroom Dashboard](https://auto.ae/sale/my/) gives you tools to track performance, edit details, and manage the lifecycle of your inventory.
 
@@ -60,7 +60,7 @@ You will see colored badges on your listings:
 
 ---
 
-## ✏️ Editing Rules & Moderation
+## ✏ Editing Rules & Moderation
 
 Not all edits are equal.
 
@@ -97,7 +97,7 @@ Changing key data triggers a quick re-check (usually minutes):
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 The leads are coming in. How do you handle them?
 

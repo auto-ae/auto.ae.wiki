@@ -1,6 +1,6 @@
 # 💼 AUTO.AE for Business – Dealer Best Practices
 
-## ℹ️ Overview
+## ℹ Overview
 
 To be successful on [AUTO.AE](https://auto.ae/sale/my/), dealers should follow standards for listing quality. **Moderation is strict**: listings that violate these rules will be rejected immediately.
 
@@ -34,7 +34,7 @@ You can upload up to 40 photos. Buyers expect to see the full condition of the c
 
 ---
 
-## ✍️ Description & Contact
+## ✍ Description & Contact
 
 The description is for the **Car Details** only.
 
@@ -61,7 +61,7 @@ Keep your inventory fresh.
 
 ---
 
-## ⚠️ Common Rejection Reasons
+## ⚠ Common Rejection Reasons
 
 If your listing is not approved, check these common errors:
 
@@ -87,7 +87,7 @@ If your listing is not approved, check these common errors:
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Ready to upload?
 

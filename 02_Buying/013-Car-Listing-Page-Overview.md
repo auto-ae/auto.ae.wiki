@@ -1,6 +1,6 @@
 # 🛒 Buying – Car Listing Page Overview
 
-## ℹ️ Overview
+## ℹ Overview
 
 When you click on any car in the [search results](https://auto.ae/sale/car/all/), you reach the **Detailed Listing Page**. This page contains every piece of information available about the vehicle, the seller, and the purchase terms. It is designed to be transparent and comprehensive.
 
@@ -58,7 +58,7 @@ Immediately below the gallery is the main header.
 
 ---
 
-## ⚙️ Specifications & Ownership
+## ⚙ Specifications & Ownership
 
 This section is divided into two columns: **Specifications** (Vehicle Tech) and **Ownership** (History).
 
@@ -115,7 +115,7 @@ An accordion menu expanding on specific equipment:
 
 ---
 
-## 🖼️ Visual examples
+## 🖼 Visual examples
 
 <div align="center">
 
@@ -151,7 +151,7 @@ An accordion menu expanding on specific equipment:
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Now that you know what's on the page, learn the best ways to initiate contact and start the buying process.
 

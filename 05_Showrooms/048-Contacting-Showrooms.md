@@ -1,6 +1,6 @@
 # 🏢 Showrooms – Contacting Showrooms
 
-## ℹ️ Overview
+## ℹ Overview
 
 How you contact a dealer depends on where you are in the app. You can reach them directly from both the Listing and the Profile.
 
@@ -54,7 +54,7 @@ This is the best way to reach the main office or manager if you are not calling 
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Now you know how to reach them. Let's look at how good dealers behave.
 

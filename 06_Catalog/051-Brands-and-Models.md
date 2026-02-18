@@ -1,6 +1,6 @@
 # 📖 Catalog – Brands and Models
 
-## ℹ️ Overview
+## ℹ Overview
 
 Finding the right car starts with the Brand (Make) and Model. The [Catalog](https://auto.ae/catalog/) organizes these by popularity to help you see what's hot in the market.
 
@@ -44,7 +44,7 @@ On every model card, you see a price range.
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -69,7 +69,7 @@ On every model card, you see a price range.
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 You picked a model (e.g. Patrol). Now, which **Generation** do you want? The Y62 or the new Y63?
 

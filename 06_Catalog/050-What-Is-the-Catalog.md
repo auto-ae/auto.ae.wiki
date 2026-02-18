@@ -1,6 +1,6 @@
 # 📖 Catalog – What Is the Catalog
 
-## ℹ️ Overview
+## ℹ Overview
 
 The [AUTO.AE Catalog](https://auto.ae/catalog/) is your research hub. It is separate from the "Cars for Sale" section. Here, you find technical data, price ranges, and model histories.
 
@@ -24,7 +24,7 @@ The [AUTO.AE Catalog](https://auto.ae/catalog/) is your research hub. It is sepa
 
 ---
 
-## 🏗️ The Main Page Structure
+## 🏗 The Main Page Structure
 
 When you open the Catalog check the layout:
 
@@ -48,7 +48,7 @@ Below the brands, you see the most trending cars in the **GCC**.
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -73,7 +73,7 @@ Below the brands, you see the most trending cars in the **GCC**.
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Learn how to navigate the specific models.
 

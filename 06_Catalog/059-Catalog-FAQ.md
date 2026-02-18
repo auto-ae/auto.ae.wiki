@@ -1,6 +1,6 @@
 # 📖 Catalog – Catalog FAQ
 
-## ℹ️ Overview
+## ℹ Overview
 
 Common questions about how we organize the car data.
 
@@ -64,7 +64,7 @@ Common questions about how we organize the car data.
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 You have mastered the Catalog. Now let's learn how to create a high-quality listing.
 

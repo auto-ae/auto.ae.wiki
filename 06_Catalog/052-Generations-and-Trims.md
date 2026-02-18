@@ -1,6 +1,6 @@
 # 📖 Catalog – Generations and Trims
 
-## ℹ️ Overview
+## ℹ Overview
 
 When you open a car model page (e.g., Toyota Land Cruiser), you are presented with three powerful tools to filter the data.
 
@@ -17,7 +17,7 @@ When you open a car model page (e.g., Toyota Land Cruiser), you are presented wi
 
 ---
 
-## 🎛️ The 3 Filtering Modes
+## 🎛 The 3 Filtering Modes
 
 At the top of the page, you will see a navigation bar with three options:
 
@@ -41,7 +41,7 @@ This is your starting point. Use it to select the *era* of the car.
 
 ---
 
-## 🛠️ Mode 2: Specifications (Tags)
+## 🛠 Mode 2: Specifications (Tags)
 
 Need to know if it fits in your garage? Or how much gas it uses?
 Select the **Specifications** tab to see filter buttons and a detailed data table.
@@ -93,7 +93,7 @@ This is the most powerful tool for value. It lists every version of the car sold
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Found the right Trim? Compare it.
 

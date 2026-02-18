@@ -1,6 +1,6 @@
 # 🛒 Buying – How to Contact a Seller
 
-## ℹ️ Overview
+## ℹ Overview
 
 Once you have found a car you like, contacting the seller on AUTO.AE is straightforward and secure. The platform provides three primary methods: **In-App Chat**, **Phone Call**, and **WhatsApp**. Each method helps you start the conversation with the right context.
 
@@ -78,7 +78,7 @@ If you prefer messaging on WhatsApp, the platform automates the introduction.
 
 ---
 
-## 🖼️ Visual examples
+## 🖼 Visual examples
 
 <div align="center">
 
@@ -106,7 +106,7 @@ If you prefer messaging on WhatsApp, the platform automates the introduction.
 
 ---
 
-## 🛡️ Safety tips
+## 🛡 Safety tips
 
 - **Never transfer money** before seeing the car.
 - **Keep communication on platform** (or WhatsApp) to have a record.
@@ -125,7 +125,7 @@ If you prefer messaging on WhatsApp, the platform automates the introduction.
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 You have contacted the seller. Now, what should you verify before closing the deal?
 

@@ -1,6 +1,6 @@
 # 👑 VIP – Selling Your Own Plate
 
-## ℹ️ Overview
+## ℹ Overview
 
  [AUTO.AE](https://auto.ae/sale/vrp/) is the leading marketplace for selling your VIP plate directly to buyers without paying commission to auction houses.
 
@@ -47,7 +47,7 @@ To sell a plate, you do not use the standard "Sell my car" flow. You must select
 
 ---
 
-## 🖼️ Visual Guide
+## 🖼 Visual Guide
 
 Here is exactly where to find the option.
 
@@ -70,7 +70,7 @@ Since there is no bidding, how do you set the right price?
 
 ---
 
-## 🛍️ Step-by-step Guide
+## 🛍 Step-by-step Guide
 
 1.  **Login**: You must have an account.
 2.  **Post**: Follow the steps above.
@@ -80,7 +80,7 @@ Since there is no bidding, how do you set the right price?
 
 ---
 
-## ⚠️ Common Mistakes
+## ⚠ Common Mistakes
 
 - **Listing under "Used Car"**: Some users mistakenly list plates as a "Car" with 0 km mileage. This makes it hard for buyers to find. Always use the "Licence Plates" category.
 - **Uploading blurry photos**: A clear digital representation or a clean photo of the physical plate works best.
@@ -100,7 +100,7 @@ Since there is no bidding, how do you set the right price?
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 The VIP section is complete! Next, we look at managing your profile.
 

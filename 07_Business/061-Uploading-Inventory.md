@@ -1,6 +1,6 @@
 # 💼 AUTO.AE for Business – Uploading Inventory
 
-## ℹ️ Overview
+## ℹ Overview
 
 The inventory upload process is the heart of your dealership's operation. A smooth upload workflow ensures your cars are online and generating leads within minutes.
 
@@ -82,7 +82,7 @@ You don't have to publish immediately.
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 You hit "Submit". What happens next?
 

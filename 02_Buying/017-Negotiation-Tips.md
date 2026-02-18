@@ -1,6 +1,6 @@
 # 🛒 Buying – Negotiation Tactics
 
-## ℹ️ Overview
+## ℹ Overview
 
 Negotiation is a common part of purchasing a car in the UAE, but it depends entirely on the seller's preference and the condition of the vehicle. Strategies that work for a private seller might not work for a large showroom. This guide outlines how to approach the conversation professionally.
 
@@ -36,14 +36,14 @@ This guide explains:
 
 ---
 
-## 🏷️ Check the Price Type
+## 🏷 Check the Price Type
 
 Before asking for a discount, check how the seller has listed the price.
 - **Fixed Price / Ask for Price**: Sellers set a specific price or hide it ("Ask for Price"). However, in the UAE market, **almost every price is open to some discussion**, regardless of tags.
 
 ---
 
-## 🕵️ Gather Information First
+## 🕵 Gather Information First
 
 Effective negotiation is based on facts, not just a desire to pay less. Before talking numbers, ask for details:
 1.  **Request a Video**: Ask for a walk-around video to see the real condition.
@@ -75,7 +75,7 @@ The platform makes it easy to start this conversation without being awkward.
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -96,7 +96,7 @@ The platform makes it easy to start this conversation without being awkward.
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 The price is agreed. Now, how do you officially transfer ownership and pay?
 

@@ -1,6 +1,6 @@
 # 📖 Catalog – Body Types
 
-## ℹ️ Overview
+## ℹ Overview
 
 Cars come in many shapes. On AUTO.AE, you can filter by body type when searching for cars **for sale** or **for rent**. The Catalog itself only filters by make and model, but understanding body types helps you search smarter.
 
@@ -40,7 +40,7 @@ The catalog often groups these, but the technical specs reveal the truth:
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -65,7 +65,7 @@ The catalog often groups these, but the technical specs reveal the truth:
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Does it run on Petrol or Battery?
 

@@ -1,6 +1,6 @@
 # 🏗️ Platform – Notifications and Alerts
 
-## ℹ️ Overview
+## ℹ Overview
 
 AUTO.AE uses a comprehensive notification system to keep you updated on your marketplace activities. Whether you are buying, selling, or just browsing, notifications help you never miss a new listing, a reply, or a critical update about your account.
 
@@ -79,7 +79,7 @@ You can customize how often you want to be notified:
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -90,7 +90,7 @@ You can customize how often you want to be notified:
 
 ---
 
-## ⚠️ Important tips
+## ⚠ Important tips
 
 - **Moderation Feeback**: If you receive a rejection notification, open it to see the specific reason (e.g., "Blurry photos") so you can fix it.
 - **Instant Alerts**: Use "Instant" alerts for highly liquid cars (like Camrys or Land Cruisers) where good deals sell in minutes. Note that you only receive these **if you have subscribed** to a specific search with matching criteria.
@@ -117,7 +117,7 @@ You can customize how often you want to be notified:
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 If you need help or have questions that aren't answered here, learn how to contact support.
 

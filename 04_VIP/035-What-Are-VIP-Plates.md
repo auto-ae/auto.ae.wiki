@@ -1,6 +1,6 @@
 # 👑 VIP – What Are VIP Plates
 
-## ℹ️ Overview
+## ℹ Overview
 
 In the **UAE**, a car license plate is far more than a simple legal requirement—it is a powerful statement of status, wealth, and identity. While a luxury car depreciates the moment it leaves the showroom, a **VIP License Plate** often appreciates in value, making it one of the most unique alternative investment asset classes in the region.
 
@@ -95,7 +95,7 @@ These sales are not anomalies; they represent the apex of a robust, daily tradin
 
 ---
 
-## 🏛️ How Auctions Work
+## 🏛 How Auctions Work
 
 Most primary plates originate from government auctions.
 1.  **Live Auctions**: Black-tie events held in hotels (Armani, Palazzo Versace). Often feature the rarest numbers.
@@ -106,7 +106,7 @@ Most primary plates originate from government auctions.
 
 ---
 
-## 🖼️ Visual Example
+## 🖼 Visual Example
 
 Below is the VIP interface on AUTO.AE. It allows granular filtering to find specific assets.
 
@@ -120,7 +120,7 @@ Below is the VIP interface on AUTO.AE. It allows granular filtering to find spec
 
 ---
 
-## 🛍️ Step-by-step Buying Guide
+## 🛍 Step-by-step Buying Guide
 
 1.  **Define Budget**: Are you looking for a 30k AED plate or a 30M AED plate?
 2.  **Select Emirate**: Remember, a Dubai plate cannot be transferred to an Abu Dhabi file easily.
@@ -132,7 +132,7 @@ Below is the VIP interface on AUTO.AE. It allows granular filtering to find spec
 
 ---
 
-## ⚠️ Common Mistakes
+## ⚠ Common Mistakes
 
 - **Confusing "Code" Value**: Thinking Code Z is same as Code A. In Dubai, earlier letter codes often trade at a premium.
 - **Ignoring Transfer Fees**: RTA charges a percentage or fixed fee for transferring ownership. Always ask who pays this (Buyer/Seller).
@@ -153,7 +153,7 @@ Below is the VIP interface on AUTO.AE. It allows granular filtering to find spec
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Now that you understand the value, let's learn how to find and filter these plates efficiently.
 

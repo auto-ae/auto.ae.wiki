@@ -1,6 +1,6 @@
 # 🏗️ Platform – Currencies and Price Display
 
-## ℹ️ Overview
+## ℹ Overview
 
 AUTO.AE provides transparent pricing tools to help buyers make informed decisions. The platform supports multiple currencies for display purposes and offers different pricing models depending on the seller's preference and the vehicle type.
 
@@ -62,7 +62,7 @@ This ensures you always know the exact asking price, while viewing potential cos
 
 ---
 
-## 🏷️ Pricing types
+## 🏷 Pricing types
 
 Sellers on AUTO.AE can choose how to display the price of their vehicle. There are two main types you will encounter:
 
@@ -88,7 +88,7 @@ Sellers have the option to indicate if they are open to negotiation.
 
 ---
 
-## 🖼️ Visual examples
+## 🖼 Visual examples
 
 <div align="center">
 
@@ -106,7 +106,7 @@ Sellers have the option to indicate if they are open to negotiation.
 
 ---
 
-## ⚠️ Important tips
+## ⚠ Important tips
 
 - **Verify final price**: Always confirm the final amount with the seller directly in their preferred currency. Online currency conversions might differ slightly from actual exchange rates.
 - **Ask confidence**: Do not hesitate to contact sellers with "Ask for Price" listings. They are expecting inquiries.
@@ -133,7 +133,7 @@ Sellers have the option to indicate if they are open to negotiation.
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Learn about the mobile experience and how to access AUTO.AE on your phone.
 

@@ -35,7 +35,7 @@ Need to lower the price or add a new photo? Here's what you can and cannot chang
 ### ✅ Price — no re-moderation
 You can change the price at any time. The update goes live instantly without re-moderation.
 
-### ⚠️ Photos, description, color — re-moderation required
+### ⚠ Photos, description, color — re-moderation required
 If you update photos, the description, or the color, the listing will be sent for **re-moderation** before going live again.
 
 ### ❌ Core specs — cannot be changed

@@ -1,6 +1,6 @@
 # 💼 AUTO.AE for Business – Dealer Reputation
 
-## ℹ️ Overview
+## ℹ Overview
 
 Your reputation is your most valuable asset. On AUTO.AE, trust is built through Verified interaction, ensuring that your rating reflects real customer experiences.
 
@@ -31,7 +31,7 @@ The system allows a review ONLY if the user has:
 
 ---
 
-## 🛡️ Protection Against Fakes
+## 🛡 Protection Against Fakes
 
 We aggressively protect dealers from spam and competitor attacks.
 
@@ -53,7 +53,7 @@ We aggressively protect dealers from spam and competitor attacks.
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Ready to grow? Check the FAQ.
 

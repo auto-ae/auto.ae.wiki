@@ -1,6 +1,6 @@
 # 🛒 Buying – Common Buyer Mistakes
 
-## ℹ️ Overview
+## ℹ Overview
 
 The UAE [car market](https://auto.ae/sale/car/all/) is unique. The combination of extreme climate ("always summer"), a high volume of imported salvage cars, and a transient population creates specific pitfalls for new buyers. Avoiding these common mistakes can save you thousands of Dirhams and countless headaches.
 
@@ -37,7 +37,7 @@ This guide highlights the errors to avoid:
 
 ---
 
-## ☀️ The "Summer" Factor
+## ☀ The "Summer" Factor
 
 In a country where it is summer all year round, ignoring the climate's impact is the #1 mistake.
 
@@ -63,7 +63,7 @@ In a country where it is summer all year round, ignoring the climate's impact is
 
 ---
 
-## 👩‍💼 The "Lady Driven" Myth
+## 👩💼 The "Lady Driven" Myth
 
 **Mistake**: Payne extra or trusting a car blindly because the ad says **"Lady Driven"** or **"Expat Owned"**.
 
@@ -95,7 +95,7 @@ As mentioned in previous guides, never hand over cash until you are at the RTA c
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -117,7 +117,7 @@ As mentioned in previous guides, never hand over cash until you are at the RTA c
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Should you buy from a dealer or a private owner? Let's weigh the pros and cons.
 

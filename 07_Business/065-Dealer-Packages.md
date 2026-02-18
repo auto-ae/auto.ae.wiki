@@ -1,6 +1,6 @@
 # 💼 AUTO.AE for Business – Dealer Packages
 
-## ℹ️ Overview
+## ℹ Overview
 
 Common questions about payments, account management, and promotions.
 
@@ -55,14 +55,14 @@ To sell faster, you can boost your ad. **Promo duration is 5 days**.
 
 ---
 
-## ⚙️ Account Management
+## ⚙ Account Management
 
 ### Q: Can I change my Showroom Name?
 **A:** Yes, you can update your branding directly in your Profile Settings. No need to contact Support.
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -86,7 +86,7 @@ To sell faster, you can boost your ad. **Promo duration is 5 days**.
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 This concludes the Showroom Section. Return to main guide?
 

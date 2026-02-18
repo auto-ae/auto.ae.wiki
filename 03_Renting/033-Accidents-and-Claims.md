@@ -1,6 +1,6 @@
 # 🔑 Renting – Accidents and Claims
 
-## ℹ️ Overview
+## ℹ Overview
 
 Driving in the UAE is generally safe, but accidents can happen. If you are involved in a collision—whether it’s a major crash or a minor scratch—there is a strict protocol to follow. **No Police Report means No Insurance coverage.**
 
@@ -63,7 +63,7 @@ The police will issue a report colored based on fault:
 
 ---
 
-## 🖼️ Visual Example
+## 🖼 Visual Example
 
 <div align="center">
 
@@ -85,7 +85,7 @@ The police will issue a report colored based on fault:
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Almost done! A dedicated summary for our international visitors.
 

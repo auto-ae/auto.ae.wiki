@@ -1,6 +1,6 @@
 # 🔑 Renting – Insurance for Rentals
 
-## ℹ️ Overview
+## ℹ Overview
 
 While all rental cars in the UAE must have basic insurance by law, the specific coverage details (like Excess amounts or Full Coverage options) are **not mandatory fields** on the [AUTO.AE listing page](https://auto.ae/rent/car/). Sellers may mention them in the description, but often you need to clarify this directly.
 
@@ -35,7 +35,7 @@ This guide explains:
 
 ---
 
-## 🛡️ Standard UAE Insurance
+## 🛡 Standard UAE Insurance
 
 By regulation, rental cars in the UAE typically come with **Comprehensive Insurance** (Basic).
 - **What it covers**: Damages to the car if you have a "Green" police report (you are not at fault).
@@ -56,7 +56,7 @@ Since insurance details are **optional** for sellers to fill out:
 
 ---
 
-## 🗣️ What to Ask the Seller
+## 🗣 What to Ask the Seller
 
 Before you click "Book Now", use the **Chat** or **WhatsApp** button to ask:
 
@@ -68,7 +68,7 @@ Before you click "Book Now", use the **Chat** or **WhatsApp** button to ask:
 
 ---
 
-## 🖼️ Visual Example
+## 🖼 Visual Example
 
 <div align="center">
 
@@ -89,7 +89,7 @@ Before you click "Book Now", use the **Chat** or **WhatsApp** button to ask:
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Insurance often ties into your Deposit (which covers the Excess). Let's see how Deposits work.
 

@@ -1,6 +1,6 @@
 # 🏗️ Platform – Contact and Support
 
-## ℹ️ Overview
+## ℹ Overview
 
 If you have a question, issue, or need assistance with the AUTO.AE platform, this page explains how to get help.
 
@@ -55,7 +55,7 @@ This is the only official support contact. Include the following in your message
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -67,7 +67,7 @@ This is the only official support contact. Include the following in your message
 
 ---
 
-## ⚠️ Important tips
+## ⚠ Important tips
 
 - **Always attach screenshots**: A picture of the error or the listing in question helps us resolve your issue faster.
 - **Check spam folder**: Our reply might end up in your spam or promotions folder. Add `help@auto.ae` to your contacts.
@@ -101,7 +101,7 @@ This is the only official support contact. Include the following in your message
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Ready to start browsing? Learn how to search for cars on the platform.
 

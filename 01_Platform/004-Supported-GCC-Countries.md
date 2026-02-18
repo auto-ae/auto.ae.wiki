@@ -1,6 +1,6 @@
 # 🏗️ Platform – Supported Countries and Currencies
 
-## ℹ️ Overview
+## ℹ Overview
 
 AUTO.AE is a regional automotive marketplace that serves users across the Middle East and beyond. The platform supports multiple countries as listing locations and offers a wide range of currencies.
 
@@ -129,7 +129,7 @@ Buyers can choose their preferred display currency through the **header** at the
 
 ---
 
-## 👁️ Display logic
+## 👁 Display logic
 
 It is important to understand how prices are calculated and displayed:
 
@@ -142,7 +142,7 @@ This ensures you always know the exact amount the seller is asking for, while st
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -154,7 +154,7 @@ This ensures you always know the exact amount the seller is asking for, while st
 
 ---
 
-## ⚠️ Important tips
+## ⚠ Important tips
 
 - **Negotiation currency**: Always negotiate based on the **Original Currency** the seller used. Exchange rates fluctuate, so the fixed point should be the seller's asking price.
 - **Multiple countries**: You can select multiple countries in the filter to compare listings across regions.
@@ -181,7 +181,7 @@ This ensures you always know the exact amount the seller is asking for, while st
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Now that you understand the geographic scope and currency options, learn about language settings and localization.
 

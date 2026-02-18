@@ -1,6 +1,6 @@
 # 💼 AUTO.AE for Business – Handling Leads
 
-## ℹ️ Overview
+## ℹ Overview
 
 Getting the lead is half the battle. Closing the deal requires speed and professionalism. [AUTO.AE](https://auto.ae/sale/my/) provides tools to manage your conversations efficiently.
 
@@ -62,7 +62,7 @@ Leads come from three main channels:
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Closing deals builds your reputation. How do ratings work?
 

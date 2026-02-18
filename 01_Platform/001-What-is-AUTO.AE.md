@@ -1,6 +1,6 @@
 # 🏗️ Platform – What is AUTO.AE
 
-## ℹ️ Overview
+## ℹ Overview
 
 **AUTO.AE** is a specialized automotive marketplace built for the **UAE and the wider GCC region**. The platform connects car buyers, sellers, and renters through a unified interface available on both web and mobile applications. As of February 2026, the marketplace hosts over **20,000 active vehicle listings**.
 
@@ -139,7 +139,7 @@ Clicking any of these cards applies the corresponding technical filters and navi
 
 ---
 
-## 🛠️ Header tools and account features
+## 🛠 Header tools and account features
 
 The header provides access to several account-bound features. These require a registered account and login.
 
@@ -157,7 +157,7 @@ If you are selling a car, plate, or offering rentals, this section shows the sta
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -169,7 +169,7 @@ If you are selling a car, plate, or offering rentals, this section shows the sta
 
 ---
 
-## ⚠️ Important tips
+## ⚠ Important tips
 
 - **Language**: The platform supports full Arabic localization. Switch using the "EN/AR" toggle in the header.
 - **Currency**: While AED is the base currency, you **can** change the display currency using the header selector for convenience.
@@ -202,7 +202,7 @@ If you are selling a car, plate, or offering rentals, this section shows the sta
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 Now that you understand the structure of the platform, learn how the direct-connection model works and what happens when you contact a seller.
 

@@ -1,6 +1,6 @@
 # 📖 Catalog – Popular Models in GCC
 
-## ℹ️ Overview
+## ℹ Overview
 
 The GCC market is unique. Cars that are popular here (e.g., Nissan Patrol, Toyota Land Cruiser) reign supreme due to their reliability in desert conditions and high resale value. The Catalog highlights these models to help you see what's hot in the market.
 
@@ -43,7 +43,7 @@ Why buy a popular model?
 
 ---
 
-## 🖼️ Visual example
+## 🖼 Visual example
 
 <div align="center">
 
@@ -68,7 +68,7 @@ Why buy a popular model?
 
 ---
 
-## ➡️ Next step
+## ➡ Next step
 
 If you don't know the model, search by shape.
 

@@ -19,7 +19,7 @@ Access the full power of AUTO.AE on your mobile device.
 
 ## 📂 Sections
 
-### 🏗️ Platform
+### 🏗 Platform
 - [[What is AUTO.AE|001-What-is-AUTO.AE]]
 - [[How AUTO.AE Works|002-How-AUTO.AE-Works]]
 - [[AUTO.AE Marketplace Overview|003-AUTO.AE-Marketplace-Overview]]
@@ -111,7 +111,7 @@ Access the full power of AUTO.AE on your mobile device.
 - [[Reporting Issues|075-Reporting-Issues]]
 - [[Listing Rules FAQ|076-Listing-Rules-FAQ]]
 
-### 🛡️ Safety & Trust
+### 🛡 Safety & Trust
 - [[Common Scams|077-Common-Scams]]
 - [[Verifying Sellers|078-Verifying-Sellers]]
 - [[Safe Meetings|079-Safe-Meetings]]
