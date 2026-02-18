@@ -1,4 +1,4 @@
-﻿# 🛒 Buying – Deposits and Payments
+# 🛒 Buying – Deposits and Payments
 
 ## ℹ️ Overview
 
@@ -15,7 +15,7 @@ Financial security is the most critical part of the car buying process. In the U
 - [The RTA Handover Protocol](#the-rta-handover-protocol)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|021-Common-Buyer-Mistakes]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -79,9 +79,10 @@ Do not pay in the parking lot. Do not pay at the inspection bay. Follow this seq
 
 ---
 
-
-
 ---
+
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
 
 ## 📚 Related pages
 
@@ -101,5 +102,4 @@ You are almost ready. Before you go, review the most frequent errors buyers make
 ## 🕒 Last updated
 
 February 2026
-
 

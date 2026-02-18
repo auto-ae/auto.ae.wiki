@@ -1,4 +1,4 @@
-﻿# 🔑 Renting – Insurance for Rentals
+# 🔑 Renting – Insurance for Rentals
 
 ## ℹ️ Overview
 
@@ -14,7 +14,7 @@ While all rental cars in the UAE must have basic insurance by law, the specific 
 - [What to Ask the Seller](#what-to-ask-the-seller)
 - [Visual Example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|028-Deposits-and-Refunds]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -79,6 +79,9 @@ Before you click "Book Now", use the **Chat** or **WhatsApp** button to ask:
 
 ---
 
+## 🔗 Useful links
+- [Rent a Car](https://auto.ae/rent/car/)
+
 ## 📚 Related pages
 
 - [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
@@ -97,5 +100,4 @@ Insurance often ties into your Deposit (which covers the Excess). Let's see how 
 ## 🕒 Last updated
 
 February 2026
-
 

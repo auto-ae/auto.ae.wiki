@@ -1,4 +1,4 @@
-﻿# 🛒 Buying – Negotiation Tactics
+# 🛒 Buying – Negotiation Tactics
 
 ## ℹ️ Overview
 
@@ -15,7 +15,7 @@ Negotiation is a common part of purchasing a car in the UAE, but it depends enti
 - [How to Ask](#how-to-ask)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|018-Inspection-Checklist]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -86,6 +86,9 @@ The platform makes it easy to start this conversation without being awkward.
 
 ---
 
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+
 ## 📚 Related pages
 
 - [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
@@ -104,5 +107,4 @@ The price is agreed. Now, how do you officially transfer ownership and pay?
 ## 🕒 Last updated
 
 February 2026
-
 

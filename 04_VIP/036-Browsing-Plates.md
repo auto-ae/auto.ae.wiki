@@ -1,4 +1,4 @@
-﻿# 💎 VIP Plates – Browsing Plates
+# 💎 VIP Plates – Browsing Plates
 
 ## ℹ️ Overview
 
@@ -12,7 +12,7 @@ Finding the [perfect plate](https://auto.ae/sale/vrp/) is different from finding
 - [Filtering Options](#filtering-options)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|037-Plate-Listing-Page]]
+- [Next step](#next-step)
 
 ---
 
@@ -51,8 +51,7 @@ Once you search or browse, you can filter by:
 ---
 
 ## 🔗 Useful links
-
-- [Search Plates](https://auto.ae/plates/search)
+- [Buy a License Plate](https://auto.ae/sale/vrp/)
 
 ---
 
@@ -74,5 +73,4 @@ Found a number you like? Check the listing details.
 ## 🕒 Last updated
 
 February 2026
-
 

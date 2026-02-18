@@ -1,4 +1,4 @@
-﻿# 💼 AUTO.AE for Business – Dealer Best Practices
+# 💼 AUTO.AE for Business – Dealer Best Practices
 
 ## ℹ️ Overview
 
@@ -14,7 +14,7 @@ To be successful on [AUTO.AE](https://auto.ae/sale/my/), dealers should follow s
 - [Common Rejection Reasons](#common-rejection-reasons)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|061-Uploading-Inventory]]
+- [Next step](#next-step)
 
 ---
 
@@ -75,8 +75,8 @@ If your listing is not approved, check these common errors:
 ---
 
 ## 🔗 Useful links
-
-- [Photo Guidelines](https://auto.ae/blog/car/)
+- [Showrooms](https://auto.ae/showrooms/all/)
+- [My Ads](https://auto.ae/sale/my/)
 
 ---
 
@@ -98,5 +98,4 @@ Ready to upload?
 ## 🕒 Last updated
 
 February 2026
-
 

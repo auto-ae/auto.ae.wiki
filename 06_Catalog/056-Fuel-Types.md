@@ -1,4 +1,4 @@
-﻿# 📖 Catalog – Fuel Types
+# 📖 Catalog – Fuel Types
 
 ## ℹ️ Overview
 
@@ -12,7 +12,7 @@ The energy source of your car affects your wallet and your range. The Catalog tr
 - [Understanding Consumption](#understanding-consumption)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|057-Drivetrain-Types]]
+- [Next step](#next-step)
 
 ---
 
@@ -55,8 +55,7 @@ In the **Specifications** tab, look for these tags:
 ---
 
 ## 🔗 Useful links
-
-- [Car Catalog](https://auto.ae/catalog/)
+- [Catalog](https://auto.ae/catalog/)
 
 ---
 
@@ -78,5 +77,4 @@ How does the power get to the wheels?
 ## 🕒 Last updated
 
 February 2026
-
 

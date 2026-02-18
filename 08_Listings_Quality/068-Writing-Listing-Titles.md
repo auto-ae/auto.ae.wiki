@@ -1,4 +1,4 @@
-﻿# 📸 Listings Quality – Writing Listing Titles
+# 📸 Listings Quality – Writing Listing Titles
 
 ## Overview
 
@@ -13,7 +13,7 @@ On AUTO.AE, titles are **auto-generated** from the VIN or selected model. You ca
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|069-Writing-Descriptions]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -42,8 +42,9 @@ On AUTO.AE, titles are **auto-generated** from the VIN or selected model. You ca
 
 </div>
 
-## Useful links
-- [Sell My Car](https://auto.ae/place-ad)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [My Ads](https://auto.ae/sale/my/)
 
 ## Related pages
 
@@ -57,5 +58,4 @@ On AUTO.AE, titles are **auto-generated** from the VIN or selected model. You ca
 ## Last updated
 
 January 2026
-
 

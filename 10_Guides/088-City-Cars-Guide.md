@@ -1,4 +1,4 @@
-﻿# 📚 Guides – City Cars Guide
+# 📚 Guides – City Cars Guide
 
 ## Overview
 
@@ -11,7 +11,7 @@ Dubai and Sharjah traffic can be intense. A city car saves you fuel, time, and p
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Related pages](#related-pages)
-- [[Next step|089-Long-Trip-Cars]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -49,9 +49,9 @@ Dubai and Sharjah traffic can be intense. A city car saves you fuel, time, and p
 
 - **Buying a V8 for SZR**: Driving a Patrol on Sheikh Zayed Road daily burns fuel for no speed gain.
 
-## Useful links
-- [Search City Cars](https://auto.ae/sale/car/all/)
-- [City Driving](https://auto.ae/blog/car/)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Catalog](https://auto.ae/catalog/)
 
 ## Related pages
 

@@ -1,4 +1,4 @@
-﻿# 🔑 Renting – Searching Rental Cars
+# 🔑 Renting – Searching Rental Cars
 
 ## ℹ️ Overview
 
@@ -15,7 +15,7 @@ Finding the right rental car on [AUTO.AE](https://auto.ae/rent/car/) is fast and
 - [Sorting by Price](#sorting-by-price)
 - [Visual Examples](#visual-examples)
 - [Related pages](#related-pages)
-- [[Next step|025-Rental-Listing-Page]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -93,6 +93,9 @@ Use the **Price Chips** (Quick Filters) at the top of the search results:
 
 ---
 
+## 🔗 Useful links
+- [Rent a Car](https://auto.ae/rent/car/)
+
 ## 📚 Related pages
 
 - [[Renting – How Car Rentals Work|023-How-Car-Rentals-Work]]
@@ -111,5 +114,4 @@ You found a car. Now let's examine the listing details to understand what's incl
 ## 🕒 Last updated
 
 February 2026
-
 

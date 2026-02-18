@@ -1,4 +1,4 @@
-﻿# 🛒 Buying – VIN and History Basics
+# 🛒 Buying – VIN and History Basics
 
 ## ℹ️ Overview
 
@@ -14,7 +14,7 @@ The **Vehicle Identification Number (VIN)** is a unique 17-character code that a
 - [Checking the History](#checking-the-history)
 - [Important tips](#important-tips)
 - [Related pages](#related-pages)
-- [[Next step|017-Negotiation-Tips]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -84,6 +84,9 @@ Once you have the VIN, use it to check the car's past.
 
 ---
 
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+
 ## 📚 Related pages
 
 - [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
@@ -102,5 +105,4 @@ You have the info and the history looks okay. Now it is time to discuss the pric
 ## 🕒 Last updated
 
 February 2026
-
 

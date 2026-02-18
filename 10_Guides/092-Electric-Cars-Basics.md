@@ -1,4 +1,4 @@
-﻿# 📚 Guides – Electric Cars Basics
+# 📚 Guides – Electric Cars Basics
 
 ## Overview
 
@@ -11,7 +11,7 @@ EVs are taking over. With DEWA chargers everywhere, owning one is easier than ev
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Related pages](#related-pages)
-- [[Next step|093-Hybrid-Cars]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -49,9 +49,9 @@ EVs are taking over. With DEWA chargers everywhere, owning one is easier than ev
 
 - **Buying Gray Market**: Some Chinese EVs imported unofficially cannot be charged at public stations because they have the wrong plug type (GB/T vs Type 2/CCS2).
 
-## Useful links
-- [Search Electric Cars](https://auto.ae/sale/car/all/)
-- [EV Charging Map](https://auto.ae/catalog/)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Catalog](https://auto.ae/catalog/)
 
 ## Related pages
 

@@ -1,4 +1,4 @@
-﻿# 📸 Listings Quality – Photo Guidelines
+# 📸 Listings Quality – Photo Guidelines
 
 ## Overview
 
@@ -13,7 +13,7 @@ Great photos sell cars. Listings with high-quality photos attract significantly 
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|068-Writing-Listing-Titles]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -57,8 +57,9 @@ Great photos sell cars. Listings with high-quality photos attract significantly 
 
 - **Screenshots**: Never upload a screenshot of a photo on your phone. It ruins the quality. Upload the original file.
 
-## Useful links
-- [Add Listing](https://auto.ae/place-ad)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [My Ads](https://auto.ae/sale/my/)
 
 ## Related pages
 
@@ -72,5 +73,4 @@ Great photos sell cars. Listings with high-quality photos attract significantly 
 ## Last updated
 
 January 2026
-
 

@@ -1,4 +1,4 @@
-﻿# 📚 Guides – SUV vs Sedan
+# 📚 Guides – SUV vs Sedan
 
 ## Overview
 
@@ -11,7 +11,7 @@ The classic dilemma. Efficiency and handling (Sedan) vs Presence and Utility (SU
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Related pages](#related-pages)
-- [[Next step|092-Electric-Cars-Basics]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -49,10 +49,10 @@ The classic dilemma. Efficiency and handling (Sedan) vs Presence and Utility (SU
 
 - **"Suv is Safer"**: Not always. A sedan often brakes faster and handles better to *avoid* accidents.
 
-## Useful links
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Catalog](https://auto.ae/catalog/)
 - [Compare Cars](https://auto.ae/compare/cars/)
-- [Search SUVs](https://auto.ae/sale/car/all/)
-- [Search Sedans](https://auto.ae/sale/car/all/)
 
 ## Related pages
 

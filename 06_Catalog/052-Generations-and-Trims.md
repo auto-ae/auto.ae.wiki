@@ -1,4 +1,4 @@
-﻿# 📖 Catalog – Generations and Trims
+# 📖 Catalog – Generations and Trims
 
 ## ℹ️ Overview
 
@@ -13,7 +13,7 @@ When you open a car model page (e.g., Toyota Land Cruiser), you are presented wi
 - [Mode 2: Specifications (Tags)](#mode-2-specifications-tags)
 - [Mode 3: Trims (The Market List)](#mode-3-trims-the-market-list)
 - [Related pages](#related-pages)
-- [[Next step|053-Comparing-Models]]
+- [Next step](#next-step)
 
 ---
 
@@ -82,8 +82,7 @@ This is the most powerful tool for value. It lists every version of the car sold
 ---
 
 ## 🔗 Useful links
-
-- [Car Catalog](https://auto.ae/catalog/)
+- [Catalog](https://auto.ae/catalog/)
 
 ---
 
@@ -105,5 +104,4 @@ Found the right Trim? Compare it.
 ## 🕒 Last updated
 
 February 2026
-
 

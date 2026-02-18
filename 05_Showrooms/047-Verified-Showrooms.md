@@ -1,4 +1,4 @@
-﻿# 🏢 Showrooms – Trustworthy Showrooms
+# 🏢 Showrooms – Trustworthy Showrooms
 
 ## ℹ️ Overview
 
@@ -12,7 +12,7 @@ There is no official "Verified" badge on AUTO.AE. Instead, you can evaluate a sh
 - [Visual example](#visual-example)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|048-Contacting-Showrooms]]
+- [Next step](#next-step)
 
 ---
 
@@ -50,8 +50,7 @@ Go to the showroom profile and check the map.
 ---
 
 ## 🔗 Useful links
-
-- [Browse All Showrooms](https://auto.ae/showrooms/all/)
+- [Showrooms](https://auto.ae/showrooms/all/)
 
 ---
 
@@ -73,5 +72,4 @@ Found a trusted dealer? Contact them.
 ## 🕒 Last updated
 
 February 2026
-
 

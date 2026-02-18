@@ -1,4 +1,4 @@
-﻿# 💼 AUTO.AE for Business – Dealer Reputation
+# 💼 AUTO.AE for Business – Dealer Reputation
 
 ## ℹ️ Overview
 
@@ -13,7 +13,7 @@ Your reputation is your most valuable asset. On AUTO.AE, trust is built through 
 - [Improving Your Score](#improving-your-score)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|065-Dealer-Packages]]
+- [Next step](#next-step)
 
 ---
 
@@ -42,8 +42,7 @@ We aggressively protect dealers from spam and competitor attacks.
 ---
 
 ## 🔗 Useful links
-
-- [My Reputation](https://auto.ae/sale/my/)
+- [Showrooms](https://auto.ae/showrooms/all/)
 
 ---
 
@@ -65,5 +64,4 @@ Ready to grow? Check the FAQ.
 ## 🕒 Last updated
 
 February 2026
-
 

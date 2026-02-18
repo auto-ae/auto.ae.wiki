@@ -1,4 +1,4 @@
-﻿# 🛒 Buying – Car Listing Page Overview
+# 🛒 Buying – Car Listing Page Overview
 
 ## ℹ️ Overview
 
@@ -17,7 +17,7 @@ When you click on any car in the [search results](https://auto.ae/sale/car/all/)
 - [Location & Map](#location--map)
 - [Visual examples](#visual-examples)
 - [Related pages](#related-pages)
-- [[Next step|014-How-to-Contact-a-Seller]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -139,6 +139,10 @@ An accordion menu expanding on specific equipment:
 
 ---
 
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Catalog](https://auto.ae/catalog/)
+
 ## 📚 Related pages
 
 - [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
@@ -158,5 +162,4 @@ Now that you know what's on the page, learn the best ways to initiate contact an
 ## 🕒 Last updated
 
 February 2026
-
 

@@ -1,4 +1,4 @@
-﻿# 🏢 Showrooms – Showroom Profiles
+# 🏢 Showrooms – Showroom Profiles
 
 ## ℹ️ Overview
 
@@ -13,7 +13,7 @@ A [Showroom Profile](https://auto.ae/showrooms/all/) is the dealer's digital hea
 - [Following a Showroom](#following-a-showroom)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|047-Verified-Showrooms]]
+- [Next step](#next-step)
 
 ---
 
@@ -57,8 +57,8 @@ You can tap the **"Subscribe"** (Follow) button on any profile.
 ---
 
 ## 🔗 Useful links
-
-- [Browse Showrooms](https://auto.ae/showrooms/all/)
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Showrooms](https://auto.ae/showrooms/all/)
 
 ---
 
@@ -80,5 +80,4 @@ How do you know if a showroom is trustworthy? Check reviews and track record.
 ## 🕒 Last updated
 
 February 2026
-
 

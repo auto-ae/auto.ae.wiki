@@ -1,4 +1,4 @@
-﻿# 💼 AUTO.AE for Business – Handling Leads
+# 💼 AUTO.AE for Business – Handling Leads
 
 ## ℹ️ Overview
 
@@ -13,7 +13,7 @@ Getting the lead is half the battle. Closing the deal requires speed and profess
 - [Common Scenarios](#common-scenarios)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|064-Dealer-Reputation]]
+- [Next step](#next-step)
 
 ---
 
@@ -50,8 +50,8 @@ Leads come from three main channels:
 ---
 
 ## 🔗 Useful links
-
-- [My Leads](https://auto.ae/sale/my/)
+- [Showrooms](https://auto.ae/showrooms/all/)
+- [My Ads](https://auto.ae/sale/my/)
 
 ---
 
@@ -73,5 +73,4 @@ Closing deals builds your reputation. How do ratings work?
 ## 🕒 Last updated
 
 February 2026
-
 

@@ -1,4 +1,4 @@
-﻿# 📖 Catalog – Drivetrain Types
+# 📖 Catalog – Drivetrain Types
 
 ## ℹ️ Overview
 
@@ -12,7 +12,7 @@ The "Drive Type" tag in the [Catalog](https://auto.ae/catalog/) tells you which 
 - [AWD vs 4WD (The Desert Rule)](#awd-vs-4wd-the-desert-rule)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|058-Features-Explained]]
+- [Next step](#next-step)
 
 ---
 
@@ -52,8 +52,7 @@ The Catalog distinguishes these clearly in the **"Drive Type"** tag.
 ---
 
 ## 🔗 Useful links
-
-- [Car Catalog](https://auto.ae/catalog/)
+- [Catalog](https://auto.ae/catalog/)
 
 ---
 
@@ -75,5 +74,4 @@ Explore the tech features (Cameras, Sensors, etc).
 ## 🕒 Last updated
 
 February 2026
-
 

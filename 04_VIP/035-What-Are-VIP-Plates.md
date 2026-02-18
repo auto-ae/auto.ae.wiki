@@ -1,4 +1,4 @@
-﻿# 👑 VIP – What Are VIP Plates
+# 👑 VIP – What Are VIP Plates
 
 ## ℹ️ Overview
 
@@ -20,7 +20,7 @@ From the ruling families to high-net-worth individuals, having a low-digit, spec
 - [Common Mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|036-Browsing-Plates]]
+- [Next step](#next-step)
 
 ---
 
@@ -141,9 +141,7 @@ Below is the VIP interface on AUTO.AE. It allows granular filtering to find spec
 ---
 
 ## 🔗 Useful links
-
-- [Search VIP Plates](https://auto.ae/sale/vrp/)
-- [RTA Number Plate Services](https://www.rta.ae)
+- [Buy a License Plate](https://auto.ae/sale/vrp/)
 
 ---
 
@@ -166,5 +164,4 @@ Now that you understand the value, let's learn how to find and filter these plat
 ## 🕒 Last updated
 
 February 2026
-
 

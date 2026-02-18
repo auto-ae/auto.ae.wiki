@@ -1,4 +1,4 @@
-﻿# 🛡️ Safety – Payment Safety
+# 🛡️ Safety – Payment Safety
 
 ## Overview
 
@@ -11,7 +11,7 @@ The transaction is the most critical moment. Ensure your money is safe until own
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Related pages](#related-pages)
-- [[Next step|081-Document-Checks]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -50,9 +50,8 @@ The transaction is the most critical moment. Ensure your money is safe until own
 
 - **Paying Blindly**: Paying a deposit is acceptable **IF** you have verified the seller. Check their reviews, ask for a video walk-around in the chat, and ensure they are reputable. If they have 0 reviews and refuse to video chat, do not pay.
 
-## Useful links
-- [RTA Payment Guide](https://www.rta.ae)
-- [Safe Payment Guide](https://auto.ae/help)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
 
 ## Related pages
 

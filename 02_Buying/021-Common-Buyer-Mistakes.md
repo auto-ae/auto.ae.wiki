@@ -1,4 +1,4 @@
-﻿# 🛒 Buying – Common Buyer Mistakes
+# 🛒 Buying – Common Buyer Mistakes
 
 ## ℹ️ Overview
 
@@ -15,7 +15,7 @@ The UAE [car market](https://auto.ae/sale/car/all/) is unique. The combination o
 - [Process Errors](#process-errors)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|022-Dealer-vs-Private-Seller]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -106,6 +106,10 @@ As mentioned in previous guides, never hand over cash until you are at the RTA c
 
 ---
 
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Showrooms](https://auto.ae/showrooms/all/)
+
 ## 📚 Related pages
 
 - [[Buying – Inspection Checklist|018-Inspection-Checklist]]
@@ -124,5 +128,4 @@ Should you buy from a dealer or a private owner? Let's weigh the pros and cons.
 ## 🕒 Last updated
 
 February 2026
-
 

@@ -1,4 +1,4 @@
-﻿# 👑 VIP – VIP Plates FAQ
+# 👑 VIP – VIP Plates FAQ
 
 ## Overview
 
@@ -12,7 +12,7 @@ Common questions about buying, selling, and owning distinguished number plates.
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|045-Showroom-Profiles]]
+- [Next step](#next-step)
 
 ## Q&A
 
@@ -43,8 +43,8 @@ Standard transfer fee (approx 120 AED) + Innovation fee + Knowledge fee. The tot
 
 - **Forgetting Renewal**: Even a retained plate certificate has an expiry date. If you don't renew it, you could lose ownership.
 
-## Useful links
-- [Help Center](https://auto.ae/help)
+## 🔗 Useful links
+- [Buy a License Plate](https://auto.ae/sale/vrp/)
 
 ## Related pages
 
@@ -58,5 +58,4 @@ Standard transfer fee (approx 120 AED) + Innovation fee + Knowledge fee. The tot
 ## Last updated
 
 January 2026
-
 

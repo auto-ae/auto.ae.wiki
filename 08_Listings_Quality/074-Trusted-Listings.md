@@ -1,4 +1,4 @@
-﻿# 📸 Listings Quality – Trusted Listings
+# 📸 Listings Quality – Trusted Listings
 
 ## Overview
 
@@ -13,7 +13,7 @@ Trust is earned through good service. Buyers rely on your ratings and reviews to
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|075-Reporting-Issues]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -50,8 +50,9 @@ Trust is earned through good service. Buyers rely on your ratings and reviews to
 
 - **Misleading Info**: Confirmed reports of fraud or dishonesty can result in account action.
 
-## Useful links
-- [Browse Cars for Sale](https://auto.ae/sale/car/all/)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [My Ads](https://auto.ae/sale/my/)
 
 ## Related pages
 
@@ -65,5 +66,4 @@ Trust is earned through good service. Buyers rely on your ratings and reviews to
 ## Last updated
 
 January 2026
-
 

@@ -1,4 +1,4 @@
-﻿# 📸 Listings Quality – Mandatory Fields
+# 📸 Listings Quality – Mandatory Fields
 
 ## Overview
 
@@ -12,7 +12,7 @@ Filling optional fields increases buyer trust and makes your listing stand out.
 - [Why it matters](#why-it-matters)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|072-Common-Listing-Errors]]
+- [Next step](#next-step)
 
 ## Mandatory Fields
 **Why?** These define the filters. If you miss these, buyers cannot find your car.
@@ -44,6 +44,12 @@ Filling optional fields increases buyer trust and makes your listing stand out.
 <p><em>Figure 1: Complete all fields. Blank fields can lower your listing's search ranking.</em></p>
 
 </div>
+
+---
+
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [My Ads](https://auto.ae/sale/my/)
 
 ## Related pages
 

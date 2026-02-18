@@ -1,4 +1,4 @@
-﻿# 🔑 Renting – Renting for Tourists
+# 🔑 Renting – Renting for Tourists
 
 ## ℹ️ Overview
 
@@ -82,6 +82,9 @@ As mentioned in the Deposit section:
 
 ---
 
+## 🔗 Useful links
+- [Rent a Car](https://auto.ae/rent/car/)
+
 ## 📚 Related pages
 
 - [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
@@ -100,5 +103,4 @@ You have mastered Buying and Renting. Now, are you ready to sell?
 ## 🕒 Last updated
 
 February 2026
-
 

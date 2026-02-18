@@ -1,4 +1,4 @@
-﻿# 🛒 Buying – What to Check Before Buying
+# 🛒 Buying – What to Check Before Buying
 
 ## ℹ️ Overview
 
@@ -15,7 +15,7 @@ Before committing to a purchase, it is essential to verify that the car matches 
 - [Step 4: Ask the Right Questions](#step-4-ask-the-right-questions)
 - [Visual examples](#visual-examples)
 - [Related pages](#related-pages)
-- [[Next step|016-VIN-and-History-Basics]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -103,6 +103,10 @@ If the listing looks good but you have doubts, use the Chat or Call function to 
 
 ---
 
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Catalog](https://auto.ae/catalog/)
+
 ## 📚 Related pages
 
 - [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
@@ -122,5 +126,4 @@ For used cars, checking the VIN (Vehicle Identification Number) is the next leve
 ## 🕒 Last updated
 
 February 2026
-
 

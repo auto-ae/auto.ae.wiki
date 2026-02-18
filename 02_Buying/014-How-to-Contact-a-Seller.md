@@ -1,4 +1,4 @@
-﻿# 🛒 Buying – How to Contact a Seller
+# 🛒 Buying – How to Contact a Seller
 
 ## ℹ️ Overview
 
@@ -15,7 +15,7 @@ Once you have found a car you like, contacting the seller on AUTO.AE is straight
 - [Visual examples](#visual-examples)
 - [Safety tips](#safety-tips)
 - [Related pages](#related-pages)
-- [[Next step|015-What-to-Check-Before-Buying]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -114,6 +114,10 @@ If you prefer messaging on WhatsApp, the platform automates the introduction.
 
 ---
 
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Showrooms](https://auto.ae/showrooms/all/)
+
 ## 📚 Related pages
 
 - [[Buying – Car Listing Page Overview|013-Car-Listing-Page-Overview]]
@@ -132,5 +136,4 @@ You have contacted the seller. Now, what should you verify before closing the de
 ## 🕒 Last updated
 
 February 2026
-
 

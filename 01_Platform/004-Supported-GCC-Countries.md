@@ -1,4 +1,4 @@
-﻿# 🏗️ Platform – Supported Countries and Currencies
+# 🏗️ Platform – Supported Countries and Currencies
 
 ## ℹ️ Overview
 
@@ -21,7 +21,7 @@ Sellers can choose to list their vehicles in various currencies (AED, SAR, USD, 
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Related pages](#related-pages)
-- [[Next step|005-Languages-and-Localization]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -169,6 +169,10 @@ This ensures you always know the exact amount the seller is asking for, while st
 
 ---
 
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Rent a Car](https://auto.ae/rent/car/)
+
 ## 📚 Related pages
 
 - [[Platform – Languages and Localization|005-Languages-and-Localization]]
@@ -188,5 +192,4 @@ Now that you understand the geographic scope and currency options, learn about l
 ## 🕒 Last updated
 
 February 2026
-
 

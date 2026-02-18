@@ -1,4 +1,4 @@
-﻿# 🛡️ Safety – Privacy Tips
+# 🛡️ Safety – Privacy Tips
 
 ## Overview
 
@@ -13,7 +13,7 @@ Keep your personal data safe while browsing and negotiating.
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|085-Buyer-Safety]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -51,8 +51,8 @@ Keep your personal data safe while browsing and negotiating.
 
 - **Posting Home Location**: When pinning your car, pin a nearby landmark (e.g., Mosque or Grocery), never your exact villa gate.
 
-## Useful links
-- [Privacy Policy](https://auto.ae/terms/privacy)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
 
 ## Related pages
 
@@ -66,5 +66,4 @@ Keep your personal data safe while browsing and negotiating.
 ## Last updated
 
 January 2026
-
 

@@ -1,4 +1,4 @@
-﻿# 🔑 Renting – Rental Listing Page
+# 🔑 Renting – Rental Listing Page
 
 ## ℹ️ Overview
 
@@ -15,7 +15,7 @@ The [Rental Listing Page](https://auto.ae/rent/car/) is where you verify if you 
 - [4. Features & Specs](#4-features--specs)
 - [5. Visual Tour](#5-visual-tour)
 - [Related pages](#related-pages)
-- [[Next step|026-Daily-vs-Monthly-Rentals]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -105,6 +105,9 @@ Scroll down to the **"Conditions for Rent this Car"** section. You **must** meet
 
 ---
 
+## 🔗 Useful links
+- [Rent a Car](https://auto.ae/rent/car/)
+
 ## 📚 Related pages
 
 - [[Renting – Searching Rental Cars|024-Searching-Rental-Cars]]
@@ -123,5 +126,4 @@ Let's dive deeper into the difference between Daily and Long-Term rentals and wh
 ## 🕒 Last updated
 
 February 2026
-
 

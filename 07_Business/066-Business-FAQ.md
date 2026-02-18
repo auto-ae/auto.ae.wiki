@@ -1,4 +1,4 @@
-﻿# 💼 AUTO.AE for Business – FAQ
+# 💼 AUTO.AE for Business – FAQ
 
 ## ℹ️ Overview
 
@@ -11,7 +11,7 @@ Common questions from dealers and [showroom managers](https://auto.ae/sale/my/) 
 - [Questions for Dealers](#questions-for-dealers)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|067-Photo-Guidelines]]
+- [Next step](#next-step)
 
 ---
 
@@ -70,9 +70,8 @@ Reach out to AUTO.AE support via the contact options on the platform.
 ---
 
 ## 🔗 Useful links
-
-- [AUTO.AE Showrooms](https://auto.ae/showrooms/all/)
-- [Manage My Listings](https://auto.ae/sale/my/)
+- [Showrooms](https://auto.ae/showrooms/all/)
+- [My Ads](https://auto.ae/sale/my/)
 
 ---
 
@@ -96,5 +95,4 @@ Learn how to take better photos for your listings.
 ## 🕒 Last updated
 
 February 2026
-
 

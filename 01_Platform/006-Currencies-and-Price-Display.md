@@ -1,4 +1,4 @@
-﻿# 🏗️ Platform – Currencies and Price Display
+# 🏗️ Platform – Currencies and Price Display
 
 ## ℹ️ Overview
 
@@ -21,7 +21,7 @@ This page explains how prices are displayed, the different types of price listin
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Related pages](#related-pages)
-- [[Next step|007-AUTO.AE-Mobile-Apps-Overview]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -121,6 +121,10 @@ Sellers have the option to indicate if they are open to negotiation.
 
 ---
 
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Rent a Car](https://auto.ae/rent/car/)
+
 ## 📚 Related pages
 
 - [[Platform – Supported GCC Countries|004-Supported-GCC-Countries]]
@@ -140,5 +144,4 @@ Learn about the mobile experience and how to access AUTO.AE on your phone.
 ## 🕒 Last updated
 
 February 2026
-
 

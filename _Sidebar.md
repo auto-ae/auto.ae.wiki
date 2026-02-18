@@ -1,4 +1,4 @@
-﻿# Navigation
+# Navigation
 
 - [Home](Home)
 
@@ -123,4 +123,10 @@
 - [Rental Terms Glossary](100-Rental-Terms-Glossary)
 - [Dealer Terms Glossary](101-Dealer-Terms-Glossary)
 - [Automotive Terms in GCC](102-Automotive-Terms-in-GCC)
+
+---
+
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Catalog](https://auto.ae/catalog/)
 

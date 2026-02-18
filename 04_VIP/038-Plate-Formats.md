@@ -1,4 +1,4 @@
-﻿# 👑 VIP – Plate Formats
+# 👑 VIP – Plate Formats
 
 ## ℹ️ Overview
 
@@ -20,7 +20,7 @@ When you buy a plate on [AUTO.AE](https://auto.ae/sale/vrp/), you are purchasing
 - [Common Mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|039-Contacting-Plate-Sellers]]
+- [Next step](#next-step)
 
 ---
 
@@ -136,9 +136,7 @@ While the "Number" is the digital asset, the "Physical Plate" comes in two stand
 ---
 
 ## 🔗 Useful links
-
-- [RTA Plate Services](https://www.rta.ae)
-- [Abu Dhabi Police (Plates)](https://www.adpolice.gov.ae)
+- [Buy a License Plate](https://auto.ae/sale/vrp/)
 
 ---
 
@@ -160,5 +158,4 @@ Found the perfect design/number? Now we need to talk to the seller.
 ## 🕒 Last updated
 
 February 2026
-
 

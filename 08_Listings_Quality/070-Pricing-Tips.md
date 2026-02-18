@@ -1,4 +1,4 @@
-﻿# 📸 Listings Quality – Pricing Tips
+# 📸 Listings Quality – Pricing Tips
 
 ## Overview
 
@@ -13,7 +13,7 @@ Price it right, and it sells in days. Price it wrong, and it sits for months.
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|071-Mandatory-Fields]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -51,8 +51,9 @@ Price it right, and it sells in days. Price it wrong, and it sits for months.
 
 - **Emotional Pricing**: "I loved this car" adds zero value to the buyer. Price based on the clear metal and rubber reality.
 
-## Useful links
-- [Sell My Car](https://auto.ae/place-ad)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [My Ads](https://auto.ae/sale/my/)
 
 ## Related pages
 
@@ -66,5 +67,4 @@ Price it right, and it sells in days. Price it wrong, and it sits for months.
 ## Last updated
 
 January 2026
-
 

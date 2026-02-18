@@ -1,4 +1,4 @@
-﻿# 📚 Guides – Long Trip Cars
+# 📚 Guides – Long Trip Cars
 
 ## Overview
 
@@ -11,7 +11,7 @@ Commuting between Dubai and Abu Dhabi? You need stability, silence, and range.
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Related pages](#related-pages)
-- [[Next step|090-Family-Cars]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -49,9 +49,9 @@ Commuting between Dubai and Abu Dhabi? You need stability, silence, and range.
 
 - **City Cars for Highway**: A Kia Picanto is great for Dubai Marina, but terrifying/exhausting at 140km/h on E11.
 
-## Useful links
-- [Search Highway Cruisers](https://auto.ae/sale/car/all/)
-- [Commuter Guide](https://auto.ae/blog/car/)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Catalog](https://auto.ae/catalog/)
 
 ## Related pages
 

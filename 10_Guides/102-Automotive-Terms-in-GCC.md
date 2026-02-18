@@ -9,7 +9,7 @@ Regional slang and official terms.
 - [Key concepts explained](#key-concepts-explained)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|001-What-is-AUTO.AE]]
+- [Next step](#next-step)
 
 ## Glossary
 
@@ -36,8 +36,9 @@ Regional slang and official terms.
 
 </div>
 
-## Useful links
-- [GCC Specs Guide](https://auto.ae/blog/car/)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Catalog](https://auto.ae/catalog/)
 
 ## Related pages
 

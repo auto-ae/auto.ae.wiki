@@ -1,4 +1,4 @@
-﻿# 📚 Guides – Maintenance Basics
+# 📚 Guides – Maintenance Basics
 
 ## Overview
 
@@ -11,7 +11,7 @@ Keeping your car happy in the heat prevents costly breakdowns.
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Related pages](#related-pages)
-- [[Next step|095-General-FAQ]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -49,9 +49,8 @@ Keeping your car happy in the heat prevents costly breakdowns.
 
 - **Skipping Transmission Fluid**: "Lifetime Oil" is a myth in this climate. Change it every 60k-80k km.
 
-## Useful links
-- [Search Service Centers](https://auto.ae/showrooms/all/)
-- [Service Partners](https://auto.ae/showrooms/all/)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
 
 ## Related pages
 

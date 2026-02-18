@@ -1,4 +1,4 @@
-﻿# 💼 AUTO.AE for Business – Uploading Inventory
+# 💼 AUTO.AE for Business – Uploading Inventory
 
 ## ℹ️ Overview
 
@@ -14,7 +14,7 @@ The inventory upload process is the heart of your dealership's operation. A smoo
 - [Drafts](#drafts)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|062-Managing-Listings]]
+- [Next step](#next-step)
 
 ---
 
@@ -71,8 +71,7 @@ You don't have to publish immediately.
 ---
 
 ## 🔗 Useful links
-
-- [Add New Listing](https://auto.ae/place-ad)
+- [My Ads](https://auto.ae/sale/my/)
 
 ---
 
@@ -94,5 +93,4 @@ You hit "Submit". What happens next?
 ## 🕒 Last updated
 
 February 2026
-
 

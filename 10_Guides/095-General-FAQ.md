@@ -1,4 +1,4 @@
-﻿# 📚 Guides – General FAQ
+# 📚 Guides – General FAQ
 
 ## Overview
 
@@ -11,7 +11,7 @@ Answers to the most common questions about the AUTO.AE platform.
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Related pages](#related-pages)
-- [[Next step|096-Buying-FAQ]]
+- [Next step](#next-step)
 
 ## Q&A
 
@@ -42,8 +42,10 @@ No, we are a marketplace connecting buyers and sellers. We do not own the invent
 
 - **Thinking we are the seller**: Please contact the phone number on the listing, not the app support, to inquire about a car.
 
-## Useful links
-- [About Us](https://auto.ae/about)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Rent a Car](https://auto.ae/rent/car/)
+- [Catalog](https://auto.ae/catalog/)
 
 ## Related pages
 

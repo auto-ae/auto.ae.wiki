@@ -1,4 +1,4 @@
-﻿# 👑 VIP – Plate Fraud Prevention
+# 👑 VIP – Plate Fraud Prevention
 
 ## ℹ️ Overview
 
@@ -16,7 +16,7 @@ This page covers how to spot common red flags and ensure your money is safe.
 - [Safety Checklist](#safety-checklist)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|043-Required-Documents]]
+- [Next step](#next-step)
 
 ---
 
@@ -60,9 +60,7 @@ Before handing over any money:
 ---
 
 ## 🔗 Useful links
-
-- [AUTO.AE Safety Guide](https://auto.ae/sale/car/all/)
-- [Dubai Police Cybercrime](https://www.dubaipolice.gov.ae)
+- [Buy a License Plate](https://auto.ae/sale/vrp/)
 
 ---
 
@@ -84,5 +82,4 @@ Prepare your paperwork for the big day.
 ## 🕒 Last updated
 
 February 2026
-
 

@@ -1,4 +1,4 @@
-﻿# 📖 Catalog – What Is the Catalog
+# 📖 Catalog – What Is the Catalog
 
 ## ℹ️ Overview
 
@@ -13,7 +13,7 @@ The [AUTO.AE Catalog](https://auto.ae/catalog/) is your research hub. It is sepa
 - [Key Features](#key-features)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|051-Brands-and-Models]]
+- [Next step](#next-step)
 
 ---
 
@@ -61,8 +61,8 @@ Below the brands, you see the most trending cars in the **GCC**.
 ---
 
 ## 🔗 Useful links
-
-- [Car Catalog](https://auto.ae/catalog/)
+- [Catalog](https://auto.ae/catalog/)
+- [Compare Cars](https://auto.ae/compare/cars/)
 
 ---
 
@@ -84,5 +84,4 @@ Learn how to navigate the specific models.
 ## 🕒 Last updated
 
 February 2026
-
 

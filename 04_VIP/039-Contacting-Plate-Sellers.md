@@ -1,4 +1,4 @@
-﻿# 💎 VIP Plates – Contacting Plate Sellers
+# 💎 VIP Plates – Contacting Plate Sellers
 
 ## ℹ️ Overview
 
@@ -12,7 +12,7 @@ Connecting with a plate seller is direct. Unlike car dealers who might have rece
 - [Safety & Privacy](#safety--privacy)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|040-plate-transfer-basics]]
+- [Next step](#next-step)
 
 ---
 
@@ -45,8 +45,7 @@ Connecting with a plate seller is direct. Unlike car dealers who might have rece
 ---
 
 ## 🔗 Useful links
-
-- [Safety Tips](https://auto.ae/sale/car/all/)
+- [Buy a License Plate](https://auto.ae/sale/vrp/)
 
 ---
 
@@ -68,5 +67,4 @@ You agreed on a price. Now, how do you transfer ownership?
 ## 🕒 Last updated
 
 February 2026
-
 

@@ -1,4 +1,4 @@
-﻿# 🔑 Renting Delivery and Pick-up
+# 🔑 Renting Delivery and Pick-up
 
 ## ℹ️ Overview
 
@@ -14,7 +14,7 @@ Once you have booked the car, you need to get the keys. Sellers on [AUTO.AE](htt
 - [Airport Delivery](#airport-delivery)
 - [Visual Example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|031-Rental-Agreement-Basics]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -74,6 +74,9 @@ Great for tourists landing in Dubai or Abu Dhabi.
 </div>
 
 ---
+
+## 🔗 Useful links
+- [Rent a Car](https://auto.ae/rent/car/)
 
 ## 📚 Related pages
 

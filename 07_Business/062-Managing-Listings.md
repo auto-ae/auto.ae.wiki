@@ -1,4 +1,4 @@
-﻿# 💼 AUTO.AE for Business – Managing Listings
+# 💼 AUTO.AE for Business – Managing Listings
 
 ## ℹ️ Overview
 
@@ -14,7 +14,7 @@ Once your ads are live, the work isn't done. The [Showroom Dashboard](https://au
 - [Common Rejection Reasons](#common-rejection-reasons)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|063-Handling-Leads]]
+- [Next step](#next-step)
 
 ---
 
@@ -86,8 +86,7 @@ Changing key data triggers a quick re-check (usually minutes):
 ---
 
 ## 🔗 Useful links
-
-- [My Dashboard](https://auto.ae/sale/my/)
+- [My Ads](https://auto.ae/sale/my/)
 
 ---
 
@@ -109,5 +108,4 @@ The leads are coming in. How do you handle them?
 ## 🕒 Last updated
 
 February 2026
-
 

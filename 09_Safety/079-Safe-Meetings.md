@@ -1,4 +1,4 @@
-﻿# 🛡️ Safety – Safe Meetings
+# 🛡️ Safety – Safe Meetings
 
 ## Overview
 
@@ -11,7 +11,7 @@ Meeting a stranger to view a car requires common sense safety measures.
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Related pages](#related-pages)
-- [[Next step|080-Payment-Safety]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -49,6 +49,11 @@ Meeting a stranger to view a car requires common sense safety measures.
 
 - **Carrying Cash**: Do not bring large amounts of cash to the first viewing. Inspect first, pay later at the RTA.
 
+---
+
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+
 ## Related pages
 
 - [[Safety – Buyer Safety|085-Buyer-Safety]]
@@ -61,5 +66,4 @@ Meeting a stranger to view a car requires common sense safety measures.
 ## Last updated
 
 February 2026
-
 

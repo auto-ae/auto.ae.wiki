@@ -1,4 +1,4 @@
-﻿# 🛡️ Safety – Reporting Fraud
+# 🛡️ Safety – Reporting Fraud
 
 ## Overview
 
@@ -13,7 +13,7 @@ Taking action helps protect the entire community. Reporting is anonymous and eff
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|084-Privacy-Tips]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -52,8 +52,8 @@ Taking action helps protect the entire community. Reporting is anonymous and eff
 
 - **Confronting the Scammer**: Don't tell them "I reported you". Just report and block.
 
-## Useful links
-- [Support](https://auto.ae/contact-us)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
 
 ## Related pages
 
@@ -67,5 +67,4 @@ Taking action helps protect the entire community. Reporting is anonymous and eff
 ## Last updated
 
 January 2026
-
 

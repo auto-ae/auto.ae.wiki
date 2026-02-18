@@ -1,4 +1,4 @@
-﻿# 📸 Listings Quality – Writing Descriptions
+# 📸 Listings Quality – Writing Descriptions
 
 ## Overview
 
@@ -13,7 +13,7 @@ The description is your chance to tell the car's story. Buyers want to know hist
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|070-Pricing-Tips]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -52,8 +52,9 @@ The description is your chance to tell the car's story. Buyers want to know hist
 
 - **"Call for details"**: This is a lazy description. Buyers will skip your ad for one that has information.
 
-## Useful links
-- [Add Listing](https://auto.ae/place-ad)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [My Ads](https://auto.ae/sale/my/)
 
 ## Related pages
 
@@ -67,5 +68,4 @@ The description is your chance to tell the car's story. Buyers want to know hist
 ## Last updated
 
 January 2026
-
 

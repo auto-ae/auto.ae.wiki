@@ -1,4 +1,4 @@
-﻿# 🛡️ Safety – Document Checks
+# 🛡️ Safety – Document Checks
 
 ## Overview
 
@@ -11,7 +11,7 @@ Paperwork proves ownership. Don't buy a car that the seller doesn't legally own.
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Related pages](#related-pages)
-- [[Next step|082-Red-Flags]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -49,9 +49,8 @@ Paperwork proves ownership. Don't buy a car that the seller doesn't legally own.
 
 - **Buying from "My Cousin"**: If the seller says "It's my cousin's car", walk away unless the cousin is standing right there with ID.
 
-## Useful links
-- [Trust Center](https://auto.ae/help)
-- [MOI Open Data](https://moi.gov.ae)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
 
 ## Related pages
 

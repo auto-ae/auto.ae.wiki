@@ -1,4 +1,4 @@
-﻿# 📚 Guides – Hybrid Cars
+# 📚 Guides – Hybrid Cars
 
 ## Overview
 
@@ -11,7 +11,7 @@ The perfect middle ground. Save fuel without Range Anxiety.
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Related pages](#related-pages)
-- [[Next step|094-Maintenance-Basics]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -48,9 +48,9 @@ The perfect middle ground. Save fuel without Range Anxiety.
 
 - **Ignoring Battery Age**: Hybrid batteries degrade after 10-12 years. Factor a replacement cost (5k-10k AED) into the price of older hybrids.
 
-## Useful links
-- [Search Hybrid Cars](https://auto.ae/sale/car/all/)
-- [Green Mobility](https://auto.ae/catalog/)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Catalog](https://auto.ae/catalog/)
 
 ## Related pages
 

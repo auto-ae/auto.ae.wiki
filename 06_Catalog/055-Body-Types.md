@@ -1,4 +1,4 @@
-﻿# 📖 Catalog – Body Types
+# 📖 Catalog – Body Types
 
 ## ℹ️ Overview
 
@@ -12,7 +12,7 @@ Cars come in many shapes. On AUTO.AE, you can filter by body type when searching
 - [SUV vs Crossover](#suv-vs-crossover)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|056-Fuel-Types]]
+- [Next step](#next-step)
 
 ---
 
@@ -53,9 +53,8 @@ The catalog often groups these, but the technical specs reveal the truth:
 ---
 
 ## 🔗 Useful links
-
-- [Cars for Sale](https://auto.ae/sale/car/all/)
-- [Rent a Car](https://auto.ae/rent/car/)
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Catalog](https://auto.ae/catalog/)
 
 ---
 
@@ -77,5 +76,4 @@ Does it run on Petrol or Battery?
 ## 🕒 Last updated
 
 February 2026
-
 

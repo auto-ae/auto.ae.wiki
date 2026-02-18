@@ -11,7 +11,7 @@ Common questions about short and long term auto rental.
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Related pages](#related-pages)
-- [[Next step|098-Plates-FAQ]]
+- [Next step](#next-step)
 
 ## Q&A
 
@@ -42,8 +42,8 @@ Credit card deposits take 14-30 days to release (to account for late fines).
 
 - **Speeding Fines**: Fines in rentals often come with an "admin fee" added by the agency (e.g., +50 AED per fine).
 
-## Useful links
-- [Rental Rules](https://auto.ae/rent/car/)
+## 🔗 Useful links
+- [Rent a Car](https://auto.ae/rent/car/)
 
 ## Related pages
 

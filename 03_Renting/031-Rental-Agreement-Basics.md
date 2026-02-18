@@ -1,4 +1,4 @@
-﻿# 🔑 Renting – Rental Agreement Basics
+# 🔑 Renting – Rental Agreement Basics
 
 ## ℹ️ Overview
 
@@ -14,7 +14,7 @@ Before you take the keys, you will sign a formal **Rental Agreement**. This is t
 - [Deposit Return Terms](#deposit-return-terms)
 - [Visual Example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|032-Rental-Scams]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -73,6 +73,9 @@ The contract **must** specify the deadline for your deposit refund.
 
 ---
 
+## 🔗 Useful links
+- [Rent a Car](https://auto.ae/rent/car/)
+
 ## 📚 Related pages
 
 - [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
@@ -91,5 +94,4 @@ The contract is clear, but are you safe? Let's check common red flags to avoid.
 ## 🕒 Last updated
 
 February 2026
-
 

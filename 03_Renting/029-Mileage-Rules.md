@@ -1,4 +1,4 @@
-﻿# 🔑 Renting – Mileage Rules
+# 🔑 Renting – Mileage Rules
 
 ## ℹ️ Overview
 
@@ -13,7 +13,7 @@ Unlike Price or Deposit, the **Mileage Limit** (how many kilometers you can driv
 - [If No Limit is Listed](#if-no-limit-is-listed)
 - [Visual Example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|030-Delivery-and-Pick-up]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -63,6 +63,9 @@ If the description is empty or doesn't mention kilometers:
 
 ---
 
+## 🔗 Useful links
+- [Rent a Car](https://auto.ae/rent/car/)
+
 ## 📚 Related pages
 
 - [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
@@ -81,5 +84,4 @@ Once you know how far you can drive, let's figure out how to get the car.
 ## 🕒 Last updated
 
 February 2026
-
 

@@ -1,4 +1,4 @@
-﻿# 🛡️ Safety – Red Flags
+# 🛡️ Safety – Red Flags
 
 ## Overview
 
@@ -11,7 +11,7 @@ Learn to spot the warning signs before you even make contact.
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Related pages](#related-pages)
-- [[Next step|083-Reporting-Fraud]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -48,8 +48,9 @@ Learn to spot the warning signs before you even make contact.
 
 - **Ignoring Gut Feeling**: If something feels "off", it usually is. Trust your instincts.
 
-## Useful links
-- [Safety Data](https://auto.ae/help)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Showrooms](https://auto.ae/showrooms/all/)
 
 ## Related pages
 

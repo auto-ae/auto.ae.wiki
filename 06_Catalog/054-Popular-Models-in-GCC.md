@@ -1,4 +1,4 @@
-﻿# 📖 Catalog – Popular Models in GCC
+# 📖 Catalog – Popular Models in GCC
 
 ## ℹ️ Overview
 
@@ -12,7 +12,7 @@ The GCC market is unique. Cars that are popular here (e.g., Nissan Patrol, Toyot
 - [Resale Value Factor](#resale-value-factor)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|055-Body-Types]]
+- [Next step](#next-step)
 
 ---
 
@@ -56,8 +56,8 @@ Why buy a popular model?
 ---
 
 ## 🔗 Useful links
-
-- [Top Popular Models](https://auto.ae/catalog/)
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Catalog](https://auto.ae/catalog/)
 
 ---
 
@@ -79,5 +79,4 @@ If you don't know the model, search by shape.
 ## 🕒 Last updated
 
 February 2026
-
 

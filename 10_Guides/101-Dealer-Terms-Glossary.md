@@ -9,7 +9,7 @@ Industry terms used by showrooms.
 - [Key concepts explained](#key-concepts-explained)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|102-Automotive-Terms-in-GCC]]
+- [Next step](#next-step)
 
 ## Glossary
 
@@ -32,8 +32,9 @@ Industry terms used by showrooms.
 
 </div>
 
-## Useful links
-- [Dealer Portal](https://auto.ae/sale/my/)
+## 🔗 Useful links
+- [Showrooms](https://auto.ae/showrooms/all/)
+- [My Ads](https://auto.ae/sale/my/)
 
 ## Related pages
 

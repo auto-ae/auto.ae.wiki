@@ -1,4 +1,4 @@
-﻿# 📖 Catalog – Brands and Models
+# 📖 Catalog – Brands and Models
 
 ## ℹ️ Overview
 
@@ -13,7 +13,7 @@ Finding the right car starts with the Brand (Make) and Model. The [Catalog](http
 - [Understanding the Price Range](#understanding-the-price-range)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|052-Generations-and-Trims]]
+- [Next step](#next-step)
 
 ---
 
@@ -57,8 +57,8 @@ On every model card, you see a price range.
 ---
 
 ## 🔗 Useful links
-
-- [All Brands](https://auto.ae/catalog/)
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Catalog](https://auto.ae/catalog/)
 
 ---
 
@@ -80,5 +80,4 @@ You picked a model (e.g. Patrol). Now, which **Generation** do you want? The Y62
 ## 🕒 Last updated
 
 February 2026
-
 

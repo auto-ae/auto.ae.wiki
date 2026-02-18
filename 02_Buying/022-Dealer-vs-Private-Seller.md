@@ -1,4 +1,4 @@
-﻿# 🛒 Buying – Dealer vs Private Seller
+# 🛒 Buying – Dealer vs Private Seller
 
 ## ℹ️ Overview
 
@@ -14,7 +14,7 @@ When searching for a car on AUTO.AE, you will encounter two distinct types of se
 - [Comparison Table](#comparison-table)
 - [Visual comparison](#visual-comparison)
 - [Related pages](#related-pages)
-- [[Next step|023-Export-Buying-Guide]]
+- [Next step](#next-step)
 
 ---
 
@@ -100,6 +100,10 @@ A direct transaction between two individuals.
 
 ---
 
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Showrooms](https://auto.ae/showrooms/all/)
+
 ## 📚 Related pages
 
 - [[Platform – AUTO.AE Marketplace Overview|003-AUTO.AE-Marketplace-Overview]]
@@ -118,5 +122,4 @@ The Buying section is complete. Now, let's look at the **Renting** vertical.
 ## 🕒 Last updated
 
 February 2026
-
 

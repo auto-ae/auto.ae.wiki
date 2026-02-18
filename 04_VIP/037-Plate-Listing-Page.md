@@ -1,4 +1,4 @@
-﻿# 💎 VIP Plates – Plate Listing Page
+# 💎 VIP Plates – Plate Listing Page
 
 ## ℹ️ Overview
 
@@ -13,7 +13,7 @@ A [Plate Listing](https://auto.ae/sale/vrp/) is simple. It shows the number, the
 - [Contact Buttons Logic](#contact-buttons-logic)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|038-negotiating-plate-prices]]
+- [Next step](#next-step)
 
 ---
 
@@ -55,8 +55,7 @@ You will see "Call" or "WhatsApp" buttons.
 ---
 
 ## 🔗 Useful links
-
-- [Plate Listings](https://auto.ae/plates)
+- [Buy a License Plate](https://auto.ae/sale/vrp/)
 
 ---
 
@@ -78,5 +77,4 @@ Ready to make an offer?
 ## 🕒 Last updated
 
 February 2026
-
 

@@ -1,4 +1,4 @@
-﻿# 🏗️ Platform – Marketplace Overview
+# 🏗️ Platform – Marketplace Overview
 
 ## ℹ️ Overview
 
@@ -24,7 +24,7 @@ This page provides an overview of everything available on the platform and expla
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Related pages](#related-pages)
-- [[Next step|004-Supported-GCC-Countries]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -300,6 +300,14 @@ The top header bar provides quick access to account features and site-wide tools
 
 ---
 
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Rent a Car](https://auto.ae/rent/car/)
+- [Buy a License Plate](https://auto.ae/sale/vrp/)
+- [Showrooms](https://auto.ae/showrooms/all/)
+- [Catalog](https://auto.ae/catalog/)
+- [Blog](https://auto.ae/blog/car/)
+
 ## 📚 Related pages
 
 - [[Platform – How AUTO.AE Works|002-How-AUTO.AE-Works]]
@@ -321,5 +329,4 @@ Now that you understand what the marketplace offers, learn about the geographic 
 ## 🕒 Last updated
 
 February 2026
-
 

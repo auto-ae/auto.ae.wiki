@@ -1,4 +1,4 @@
-﻿# 🛡️ Safety – Trust Checklist
+# 🛡️ Safety – Trust Checklist
 
 ## Overview
 
@@ -13,7 +13,7 @@ Before you hand over any money, run through this final checklist.
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|087-Choosing-a-Car-in-GCC-Climate]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -52,8 +52,9 @@ Before you hand over any money, run through this final checklist.
 
 - **Falling in Love**: Don't fall in love with the car until you own it. Stay objective.
 
-## Useful links
-- [Safety Center](https://auto.ae/help)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Showrooms](https://auto.ae/showrooms/all/)
 
 ## Related pages
 
@@ -67,5 +68,4 @@ Before you hand over any money, run through this final checklist.
 ## Last updated
 
 January 2026
-
 

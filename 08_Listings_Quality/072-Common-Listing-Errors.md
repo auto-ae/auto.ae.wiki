@@ -1,4 +1,4 @@
-﻿# 📸 Listings Quality – Common Listing Errors
+# 📸 Listings Quality – Common Listing Errors
 
 ## Overview
 
@@ -9,7 +9,7 @@ Do not guess specs. If you are unsure, check your registration card (Mulkiya) or
 - [Critical Errors](#critical-errors-dont-do-this)
 - [Non-Technical Errors](#non-technical-errors)
 - [Related pages](#related-pages)
-- [[Next step|073-Editing-Listings]]
+- [Next step](#next-step)
 
 ## Critical Errors (Don't do this)
 
@@ -33,6 +33,12 @@ Do not guess specs. If you are unsure, check your registration card (Mulkiya) or
 *   **Duplicate Listings**: Don't post the same car twice to "boost" visibility. It will be banned.
 *   **Sold Cars**: If it's sold, mark it sold immediately. Don't leave it up to "collect leads".
 
+---
+
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [My Ads](https://auto.ae/sale/my/)
+
 ## Related pages
 
 - [[Listings Quality – Reporting Issues|075-Reporting-Issues]]
@@ -45,5 +51,4 @@ Do not guess specs. If you are unsure, check your registration card (Mulkiya) or
 ## Last updated
 
 February 2026
-
 

@@ -1,4 +1,4 @@
-﻿# 🏗️ Platform – How AUTO.AE Works
+# 🏗️ Platform – How AUTO.AE Works
 
 ## ℹ️ Overview
 
@@ -21,7 +21,7 @@ This is a critical distinction: **AUTO.AE is the venue, not the seller**. When y
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Related pages](#related-pages)
-- [[Next step|003-AUTO.AE-Marketplace-Overview]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -184,6 +184,10 @@ While AUTO.AE does not guarantee transactions, buyers can protect themselves by:
 
 ---
 
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Showrooms](https://auto.ae/showrooms/all/)
+
 ## 📚 Related pages
 
 - [[Platform – Marketplace Overview|003-AUTO.AE-Marketplace-Overview]]
@@ -204,5 +208,4 @@ Now that you understand how AUTO.AE connects buyers and sellers, learn about the
 ## 🕒 Last updated
 
 February 2026
-
 

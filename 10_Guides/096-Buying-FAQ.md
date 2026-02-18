@@ -11,7 +11,7 @@ Specific questions about the purchase process.
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Related pages](#related-pages)
-- [[Next step|097-Renting-FAQ]]
+- [Next step](#next-step)
 
 ## Q&A
 
@@ -42,8 +42,9 @@ Generally no. You need an Emirates ID to register a car. However, you can export
 
 - **Forgetting Salik Tag**: Don't drive out of the RTA without buying a Salik tag. You will get fined immediately under the first gate.
 
-## Useful links
-- [Buying Guide](https://auto.ae/help)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Showrooms](https://auto.ae/showrooms/all/)
 
 ## Related pages
 

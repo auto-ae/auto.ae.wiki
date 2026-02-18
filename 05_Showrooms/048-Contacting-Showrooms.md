@@ -1,4 +1,4 @@
-﻿# 🏢 Showrooms – Contacting Showrooms
+# 🏢 Showrooms – Contacting Showrooms
 
 ## ℹ️ Overview
 
@@ -12,7 +12,7 @@ How you contact a dealer depends on where you are in the app. You can reach them
 - [Method 2: From the Profile](#method-2-from-the-profile)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|060-Dealer-Best-Practices]]
+- [Next step](#next-step)
 
 ---
 
@@ -42,8 +42,8 @@ This is the best way to reach the main office or manager if you are not calling 
 ---
 
 ## 🔗 Useful links
-
-- [Safety Tips](https://auto.ae/sale/car/all/)
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Showrooms](https://auto.ae/showrooms/all/)
 
 ---
 
@@ -65,5 +65,4 @@ Now you know how to reach them. Let's look at how good dealers behave.
 ## 🕒 Last updated
 
 February 2026
-
 

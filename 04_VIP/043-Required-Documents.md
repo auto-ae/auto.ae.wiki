@@ -1,4 +1,4 @@
-﻿# 👑 VIP – Required Documents
+# 👑 VIP – Required Documents
 
 ## ℹ️ Overview
 
@@ -14,7 +14,7 @@ To ensure a smooth transfer at the RTA, you must have the correct documents read
 - [Company Transfers](#company-transfers)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|044-Selling-Your-Own-Plate]]
+- [Next step](#next-step)
 
 ---
 
@@ -60,8 +60,7 @@ If buying/selling under a company name:
 ---
 
 ## 🔗 Useful links
-
-- [RTA Document Checklist](https://www.rta.ae)
+- [Buy a License Plate](https://auto.ae/sale/vrp/)
 
 ---
 
@@ -82,5 +81,4 @@ Ready to sell your own investment?
 ## 🕒 Last updated
 
 February 2026
-
 

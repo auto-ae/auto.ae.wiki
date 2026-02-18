@@ -1,4 +1,4 @@
-﻿# 🏗️ Platform – What is AUTO.AE
+# 🏗️ Platform – What is AUTO.AE
 
 ## ℹ️ Overview
 
@@ -20,7 +20,7 @@ The platform operates as a direct-connection service. This means that AUTO.AE fa
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Related pages](#related-pages)
-- [[Next step|002-How-AUTO.AE-Works]]
+- [Next step](#next-step)
 
 ---
 
@@ -185,6 +185,13 @@ If you are selling a car, plate, or offering rentals, this section shows the sta
 - **Missing the Finance toggle**: If you specifically need financing, enable the "Car Finance" toggle before searching. Otherwise, you may contact sellers who only accept cash.
 
 ---
+
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Rent a Car](https://auto.ae/rent/car/)
+- [Buy a License Plate](https://auto.ae/sale/vrp/)
+- [Showrooms](https://auto.ae/showrooms/all/)
+- [Catalog](https://auto.ae/catalog/)
 
 ## 📚 Related pages
 

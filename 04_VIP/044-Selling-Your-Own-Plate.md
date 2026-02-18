@@ -1,4 +1,4 @@
-﻿# 👑 VIP – Selling Your Own Plate
+# 👑 VIP – Selling Your Own Plate
 
 ## ℹ️ Overview
 
@@ -18,7 +18,7 @@ The process is simple: You list the plate, chat with buyers, and meet them at th
 - [Common Mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|045-Account-Dashboard]]
+- [Next step](#next-step)
 
 ---
 
@@ -88,8 +88,8 @@ Since there is no bidding, how do you set the right price?
 ---
 
 ## 🔗 Useful links
-
-- [Post an Ad](https://auto.ae/place-ad)
+- [Buy a License Plate](https://auto.ae/sale/vrp/)
+- [My Ads](https://auto.ae/sale/my/)
 
 ---
 
@@ -111,5 +111,4 @@ The VIP section is complete! Next, we look at managing your profile.
 ## 🕒 Last updated
 
 February 2026
-
 

@@ -1,4 +1,4 @@
-﻿# 🔑 Renting – Deposits and Refunds
+# 🔑 Renting – Deposits and Refunds
 
 ## ℹ️ Overview
 
@@ -14,7 +14,7 @@ A **Security Deposit** is a standard requirement for most car rentals in the UAE
 - [Advice for Tourists](#advice-for-tourists)
 - [Visual Examples](#visual-examples)
 - [Related pages](#related-pages)
-- [[Next step|029-Mileage-Rules]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -85,6 +85,9 @@ If you are visiting the UAE typically for a short stay:
 
 ---
 
+## 🔗 Useful links
+- [Rent a Car](https://auto.ae/rent/car/)
+
 ## 📚 Related pages
 
 - [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
@@ -103,5 +106,4 @@ The car is yours, the deposit is paid. Now, how far can you drive?
 ## 🕒 Last updated
 
 February 2026
-
 

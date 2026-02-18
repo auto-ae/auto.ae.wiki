@@ -1,4 +1,4 @@
-﻿# 👑 VIP – Plate Pricing Factors
+# 👑 VIP – Plate Pricing Factors
 
 ## ℹ️ Overview
 
@@ -18,7 +18,7 @@ Understanding these factors is crucial before you buy or sell.
 - [Common Mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|042-Plate-Fraud-Prevention]]
+- [Next step](#next-step)
 
 ---
 
@@ -107,8 +107,7 @@ Unlike a Toyota Camry with a "Blue Book" value, plates are subjective assets.
 ---
 
 ## 🔗 Useful links
-
-- [RTA Number Plate Auction](https://www.rta.ae)
+- [Buy a License Plate](https://auto.ae/sale/vrp/)
 
 ---
 
@@ -130,5 +129,4 @@ Protecting your money during the deal.
 ## 🕒 Last updated
 
 February 2026
-
 

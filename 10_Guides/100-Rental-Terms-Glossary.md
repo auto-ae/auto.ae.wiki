@@ -9,7 +9,7 @@ Terms specifically used in rental contracts.
 - [Key concepts explained](#key-concepts-explained)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|101-Dealer-Terms-Glossary]]
+- [Next step](#next-step)
 
 ## Glossary
 
@@ -35,7 +35,7 @@ Terms specifically used in rental contracts.
 
 </div>
 
-## Useful links
+## 🔗 Useful links
 - [Rent a Car](https://auto.ae/rent/car/)
 
 ## Related pages

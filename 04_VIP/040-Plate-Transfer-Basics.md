@@ -1,4 +1,4 @@
-﻿# 👑 VIP – Plate Transfer Basics
+# 👑 VIP – Plate Transfer Basics
 
 ## ℹ️ Overview
 
@@ -18,7 +18,7 @@ This ensures both parties are protected: the buyer receives the number, and the 
 - [Common Mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|041-Plate-Pricing-Factors]]
+- [Next step](#next-step)
 
 ---
 
@@ -83,9 +83,7 @@ Since this is a high-value transaction (often 50k - 1M+ AED), security is paramo
 ---
 
 ## 🔗 Useful links
-
-- [RTA Services](https://www.rta.ae)
-- [Ministry of Interior (MOI)](https://moi.gov.ae)
+- [Buy a License Plate](https://auto.ae/sale/vrp/)
 
 ---
 
@@ -107,5 +105,4 @@ Understanding how the price is determined.
 ## 🕒 Last updated
 
 February 2026
-
 

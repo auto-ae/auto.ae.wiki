@@ -1,4 +1,4 @@
-﻿# 🔑 Renting Safety & Reporting Scams
+# 🔑 Renting Safety & Reporting Scams
 
 ## ℹ️ Overview
 
@@ -14,7 +14,7 @@ While [AUTO.AE](https://auto.ae/rent/car/) verifies [showrooms](https://auto.ae/
 - [What Happens Next](#what-happens-next)
 - [Visual Example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|033-Accidents-and-Claims]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -76,6 +76,9 @@ Once you submit a report:
 </div>
 
 ---
+
+## 🔗 Useful links
+- [Rent a Car](https://auto.ae/rent/car/)
 
 ## 📚 Related pages
 

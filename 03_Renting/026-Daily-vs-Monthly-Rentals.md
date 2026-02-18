@@ -1,4 +1,4 @@
-﻿# 🔑 Renting – Daily vs Long-Term Rentals
+# 🔑 Renting – Daily vs Long-Term Rentals
 
 ## ℹ️ Overview
 
@@ -14,7 +14,7 @@ On [AUTO.AE](https://auto.ae/rent/car/), "Long-Term Rental" offers **maximum fle
 - [Booking Calculation](#booking-calculation)
 - [Visual Examples](#visual-examples)
 - [Related pages](#related-pages)
-- [[Next step|027-Insurance-for-Rentals]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -95,6 +95,9 @@ You can adjust the end date by just one or two days to see if you can jump into 
 
 ---
 
+## 🔗 Useful links
+- [Rent a Car](https://auto.ae/rent/car/)
+
 ## 📚 Related pages
 
 - [[Renting – Rental Listing Page|025-Rental-Listing-Page]]
@@ -113,5 +116,4 @@ The price is right, but are you covered? Let's check insurance options.
 ## 🕒 Last updated
 
 February 2026
-
 

@@ -9,7 +9,7 @@ Decode the jargon used in car ads.
 - [Key concepts explained](#key-concepts-explained)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|100-Rental-Terms-Glossary]]
+- [Next step](#next-step)
 
 ## Glossary
 
@@ -45,8 +45,9 @@ Decode the jargon used in car ads.
 
 </div>
 
-## Useful links
-- [Catalog](https://auto.ae/catalog/)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [My Ads](https://auto.ae/sale/my/)
 
 ## Related pages
 

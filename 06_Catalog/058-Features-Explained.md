@@ -1,4 +1,4 @@
-﻿# 📖 Catalog – Features Explained
+# 📖 Catalog – Features Explained
 
 ## ℹ️ Overview
 
@@ -12,7 +12,7 @@ In the Catalog, technical specifications are organized into easy-to-read **Tags*
 - [Key Tags Explained](#key-tags-explained)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|059-Catalog-FAQ]]
+- [Next step](#next-step)
 
 ---
 
@@ -59,8 +59,7 @@ Here is what the icons mean:
 ---
 
 ## 🔗 Useful links
-
-- [Car Specifications](https://auto.ae/catalog/)
+- [Catalog](https://auto.ae/catalog/)
 
 ---
 
@@ -82,5 +81,4 @@ Any questions? Check the FAQ.
 ## 🕒 Last updated
 
 February 2026
-
 

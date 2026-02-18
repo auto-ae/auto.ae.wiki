@@ -1,4 +1,4 @@
-﻿# 📸 Listings Quality – Listing Rules FAQ
+# 📸 Listings Quality – Listing Rules FAQ
 
 ## Overview
 
@@ -13,7 +13,7 @@ Quick answers to why your ad was rejected or how to improve it.
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|077-Common-Scams]]
+- [Next step](#next-step)
 
 ## Q&A
 
@@ -34,8 +34,9 @@ Private sellers can post ads. Dealers operate on a paid listing model (5 AED per
 
 - **Keyword Stuffing**: Listing "Toyota Camry Honda Nissan BMW" to appear in all searches is banned and will result in account suspension.
 
-## Useful links
-- [AUTO.AE Support](https://auto.ae/contact-us)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [My Ads](https://auto.ae/sale/my/)
 
 ## Related pages
 
@@ -49,5 +50,4 @@ Private sellers can post ads. Dealers operate on a paid listing model (5 AED per
 ## Last updated
 
 January 2026
-
 

@@ -1,4 +1,4 @@
-﻿# 🛒 Buying – Test Drive Checklist
+# 🛒 Buying – Test Drive Checklist
 
 ## ℹ️ Overview
 
@@ -15,7 +15,7 @@ A test drive is not just about seeing if the [car](https://auto.ae/sale/car/all/
 - [The Braking Test](#the-braking-test)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|020-Deposits-and-Payments]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -85,6 +85,9 @@ Ensure the road is clear behind you.
 
 ---
 
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+
 ## 📚 Related pages
 
 - [[Buying – Inspection Checklist|018-Inspection-Checklist]]
@@ -103,5 +106,4 @@ The car drives perfectly. You are ready to buy. How do you pay safely?
 ## 🕒 Last updated
 
 February 2026
-
 

@@ -1,4 +1,4 @@
-﻿# 🏗️ Platform – AUTO.AE Mobile Apps Overview
+# 🏗️ Platform – AUTO.AE Mobile Apps Overview
 
 ## ℹ️ Overview
 
@@ -17,7 +17,7 @@ We support all major mobile ecosystems: **iOS**, **Android**, and **Huawei**.
 - [Functionality](#functionality)
 - [Visual previews](#visual-previews)
 - [Related pages](#related-pages)
-- [[Next step|008-Website-vs-Mobile-App]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -107,6 +107,10 @@ Everything you can do on the web, you can do in the app.
 
 ---
 
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Rent a Car](https://auto.ae/rent/car/)
+
 ## 📚 Related pages
 
 - [[Platform – Website vs Mobile App|008-Website-vs-Mobile-App]]
@@ -125,5 +129,4 @@ Compare the website and mobile app experience in more detail.
 ## 🕒 Last updated
 
 February 2026
-
 

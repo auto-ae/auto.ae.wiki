@@ -11,7 +11,7 @@ Questions about VIP Number Plates.
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Related pages](#related-pages)
-- [[Next step|099-Listing-Terms-Glossary]]
+- [Next step](#next-step)
 
 ## Q&A
 
@@ -42,8 +42,8 @@ Yes, we have a active marketplace for plates.
 
 - **Overpricing**: Just because it's an "old plate" doesn't mean it's worth millions unless the number sequence is special.
 
-## Useful links
-- [Plate Market](https://auto.ae/sale/vrp/)
+## 🔗 Useful links
+- [Buy a License Plate](https://auto.ae/sale/vrp/)
 
 ## Related pages
 

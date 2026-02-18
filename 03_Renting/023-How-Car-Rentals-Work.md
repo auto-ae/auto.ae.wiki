@@ -1,4 +1,4 @@
-﻿# 🔑 Renting – How Car Rentals Work
+# 🔑 Renting – How Car Rentals Work
 
 ## ℹ️ Overview
 
@@ -17,7 +17,7 @@ Renting on [AUTO.AE](https://auto.ae/rent/car/) allows you to book vehicles rang
 - [Deposits and Documents](#deposits-and-documents)
 - [Visual Examples](#visual-examples)
 - [Related pages](#related-pages)
-- [[Next step|024-Searching-Rental-Cars]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -112,6 +112,10 @@ Paying a security deposit is not always required.
 
 ---
 
+## 🔗 Useful links
+- [Rent a Car](https://auto.ae/rent/car/)
+- [Showrooms](https://auto.ae/showrooms/all/)
+
 ## 📚 Related pages
 
 - [[Renting – Searching Rental Cars|024-Searching-Rental-Cars]]
@@ -130,5 +134,4 @@ Now that you understand the pricing logic, let's learn how to find the perfect c
 ## 🕒 Last updated
 
 February 2026
-
 

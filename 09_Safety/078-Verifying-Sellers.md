@@ -1,4 +1,4 @@
-﻿# 🛡️ Safety – Verifying Sellers
+# 🛡️ Safety – Verifying Sellers
 
 ## Overview
 
@@ -13,7 +13,7 @@ Knowing who you are dealing with is the first line of defense. There is no offic
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|079-Safe-Meetings]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -51,8 +51,9 @@ Knowing who you are dealing with is the first line of defense. There is no offic
 
 - **Trusting appearance alone**: A polished listing doesn't guarantee an honest seller. Always read the reviews.
 
-## Useful links
-- [Browse Cars for Sale](https://auto.ae/sale/car/all/)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Showrooms](https://auto.ae/showrooms/all/)
 
 ## Related pages
 
@@ -66,5 +67,4 @@ Knowing who you are dealing with is the first line of defense. There is no offic
 ## Last updated
 
 February 2026
-
 

@@ -1,4 +1,4 @@
-﻿# 🛒 Buying – Inspection Checklist
+# 🛒 Buying – Inspection Checklist
 
 ## ℹ️ Overview
 
@@ -15,7 +15,7 @@ A thorough physical inspection is your best defense against buying a problematic
 - [Engine Bay & fluids](#engine-bay--fluids)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|019-Test-Drive-Checklist]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -58,8 +58,6 @@ Walk around the car slowly. Look for inconsistencies rather than just scratches.
 | **Paint Thickness** | Inconsistent thickness **implies** repainting due to an accident. |
 | **Leakage** | Oil spots **mean** a potential engine seal failure. Costly to fix. |
 | **Sandblasting** | Pitted front bumper/headlights/windshield indicates heavy highway use. |
-
-
 
 ### 2. Tires and Wheels
 - **Date Code**: This is critical in the UAE. Find the 4-digit code in an oval on the tire sidewall (e.g., **"3223"** means 32nd week of 2023). Tires older than 3-4 years often fail inspection (RTA) and are dangerous in summer heat.
@@ -124,6 +122,9 @@ Open the hood. You don't need to be a mechanic to spot trouble.
 
 ---
 
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+
 ## 📚 Related pages
 
 - [[Buying – Test Drive Checklist|019-Test-Drive-Checklist]]
@@ -143,5 +144,4 @@ The car looks good while parked. Now it is time to take it out on the road.
 ## 🕒 Last updated
 
 February 2026
-
 

@@ -1,4 +1,4 @@
-﻿# 🏗️ Platform – Languages and Localization
+# 🏗️ Platform – Languages and Localization
 
 ## ℹ️ Overview
 
@@ -20,7 +20,7 @@ This localization allows users to navigate the marketplace, use filters, and man
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Related pages](#related-pages)
-- [[Next step|006-Currencies-and-Price-Display]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -128,6 +128,9 @@ When you switch to **Arabic**, the specific layout of the website changes to res
 
 ---
 
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+
 ## 📚 Related pages
 
 - [[Platform – Supported GCC Countries|004-Supported-GCC-Countries]]
@@ -146,5 +149,4 @@ Now that you have localized the interface, learn how to adjust currency settings
 ## 🕒 Last updated
 
 February 2026
-
 

@@ -1,4 +1,4 @@
-﻿# 🛒 Buying – Filters Explained
+# 🛒 Buying – Filters Explained
 
 ## ℹ️ Overview
 
@@ -16,7 +16,7 @@ To find the perfect car among thousands of listings, AUTO.AE offers a comprehens
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Related pages](#related-pages)
-- [[Next step|013-Car-Listing-Page-Overview]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -117,6 +117,9 @@ Filters that help determine the car's state and usage.
 
 ---
 
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+
 ## 📚 Related pages
 
 - [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
@@ -136,5 +139,4 @@ Once you have filtered the list and clicked on a car, learn what information is 
 ## 🕒 Last updated
 
 February 2026
-
 

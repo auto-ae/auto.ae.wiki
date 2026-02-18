@@ -1,4 +1,4 @@
-﻿# 📸 Listings Quality – Reporting Issues
+# 📸 Listings Quality – Reporting Issues
 
 ## Overview
 
@@ -13,7 +13,7 @@ Help us keep the community clean. If you see a scam, a fake ad, or offensive con
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|076-Listing-Rules-FAQ]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -51,8 +51,8 @@ Help us keep the community clean. If you see a scam, a fake ad, or offensive con
 
 - **Reporting Sold cars as Fraud**: If a car is sold but still up, report it as "Sold/Unavailable", not "Scam".
 
-## Useful links
-- [AUTO.AE Support](https://auto.ae/contact-us)
+## 🔗 Useful links
+- [My Ads](https://auto.ae/sale/my/)
 
 ## Related pages
 
@@ -66,5 +66,4 @@ Help us keep the community clean. If you see a scam, a fake ad, or offensive con
 ## Last updated
 
 January 2026
-
 

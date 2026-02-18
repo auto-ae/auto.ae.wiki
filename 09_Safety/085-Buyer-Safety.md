@@ -1,4 +1,4 @@
-﻿# 🛡️ Safety – Buyer Safety
+# 🛡️ Safety – Buyer Safety
 
 ## Overview
 
@@ -13,7 +13,7 @@ A summary for buyers to ensure a safe purchase journey.
 - [Common mistakes](#common-mistakes)
 - [Useful links](#useful-links)
 - [Related pages](#related-pages)
-- [[Next step|086-Trust-Checklist]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -51,8 +51,9 @@ A summary for buyers to ensure a safe purchase journey.
 
 - **Skipping Inspection**: "It looks clean" is not an inspection. A clean car can have a blown head gasket.
 
-## Useful links
-- [Buyer Guide](https://auto.ae/help)
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Rent a Car](https://auto.ae/rent/car/)
 
 ## Related pages
 
@@ -66,5 +67,4 @@ A summary for buyers to ensure a safe purchase journey.
 ## Last updated
 
 January 2026
-
 

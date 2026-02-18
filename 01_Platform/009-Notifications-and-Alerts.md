@@ -1,4 +1,4 @@
-﻿# 🏗️ Platform – Notifications and Alerts
+# 🏗️ Platform – Notifications and Alerts
 
 ## ℹ️ Overview
 
@@ -18,7 +18,7 @@ Notifications are delivered via push alerts on the mobile app and can also be ma
 - [Important tips](#important-tips)
 - [Common mistakes](#common-mistakes)
 - [Related pages](#related-pages)
-- [[Next step|010-Contact-and-Support]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -104,6 +104,11 @@ You can customize how often you want to be notified:
 
 ---
 
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Rent a Car](https://auto.ae/rent/car/)
+- [My Ads](https://auto.ae/sale/my/)
+
 ## 📚 Related pages
 
 - [[Buying – How to Search Cars for Sale|011-How-to-Search-Cars-for-Sale]]
@@ -123,5 +128,4 @@ If you need help or have questions that aren't answered here, learn how to conta
 ## 🕒 Last updated
 
 February 2026
-
 

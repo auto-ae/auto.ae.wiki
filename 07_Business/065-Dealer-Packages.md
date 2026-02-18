@@ -1,4 +1,4 @@
-﻿# 💼 AUTO.AE for Business – Dealer Packages
+# 💼 AUTO.AE for Business – Dealer Packages
 
 ## ℹ️ Overview
 
@@ -13,7 +13,7 @@ Common questions about payments, account management, and promotions.
 - [Account Management](#account-management)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|06]](06)
+- [Next step](#next-step)(06)
 
 ---
 
@@ -75,8 +75,7 @@ To sell faster, you can boost your ad. **Promo duration is 5 days**.
 ---
 
 ## 🔗 Useful links
-
-- [Dealer Support](https://auto.ae/sale/my/)
+- [My Ads](https://auto.ae/sale/my/)
 
 ---
 
@@ -98,5 +97,4 @@ This concludes the Showroom Section. Return to main guide?
 ## 🕒 Last updated
 
 February 2026
-
 

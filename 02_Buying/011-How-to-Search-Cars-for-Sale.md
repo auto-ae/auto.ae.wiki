@@ -1,4 +1,4 @@
-﻿# 🛒 Buying – How to Search Cars for Sale
+# 🛒 Buying – How to Search Cars for Sale
 
 ## ℹ️ Overview
 
@@ -15,7 +15,7 @@ Searching on AUTO.AE is designed to be universal and accessible from anywhere. T
 - [Search Results](#search-results)
 - [Visual examples](#visual-examples)
 - [Related pages](#related-pages)
-- [[Next step|012-Filters-Explained]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -122,6 +122,10 @@ Clicking anywhere on the card opens the full **Listing Page** with all photos an
 
 ---
 
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Catalog](https://auto.ae/catalog/)
+
 ## 📚 Related pages
 
 - [[Buying – Filters Explained|012-Filters-Explained]]
@@ -141,5 +145,4 @@ Learn exactly what each filter option does and how to use them effectively.
 ## 🕒 Last updated
 
 February 2026
-
 

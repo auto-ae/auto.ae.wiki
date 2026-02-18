@@ -1,4 +1,4 @@
-﻿# 🏢 Showrooms – Dealer FAQ
+# 🏢 Showrooms – Dealer FAQ
 
 ## ℹ️ Overview
 
@@ -11,7 +11,7 @@ Common questions buyers have about showrooms and dealers on [AUTO.AE](https://au
 - [Questions about Showrooms](#questions-about-showrooms)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|050-What-Is-the-Catalog]]
+- [Next step](#next-step)
 
 ---
 
@@ -56,8 +56,8 @@ Use the [Showrooms](https://auto.ae/showrooms/all/) page. You can browse all reg
 ---
 
 ## 🔗 Useful links
-
-- [All Showrooms](https://auto.ae/showrooms/all/)
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Showrooms](https://auto.ae/showrooms/all/)
 
 ---
 
@@ -81,5 +81,4 @@ Explore the Catalog to research car models, specs, and prices.
 ## 🕒 Last updated
 
 February 2026
-
 

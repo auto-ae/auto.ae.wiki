@@ -1,4 +1,4 @@
-﻿# 📖 Catalog – Catalog FAQ
+# 📖 Catalog – Catalog FAQ
 
 ## ℹ️ Overview
 
@@ -12,7 +12,7 @@ Common questions about how we organize the car data.
 - [Generations & Years](#generations--years)
 - [Missing Data](#missing-data)
 - [Report Issues](#report-issues)
-- [[Next step|067-Photo-Guidelines]]
+- [Next step](#next-step)
 
 ---
 
@@ -52,8 +52,8 @@ Common questions about how we organize the car data.
 ---
 
 ## 🔗 Useful links
-
-- [Contact Support](https://auto.ae/sale/car/all/)
+- [Catalog](https://auto.ae/catalog/)
+- [Compare Cars](https://auto.ae/compare/cars/)
 
 ---
 
@@ -75,5 +75,4 @@ You have mastered the Catalog. Now let's learn how to create a high-quality list
 ## 🕒 Last updated
 
 February 2026
-
 

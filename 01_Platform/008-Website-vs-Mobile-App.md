@@ -1,4 +1,4 @@
-﻿# 🏗️ Platform – Website vs Mobile App
+# 🏗️ Platform – Website vs Mobile App
 
 ## ℹ️ Overview
 
@@ -17,7 +17,7 @@ The short answer is: **The functionality is identical.** You can Access Video Li
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Related pages](#related-pages)
-- [[Next step|009-Notifications-and-Alerts]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -102,6 +102,10 @@ If you are a dealer managing 50+ listings, the desktop interface allows for fast
 
 ---
 
+## 🔗 Useful links
+- [Buy a Car](https://auto.ae/sale/car/all/)
+- [Catalog](https://auto.ae/catalog/)
+
 ## 📚 Related pages
 
 - [[Platform – AUTO.AE Mobile Apps Overview|007-AUTO.AE-Mobile-Apps-Overview]]
@@ -120,5 +124,4 @@ Learn how to manage the notifications you receive from both the app and website.
 ## 🕒 Last updated
 
 February 2026
-
 

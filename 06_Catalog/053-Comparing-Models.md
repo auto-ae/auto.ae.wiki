@@ -1,4 +1,4 @@
-﻿# 📖 Catalog – Comparing Models
+# 📖 Catalog – Comparing Models
 
 ## ℹ️ Overview
 
@@ -12,7 +12,7 @@ Can't decide between a Nissan Patrol and a Toyota Land Cruiser? AUTO.AE offers t
 - [The Comparison Table](#the-comparison-table)
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|054-Popular-Models-in-GCC]]
+- [Next step](#next-step)
 
 ---
 
@@ -62,7 +62,7 @@ Use this to compare **specific ads** — real cars with real prices from real se
 ---
 
 ## 🔗 Useful links
-
+- [Catalog](https://auto.ae/catalog/)
 - [Compare Cars](https://auto.ae/compare/cars/)
 
 ---
@@ -85,5 +85,4 @@ See which models are the most popular in the GCC market.
 ## 🕒 Last updated
 
 February 2026
-
 

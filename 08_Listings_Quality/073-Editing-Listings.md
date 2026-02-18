@@ -1,4 +1,4 @@
-﻿# 📸 Listings Quality – Editing Listings
+# 📸 Listings Quality – Editing Listings
 
 ## Overview
 
@@ -12,7 +12,7 @@ Need to lower the price or add a new photo? Here's what you can and cannot chang
 - [Visual example](#visual-example)
 - [Important tips](#important-tips)
 - [Related pages](#related-pages)
-- [[Next step|074-Trusted-Listings]]
+- [Next step](#next-step)
 
 ## What this page covers
 
@@ -79,6 +79,11 @@ Select up to [**3 stickers**](https://auto.ae/sale/my/) to highlight key selling
 
 - **Trying to change the car**: You cannot edit a listing to sell a *different* car. Delete and create a new one.
 
+---
+
+## 🔗 Useful links
+- [My Ads](https://auto.ae/sale/my/)
+
 ## Related pages
 
 - [[Listings Quality – Pricing Tips|070-Pricing-Tips]]
@@ -91,5 +96,4 @@ Select up to [**3 stickers**](https://auto.ae/sale/my/) to highlight key selling
 ## Last updated
 
 February 2026
-
 

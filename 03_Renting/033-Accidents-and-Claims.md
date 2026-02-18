@@ -1,4 +1,4 @@
-﻿# 🔑 Renting – Accidents and Claims
+# 🔑 Renting – Accidents and Claims
 
 ## ℹ️ Overview
 
@@ -14,7 +14,7 @@ Driving in the UAE is generally safe, but accidents can happen. If you are invol
 - [The Police Report Colors](#the-police-report-colors)
 - [Visual Example](#visual-example)
 - [Related pages](#related-pages)
-- [[Next step|034-Renting-for-Tourists]]
+- [Next step](#next-step)
 
 ## 🔑 Key concepts explained
 
@@ -74,6 +74,9 @@ The police will issue a report colored based on fault:
 
 ---
 
+## 🔗 Useful links
+- [Rent a Car](https://auto.ae/rent/car/)
+
 ## 📚 Related pages
 
 - [[Renting – Insurance for Rentals|027-Insurance-for-Rentals]]
@@ -93,5 +96,4 @@ Almost done! A dedicated summary for our international visitors.
 ## 🕒 Last updated
 
 February 2026
-
 
