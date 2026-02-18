@@ -1,12 +1,12 @@
 # 💎 VIP Plates – Browsing Plates
 
-## ℹ️ Overview
+## ℹ Overview
 
 Finding the [perfect plate](https://auto.ae/sale/vrp/) is different from finding a car. The search is precise and number-focused.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [Search by Number](#search-by-number)
 - [Filtering Options](#filtering-options)
@@ -16,7 +16,7 @@ Finding the [perfect plate](https://auto.ae/sale/vrp/) is different from finding
 
 ---
 
-## 🔢 Search by Number
+## Search by Number
 
 ### The Rule: Exact Match Only
 You cannot search for "part of a number".
@@ -27,7 +27,7 @@ You cannot search for "part of a number".
 
 ---
 
-## 🌪️ Filtering Options
+## Filtering Options
 
 Once you search or browse, you can filter by:
 1.  **Emirate**: Dubai, Abu Dhabi, Sharjah, etc.
@@ -38,7 +38,7 @@ Once you search or browse, you can filter by:
 
 ---
 
-## 🖼️ Visual example
+## Visual example
 
 <div align="center">
 
@@ -50,19 +50,19 @@ Once you search or browse, you can filter by:
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a License Plate](https://auto.ae/sale/vrp/)
 
 ---
 
-## 📚 Related pages
+## Related pages
 
 - [[VIP Plates – Plate Listing Page|037-Plate-Listing-Page]]
 - [[VIP Plates – Plate Pricing Factors|041-Plate-Pricing-Factors]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Found a number you like? Check the listing details.
 
@@ -70,7 +70,7 @@ Found a number you like? Check the listing details.
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

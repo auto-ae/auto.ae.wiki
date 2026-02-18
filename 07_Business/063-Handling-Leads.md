@@ -1,12 +1,12 @@
 # 💼 AUTO.AE for Business – Handling Leads
 
-## ℹ️ Overview
+## ℹ Overview
 
 Getting the lead is half the battle. Closing the deal requires speed and professionalism. [AUTO.AE](https://auto.ae/sale/my/) provides tools to manage your conversations efficiently.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [Lead Sources](#lead-sources)
 - [Best Practices](#best-practices)
@@ -17,7 +17,7 @@ Getting the lead is half the battle. Closing the deal requires speed and profess
 
 ---
 
-## 📥 Lead Sources
+## Lead Sources
 
 Leads come from three main channels:
 1.  **Calls**: High intent. The buyer wants to see the car now.
@@ -26,7 +26,7 @@ Leads come from three main channels:
 
 ---
 
-## 🚀 Best Practices
+## Best Practices
 
 *   **Speed Matters**: Respond within **15 minutes**. A lead that waits an hour is a lead lost to a competitor.
 *   **Be Transparent**: If the car has a scratch, say it. If the price is fixed, say it politely.
@@ -34,7 +34,7 @@ Leads come from three main channels:
 
 ---
 
-## 🎭 Common Scenarios
+## Common Scenarios
 
 ### Q: "What is your last price?"
 **A:** This is the most common question.
@@ -49,20 +49,20 @@ Leads come from three main channels:
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Showrooms](https://auto.ae/showrooms/all/)
 - [My Ads](https://auto.ae/sale/my/)
 
 ---
 
-## 📚 Related pages
+## Related pages
 
 - [[Showrooms – Managing Listings|062-Managing-Listings]]
 - [[Showrooms – Dealer Reputation|064-Dealer-Reputation]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Closing deals builds your reputation. How do ratings work?
 
@@ -70,7 +70,7 @@ Closing deals builds your reputation. How do ratings work?
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

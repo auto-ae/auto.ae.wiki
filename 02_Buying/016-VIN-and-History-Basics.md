@@ -1,12 +1,12 @@
 # 🛒 Buying – VIN and History Basics
 
-## ℹ️ Overview
+## ℹ Overview
 
 The **Vehicle Identification Number (VIN)** is a unique 17-character code that acts as a car's fingerprint. On AUTO.AE, the VIN is **not publicly displayed** on the [listing page](https://auto.ae/sale/car/all/) to protect the seller's privacy. However, obtaining and checking this number is a critical step before purchase to reveal the car's true history, including accidents, odometer rollbacks, and theft records.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [What this page covers](#what-this-page-covers)
 - [How to get the VIN](#how-to-get-the-vin)
@@ -16,7 +16,7 @@ The **Vehicle Identification Number (VIN)** is a unique 17-character code that a
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
-## 🔑 Key concepts explained
+## Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -26,7 +26,7 @@ The **Vehicle Identification Number (VIN)** is a unique 17-character code that a
 
 ---
 
-## 🎯 What this page covers
+## What this page covers
 
 This guide explains:
 - Why the VIN is not on the website.
@@ -36,7 +36,7 @@ This guide explains:
 
 ---
 
-## 🗣️ How to get the VIN
+## How to get the VIN
 
 Since the VIN is not listed on the site, you must request it directly from the seller.
 1.  **Use the Chat/WhatsApp**: specificly ask: *"could you please share the VIN number so I can check the history?"*
@@ -45,7 +45,7 @@ Since the VIN is not listed on the site, you must request it directly from the s
 
 ---
 
-## 🔍 Where to find the VIN physically
+## Where to find the VIN physically
 
 If you are inspecting the car or looking at photos of documents, here is where the VIN is located:
 
@@ -62,7 +62,7 @@ If you are inspecting the car or looking at photos of documents, here is where t
 
 ---
 
-## 📋 Checking the History
+## Checking the History
 
 Once you have the VIN, use it to check the car's past.
 
@@ -76,7 +76,7 @@ Once you have the VIN, use it to check the car's past.
 
 ---
 
-## ⚠️ Important tips
+## Important tips
 
 - **Match the VIN**: Ensure the VIN on the dashboard matches the VIN on the door sticker and the documents. If they don't match, walk away.
 - **Don't Trust Verbal History**: Any seller can say "accident-free". Only the official report is proof.
@@ -84,17 +84,17 @@ Once you have the VIN, use it to check the car's past.
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
 - [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 You have the info and the history looks okay. Now it is time to discuss the price.
 
@@ -102,7 +102,7 @@ You have the info and the history looks okay. Now it is time to discuss the pric
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

@@ -1,12 +1,12 @@
 # 🔑 Renting Safety & Reporting Scams
 
-## ℹ️ Overview
+## ℹ Overview
 
 While [AUTO.AE](https://auto.ae/rent/car/) verifies [showrooms](https://auto.ae/showrooms/all/), you may occasionally encounter listings that seem incorrect or suspicious. If a dealer behaves unethically, acts like a scammer, or violates platform rules, you have a direct line to the Support team via the **Report** button.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [What this page covers](#what-this-page-covers)
 - [When to Report an Ad](#when-to-report-an-ad)
@@ -16,7 +16,7 @@ While [AUTO.AE](https://auto.ae/rent/car/) verifies [showrooms](https://auto.ae/
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
-## 🔑 Key concepts explained
+## Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -26,7 +26,7 @@ While [AUTO.AE](https://auto.ae/rent/car/) verifies [showrooms](https://auto.ae/
 
 ---
 
-## 🎯 What this page covers
+## What this page covers
 
 This guide explains:
 - Valid reasons for reporting a listing (Scams, Fake Prices, etc.).
@@ -35,7 +35,7 @@ This guide explains:
 
 ---
 
-## 🚩 When to Report an Ad
+## When to Report an Ad
 
 You should flag a listing if you encounter any of the following:
 - **Scammers**: The seller asks for payments outside standard procedures or seems fraudulent.
@@ -46,7 +46,7 @@ You should flag a listing if you encounter any of the following:
 
 ---
 
-## 📝 How to File a Report
+## How to File a Report
 
 If you see something wrong, do not just ignore it. Help keep the community safe:
 
@@ -57,7 +57,7 @@ If you see something wrong, do not just ignore it. Help keep the community safe:
 
 ---
 
-## 👮 What Happens Next
+## What Happens Next
 
 Once you submit a report:
 1.  **Support Review**: The AUTO.AE Support team receives your alert.
@@ -66,7 +66,7 @@ Once you submit a report:
 
 ---
 
-## 🖼️ Visual Example
+## Visual Example
 
 <div align="center">
 
@@ -77,17 +77,17 @@ Once you submit a report:
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Rent a Car](https://auto.ae/rent/car/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Renting – Rental Agreement Basics|031-Rental-Agreement-Basics]]
 - [[Renting – Accidents and Claims|033-Accidents-and-Claims]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Safety first, but accidents happen. What should you do if you scratch the car?
 
@@ -95,7 +95,7 @@ Safety first, but accidents happen. What should you do if you scratch the car?
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

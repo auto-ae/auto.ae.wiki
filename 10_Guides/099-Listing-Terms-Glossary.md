@@ -45,7 +45,7 @@ Decode the jargon used in car ads.
 
 </div>
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [My Ads](https://auto.ae/sale/my/)
 

@@ -1,12 +1,12 @@
 # 🔑 Renting – Rental Agreement Basics
 
-## ℹ️ Overview
+## ℹ Overview
 
 Before you take the keys, you will sign a formal **Rental Agreement**. This is the most important document in the process. It defines exactly when you get your deposit back, the condition of the car, and your responsibilities.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [What this page covers](#what-this-page-covers)
 - [Key Clauses to Check](#key-clauses-to-check)
@@ -16,7 +16,7 @@ Before you take the keys, you will sign a formal **Rental Agreement**. This is t
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
-## 🔑 Key concepts explained
+## Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -26,7 +26,7 @@ Before you take the keys, you will sign a formal **Rental Agreement**. This is t
 
 ---
 
-## 🎯 What this page covers
+## What this page covers
 
 This guide explains:
 - What specific details must be in the contract.
@@ -35,7 +35,7 @@ This guide explains:
 
 ---
 
-## 📝 Key Clauses to Check
+## Key Clauses to Check
 
 Do not just sign blindly. Ensure these points align with what you agreed in the app/chat:
 
@@ -45,7 +45,7 @@ Do not just sign blindly. Ensure these points align with what you agreed in the 
 
 ---
 
-## 🔎 The Inspection (Critical)
+## The Inspection (Critical)
 
 The contract will have a diagram of the car to mark existing scratches/dents.
 - **Action**: Walk around the car *with* the agent.
@@ -54,7 +54,7 @@ The contract will have a diagram of the car to mark existing scratches/dents.
 
 ---
 
-## 💰 Deposit Return Terms
+## Deposit Return Terms
 
 The contract **must** specify the deadline for your deposit refund.
 - **It varies**: There is no universal rule. One showroom might state "Refund in 14 days", another "Refund in 30 days".
@@ -62,7 +62,7 @@ The contract **must** specify the deadline for your deposit refund.
 
 ---
 
-## 🖼️ Visual Example
+## Visual Example
 
 <div align="center">
 
@@ -73,17 +73,17 @@ The contract **must** specify the deadline for your deposit refund.
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Rent a Car](https://auto.ae/rent/car/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Renting – Deposits and Refunds|028-Deposits-and-Refunds]]
 - [[Renting – Rental Scams|032-Rental-Scams]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 The contract is clear, but are you safe? Let's check common red flags to avoid.
 
@@ -91,7 +91,7 @@ The contract is clear, but are you safe? Let's check common red flags to avoid.
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

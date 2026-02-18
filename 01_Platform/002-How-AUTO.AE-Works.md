@@ -1,6 +1,6 @@
 # 🏗️ Platform – How AUTO.AE Works
 
-## ℹ️ Overview
+## ℹ Overview
 
 AUTO.AE operates as a **direct-connection marketplace**. The platform provides the technology and infrastructure for buyers and sellers to find each other, but it does not participate in the actual transaction. All negotiations, payments, and ownership transfers happen directly between the parties involved.
 
@@ -8,7 +8,7 @@ This is a critical distinction: **AUTO.AE is the venue, not the seller**. When y
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
@@ -23,7 +23,7 @@ This is a critical distinction: **AUTO.AE is the venue, not the seller**. When y
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
-## 🔑 Key concepts explained
+## Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -33,7 +33,7 @@ This is a critical distinction: **AUTO.AE is the venue, not the seller**. When y
 
 ---
 
-## 🎯 What this page covers
+## What this page covers
 
 This guide explains the operational model of AUTO.AE:
 
@@ -45,7 +45,7 @@ This guide explains the operational model of AUTO.AE:
 
 ---
 
-## 🔗 The direct connection model
+## The direct connection model
 
 The core principle of AUTO.AE is **direct connection**. This means:
 
@@ -61,7 +61,7 @@ AUTO.AE does not take a percentage of the sale price. Whether you buy a 50,000 A
 
 ---
 
-## 📋 How listings get published
+## How listings get published
 
 Before a listing appears on the platform, it must pass through a **moderation process**. This is a quality control measure to filter out spam, fraudulent ads, and listings that violate platform rules.
 
@@ -80,7 +80,7 @@ If everything is correct, moderation passes quickly (often in a few minutes).
 
 ---
 
-## 📞 Contact methods available
+## Contact methods available
 
 AUTO.AE provides four ways to contact a seller. **All contact methods require user authorization (login).**
 > [!NOTE]
@@ -100,7 +100,7 @@ Request the seller to call you back. You enter your preferred time and phone num
 
 ---
 
-## 💰 The transaction process
+## The transaction process
 
 AUTO.AE facilitates the connection but does not participate in the financial transaction. Here is how a typical deal unfolds:
 
@@ -131,7 +131,7 @@ Once sold, the seller marks the listing as "Sold" or deletes it. This removes it
 
 ---
 
-## 🛡️ Warranty and guarantees
+## Warranty and guarantees
 
 ### Platform guarantees
 AUTO.AE does not provide any warranty on vehicles. The platform is a venue for connection, not a party to the sale. If there is a problem with the vehicle after purchase, the buyer's recourse is with the seller, not with AUTO.AE.
@@ -154,7 +154,7 @@ While AUTO.AE does not guarantee transactions, buyers can protect themselves by:
 
 ---
 
-## 🖼️ Visual example
+## Visual example
 
 <div align="center">
 
@@ -166,7 +166,7 @@ While AUTO.AE does not guarantee transactions, buyers can protect themselves by:
 
 ---
 
-## ⚠️ Important tips
+## Important tips
 
 - **Authorization required**: You must be logged in to contact sellers. Creating an account is free and takes under a minute.
 - **Verify before transfer**: Never send money based solely on photos. Always inspect the vehicle in person.
@@ -175,7 +175,7 @@ While AUTO.AE does not guarantee transactions, buyers can protect themselves by:
 
 ---
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **Thinking AUTO.AE handles money**: We do not. All payments go directly to the seller. Do not attempt to send money "through the platform."
 - **Skipping inspection**: Photos can be misleading. A car that looks perfect online may have hidden issues. Always see it in person.
@@ -184,11 +184,11 @@ While AUTO.AE does not guarantee transactions, buyers can protect themselves by:
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Showrooms](https://auto.ae/showrooms/all/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Platform – Marketplace Overview|003-AUTO.AE-Marketplace-Overview]]
 - [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
@@ -197,7 +197,7 @@ While AUTO.AE does not guarantee transactions, buyers can protect themselves by:
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Now that you understand how AUTO.AE connects buyers and sellers, learn about the different types of listings and seller categories in the Marketplace Overview.
 
@@ -205,7 +205,7 @@ Now that you understand how AUTO.AE connects buyers and sellers, learn about the
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

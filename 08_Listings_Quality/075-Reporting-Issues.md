@@ -51,7 +51,7 @@ Help us keep the community clean. If you see a scam, a fake ad, or offensive con
 
 - **Reporting Sold cars as Fraud**: If a car is sold but still up, report it as "Sold/Unavailable", not "Scam".
 
-## 🔗 Useful links
+## Useful links
 - [My Ads](https://auto.ae/sale/my/)
 
 ## Related pages

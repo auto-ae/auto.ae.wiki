@@ -52,7 +52,7 @@ Taking action helps protect the entire community. Reporting is anonymous and eff
 
 - **Confronting the Scammer**: Don't tell them "I reported you". Just report and block.
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 
 ## Related pages

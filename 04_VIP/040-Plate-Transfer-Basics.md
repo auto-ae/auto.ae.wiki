@@ -1,6 +1,6 @@
 # 👑 VIP – Plate Transfer Basics
 
-## ℹ️ Overview
+## ℹ Overview
 
 The transfer of ownership for a number plate is a government-regulated process. Since AUTO.AE connects you directly with the seller, the final legal exchange happens offline at an official center (like RTA in Dubai).
 
@@ -8,7 +8,7 @@ This ensures both parties are protected: the buyer receives the number, and the 
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [What this page covers](#what-this-page-covers)
 - [The Transfer Process](#the-transfer-process)
@@ -22,7 +22,7 @@ This ensures both parties are protected: the buyer receives the number, and the 
 
 ---
 
-## 🎯 What this page covers
+## What this page covers
 
 - **Offline Only**: Why you must meet in person.
 - **Traffic File**: The one strict requirement for buyers.
@@ -30,7 +30,7 @@ This ensures both parties are protected: the buyer receives the number, and the 
 
 ---
 
-## 🏛️ The Transfer Process
+## The Transfer Process
 
 To officially move a number plate from the Seller's name to the Buyer's name, you must follow this procedure:
 
@@ -42,7 +42,7 @@ To officially move a number plate from the Seller's name to the Buyer's name, yo
 
 ---
 
-## 📋 Requirements
+## Requirements
 
 To receive a plate in your name, you must have a valid **Traffic File** (Traffic Code No.) in the Emirate where the plate is registered.
 
@@ -54,7 +54,7 @@ To receive a plate in your name, you must have a valid **Traffic File** (Traffic
 
 ---
 
-## 💰 Payment Safety
+## Payment Safety
 
 Since this is a high-value transaction (often 50k - 1M+ AED), security is paramount.
 
@@ -64,7 +64,7 @@ Since this is a high-value transaction (often 50k - 1M+ AED), security is paramo
 
 ---
 
-## 🛍️ Step-by-step Guide
+## Step-by-step Guide
 
 1.  **Clear Fines**: The seller must pay off any traffic fines linked to that plate code.
 2.  **Visit Center**: Go to a main center (e.g., Tasjeel Al Barsha, Al Manara).
@@ -75,26 +75,26 @@ Since this is a high-value transaction (often 50k - 1M+ AED), security is paramo
 
 ---
 
-## ⚠️ Common Mistakes
+## Common Mistakes
 
 - **Forgetting the "Code"**: Ensure the transfer paper specifies the exact Code + Number you agreed on.
 - **Wrong Emirate Visa**: Trying to buy an Abu Dhabi plate with a Dubai Visa *without* opening an Abu Dhabi traffic file first. (You *can* open a file, but you need to do that step first).
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a License Plate](https://auto.ae/sale/vrp/)
 
 ---
 
-## 📚 Related pages
+## Related pages
 
 - [[VIP – Required Documents|043-Required-Documents]]
 - [[VIP – What Are VIP Plates|035-What-Are-VIP-Plates]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Understanding how the price is determined.
 
@@ -102,7 +102,7 @@ Understanding how the price is determined.
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

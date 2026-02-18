@@ -49,7 +49,7 @@ The classic dilemma. Efficiency and handling (Sedan) vs Presence and Utility (SU
 
 - **"Suv is Safer"**: Not always. A sedan often brakes faster and handles better to *avoid* accidents.
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Catalog](https://auto.ae/catalog/)
 - [Compare Cars](https://auto.ae/compare/cars/)

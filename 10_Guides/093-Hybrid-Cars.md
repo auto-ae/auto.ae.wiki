@@ -48,7 +48,7 @@ The perfect middle ground. Save fuel without Range Anxiety.
 
 - **Ignoring Battery Age**: Hybrid batteries degrade after 10-12 years. Factor a replacement cost (5k-10k AED) into the price of older hybrids.
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Catalog](https://auto.ae/catalog/)
 

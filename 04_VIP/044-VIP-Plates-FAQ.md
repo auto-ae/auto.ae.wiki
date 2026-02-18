@@ -43,7 +43,7 @@ Standard transfer fee (approx 120 AED) + Innovation fee + Knowledge fee. The tot
 
 - **Forgetting Renewal**: Even a retained plate certificate has an expiry date. If you don't renew it, you could lose ownership.
 
-## 🔗 Useful links
+## Useful links
 - [Buy a License Plate](https://auto.ae/sale/vrp/)
 
 ## Related pages

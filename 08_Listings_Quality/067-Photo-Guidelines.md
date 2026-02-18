@@ -57,7 +57,7 @@ Great photos sell cars. Listings with high-quality photos attract significantly 
 
 - **Screenshots**: Never upload a screenshot of a photo on your phone. It ruins the quality. Upload the original file.
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [My Ads](https://auto.ae/sale/my/)
 

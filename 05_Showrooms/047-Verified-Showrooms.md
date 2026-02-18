@@ -1,12 +1,12 @@
 # 🏢 Showrooms – Trustworthy Showrooms
 
-## ℹ️ Overview
+## ℹ Overview
 
 There is no official "Verified" badge on AUTO.AE. Instead, you can evaluate a showroom's reliability through reviews, listing quality, and their track record. This page explains how to tell a trustworthy dealer from a risky one.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [How to evaluate a showroom](#how-to-evaluate-a-showroom)
 - [Visual example](#visual-example)
@@ -16,7 +16,7 @@ There is no official "Verified" badge on AUTO.AE. Instead, you can evaluate a sh
 
 ---
 
-## ✅ How to evaluate a showroom
+## How to evaluate a showroom
 
 ### 1. Reviews and ratings
 Check the showroom's **reviews** on their [profile page](https://auto.ae/showrooms/all/). Real buyer feedback is the most reliable indicator of quality. Look for patterns — consistent positive reviews suggest good service.
@@ -37,7 +37,7 @@ Go to the showroom profile and check the map.
 
 ---
 
-## 🖼️ Visual example
+## Visual example
 
 <div align="center">
 
@@ -49,19 +49,19 @@ Go to the showroom profile and check the map.
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Showrooms](https://auto.ae/showrooms/all/)
 
 ---
 
-## 📚 Related pages
+## Related pages
 
 - [[Showrooms – Showroom Profiles|045-Showroom-Profiles]]
 - [[Business – Dealer Reputation|064-Dealer-Reputation]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Found a trusted dealer? Contact them.
 
@@ -69,7 +69,7 @@ Found a trusted dealer? Contact them.
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

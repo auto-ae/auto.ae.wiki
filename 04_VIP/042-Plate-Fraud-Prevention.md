@@ -1,6 +1,6 @@
 # 👑 VIP – Plate Fraud Prevention
 
-## ℹ️ Overview
+## ℹ Overview
 
 The VIP plate market involves high-value assets and significant cash transactions. While the RTA transfer process is secure, the *negotiation phase* is where scams can happen.
 
@@ -8,7 +8,7 @@ This page covers how to spot common red flags and ensure your money is safe.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [What this page covers](#what-this-page-covers)
 - [The "Fake Deposit" Scam](#the-fake-deposit-scam)
@@ -20,7 +20,7 @@ This page covers how to spot common red flags and ensure your money is safe.
 
 ---
 
-## 🎯 What this page covers
+## What this page covers
 
 - **No Deposits**: Why you should never pay to "reserve".
 - **Ownership Check**: Verifying the seller actually owns the plate.
@@ -28,7 +28,7 @@ This page covers how to spot common red flags and ensure your money is safe.
 
 ---
 
-## 🚫 The "Fake Deposit" Scam
+## The "Fake Deposit" Scam
 
 This is the most common trick in the book.
 - **Scenario**: A seller lists a very attractive plate (e.g., Code A 12345) at a suspicious bargain price (e.g., 50,000 AED instead of 500,000 AED).
@@ -39,7 +39,7 @@ This is the most common trick in the book.
 
 ---
 
-## 👻 The "Ghost" Plate
+## The "Ghost" Plate
 
 Some sellers list plates they do not own, hoping to broker a deal later or just to collect data.
 
@@ -48,7 +48,7 @@ Some sellers list plates they do not own, hoping to broker a deal later or just 
 
 ---
 
-## ✅ Safety Checklist
+## Safety Checklist
 
 Before handing over any money:
 
@@ -59,19 +59,19 @@ Before handing over any money:
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a License Plate](https://auto.ae/sale/vrp/)
 
 ---
 
-## 📚 Related pages
+## Related pages
 
 - [[VIP – Plate Transfer Basics|040-Plate-Transfer-Basics]]
 - [[VIP – Contacting Plate Sellers|039-Contacting-Plate-Sellers]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Prepare your paperwork for the big day.
 
@@ -79,7 +79,7 @@ Prepare your paperwork for the big day.
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

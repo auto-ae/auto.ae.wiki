@@ -1,12 +1,12 @@
 # 🛒 Buying – What to Check Before Buying
 
-## ℹ️ Overview
+## ℹ Overview
 
 Before committing to a purchase, it is essential to verify that the car matches your expectations and that the seller is trustworthy. The AUTO.AE platform provides three key layers of information to help you decide: **Specifications**, **Features**, and **Seller Reviews**.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [What this page covers](#what-this-page-covers)
 - [Step 1: Verify Specifications](#step-1-verify-specifications)
@@ -17,7 +17,7 @@ Before committing to a purchase, it is essential to verify that the car matches 
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
-## 🔑 Key concepts explained
+## Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -27,7 +27,7 @@ Before committing to a purchase, it is essential to verify that the car matches 
 
 ---
 
-## 🎯 What this page covers
+## What this page covers
 
 This guide explains how to use the platform's data to validate a listing:
 - Reading the technical specs grid.
@@ -36,7 +36,7 @@ This guide explains how to use the platform's data to validate a listing:
 
 ---
 
-## 💰 Step 1: Compare Price vs Market Value
+## Step 1: Compare Price vs Market Value
 
 Before diving into details, look at the price tags of similar cars (same Year, Make, Model, Mileage).
 - **Too Low**: If it is significantly cheaper than others, the car might be "Salvage" (previously crashed) or requires urgent repairs.
@@ -44,7 +44,7 @@ Before diving into details, look at the price tags of similar cars (same Year, M
 
 ---
 
-## 📋 Step 2: Verify Specifications
+## Step 2: Verify Specifications
 
 The **Specifications** block acts as the car's "passport". Always cross-reference this with the photos.
 - **specs**: Ensure it matches your region (e.g., GCC Specs).
@@ -53,7 +53,7 @@ The **Specifications** block acts as the car's "passport". Always cross-referenc
 
 ---
 
-## 🛠️ Step 2: Check Feature List
+## Step 2: Check Feature List
 
 Below the specs, the **Features Individual** section details the car's equipment. This is where you verify "luxuries" and specific options.
 - **Expand Categories**: Click the arrow `˅` on categories like **Safety** or **Multimedia**.
@@ -62,7 +62,7 @@ Below the specs, the **Features Individual** section details the car's equipment
 
 ---
 
-## ⭐ Step 3: Analyze Seller Reviews
+## Step 3: Analyze Seller Reviews
 
 [Seller reviews](https://auto.ae/showrooms/all/) provide insight into the dealer's or individual's history.
 - **High Rating (4.5 - 5.0)**: Usually indicates a reliable seller with happy customers.
@@ -74,7 +74,7 @@ Below the specs, the **Features Individual** section details the car's equipment
 
 ---
 
-## 🗣️ Step 4: Ask the Right Questions
+## Step 4: Ask the Right Questions
 
 If the listing looks good but you have doubts, use the Chat or Call function to ask directly.
 - **Documents**: "Do you have the RTA passing paper?" or "Is the title clear?"
@@ -83,7 +83,7 @@ If the listing looks good but you have doubts, use the Chat or Call function to 
 
 ---
 
-## 🖼️ Visual examples
+## Visual examples
 
 <div align="center">
 
@@ -103,11 +103,11 @@ If the listing looks good but you have doubts, use the Chat or Call function to 
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Catalog](https://auto.ae/catalog/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
 - [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
@@ -115,7 +115,7 @@ If the listing looks good but you have doubts, use the Chat or Call function to 
 
 ---
 
-## ➡️ Next step
+## Next step
 
 For used cars, checking the VIN (Vehicle Identification Number) is the next level of security.
 
@@ -123,7 +123,7 @@ For used cars, checking the VIN (Vehicle Identification Number) is the next leve
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

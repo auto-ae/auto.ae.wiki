@@ -49,7 +49,7 @@ EVs are taking over. With DEWA chargers everywhere, owning one is easier than ev
 
 - **Buying Gray Market**: Some Chinese EVs imported unofficially cannot be charged at public stations because they have the wrong plug type (GB/T vs Type 2/CCS2).
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Catalog](https://auto.ae/catalog/)
 

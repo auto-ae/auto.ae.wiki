@@ -1,12 +1,12 @@
 # 🛒 Buying – How to Contact a Seller
 
-## ℹ️ Overview
+## ℹ Overview
 
 Once you have found a car you like, contacting the seller on AUTO.AE is straightforward and secure. The platform provides three primary methods: **In-App Chat**, **Phone Call**, and **WhatsApp**. Each method helps you start the conversation with the right context.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [What this page covers](#what-this-page-covers)
 - [In-App Chat](#in-app-chat)
@@ -17,7 +17,7 @@ Once you have found a car you like, contacting the seller on AUTO.AE is straight
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
-## 🔑 Key concepts explained
+## Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -27,7 +27,7 @@ Once you have found a car you like, contacting the seller on AUTO.AE is straight
 
 ---
 
-## 🎯 What this page covers
+## What this page covers
 
 This guide explains the specific steps for each contact method:
 - using Quick Chips to start a chat instantly.
@@ -36,7 +36,7 @@ This guide explains the specific steps for each contact method:
 
 ---
 
-## 💬 In-App Chat
+## In-App Chat
 
 The built-in chat is the best way to keep a record of your conversation within the platform.
 
@@ -52,7 +52,7 @@ Under the car description, you will see a section called **"Ask the seller in ch
 
 ---
 
-## 📞 Phone Calls
+## Phone Calls
 
 To protect privacy and prevent spam, phone numbers are not displayed openly.
 
@@ -64,7 +64,7 @@ To protect privacy and prevent spam, phone numbers are not displayed openly.
 
 ---
 
-## 📱 WhatsApp
+## WhatsApp
 
 If you prefer messaging on WhatsApp, the platform automates the introduction.
 
@@ -78,7 +78,7 @@ If you prefer messaging on WhatsApp, the platform automates the introduction.
 
 ---
 
-## 🖼️ Visual examples
+## Visual examples
 
 <div align="center">
 
@@ -106,7 +106,7 @@ If you prefer messaging on WhatsApp, the platform automates the introduction.
 
 ---
 
-## 🛡️ Safety tips
+## Safety tips
 
 - **Never transfer money** before seeing the car.
 - **Keep communication on platform** (or WhatsApp) to have a record.
@@ -114,18 +114,18 @@ If you prefer messaging on WhatsApp, the platform automates the introduction.
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Showrooms](https://auto.ae/showrooms/all/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Buying – Car Listing Page Overview|013-Car-Listing-Page-Overview]]
 - [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 You have contacted the seller. Now, what should you verify before closing the deal?
 
@@ -133,7 +133,7 @@ You have contacted the seller. Now, what should you verify before closing the de
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

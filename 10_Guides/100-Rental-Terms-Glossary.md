@@ -35,7 +35,7 @@ Terms specifically used in rental contracts.
 
 </div>
 
-## 🔗 Useful links
+## Useful links
 - [Rent a Car](https://auto.ae/rent/car/)
 
 ## Related pages

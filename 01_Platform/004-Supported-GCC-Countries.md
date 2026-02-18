@@ -1,6 +1,6 @@
 # 🏗️ Platform – Supported Countries and Currencies
 
-## ℹ️ Overview
+## ℹ Overview
 
 AUTO.AE is a regional automotive marketplace that serves users across the Middle East and beyond. The platform supports multiple countries as listing locations and offers a wide range of currencies.
 
@@ -8,7 +8,7 @@ Sellers can choose to list their vehicles in various currencies (AED, SAR, USD, 
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
@@ -23,7 +23,7 @@ Sellers can choose to list their vehicles in various currencies (AED, SAR, USD, 
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
-## 🔑 Key concepts explained
+## Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -34,7 +34,7 @@ Sellers can choose to list their vehicles in various currencies (AED, SAR, USD, 
 
 ---
 
-## 🎯 What this page covers
+## What this page covers
 
 This guide explains:
 
@@ -46,7 +46,7 @@ This guide explains:
 
 ---
 
-## 🌍 Supported countries
+## Supported countries
 
 The platform supports listings from the following countries:
 
@@ -71,7 +71,7 @@ The platform hosts listings from all these regions. Users can filter by any comb
 
 ---
 
-## 🔍 How to select a country
+## How to select a country
 
 Country selection is done through the **Filters** panel on the search results page.
 
@@ -89,7 +89,7 @@ If no country filter is applied, the platform shows listings from **all supporte
 
 ---
 
-## 💰 Supported currencies
+## Supported currencies
 
 The platform supports 14 currencies for both **Listing** (by the seller) and **Display** (by the buyer).
 
@@ -117,7 +117,7 @@ The platform supports 14 currencies for both **Listing** (by the seller) and **D
 
 ---
 
-## 🔄 How to change currency
+## How to change currency
 
 Buyers can choose their preferred display currency through the **header** at the top of the page.
 
@@ -129,7 +129,7 @@ Buyers can choose their preferred display currency through the **header** at the
 
 ---
 
-## 👁️ Display logic
+## Display logic
 
 It is important to understand how prices are calculated and displayed:
 
@@ -142,7 +142,7 @@ This ensures you always know the exact amount the seller is asking for, while st
 
 ---
 
-## 🖼️ Visual example
+## Visual example
 
 <div align="center">
 
@@ -154,7 +154,7 @@ This ensures you always know the exact amount the seller is asking for, while st
 
 ---
 
-## ⚠️ Important tips
+## Important tips
 
 - **Negotiation currency**: Always negotiate based on the **Original Currency** the seller used. Exchange rates fluctuate, so the fixed point should be the seller's asking price.
 - **Multiple countries**: You can select multiple countries in the filter to compare listings across regions.
@@ -162,18 +162,18 @@ This ensures you always know the exact amount the seller is asking for, while st
 
 ---
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **Assuming all prices are AED**: Sellers can list in any currency. Pay attention to the "Original price" note if your display currency differs from the listing currency.
 - **Relying on converted prices for payment**: The converted price is a platform estimate. The actual payment amount depends on the agreed exchange rate between you and the seller.
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Rent a Car](https://auto.ae/rent/car/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Platform – Languages and Localization|005-Languages-and-Localization]]
 - [[Platform – Currencies and Price Display|006-Currencies-and-Price-Display]]
@@ -181,7 +181,7 @@ This ensures you always know the exact amount the seller is asking for, while st
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Now that you understand the geographic scope and currency options, learn about language settings and localization.
 
@@ -189,7 +189,7 @@ Now that you understand the geographic scope and currency options, learn about l
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

@@ -1,12 +1,12 @@
 # 💼 AUTO.AE for Business – FAQ
 
-## ℹ️ Overview
+## ℹ Overview
 
 Common questions from dealers and [showroom managers](https://auto.ae/sale/my/) about working with AUTO.AE. This covers account management, listing operations, moderation, and technical issues.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [Questions for Dealers](#questions-for-dealers)
 - [Visual example](#visual-example)
@@ -15,7 +15,7 @@ Common questions from dealers and [showroom managers](https://auto.ae/sale/my/) 
 
 ---
 
-## ❓ Questions for Dealers
+## Questions for Dealers
 
 ### Q: How do I create a dealer account on AUTO.AE?
 Contact the AUTO.AE team to set up your showroom profile. Once approved, you'll get access to upload your inventory and manage listings.
@@ -57,7 +57,7 @@ Reach out to AUTO.AE support via the contact options on the platform.
 
 ---
 
-## 🖼️ Visual example
+## Visual example
 
 <div align="center">
 
@@ -69,13 +69,13 @@ Reach out to AUTO.AE support via the contact options on the platform.
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Showrooms](https://auto.ae/showrooms/all/)
 - [My Ads](https://auto.ae/sale/my/)
 
 ---
 
-## 📚 Related pages
+## Related pages
 
 - [[Business – Dealer Best Practices|060-Dealer-Best-Practices]]
 - [[Business – Uploading Inventory|061-Uploading-Inventory]]
@@ -84,7 +84,7 @@ Reach out to AUTO.AE support via the contact options on the platform.
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Learn how to take better photos for your listings.
 
@@ -92,7 +92,7 @@ Learn how to take better photos for your listings.
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

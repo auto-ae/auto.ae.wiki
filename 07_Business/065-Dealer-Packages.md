@@ -1,12 +1,12 @@
 # 💼 AUTO.AE for Business – Dealer Packages
 
-## ℹ️ Overview
+## ℹ Overview
 
 Common questions about payments, account management, and promotions.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [Pricing & Payments](#pricing--payments)
 - [Promotion Plans](#promotion-plans)
@@ -17,7 +17,7 @@ Common questions about payments, account management, and promotions.
 
 ---
 
-## 💰 Pricing & Payments
+## Pricing & Payments
 
 ### Q: How much does it cost?
 **A:** We use a flexible Pay-As-You-Go model.
@@ -29,7 +29,7 @@ Common questions about payments, account management, and promotions.
 
 ---
 
-## 🚀 Promotion Plans
+## Promotion Plans
 
 To sell faster, you can boost your ad. **Promo duration is 5 days**.
 
@@ -55,14 +55,14 @@ To sell faster, you can boost your ad. **Promo duration is 5 days**.
 
 ---
 
-## ⚙️ Account Management
+## Account Management
 
 ### Q: Can I change my Showroom Name?
 **A:** Yes, you can update your branding directly in your Profile Settings. No need to contact Support.
 
 ---
 
-## 🖼️ Visual example
+## Visual example
 
 <div align="center">
 
@@ -74,19 +74,19 @@ To sell faster, you can boost your ad. **Promo duration is 5 days**.
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [My Ads](https://auto.ae/sale/my/)
 
 ---
 
-## 📚 Related pages
+## Related pages
 
 - [[Showrooms – Managing Listings|062-Managing-Listings]]
 - [[Showrooms – Uploading Inventory|061-Uploading-Inventory]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 This concludes the Showroom Section. Return to main guide?
 
@@ -94,7 +94,7 @@ This concludes the Showroom Section. Return to main guide?
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

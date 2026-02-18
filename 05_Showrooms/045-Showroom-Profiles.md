@@ -1,12 +1,12 @@
 # 🏢 Showrooms – Showroom Profiles
 
-## ℹ️ Overview
+## ℹ Overview
 
 A [Showroom Profile](https://auto.ae/showrooms/all/) is the dealer's digital headquarters. It displays their brand, their reputation, and their entire stock in one place.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [Profile Features](#profile-features)
 - [The Inventory (Cars & Plates)](#the-inventory-cars--plates)
@@ -17,7 +17,7 @@ A [Showroom Profile](https://auto.ae/showrooms/all/) is the dealer's digital hea
 
 ---
 
-## 🏪 Profile Features
+## Profile Features
 
 When you visit a Showroom page, you will see:
 1.  **Logo & Cover**: The dealer's brand identity.
@@ -28,7 +28,7 @@ When you visit a Showroom page, you will see:
 
 ---
 
-## 🚗 The Inventory (Cars & Plates)
+## The Inventory (Cars & Plates)
 
 The **"Listings"** tab shows everything currently for sale.
 *   **Cars**: All types of vehicles listed by the dealer.
@@ -36,7 +36,7 @@ The **"Listings"** tab shows everything currently for sale.
 
 ---
 
-## 🔔 Following a Showroom
+## Following a Showroom
 
 You can tap the **"Subscribe"** (Follow) button on any profile.
 *   **What it does**: You get notified when this dealer uploads a new listing.
@@ -44,7 +44,7 @@ You can tap the **"Subscribe"** (Follow) button on any profile.
 
 ---
 
-## 🖼️ Visual example
+## Visual example
 
 <div align="center">
 
@@ -56,20 +56,20 @@ You can tap the **"Subscribe"** (Follow) button on any profile.
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Showrooms](https://auto.ae/showrooms/all/)
 
 ---
 
-## 📚 Related pages
+## Related pages
 
 - [[Showrooms – Finding Dealers|046-Finding-Dealers]]
 - [[Showrooms – Dealer Reputation|064-Dealer-Reputation]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 How do you know if a showroom is trustworthy? Check reviews and track record.
 
@@ -77,7 +77,7 @@ How do you know if a showroom is trustworthy? Check reviews and track record.
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

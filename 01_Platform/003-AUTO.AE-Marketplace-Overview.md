@@ -1,6 +1,6 @@
 # 🏗️ Platform – Marketplace Overview
 
-## ℹ️ Overview
+## ℹ Overview
 
 The AUTO.AE marketplace is a comprehensive automotive platform that brings together multiple services under one roof. Unlike traditional classifieds that focus only on car sales, AUTO.AE offers a full ecosystem covering vehicle purchases, rentals, license plate trading, showroom discovery, technical research, and community content.
 
@@ -8,7 +8,7 @@ This page provides an overview of everything available on the platform and expla
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
@@ -26,7 +26,7 @@ This page provides an overview of everything available on the platform and expla
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
-## 🔑 Key concepts explained
+## Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -36,7 +36,7 @@ This page provides an overview of everything available on the platform and expla
 
 ---
 
-## 🎯 What this page covers
+## What this page covers
 
 This guide introduces all major sections of the AUTO.AE marketplace:
 
@@ -47,7 +47,7 @@ This guide introduces all major sections of the AUTO.AE marketplace:
 
 ---
 
-## 🧭 Platform navigation structure
+## Platform navigation structure
 
 The top navigation bar provides access to six core sections:
 
@@ -70,7 +70,7 @@ The top navigation bar provides access to six core sections:
 
 ---
 
-## 🚗 Buy a Car
+## Buy a Car
 
 The primary marketplace for vehicle purchases. This section contains listings from both professional showrooms and private individuals selling their personal vehicles.
 
@@ -104,7 +104,7 @@ Each listing displays:
 
 ---
 
-## 🚙 Rent a Car
+## Rent a Car
 
 A dedicated marketplace for vehicle rentals. Listings come **exclusively from licensed rental companies and showrooms** (private individuals cannot list rentals).
 
@@ -137,7 +137,7 @@ Each rental listing displays:
 
 ---
 
-## 🔢 Buy a License Plate
+## Buy a License Plate
 
 The UAE has a unique market for vehicle registration plates (also known as VIP plates or fancy numbers). This section allows users to buy and sell plates from different emirates.
 
@@ -168,7 +168,7 @@ Each plate listing displays:
 
 ---
 
-## 🏢 Showrooms
+## Showrooms
 
 A directory of professional car dealerships registered on the platform. This section helps buyers discover reputable dealers, browse their full inventory, and read customer reviews.
 
@@ -197,7 +197,7 @@ Showrooms can be sorted by various criteria using the "Sort" button.
 
 ---
 
-## 📚 Catalog
+## Catalog
 
 A technical database for researching car specifications. The Catalog is **not a marketplace**—it does not contain cars for sale. Instead, it provides detailed information about makes, models, generations, and trim levels.
 
@@ -222,7 +222,7 @@ Click on any brand or model to view detailed specifications, generations, and a 
 
 ---
 
-## ✍️ Blog
+## Blog
 
 A community content platform called "Car Owners' Blog" where users can share automotive content, ask questions, and read articles.
 
@@ -256,7 +256,7 @@ The blog is organized into 12 categories:
 
 ---
 
-## 🛠️ Header tools
+## Header tools
 
 The top header bar provides quick access to account features and site-wide tools.
 
@@ -283,7 +283,7 @@ The top header bar provides quick access to account features and site-wide tools
 
 ---
 
-## ⚠️ Important tips
+## Important tips
 
 - **Catalog ≠ Marketplace**: The Catalog shows specifications only. To buy a car, use "Buy a Car."
 - **Showroom profiles**: Always check a showroom's rating and reviews before visiting.
@@ -292,7 +292,7 @@ The top header bar provides quick access to account features and site-wide tools
 
 ---
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **Searching for rentals in Buy a Car**: Rental listings are only in "Rent a Car."
 - **Searching for plates in car sections**: License plates have their own dedicated section.
@@ -300,7 +300,7 @@ The top header bar provides quick access to account features and site-wide tools
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Rent a Car](https://auto.ae/rent/car/)
 - [Buy a License Plate](https://auto.ae/sale/vrp/)
@@ -308,7 +308,7 @@ The top header bar provides quick access to account features and site-wide tools
 - [Catalog](https://auto.ae/catalog/)
 - [Blog](https://auto.ae/blog/car/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Platform – How AUTO.AE Works|002-How-AUTO.AE-Works]]
 - [[Platform – Supported GCC Countries|004-Supported-GCC-Countries]]
@@ -318,7 +318,7 @@ The top header bar provides quick access to account features and site-wide tools
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Now that you understand what the marketplace offers, learn about the geographic scope and regional specifications.
 
@@ -326,7 +326,7 @@ Now that you understand what the marketplace offers, learn about the geographic 
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

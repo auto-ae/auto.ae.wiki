@@ -1,12 +1,12 @@
 # 📖 Catalog – Drivetrain Types
 
-## ℹ️ Overview
+## ℹ Overview
 
 The "Drive Type" tag in the [Catalog](https://auto.ae/catalog/) tells you which wheels power the car. This is critical for performance and off-road capability.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [Drive Systems](#drive-systems)
 - [AWD vs 4WD (The Desert Rule)](#awd-vs-4wd-the-desert-rule)
@@ -16,7 +16,7 @@ The "Drive Type" tag in the [Catalog](https://auto.ae/catalog/) tells you which 
 
 ---
 
-## ⚙️ Drive Systems
+## Drive Systems
 
 *   **FWD (Front-Wheel Drive)**: The engine pulls the car. Efficient and safe for normal roads.
     *   *Found in*: Camry, Corolla, Sunny.
@@ -26,7 +26,7 @@ The "Drive Type" tag in the [Catalog](https://auto.ae/catalog/) tells you which 
 
 ---
 
-## 🏜️ AWD vs 4WD (The Desert Rule)
+## AWD vs 4WD (The Desert Rule)
 
 The Catalog distinguishes these clearly in the **"Drive Type"** tag.
 
@@ -39,7 +39,7 @@ The Catalog distinguishes these clearly in the **"Drive Type"** tag.
 
 ---
 
-## 🖼️ Visual example
+## Visual example
 
 <div align="center">
 
@@ -51,19 +51,19 @@ The Catalog distinguishes these clearly in the **"Drive Type"** tag.
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Catalog](https://auto.ae/catalog/)
 
 ---
 
-## 📚 Related pages
+## Related pages
 
 - [[Catalog – Body Types|055-Body-Types]]
 - [[Catalog – Features Explained|058-Features-Explained]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Explore the tech features (Cameras, Sensors, etc).
 
@@ -71,7 +71,7 @@ Explore the tech features (Cameras, Sensors, etc).
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

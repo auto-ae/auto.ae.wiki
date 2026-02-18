@@ -1,12 +1,12 @@
 # 🛒 Buying – Inspection Checklist
 
-## ℹ️ Overview
+## ℹ Overview
 
 A thorough physical inspection is your best defense against buying a problematic vehicle. While photos on [AUTO.AE](https://auto.ae/sale/car/all/) can look perfect, they rarely show the full story. This checklist is designed to help you methodically examine the car **in person**, section by section. In the UAE climate, specific attention must be paid to components affected by extreme heat and sand, such as rubber seals, cooling systems, and tires.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [What this page covers](#what-this-page-covers)
 - [Preparation](#preparation)
@@ -17,7 +17,7 @@ A thorough physical inspection is your best defense against buying a problematic
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
-## 🔑 Key concepts explained
+## Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -27,7 +27,7 @@ A thorough physical inspection is your best defense against buying a problematic
 
 ---
 
-## 🎯 What this page covers
+## What this page covers
 
 This guide provides a detailed walkthrough for inspecting:
 - **Bodywork**: Identifying repainted panels and accident damage.
@@ -37,7 +37,7 @@ This guide provides a detailed walkthrough for inspecting:
 
 ---
 
-## 🛠️ Preparation
+## Preparation
 
 Before you go to see the car:
 - **Time**: Arrange to view the car during **daylight hours**. Darkness hides scratches and paint mismatch.
@@ -46,7 +46,7 @@ Before you go to see the car:
 
 ---
 
-## 🚗 Exterior Inspection
+## Exterior Inspection
 
 Walk around the car slowly. Look for inconsistencies rather than just scratches.
 
@@ -71,7 +71,7 @@ Walk around the car slowly. Look for inconsistencies rather than just scratches.
 
 ---
 
-## 🛋️ Interior & Electronics
+## Interior & Electronics
 
 The condition of the cabin often reflects how the car was treated mechanically.
 
@@ -94,7 +94,7 @@ In the UAE, the AC is the most important component.
 
 ---
 
-## ⚙️ Engine Bay & Fluids
+## Engine Bay & Fluids
 
 Open the hood. You don't need to be a mechanic to spot trouble.
 
@@ -111,7 +111,7 @@ Open the hood. You don't need to be a mechanic to spot trouble.
 
 ---
 
-## 🖼️ Visual example
+## Visual example
 
 <div align="center">
 
@@ -122,10 +122,10 @@ Open the hood. You don't need to be a mechanic to spot trouble.
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Buying – Test Drive Checklist|019-Test-Drive-Checklist]]
 - [[Buying – What to Check Before Buying|015-What-to-Check-Before-Buying]]
@@ -133,7 +133,7 @@ Open the hood. You don't need to be a mechanic to spot trouble.
 
 ---
 
-## ➡️ Next step
+## Next step
 
 The car looks good while parked. Now it is time to take it out on the road.
 
@@ -141,7 +141,7 @@ The car looks good while parked. Now it is time to take it out on the road.
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

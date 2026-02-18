@@ -51,7 +51,7 @@ The UAE is safe, but online scammers exist everywhere. Learn the patterns to pro
 
 - **Moving to WhatsApp too fast**: Scammers try to get you off the app to avoid detection. Be cautious if they refuse to use the in-app chat.
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Showrooms](https://auto.ae/showrooms/all/)
 

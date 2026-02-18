@@ -1,6 +1,6 @@
 # 👑 VIP – Plate Formats
 
-## ℹ️ Overview
+## ℹ Overview
 
 License plates in the UAE are not just random numbers; they are distinct assets with specific visual identities. Each Emirate has its own set of rules, colors, and logos. Moreover, the "Design" is often part of the asset itself.
 
@@ -8,7 +8,7 @@ When you buy a plate on [AUTO.AE](https://auto.ae/sale/vrp/), you are purchasing
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [What this page covers](#what-this-page-covers)
 - [Design Mechanics (What You Buy)](#design-mechanics-what-you-buy)
@@ -24,7 +24,7 @@ When you buy a plate on [AUTO.AE](https://auto.ae/sale/vrp/), you are purchasing
 
 ---
 
-## 🎯 What this page covers
+## What this page covers
 
 - **The "Asset" Rule**: Does the design transfer? (Yes).
 - **Categories**: Private vs Classic vs Motorcycle.
@@ -33,7 +33,7 @@ When you buy a plate on [AUTO.AE](https://auto.ae/sale/vrp/), you are purchasing
 
 ---
 
-## 🎨 The Asset (What You Buy)
+## The Asset (What You Buy)
 
 When you purchase a plate, you are buying the **exact identity** displayed:
 **[Emirate] + [Code] + [Number]**.
@@ -48,7 +48,7 @@ The design displayed in the listing (e.g. Colored Logo) is often tied to the spe
 
 ---
 
-## 🏷️ Plate Categories
+## Plate Categories
 
 Not all plates fit all vehicles. You must buy the category that matches your car.
 
@@ -69,7 +69,7 @@ Smaller, square proportions designed for bikes.
 
 ---
 
-## 🖼️ Visual Gallery
+## Visual Gallery
 
 Here are the actual formats you will see on the platform.
 
@@ -107,7 +107,7 @@ Abu Dhabi plates are famous for their "Red Band" or "Red Falcon" logo options. T
 
 ---
 
-## 📏 Short vs Long Plates
+## Short vs Long Plates
 
 While the "Number" is the digital asset, the "Physical Plate" comes in two standard sizes:
 1.  **Short (Euro/Sport)**: Suitable for cars with narrow recesses (Ferrari, Lamborghini, European specs).
@@ -117,7 +117,7 @@ While the "Number" is the digital asset, the "Physical Plate" comes in two stand
 
 ---
 
-## 🛍️ Step-by-step Guide
+## Step-by-step Guide
 
 1.  **Identify Your Car Type**: Are you buying for a daily driver (Private) or a vintage collectible (Classic)?
 2.  **scan for Designs**: Look for the colorful logos in the listing grid. These often command a premium but look better on the car.
@@ -128,26 +128,26 @@ While the "Number" is the digital asset, the "Physical Plate" comes in two stand
 
 ---
 
-## ⚠️ Common Mistakes
+## Common Mistakes
 
 - **Buying "Classic" for a Modern Car**: This is the #1 error. You will own a nice number but legally cannot display it on your G-Wagon.
 - **Mixing Emirates**: Expecting to put a Dubai plate on an Abu Dhabi-registered car. You must transfer the car file to Dubai first.
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a License Plate](https://auto.ae/sale/vrp/)
 
 ---
 
-## 📚 Related pages
+## Related pages
 
 - [[VIP – Browsing Plates|036-Browsing-Plates]]
 - [[VIP – Plate Listing Page|037-Plate-Listing-Page]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Found the perfect design/number? Now we need to talk to the seller.
 
@@ -155,7 +155,7 @@ Found the perfect design/number? Now we need to talk to the seller.
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

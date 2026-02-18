@@ -1,12 +1,12 @@
 # 💼 AUTO.AE for Business – Managing Listings
 
-## ℹ️ Overview
+## ℹ Overview
 
 Once your ads are live, the work isn't done. The [Showroom Dashboard](https://auto.ae/sale/my/) gives you tools to track performance, edit details, and manage the lifecycle of your inventory.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [The Dashboard Tabs](#the-dashboard-tabs)
 - [Performance & Analytics](#performance--analytics)
@@ -18,7 +18,7 @@ Once your ads are live, the work isn't done. The [Showroom Dashboard](https://au
 
 ---
 
-## 📂 The Dashboard Tabs
+## The Dashboard Tabs
 
 Showrooms organize listings into distinct tabs for easy management:
 
@@ -32,7 +32,7 @@ Showrooms organize listings into distinct tabs for easy management:
 
 ---
 
-## 📊 Performance & Analytics
+## Performance & Analytics
 
 Showrooms have access to advanced analytics to see how their stock is performing.
 
@@ -60,14 +60,14 @@ You will see colored badges on your listings:
 
 ---
 
-## ✏️ Editing Rules & Moderation
+## Editing Rules & Moderation
 
 Not all edits are equal.
 
 ### Safe Edits (Instant Update)
 *   **Price**: Changing the price updates instantly.
 
-### Critical Edits (Re-Moderation 🟡)
+### Critical Edits (Re-Moderation )
 Changing key data triggers a quick re-check (usually minutes):
 *   **Photos**: Adding new photos.
 *   **Description**: Changing the text.
@@ -75,7 +75,7 @@ Changing key data triggers a quick re-check (usually minutes):
 
 ---
 
-## ❌ Common Rejection Reasons
+## Common Rejection Reasons
 
 1.  **Category Mismatch**: Putting a "Toyota Pickup" in "Sedan" category.
 2.  **Watermarks**: Your logo is too big and covers the car.
@@ -85,19 +85,19 @@ Changing key data triggers a quick re-check (usually minutes):
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [My Ads](https://auto.ae/sale/my/)
 
 ---
 
-## 📚 Related pages
+## Related pages
 
 - [[Showrooms – Uploading Inventory|061-Uploading-Inventory]]
 - [[Showrooms – Handling Leads|063-Handling-Leads]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 The leads are coming in. How do you handle them?
 
@@ -105,7 +105,7 @@ The leads are coming in. How do you handle them?
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

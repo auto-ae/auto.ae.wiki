@@ -1,12 +1,12 @@
 # 📖 Catalog – Generations and Trims
 
-## ℹ️ Overview
+## ℹ Overview
 
 When you open a car model page (e.g., Toyota Land Cruiser), you are presented with three powerful tools to filter the data.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [The 3 Filtering Modes](#the-3-filtering-modes)
 - [Mode 1: Generations](#mode-1-generations)
@@ -17,7 +17,7 @@ When you open a car model page (e.g., Toyota Land Cruiser), you are presented wi
 
 ---
 
-## 🎛️ The 3 Filtering Modes
+## The 3 Filtering Modes
 
 At the top of the page, you will see a navigation bar with three options:
 
@@ -33,7 +33,7 @@ At the top of the page, you will see a navigation bar with three options:
 
 ---
 
-## 📅 Mode 1: Generations
+## Mode 1: Generations
 
 This is your starting point. Use it to select the *era* of the car.
 *   **The Grid**: Cars are shown as cards with year ranges (e.g., **2021 — 2026 300 Series**).
@@ -41,7 +41,7 @@ This is your starting point. Use it to select the *era* of the car.
 
 ---
 
-## 🛠️ Mode 2: Specifications (Tags)
+## Mode 2: Specifications (Tags)
 
 Need to know if it fits in your garage? Or how much gas it uses?
 Select the **Specifications** tab to see filter buttons and a detailed data table.
@@ -62,7 +62,7 @@ Select the **Specifications** tab to see filter buttons and a detailed data tabl
 
 ---
 
-## 📋 Mode 3: Trims (The Market List)
+## Mode 3: Trims (The Market List)
 
 This is the most powerful tool for value. It lists every version of the car sold in the UAE.
 
@@ -81,19 +81,19 @@ This is the most powerful tool for value. It lists every version of the car sold
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Catalog](https://auto.ae/catalog/)
 
 ---
 
-## 📚 Related pages
+## Related pages
 
 - [[Catalog – Comparing Models|053-Comparing-Models]]
 - [[Catalog – Features Explained|058-Features-Explained]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Found the right Trim? Compare it.
 
@@ -101,7 +101,7 @@ Found the right Trim? Compare it.
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

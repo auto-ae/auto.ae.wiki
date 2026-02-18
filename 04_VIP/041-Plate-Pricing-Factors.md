@@ -1,6 +1,6 @@
 # 👑 VIP – Plate Pricing Factors
 
-## ℹ️ Overview
+## ℹ Overview
 
 Why does one number plate cost 15,000 AED and another 285,000 AED? Pricing in the VIP market is determined by a mix of objective rarity and subjective demand.
 
@@ -8,7 +8,7 @@ Understanding these factors is crucial before you buy or sell.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [What this page covers](#what-this-page-covers)
 - [The 3 Main Factors](#the-3-main-factors)
@@ -22,7 +22,7 @@ Understanding these factors is crucial before you buy or sell.
 
 ---
 
-## 🎯 What this page covers
+## What this page covers
 
 - **Digits Count**: The "fewer is better" rule.
 - **Patterns**: Sandwich, Triple, and Sequential.
@@ -30,7 +30,7 @@ Understanding these factors is crucial before you buy or sell.
 
 ---
 
-## 🔢 The 3 Main Factors
+## The 3 Main Factors
 
 ### 1. Number of Digits (The Golden Rule)
 Generally, fewer digits = higher price.
@@ -57,7 +57,7 @@ This is true! A purely repetitive 5-digit number is visually stronger than a ran
 
 ---
 
-## ⚖️ Example Comparison
+## Example Comparison
 
 Here is a real marker example from [AUTO.AE](https://auto.ae/sale/vrp/) to illustrate the difference.
 
@@ -89,7 +89,7 @@ Here is a real marker example from [AUTO.AE](https://auto.ae/sale/vrp/) to illus
 
 ---
 
-## ✅ Verification & Value
+## Verification & Value
 
 **"How do I know the price is fair?"**
 Unlike a Toyota Camry with a "Blue Book" value, plates are subjective assets.
@@ -99,26 +99,26 @@ Unlike a Toyota Camry with a "Blue Book" value, plates are subjective assets.
 
 ---
 
-## ⚠️ Common Mistakes
+## Common Mistakes
 
 - **Comparing Apples to Oranges**: Comparing a **Motorcycle** plate price to a **Private Car** plate price. They are different markets.
 - **Ignoring the Code**: "1212" with Code A is worth much more than "1212" with Code W.
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a License Plate](https://auto.ae/sale/vrp/)
 
 ---
 
-## 📚 Related pages
+## Related pages
 
 - [[VIP – What Are VIP Plates|035-What-Are-VIP-Plates]]
 - [[VIP – Plate Formats|038-Plate-Formats]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Protecting your money during the deal.
 
@@ -126,7 +126,7 @@ Protecting your money during the deal.
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

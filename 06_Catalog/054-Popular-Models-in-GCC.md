@@ -1,12 +1,12 @@
 # 📖 Catalog – Popular Models in GCC
 
-## ℹ️ Overview
+## ℹ Overview
 
 The GCC market is unique. Cars that are popular here (e.g., Nissan Patrol, Toyota Land Cruiser) reign supreme due to their reliability in desert conditions and high resale value. The Catalog highlights these models to help you see what's hot in the market.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [The Big Three](#the-big-three)
 - [Resale Value Factor](#resale-value-factor)
@@ -16,7 +16,7 @@ The GCC market is unique. Cars that are popular here (e.g., Nissan Patrol, Toyot
 
 ---
 
-## 🏆 The Big Three
+## The Big Three
 
 In the **GCC**, three models dominate the landscape. You will see them at the top of the "Popular" list.
 
@@ -34,7 +34,7 @@ In the **GCC**, three models dominate the landscape. You will see them at the to
 
 ---
 
-## 📉 Resale Value Factor
+## Resale Value Factor
 
 Why buy a popular model?
 *   **Parts**: Available in every garage.
@@ -43,7 +43,7 @@ Why buy a popular model?
 
 ---
 
-## 🖼️ Visual example
+## Visual example
 
 <div align="center">
 
@@ -55,20 +55,20 @@ Why buy a popular model?
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Catalog](https://auto.ae/catalog/)
 
 ---
 
-## 📚 Related pages
+## Related pages
 
 - [[Catalog – Brands and Models|051-Brands-and-Models]]
 - [[Catalog – Body Types|055-Body-Types]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 If you don't know the model, search by shape.
 
@@ -76,7 +76,7 @@ If you don't know the model, search by shape.
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

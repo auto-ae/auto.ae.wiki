@@ -35,7 +35,7 @@ Do not guess specs. If you are unsure, check your registration card (Mulkiya) or
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [My Ads](https://auto.ae/sale/my/)
 

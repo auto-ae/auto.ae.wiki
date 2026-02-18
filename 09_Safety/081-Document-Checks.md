@@ -49,7 +49,7 @@ Paperwork proves ownership. Don't buy a car that the seller doesn't legally own.
 
 - **Buying from "My Cousin"**: If the seller says "It's my cousin's car", walk away unless the cousin is standing right there with ID.
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 
 ## Related pages

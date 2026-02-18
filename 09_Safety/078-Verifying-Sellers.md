@@ -51,7 +51,7 @@ Knowing who you are dealing with is the first line of defense. There is no offic
 
 - **Trusting appearance alone**: A polished listing doesn't guarantee an honest seller. Always read the reviews.
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Showrooms](https://auto.ae/showrooms/all/)
 

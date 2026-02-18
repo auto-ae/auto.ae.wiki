@@ -1,12 +1,12 @@
 # 💼 AUTO.AE for Business – Dealer Reputation
 
-## ℹ️ Overview
+## ℹ Overview
 
 Your reputation is your most valuable asset. On AUTO.AE, trust is built through Verified interaction, ensuring that your rating reflects real customer experiences.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [How Reviews Work](#how-reviews-work)
 - [Protection Against Fakes](#protection-against-fakes)
@@ -17,7 +17,7 @@ Your reputation is your most valuable asset. On AUTO.AE, trust is built through 
 
 ---
 
-## ⭐ How Reviews Work
+## How Reviews Work
 
 Buyers cannot just leave a review for a random showroom.
 **Prerequisite**: A verified interaction must happen first.
@@ -31,7 +31,7 @@ The system allows a review ONLY if the user has:
 
 ---
 
-## 🛡️ Protection Against Fakes
+## Protection Against Fakes
 
 We aggressively protect dealers from spam and competitor attacks.
 
@@ -41,19 +41,19 @@ We aggressively protect dealers from spam and competitor attacks.
 ---
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Showrooms](https://auto.ae/showrooms/all/)
 
 ---
 
-## 📚 Related pages
+## Related pages
 
 - [[Showrooms – Handling Leads|063-Handling-Leads]]
 - [[Showrooms – Trustworthy Showrooms|047-Verified-Showrooms]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Ready to grow? Check the FAQ.
 
@@ -61,7 +61,7 @@ Ready to grow? Check the FAQ.
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

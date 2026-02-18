@@ -1,12 +1,12 @@
 # 📖 Catalog – Features Explained
 
-## ℹ️ Overview
+## ℹ Overview
 
 In the Catalog, technical specifications are organized into easy-to-read **Tags**. This allows you to quickly scan the capabilities of any car.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [The Specifications Tags System](#the-specifications-tags-system)
 - [Key Tags Explained](#key-tags-explained)
@@ -16,7 +16,7 @@ In the Catalog, technical specifications are organized into easy-to-read **Tags*
 
 ---
 
-## 🏷️ The Specifications Tags System
+## The Specifications Tags System
 
 When you select the [**Specifications**](https://auto.ae/catalog/) tab, you see a row of filter buttons at the top. Each button opens a detailed data table below.
 
@@ -26,27 +26,27 @@ When you select the [**Specifications**](https://auto.ae/catalog/) tab, you see 
 
 ---
 
-## 🔑 Key Tags Explained
+## Key Tags Explained
 
 Here is what the icons mean:
 
-### 1. 📏 Dimensions & Weight
+### 1. Dimensions & Weight
 *   **Length/Width/Height**: Critical for garage fitment.
 *   **Wheelbase**: Longer wheelbase usually means more legroom.
 *   **Clearance**: High clearance (200mm+) is needed for off-roading.
 
-### 2. ⚙️ Performance
+### 2. Performance
 *   **Engine**: Displays configuration (e.g., V6, V8) and Displacement (e.g., 5.6L).
 *   **Acceleration**: 0-100 km/h time.
 *   **Transmission**: Automatic (AT), Manual (MT), or CVT.
 
-### 3. ⛽ Efficiency
+### 3. Efficiency
 *   **Fuel Consumption**: L/100km.
 *   **Tank Capacity**: Essential for long desert trips (some Patrols have 140L tanks).
 
 ---
 
-## 🖼️ Visual example
+## Visual example
 
 <div align="center">
 
@@ -58,19 +58,19 @@ Here is what the icons mean:
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Catalog](https://auto.ae/catalog/)
 
 ---
 
-## 📚 Related pages
+## Related pages
 
 - [[Catalog – Generations and Trims|052-Generations-and-Trims]]
 - [[Catalog – Drivetrain Types|057-Drivetrain-Types]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Any questions? Check the FAQ.
 
@@ -78,7 +78,7 @@ Any questions? Check the FAQ.
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

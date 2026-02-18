@@ -32,7 +32,7 @@ Industry terms used by showrooms.
 
 </div>
 
-## 🔗 Useful links
+## Useful links
 - [Showrooms](https://auto.ae/showrooms/all/)
 - [My Ads](https://auto.ae/sale/my/)
 

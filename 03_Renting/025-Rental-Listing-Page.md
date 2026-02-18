@@ -1,12 +1,12 @@
 # 🔑 Renting – Rental Listing Page
 
-## ℹ️ Overview
+## ℹ Overview
 
 The [Rental Listing Page](https://auto.ae/rent/car/) is where you verify if you *can* rent the car (Conditions) and how much it will really cost (Booking Calculation). It contains critical information about driver requirements, insurance, and delivery options.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [What this page covers](#what-this-page-covers)
 - [1. Pricing & Tariffs](#1-pricing--tariffs)
@@ -17,7 +17,7 @@ The [Rental Listing Page](https://auto.ae/rent/car/) is where you verify if you 
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
-## 🔑 Key concepts explained
+## Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -27,7 +27,7 @@ The [Rental Listing Page](https://auto.ae/rent/car/) is where you verify if you 
 
 ---
 
-## 🎯 What this page covers
+## What this page covers
 
 This guide explains:
 - How to read the **Tiered Pricing** (1-2 days vs 8+ days).
@@ -37,7 +37,7 @@ This guide explains:
 
 ---
 
-## 💵 1. Pricing & Tariffs
+## 1. Pricing & Tariffs
 
 At the top of the listing, you will see a "Tiered" pricing structure.
 - **Why multiple prices?**: The daily rate drops as you book for longer periods.
@@ -50,7 +50,7 @@ At the top of the listing, you will see a "Tiered" pricing structure.
 
 ---
 
-## 🗓️ 2. Booking Widget
+## 2. Booking Widget
 
 On the right side (or bottom on mobile), the **Booking Widget** allows you to:
 1.  **Change Dates**: Click the pencil icon or date range to adjust your rental period.
@@ -61,7 +61,7 @@ On the right side (or bottom on mobile), the **Booking Widget** allows you to:
 
 ---
 
-## 📋 3. Rental Conditions (Important)
+## 3. Rental Conditions (Important)
 
 Scroll down to the **"Conditions for Rent this Car"** section. You **must** meet these criteria to rent:
 - **Minimum Age** (e.g., "25 years old").
@@ -73,7 +73,7 @@ Scroll down to the **"Conditions for Rent this Car"** section. You **must** meet
 
 ---
 
-## ⚙️ 4. Features & Specs
+## 4. Features & Specs
 
 - **Gallery**: Swipe through high-quality photos. Look for the green **"No Deposit"** badge on the main photo if applicable.
 - **Specs**: Basic info like Horsepower (HP), Drivetrain (AWD), and Seats.
@@ -81,7 +81,7 @@ Scroll down to the **"Conditions for Rent this Car"** section. You **must** meet
 
 ---
 
-## 🖼️ 5. Visual Tour
+## 5. Visual Tour
 
 <div align="center">
 
@@ -105,17 +105,17 @@ Scroll down to the **"Conditions for Rent this Car"** section. You **must** meet
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Rent a Car](https://auto.ae/rent/car/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Renting – Searching Rental Cars|024-Searching-Rental-Cars]]
 - [[Renting – Daily vs Long-Term Rentals|026-Daily-vs-Monthly-Rentals]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Let's dive deeper into the difference between Daily and Long-Term rentals and why "Long-Term" isn't always a fixed contract.
 
@@ -123,7 +123,7 @@ Let's dive deeper into the difference between Daily and Long-Term rentals and wh
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

@@ -42,7 +42,7 @@ On AUTO.AE, titles are **auto-generated** from the VIN or selected model. You ca
 
 </div>
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [My Ads](https://auto.ae/sale/my/)
 

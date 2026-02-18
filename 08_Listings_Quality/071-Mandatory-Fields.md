@@ -47,7 +47,7 @@ Filling optional fields increases buyer trust and makes your listing stand out.
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [My Ads](https://auto.ae/sale/my/)
 

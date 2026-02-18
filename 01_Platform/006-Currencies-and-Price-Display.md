@@ -1,6 +1,6 @@
 # 🏗️ Platform – Currencies and Price Display
 
-## ℹ️ Overview
+## ℹ Overview
 
 AUTO.AE provides transparent pricing tools to help buyers make informed decisions. The platform supports multiple currencies for display purposes and offers different pricing models depending on the seller's preference and the vehicle type.
 
@@ -8,7 +8,7 @@ This page explains how prices are displayed, the different types of price listin
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
@@ -23,7 +23,7 @@ This page explains how prices are displayed, the different types of price listin
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
-## 🔑 Key concepts explained
+## Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -33,7 +33,7 @@ This page explains how prices are displayed, the different types of price listin
 
 ---
 
-## 🎯 What this page covers
+## What this page covers
 
 This guide explains:
 
@@ -44,7 +44,7 @@ This guide explains:
 
 ---
 
-## 💱 Currency conversion display
+## Currency conversion display
 
 As explained in the [[Supported GCC Countries|004-Supported-GCC-Countries]] guide, buyers can view prices in any of the 14 supported currencies.
 
@@ -62,7 +62,7 @@ This ensures you always know the exact asking price, while viewing potential cos
 
 ---
 
-## 🏷️ Pricing types
+## Pricing types
 
 Sellers on AUTO.AE can choose how to display the price of their vehicle. There are two main types you will encounter:
 
@@ -79,7 +79,7 @@ Some listings do not show a number. Instead, they display a green badge that say
 
 ---
 
-## 🤝 Negotiable prices
+## Negotiable prices
 
 Sellers have the option to indicate if they are open to negotiation.
 
@@ -88,7 +88,7 @@ Sellers have the option to indicate if they are open to negotiation.
 
 ---
 
-## 🖼️ Visual examples
+## Visual examples
 
 <div align="center">
 
@@ -106,7 +106,7 @@ Sellers have the option to indicate if they are open to negotiation.
 
 ---
 
-## ⚠️ Important tips
+## Important tips
 
 - **Verify final price**: Always confirm the final amount with the seller directly in their preferred currency. Online currency conversions might differ slightly from actual exchange rates.
 - **Ask confidence**: Do not hesitate to contact sellers with "Ask for Price" listings. They are expecting inquiries.
@@ -114,18 +114,18 @@ Sellers have the option to indicate if they are open to negotiation.
 
 ---
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **Assuming "Ask for Price" is expensive**: While common for luxury cars, it is sometimes used for standard cars where the seller wants to negotiate personally.
 - **Paying in converted currency**: The converted price is the platform's estimate. Always agree on the exact payment amount and currency with the seller.
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Rent a Car](https://auto.ae/rent/car/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Platform – Supported GCC Countries|004-Supported-GCC-Countries]]
 - [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
@@ -133,7 +133,7 @@ Sellers have the option to indicate if they are open to negotiation.
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Learn about the mobile experience and how to access AUTO.AE on your phone.
 
@@ -141,7 +141,7 @@ Learn about the mobile experience and how to access AUTO.AE on your phone.
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

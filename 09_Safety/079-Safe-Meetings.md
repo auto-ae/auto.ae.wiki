@@ -51,7 +51,7 @@ Meeting a stranger to view a car requires common sense safety measures.
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 
 ## Related pages

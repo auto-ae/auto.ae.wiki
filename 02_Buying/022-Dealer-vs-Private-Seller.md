@@ -1,12 +1,12 @@
 # 🛒 Buying – Dealer vs Private Seller
 
-## ℹ️ Overview
+## ℹ Overview
 
 When searching for a car on AUTO.AE, you will encounter two distinct types of sellers: **Professional Showrooms** (Dealers) and **Private Owners**. Each offers a completely different buying experience. Understanding the pros and cons of each is vital, especially in the UAE market where regulations and pricing vary significantly between them.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [What this page covers](#what-this-page-covers)
 - [Buying from a Dealer](#buying-from-a-dealer)
@@ -18,7 +18,7 @@ When searching for a car on AUTO.AE, you will encounter two distinct types of se
 
 ---
 
-## 🔑 Key concepts explained
+## Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -28,7 +28,7 @@ When searching for a car on AUTO.AE, you will encounter two distinct types of se
 
 ---
 
-## 🎯 What this page covers
+## What this page covers
 
 This guide explains:
 - The benefits of buying from a showroom (Finance, Warranty, Trade-in).
@@ -38,40 +38,40 @@ This guide explains:
 
 ---
 
-## 🏢 Buying from a Dealer
+## Buying from a Dealer
 
 Dealers in the UAE range from massive official agencies (Al Futtaim, Nabooda) to independent showrooms (mostly located in Al Aweer, Ras Al Khor).
 
-### ✅ The Pros
+### The Pros
 - **Finance Options**: Dealers can arrange bank loans explicitly. Private sellers generally cannot offer finance directly; you have to do it yourself as a "cash loan" or Islamic finance.
 - **Warranty**: Many dealers offer a 3-12 month warranty on engine and transmission.
 - **Trade-In**: You can drive in with your old car and drive out with the new one.
 - **Convenience**: They handle all the RTA paperwork, passing, and insurance.
 
-### ❌ The Cons
+### The Cons
 - **Higher Price**: You pay for the overheads (rent, staff). Prices are often 10-20% higher than private.
 - **VAT**: You must pay **5% VAT** on top of the sale price.
 - **"Polished" History**: Dealers are experts at detailing cars. A shiny car might hide a rough past.
 
 ---
 
-## 👤 Buying from a Private Seller
+## Buying from a Private Seller
 
 A direct transaction between two individuals.
 
-### ✅ The Pros
+### The Pros
 - **Better Price**: No overheads and **No VAT** (for private-to-private sales).
 - **Direct History**: You can talk to the person who actually drove the car. You can ask "Why are you selling?" and get a (usually) honest answer.
 - **Negotiation**: Private sellers are often more flexible, especially if they are leaving the country.
 
-### ❌ The Cons
+### The Cons
 - **"Sold as Seen"**: Once you buy it, there is no return. No warranty.
 - **Paperwork**: You have to do the RTA running around yourself.
 - **Cash/Manager Cheque Only**: It is harder to finance a private car unless you get a personal loan.
 
 ---
 
-## 📊 Comparison Table
+## Comparison Table
 
 | Feature | [Showroom (Dealer)](https://auto.ae/showrooms/all/) | Private Seller |
 | :--- | :--- | :--- |
@@ -84,7 +84,7 @@ A direct transaction between two individuals.
 
 ---
 
-## 🖼️ Visual comparison
+## Visual comparison
 
 <div align="center">
 
@@ -100,18 +100,18 @@ A direct transaction between two individuals.
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Showrooms](https://auto.ae/showrooms/all/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Platform – AUTO.AE Marketplace Overview|003-AUTO.AE-Marketplace-Overview]]
 - [[Buying – How to Contact a Seller|014-How-to-Contact-a-Seller]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 The Buying section is complete. Now, let's look at the **Renting** vertical.
 
@@ -119,7 +119,7 @@ The Buying section is complete. Now, let's look at the **Renting** vertical.
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

@@ -51,7 +51,7 @@ Price it right, and it sells in days. Price it wrong, and it sits for months.
 
 - **Emotional Pricing**: "I loved this car" adds zero value to the buyer. Price based on the clear metal and rubber reality.
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [My Ads](https://auto.ae/sale/my/)
 

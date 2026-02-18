@@ -49,7 +49,7 @@ Commuting between Dubai and Abu Dhabi? You need stability, silence, and range.
 
 - **City Cars for Highway**: A Kia Picanto is great for Dubai Marina, but terrifying/exhausting at 140km/h on E11.
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Catalog](https://auto.ae/catalog/)
 

@@ -1,12 +1,12 @@
 # 🔑 Renting – Accidents and Claims
 
-## ℹ️ Overview
+## ℹ Overview
 
 Driving in the UAE is generally safe, but accidents can happen. If you are involved in a collision—whether it’s a major crash or a minor scratch—there is a strict protocol to follow. **No Police Report means No Insurance coverage.**
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [What this page covers](#what-this-page-covers)
 - [Pre-Existing Damage](#pre-existing-damage)
@@ -16,7 +16,7 @@ Driving in the UAE is generally safe, but accidents can happen. If you are invol
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
-## 🔑 Key concepts explained
+## Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -26,7 +26,7 @@ Driving in the UAE is generally safe, but accidents can happen. If you are invol
 
 ---
 
-## 🎯 What this page covers
+## What this page covers
 
 This guide explains:
 - How to check if a car has *past* accidents before you rent.
@@ -35,14 +35,14 @@ This guide explains:
 
 ---
 
-## 🚗 Pre-Existing Damage
+## Pre-Existing Damage
 
 If a [rental car](https://auto.ae/rent/car/) has been in an accident previously or has existing bodywork issues, the seller **should indicate this** in the description or show it in the photos.
 - **Your Job**: Always inspect the car before accepting the keys. If you see a scratch that isn't marked, tell the seller immediately so you aren't blamed for it later.
 
 ---
 
-## 🚨 Step-by-Step: If You Have an Accident
+## Step-by-Step: If You Have an Accident
 
 1.  **Stop Constraints**: Do not flee the scene. If the damage is minor and blocking traffic, move to the shoulder.
 2.  **Call Police**: Dial **999** (Emergency) or **901** (Non-Emergency).
@@ -52,7 +52,7 @@ If a [rental car](https://auto.ae/rent/car/) has been in an accident previously 
 
 ---
 
-## 🟢🔴 The Police Report Colors
+## The Police Report Colors
 
 The police will issue a report colored based on fault:
 
@@ -63,7 +63,7 @@ The police will issue a report colored based on fault:
 
 ---
 
-## 🖼️ Visual Example
+## Visual Example
 
 <div align="center">
 
@@ -74,10 +74,10 @@ The police will issue a report colored based on fault:
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Rent a Car](https://auto.ae/rent/car/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Renting – Insurance for Rentals|027-Insurance-for-Rentals]]
 - [[Renting – Rental Agreement Basics|031-Rental-Agreement-Basics]]
@@ -85,7 +85,7 @@ The police will issue a report colored based on fault:
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Almost done! A dedicated summary for our international visitors.
 
@@ -93,7 +93,7 @@ Almost done! A dedicated summary for our international visitors.
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

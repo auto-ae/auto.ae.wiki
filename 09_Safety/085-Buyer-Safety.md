@@ -51,7 +51,7 @@ A summary for buyers to ensure a safe purchase journey.
 
 - **Skipping Inspection**: "It looks clean" is not an inspection. A clean car can have a blown head gasket.
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Rent a Car](https://auto.ae/rent/car/)
 

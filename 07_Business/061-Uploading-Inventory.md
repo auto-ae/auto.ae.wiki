@@ -1,12 +1,12 @@
 # 💼 AUTO.AE for Business – Uploading Inventory
 
-## ℹ️ Overview
+## ℹ Overview
 
 The inventory upload process is the heart of your dealership's operation. A smooth upload workflow ensures your cars are online and generating leads within minutes.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [Step 1: VIN Entry](#step-1-vin-entry)
 - [Step 2: Car Details & Mileage](#step-2-car-details--mileage)
@@ -18,7 +18,7 @@ The inventory upload process is the heart of your dealership's operation. A smoo
 
 ---
 
-## 🧬 Step 1: VIN Entry
+## Step 1: VIN Entry
 
 Every listing starts with the VIN.
 *   **Action**: Enter the 17-digit Chassis Number.
@@ -28,7 +28,7 @@ Every listing starts with the VIN.
 
 ---
 
-## 📝 Step 2: Car Details & Mileage
+## Step 2: Car Details & Mileage
 
 Before you can upload photos, you **MUST** complete the basic details.
 
@@ -40,7 +40,7 @@ Before you can upload photos, you **MUST** complete the basic details.
 
 ---
 
-## 📸 Step 3: Photos & Video
+## Step 3: Photos & Video
 
 Once details are saved, the media uploader unlocks.
 
@@ -54,7 +54,7 @@ Once details are saved, the media uploader unlocks.
 
 ---
 
-## 💾 Drafts
+## Drafts
 
 You don't have to publish immediately.
 
@@ -64,25 +64,25 @@ You don't have to publish immediately.
 
 ---
 
-## ❌ Feature Clarifications (What NOT to look for)
+## Feature Clarifications (What NOT to look for)
 
 *   **No CSV/Bulk Upload**: We do not currently support XML/CSV feeds. All listings must be added via the [dealer portal](https://auto.ae/sale/my/).
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [My Ads](https://auto.ae/sale/my/)
 
 ---
 
-## 📚 Related pages
+## Related pages
 
 - [[Showrooms – Dealer Best Practices|060-Dealer-Best-Practices]]
 - [[Showrooms – Managing Listings|062-Managing-Listings]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 You hit "Submit". What happens next?
 
@@ -90,7 +90,7 @@ You hit "Submit". What happens next?
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

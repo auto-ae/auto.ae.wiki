@@ -48,7 +48,7 @@ Learn to spot the warning signs before you even make contact.
 
 - **Ignoring Gut Feeling**: If something feels "off", it usually is. Trust your instincts.
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Showrooms](https://auto.ae/showrooms/all/)
 

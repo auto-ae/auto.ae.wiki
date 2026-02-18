@@ -36,7 +36,7 @@ Regional slang and official terms.
 
 </div>
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Catalog](https://auto.ae/catalog/)
 

@@ -1,12 +1,12 @@
 # 📖 Catalog – What Is the Catalog
 
-## ℹ️ Overview
+## ℹ Overview
 
 The [AUTO.AE Catalog](https://auto.ae/catalog/) is your research hub. It is separate from the "Cars for Sale" section. Here, you find technical data, price ranges, and model histories.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [What this page covers](#what-this-page-covers)
 - [The Main Page Structure](#the-main-page-structure)
@@ -17,14 +17,14 @@ The [AUTO.AE Catalog](https://auto.ae/catalog/) is your research hub. It is sepa
 
 ---
 
-## 🎯 What this page covers
+## What this page covers
 
 - **Layout**: Search Bar, Brands, and Popular Models.
 - **Data**: Price Ranges, "For Sale" counts, and "For Rent" counts.
 
 ---
 
-## 🏗️ The Main Page Structure
+## The Main Page Structure
 
 When you open the Catalog check the layout:
 
@@ -48,7 +48,7 @@ Below the brands, you see the most trending cars in the **GCC**.
 
 ---
 
-## 🖼️ Visual example
+## Visual example
 
 <div align="center">
 
@@ -60,20 +60,20 @@ Below the brands, you see the most trending cars in the **GCC**.
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Catalog](https://auto.ae/catalog/)
 - [Compare Cars](https://auto.ae/compare/cars/)
 
 ---
 
-## 📚 Related pages
+## Related pages
 
 - [[Catalog – Brands and Models|051-Brands-and-Models]]
 - [[Catalog – Generations and Trims|052-Generations-and-Trims]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Learn how to navigate the specific models.
 
@@ -81,7 +81,7 @@ Learn how to navigate the specific models.
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

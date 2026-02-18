@@ -1,12 +1,12 @@
 # 🛒 Buying – Common Buyer Mistakes
 
-## ℹ️ Overview
+## ℹ Overview
 
 The UAE [car market](https://auto.ae/sale/car/all/) is unique. The combination of extreme climate ("always summer"), a high volume of imported salvage cars, and a transient population creates specific pitfalls for new buyers. Avoiding these common mistakes can save you thousands of Dirhams and countless headaches.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [What this page covers](#what-this-page-covers)
 - [The "Summer" Factor](#the-summer-factor)
@@ -17,7 +17,7 @@ The UAE [car market](https://auto.ae/sale/car/all/) is unique. The combination o
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
-## 🔑 Key concepts explained
+## Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -27,7 +27,7 @@ The UAE [car market](https://auto.ae/sale/car/all/) is unique. The combination o
 
 ---
 
-## 🎯 What this page covers
+## What this page covers
 
 This guide highlights the errors to avoid:
 - Underestimating the impact of UAE heat on cars (AC, Tires, Paint).
@@ -37,7 +37,7 @@ This guide highlights the errors to avoid:
 
 ---
 
-## ☀️ The "Summer" Factor
+## The "Summer" Factor
 
 In a country where it is summer all year round, ignoring the climate's impact is the #1 mistake.
 
@@ -63,7 +63,7 @@ In a country where it is summer all year round, ignoring the climate's impact is
 
 ---
 
-## 👩‍💼 The "Lady Driven" Myth
+## The "Lady Driven" Myth
 
 **Mistake**: Payne extra or trusting a car blindly because the ad says **"Lady Driven"** or **"Expat Owned"**.
 
@@ -85,7 +85,7 @@ In a country where it is summer all year round, ignoring the climate's impact is
 
 ---
 
-## 🚫 Process Errors
+## Process Errors
 
 ### 1. Trusting "Accident Free" Verbally
 Sellers lie. Or sometimes, they genuinely don't know because they bought it used too. Only the **VIN check** and **inspection** tell the truth.
@@ -95,7 +95,7 @@ As mentioned in previous guides, never hand over cash until you are at the RTA c
 
 ---
 
-## 🖼️ Visual example
+## Visual example
 
 <div align="center">
 
@@ -106,18 +106,18 @@ As mentioned in previous guides, never hand over cash until you are at the RTA c
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Showrooms](https://auto.ae/showrooms/all/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Buying – Inspection Checklist|018-Inspection-Checklist]]
 - [[Buying – VIN and History Basics|016-VIN-and-History-Basics]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Should you buy from a dealer or a private owner? Let's weigh the pros and cons.
 
@@ -125,7 +125,7 @@ Should you buy from a dealer or a private owner? Let's weigh the pros and cons.
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

@@ -1,6 +1,6 @@
 # 🏗️ Platform – Languages and Localization
 
-## ℹ️ Overview
+## ℹ Overview
 
 AUTO.AE is a multilingual platform designed to serve the diverse population of the UAE and the wider region. The platform offers full interface support in three major languages: **English**, **Arabic**, and **Russian**.
 
@@ -8,7 +8,7 @@ This localization allows users to navigate the marketplace, use filters, and man
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [What this page covers](#what-this-page-covers)
 - [Key concepts explained](#key-concepts-explained)
@@ -22,7 +22,7 @@ This localization allows users to navigate the marketplace, use filters, and man
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
-## 🔑 Key concepts explained
+## Key concepts explained
 
 | Term | Definition |
 | :--- | :--- |
@@ -32,7 +32,7 @@ This localization allows users to navigate the marketplace, use filters, and man
 
 ---
 
-## 🎯 What this page covers
+## What this page covers
 
 This guide explains:
 
@@ -43,7 +43,7 @@ This guide explains:
 
 ---
 
-## 🗣️ Supported languages
+## Supported languages
 
 The platform currently supports:
 
@@ -53,7 +53,7 @@ The platform currently supports:
 
 ---
 
-## 🔄 How to switch language
+## How to switch language
 
 You can change the language at any time from the **top header**.
 
@@ -66,7 +66,7 @@ You can change the language at any time from the **top header**.
 
 ---
 
-## 📝 Interface vs. User Content
+## Interface vs. User Content
 
 It is important to understand how the platform handles content translation.
 
@@ -93,7 +93,7 @@ When you switch to **Arabic**, the specific layout of the website changes to res
 
 ---
 
-## 🖼️ Visual examples
+## Visual examples
 
 <div align="center">
 
@@ -114,31 +114,31 @@ When you switch to **Arabic**, the specific layout of the website changes to res
 
 ---
 
-## ⚠️ Important tips
+## Important tips
 
 - **Seller Communication**: While the interface and description are translated, the seller usually speaks the language of their location (often English or Arabic in UAE). If you chat, you may need to speak a common language.
 - **Search Logic**: Use standard Latin characters for brand names (e.g., "Toyota") even if using the Arabic interface, as complex Arabic spellings might not always match the standardized database keys efficiently.
 
 ---
 
-## ❌ Common mistakes
+## Common mistakes
 
 - **Trying to write custom titles**: Sellers cannot write custom titles like "Best car in Dubai!!!" Titles are strict and auto-generated to keep the catalog clean.
 - **Confusing Currency with Language**: You can view the site in **Russian** but keep prices in **AED**. These are separate settings.
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 
-## 📚 Related pages
+## Related pages
 
 - [[Platform – Supported GCC Countries|004-Supported-GCC-Countries]]
 - [[Platform – Currencies and Price Display|006-Currencies-and-Price-Display]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 Now that you have localized the interface, learn how to adjust currency settings for price display.
 
@@ -146,7 +146,7 @@ Now that you have localized the interface, learn how to adjust currency settings
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 

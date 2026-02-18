@@ -49,7 +49,7 @@ Dubai and Sharjah traffic can be intense. A city car saves you fuel, time, and p
 
 - **Buying a V8 for SZR**: Driving a Patrol on Sheikh Zayed Road daily burns fuel for no speed gain.
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Catalog](https://auto.ae/catalog/)
 

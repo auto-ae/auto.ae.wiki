@@ -49,7 +49,7 @@ Safety and Space. The top priorities for your loved ones.
 
 - **Ignoring Airbags**: Ensure the car has Curtain Airbags that protect the rear passengers, not just the front.
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Catalog](https://auto.ae/catalog/)
 

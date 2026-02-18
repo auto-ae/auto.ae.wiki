@@ -50,7 +50,7 @@ Trust is earned through good service. Buyers rely on your ratings and reviews to
 
 - **Misleading Info**: Confirmed reports of fraud or dishonesty can result in account action.
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [My Ads](https://auto.ae/sale/my/)
 

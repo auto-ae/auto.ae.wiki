@@ -1,12 +1,12 @@
 # 📖 Catalog – Brands and Models
 
-## ℹ️ Overview
+## ℹ Overview
 
 Finding the right car starts with the Brand (Make) and Model. The [Catalog](https://auto.ae/catalog/) organizes these by popularity to help you see what's hot in the market.
 
 ---
 
-## 📑 Table of contents
+## Table of contents
 
 - [Browsing by Brand](#browsing-by-brand)
 - [Models by Popularity](#models-by-popularity)
@@ -17,7 +17,7 @@ Finding the right car starts with the Brand (Make) and Model. The [Catalog](http
 
 ---
 
-## 🏢 Browsing by Brand
+## Browsing by Brand
 
 Top brands are listed with their logos, sorted by **popularity** for quick access to the most searched makes.
 *   **Major Players**: Toyota, Nissan, Mercedes-Benz, BMW, Lexus.
@@ -26,7 +26,7 @@ Top brands are listed with their logos, sorted by **popularity** for quick acces
 
 ---
 
-## 🔥 Models by Popularity
+## Models by Popularity
 
 This section shows the specific cars people are buying right now.
 *   **Why it matters**: Popular cars (like Nissan Patrol or Toyota Land Cruiser) have better resale value and availability of parts.
@@ -36,7 +36,7 @@ This section shows the specific cars people are buying right now.
 
 ---
 
-## 💰 Understanding the Price Range
+## Understanding the Price Range
 
 On every model card, you see a price range.
 *   **What this means**: This is the price spread for **ALL** listed cars of this model, from older used cars to brand new ones.
@@ -44,7 +44,7 @@ On every model card, you see a price range.
 
 ---
 
-## 🖼️ Visual example
+## Visual example
 
 <div align="center">
 
@@ -56,20 +56,20 @@ On every model card, you see a price range.
 
 ---
 
-## 🔗 Useful links
+## Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Catalog](https://auto.ae/catalog/)
 
 ---
 
-## 📚 Related pages
+## Related pages
 
 - [[Catalog – Generations and Trims|052-Generations-and-Trims]]
 - [[Catalog – Comparing Models|053-Comparing-Models]]
 
 ---
 
-## ➡️ Next step
+## Next step
 
 You picked a model (e.g. Patrol). Now, which **Generation** do you want? The Y62 or the new Y63?
 
@@ -77,7 +77,7 @@ You picked a model (e.g. Patrol). Now, which **Generation** do you want? The Y62
 
 ---
 
-## 🕒 Last updated
+## Last updated
 
 February 2026
 
