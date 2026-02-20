@@ -13,6 +13,14 @@ Specific questions about the purchase process.
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
+## Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Downpayment** | The upfront amount paid when buying a car — some banks offer 0% schemes. |
+| **RTA Transfer** | The official process at the Roads and Transport Authority — takes about 20-30 minutes if documents are ready. |
+| **Emirates ID** | The national ID card required to register a car in the UAE. |
+
 ## Q&A
 
 ### Can I buy with 0% Downpayment?

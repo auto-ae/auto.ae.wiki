@@ -11,6 +11,14 @@ Terms specifically used in rental contracts.
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
+## Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **CDW** | Collision Damage Waiver — an insurance add-on that reduces your liability if you damage the rental car. |
+| **Excess** | The deductible amount you pay out-of-pocket if the car is damaged during your rental period. |
+| **Mileage Cap** | The daily driving limit (e.g., 250 km) — you pay per extra kilometer above this. |
+
 ## Glossary
 
 ### C

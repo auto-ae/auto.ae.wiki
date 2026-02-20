@@ -13,6 +13,14 @@ Questions about VIP Number Plates.
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
+## Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Ownership Certificate** | The annual document proving you own the plate — expires if not attached to a car. |
+| **Emirate Registration** | A plate must match the Emirate where the car is registered — Dubai plate for Dubai-registered car only. |
+| **Plate Transfer** | The official process of changing plate ownership at an RTA or equivalent center. |
+
 ## Q&A
 
 ### Can I put a Dubai plate on an Abu Dhabi car?

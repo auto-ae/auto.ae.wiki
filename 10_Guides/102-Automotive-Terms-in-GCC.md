@@ -11,6 +11,14 @@ Regional slang and official terms.
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
+## Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Khaleeji** | Arabic slang for "Gulf" — in car ads it means GCC Spec (built for the regional market). |
+| **Mulkiya** | The Vehicle Registration Card — the primary ownership document in the UAE. |
+| **RTA** | Roads and Transport Authority — the government body in Dubai handling car registration and transfers. |
+
 ## Glossary
 
 ### K

@@ -11,6 +11,14 @@ Do not guess specs. If you are unsure, check your registration card (Mulkiya) or
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
+## Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **CVT** | Continuously Variable Transmission — not the same as Automatic. Selecting the wrong type misleads buyers. |
+| **Generation** | The body shape era of a car — more important to buyers than the year. Don't mix old and new shapes. |
+| **Duplicate Listing** | Posting the same car twice to boost visibility — treated as spam and may result in a ban. |
+
 ## Critical Errors (Don't do this)
 
 ### 1. Wrong Transmission

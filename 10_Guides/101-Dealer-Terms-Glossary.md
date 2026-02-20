@@ -11,6 +11,14 @@ Industry terms used by showrooms.
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
+## Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Consignment** | When a dealer sells your car on your behalf and takes a commission from the sale price. |
+| **Demo Car** | A showroom car used for test drives — low mileage but may have been driven aggressively. |
+| **VAT** | Value Added Tax at 5% — applied to dealer commissions and service fees in the UAE. |
+
 ## Glossary
 
 ### C

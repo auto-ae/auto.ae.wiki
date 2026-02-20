@@ -15,6 +15,14 @@ Quick answers to why your ad was rejected or how to improve it.
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
+## Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Keyword Stuffing** | Adding unrelated brand names to a description to appear in more searches — results in a ban. |
+| **Rejection** | When a listing fails moderation due to rule violations — check Common Listing Errors for details. |
+| **Listing Fee** | Private sellers may post free ads. Dealers pay 5 AED per listing plus 2 AED/day to stay active. |
+
 ## Q&A
 
 ### Why was my photo rejected?

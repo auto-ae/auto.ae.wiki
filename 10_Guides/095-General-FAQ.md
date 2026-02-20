@@ -13,6 +13,14 @@ Answers to the most common questions about the AUTO.AE platform.
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
+## Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Marketplace** | AUTO.AE connects buyers and sellers — it does not own or sell cars directly. |
+| **Listing** | An individual car or plate ad posted by a seller on the platform. |
+| **Free for Buyers** | Searching, comparing, and contacting sellers costs nothing — only sellers have paid options. |
+
 ## Q&A
 
 ### Is AUTO.AE free?

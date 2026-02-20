@@ -1,4 +1,4 @@
-# 📸 Listings Quality – Mandatory Fields
+﻿# 📸 Listings Quality – Mandatory Fields
 
 ## Overview
 
@@ -13,6 +13,14 @@ Filling optional fields increases buyer trust and makes your listing stand out.
 - [Visual example](#visual-example)
 - [Related pages](#related-pages)
 - [Next step](#next-step)
+
+## Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Mandatory Fields** | The required details (Make, Model, Year, Price, Photo) without which your listing cannot go live. |
+| **VIN** | Vehicle Identification Number — a 17-digit code that auto-fills specs and boosts buyer trust. |
+| **Service History** | A record proving the car was serviced regularly — adds a "Full Service History" badge to your ad. |
 
 ## Mandatory Fields
 **Why?** These define the filters. If you miss these, buyers cannot find your car.

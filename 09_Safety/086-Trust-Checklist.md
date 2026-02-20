@@ -15,6 +15,14 @@ Before you hand over any money, run through this final checklist.
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
+## Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **RTA Transfer** | The official ownership change process at the Roads and Transport Authority — pay only after this is done. |
+| **Walk Away Power** | Your strongest negotiation tool — the ability to decline and leave if anything feels wrong. |
+| **Inspection** | Having an independent mechanic check the car before purchase — never skip this step. |
+
 ## What this page covers
 
 - The "Go / No Go" decision list.

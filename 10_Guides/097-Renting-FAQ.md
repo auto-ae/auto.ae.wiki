@@ -13,6 +13,14 @@ Common questions about short and long term auto rental.
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
+## Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Deposit** | A security hold on your credit card — released 14-30 days after return to account for late fines. |
+| **NOC** | No Objection Certificate — a document required from the rental company to drive across borders (e.g., to Oman). |
+| **Same-to-Same** | The most common fuel policy — return the car with the same fuel level as you received it. |
+
 ## Q&A
 
 ### Is fuel included?

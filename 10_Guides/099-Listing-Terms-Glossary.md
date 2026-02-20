@@ -11,6 +11,14 @@ Decode the jargon used in car ads.
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
+## Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Accident Free** | A listing claim meaning no structural damage — always verify with an independent inspection. |
+| **GCC Specs** | A car built for the Gulf market — typically has better cooling and sand filtration than other specs. |
+| **Mulkiya** | The UAE Vehicle Registration Card — your proof of car ownership. |
+
 ## Glossary
 
 ### A
