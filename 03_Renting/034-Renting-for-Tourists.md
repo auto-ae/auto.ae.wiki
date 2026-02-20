@@ -22,7 +22,7 @@ Visitors to the UAE can easily rent cars on [AUTO.AE](https://auto.ae/rent/car/)
 | Term | Definition |
 | :--- | :--- |
 | **IDP** | International Driving Permit. Required for tourists from countries not on the exempt list. |
-| **Exempt License** | A driving license from a country (e.g., UK, USA, GCC) that allows you to drive in UAE without an IDP. |
+| **Visit Visa** | The entry visa or stamp in your passport proving you are legally in the UAE as a tourist. |
 | **Assistance** | Service offered by some showrooms to help tourists obtain an urgent electronic IDP. |
 
 ---

@@ -16,6 +16,16 @@ The "Drive Type" tag in the [Catalog](https://auto.ae/catalog/) tells you which 
 
 ---
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **FWD** | Front-Wheel Drive — the engine pulls the car. Efficient for normal roads. |
+| **AWD** | All-Wheel Drive — computer-controlled power to all wheels. Good for rain, not for deep sand. |
+| **Low Range (4L)** | A mechanical gear found only in true 4WD vehicles — essential for sand dunes and off-road. |
+
+---
+
 ## ⚙ Drive Systems
 
 *   **FWD (Front-Wheel Drive)**: The engine pulls the car. Efficient and safe for normal roads.
@@ -43,7 +53,7 @@ The Catalog distinguishes these clearly in the **"Drive Type"** tag.
 
 <div align="center">
 
-![Drive Type Tab](images/052_drive_tab.png)
+![Drive Type Tab](images/057_drive_tab.png)
 <br>
 *Figure 1: The 'Drive type' tab is selected — click it to see FWD, RWD, or AWD data for each modification.*
 

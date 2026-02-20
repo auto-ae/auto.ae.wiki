@@ -16,6 +16,16 @@ How you contact a dealer depends on where you are in the app. You can reach them
 
 ---
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Pre-filled Message** | A template text automatically inserted when you contact a seller via WhatsApp from a listing. |
+| **Pop-Up** | The overlay that appears when you click the phone icon on a showroom profile, showing the number and map. |
+| **In-App Chat** | The built-in messaging tool on AUTO.AE that keeps a record of your conversation with the dealer. |
+
+---
+
 ## 📱 Method 1: From a Listing
 
 When you are looking at a specific car, you will see contact buttons at the bottom:
@@ -58,7 +68,7 @@ This is the best way to reach the main office or manager if you are not calling 
 
 Now you know how to reach them. Let's look at how good dealers behave.
 
-- [[Showrooms – Dealer Best Practices|060-Dealer-Best-Practices]]
+- [[Showrooms – Dealer FAQ|049-Dealer-FAQ]]
 
 ---
 

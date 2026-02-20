@@ -15,6 +15,16 @@ Common questions buyers have about showrooms and dealers on [AUTO.AE](https://au
 
 ---
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Listing Count** | The number of active ads a showroom has on the platform — indicates business size. |
+| **Walk-In** | Visiting a showroom without an appointment — most GCC dealers accept walk-ins. |
+| **Asking Price** | The price displayed on a listing — most dealers are open to negotiation. |
+
+---
+
 ## ❓ Questions about Showrooms
 
 ### Q: How do I know if a showroom is trustworthy?
@@ -47,7 +57,7 @@ Use the [Showrooms](https://auto.ae/showrooms/all/) page. You can browse all reg
 
 <div align="center">
 
-![Showroom Profile Page](images/045_showroom_card.png)
+![Showroom Profile Page](images/045_showroom_header.png)
 <br>
 *Figure 1: A showroom profile showing contact options, listing count, and location.*
 

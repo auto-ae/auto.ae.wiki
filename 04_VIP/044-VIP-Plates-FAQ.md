@@ -14,6 +14,16 @@ Common questions about buying, selling, and owning distinguished number plates.
 - [Related pages](#related-pages)
 - [Next step](#next-step)
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Retention** | Keeping a plate "on file" without attaching it to a car — requires an annual renewal fee. |
+| **Transfer Fee** | The government fee paid when changing plate ownership — usually under 500 AED. |
+| **Traffic File** | Your personal record at the traffic authority — a plate is registered to the Traffic File of a specific Emirate. |
+
+---
+
 ## Q&A
 
 ### Is it a good investment?

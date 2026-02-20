@@ -16,6 +16,18 @@ To ensure a smooth transfer at the RTA, you must have the correct documents read
 - [Related pages](#-related-pages)
 - [Next step](#-next-step)
 
+## 🔑 Key concepts explained
+
+
+
+| Term | Definition |
+| :--- | :--- |
+| **Emirates ID** | The mandatory personal identification card issued by the UAE government. |
+| **Traffic File** | Your TC Number in the Emirate where the plate is registered — required for buyers. |
+| **Trade License** | A valid business license required when buying or selling plates under a company name. |
+
+
+
 ---
 
 ## 🎯 What this page covers

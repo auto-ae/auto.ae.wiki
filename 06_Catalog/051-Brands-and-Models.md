@@ -17,6 +17,16 @@ Finding the right car starts with the Brand (Make) and Model. The [Catalog](http
 
 ---
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Listings Count** | The number of cars of this model currently for sale on the platform. |
+| **Popularity** | Models are sorted by how often they are searched and viewed — popular cars have better resale value. |
+| **Show All** | Expands the brands grid to display all manufacturers in alphabetical order. |
+
+---
+
 ## 🏢 Browsing by Brand
 
 Top brands are listed with their logos, sorted by **popularity** for quick access to the most searched makes.

@@ -14,6 +14,18 @@ Finding the [perfect plate](https://auto.ae/sale/vrp/) is different from finding
 - [Related pages](#-related-pages)
 - [Next step](#-next-step)
 
+## 🔑 Key concepts explained
+
+
+
+| Term | Definition |
+| :--- | :--- |
+| **Exact Match** | The search returns only the exact number you type — searching '123' will not find '12345'. |
+| **Digits Filter** | A filter that lets you narrow results by the number of digits (1-digit to 5-digit). |
+| **Emirate Filter** | Restricts results to plates registered in a specific Emirate (Dubai, Abu Dhabi, etc.). |
+
+
+
 ---
 
 ## 🔢 Search by Number
@@ -42,7 +54,7 @@ Once you search or browse, you can filter by:
 
 <div align="center">
 
-![Plate Search Filters](images/vip_search_filters.png)
+![Plate Search Filters](images/036_browsing_plates.png)
 <br>
 *Figure 1: Use the digit count and price filters to narrow down your search.*
 

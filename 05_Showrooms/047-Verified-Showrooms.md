@@ -16,6 +16,16 @@ There is no official "Verified" badge on AUTO.AE. Instead, you can evaluate a sh
 
 ---
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Reviews** | Star ratings and comments left by previous buyers on a showroom's profile page. |
+| **Sold Counter** | The number of cars a dealer has successfully sold through the platform — proof of track record. |
+| **Listing Quality** | Multi-angle photos, complete descriptions, and realistic pricing — signs of a trustworthy dealer. |
+
+---
+
 ## ✅ How to evaluate a showroom
 
 ### 1. Reviews and ratings
@@ -41,7 +51,7 @@ Go to the showroom profile and check the map.
 
 <div align="center">
 
-![Showroom Profile with Reviews](images/045_showroom_card.png)
+![Showroom Profile with Reviews](images/045_showroom_reviews.png)
 <br>
 *Figure 1: Check the showroom's reviews, sold count, and listing quality to evaluate trust.*
 

@@ -18,6 +18,18 @@ This page covers how to spot common red flags and ensure your money is safe.
 - [Related pages](#-related-pages)
 - [Next step](#-next-step)
 
+## 🔑 Key concepts explained
+
+
+
+| Term | Definition |
+| :--- | :--- |
+| **Fake Deposit** | A scam where a seller asks for a 'reservation fee' before meeting — never pay upfront. |
+| **Ghost Plate** | A listing for a plate the seller does not actually own. |
+| **Mulkiya** | The official ownership certificate — always ask to see it before negotiating. |
+
+
+
 ---
 
 ## 🎯 What this page covers

@@ -23,9 +23,9 @@ We support all major mobile ecosystems: **iOS**, **Android**, and **Huawei**.
 
 | Term | Definition |
 | :--- | :--- |
-| **Synchronization** | Actions taken on the app (like saving a car) instantly appear on the website, and vice-versa. |
 | **AppGallery** | The app store for Huawei devices, supported alongside iOS and Android stores. |
-| **Account** | Your single identity (email/password) acts as the key to all platform versions. |
+| **Feature parity** | The mobile app has the same functionality as the desktop website — no features are missing. |
+| **QR Code** | A scannable code that redirects your phone to the correct download page for your device. |
 
 ---
 

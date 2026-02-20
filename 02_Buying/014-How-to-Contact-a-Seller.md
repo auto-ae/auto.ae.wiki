@@ -23,7 +23,6 @@ Once you have found a car you like, contacting the seller on AUTO.AE is straight
 | :--- | :--- |
 | **Chips** | Pre-written quick questions (e.g., "Is this still available?") to start a chat instantly. |
 | **Hidden Number** | Phone numbers are masked by default to prevent scraping. You must click to reveal. |
-| **Login Wall** | You cannot see contact details (Phone/WhatsApp) without being signed in. |
 
 ---
 

@@ -18,7 +18,17 @@ To be successful on [AUTO.AE](https://auto.ae/sale/my/), dealers should follow s
 
 ---
 
-## 📷 Photos
+## � Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Moderation** | The review process every listing goes through before going live — strict rules apply. |
+| **Refresh** | A button that bumps your ad back to the top of search results without re-posting. |
+| **Watermark** | A logo overlay on photos — allowed if small, but rejected if it covers the car. |
+
+---
+
+## �📷 Photos
 
 You can upload up to 40 photos. Buyers expect to see the full condition of the car.
 

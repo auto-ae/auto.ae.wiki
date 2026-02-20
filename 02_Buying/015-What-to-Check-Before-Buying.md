@@ -22,8 +22,8 @@ Before committing to a purchase, it is essential to verify that the car matches 
 | Term | Definition |
 | :--- | :--- |
 | **Market Value** | The average price range for a specific model/year. If a price is way lower, it's suspicious. |
-| **Full Option** | A term often misused. Verify features (sunroof, leather, cameras) visually. |
-| **Re-painted** | A car panel that has been painted again, usually hiding accident damage. |
+| **GCC Specs** | Cars built for the Gulf region, adapted for the local climate. Imported specs should be inspected more carefully. |
+| **Seller Reviews** | User-submitted ratings and comments about a showroom or individual seller on the platform. |
 
 ---
 

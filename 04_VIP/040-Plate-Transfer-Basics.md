@@ -20,6 +20,18 @@ This ensures both parties are protected: the buyer receives the number, and the 
 - [Related pages](#-related-pages)
 - [Next step](#-next-step)
 
+## 🔑 Key concepts explained
+
+
+
+| Term | Definition |
+| :--- | :--- |
+| **Traffic File** | Your personal record at the traffic authority (TC Number) — required to receive a plate. |
+| **Manager's Cheque** | A bank-guaranteed cheque — the safest payment method for high-value plate transactions. |
+| **Customer Service Center** | The official government location (e.g., Tasjeel, RTA) where plate transfers are processed. |
+
+
+
 ---
 
 ## 🎯 What this page covers

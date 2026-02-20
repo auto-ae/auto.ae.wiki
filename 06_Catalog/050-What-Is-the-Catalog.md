@@ -17,6 +17,16 @@ The [AUTO.AE Catalog](https://auto.ae/catalog/) is your research hub. It is sepa
 
 ---
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Search Bar** | The "Find Make" input at the top of the Catalog — type a brand name to jump directly to it. |
+| **Price Range** | The full price spread shown on each model card — covers all generations from old used to brand new. |
+| **Brands Grid** | The visual grid of manufacturer logos you click to see all models from that brand. |
+
+---
+
 ## 🎯 What this page covers
 
 - **Layout**: Search Bar, Brands, and Popular Models.

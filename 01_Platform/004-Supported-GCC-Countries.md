@@ -172,6 +172,7 @@ This ensures you always know the exact amount the seller is asking for, while st
 ## 🔗 Useful links
 - [Buy a Car](https://auto.ae/sale/car/all/)
 - [Rent a Car](https://auto.ae/rent/car/)
+- [Buy a License Plate](https://auto.ae/sale/vrp/)
 
 ## 📚 Related pages
 

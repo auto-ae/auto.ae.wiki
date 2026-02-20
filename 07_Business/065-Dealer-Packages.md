@@ -13,7 +13,17 @@ Common questions about payments, account management, and promotions.
 - [Account Management](#-account-management)
 - [Visual example](#-visual-example)
 - [Related pages](#-related-pages)
-- [Next step](#-next-step)(06)
+- [Next step](#-next-step)
+
+---
+
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Pay-As-You-Go** | The pricing model where you pay a listing fee (5 AED) plus a daily fee (2 AED/day). |
+| **Promotion** | A paid boost for your ad — available in Plus (80 AED), Deluxe (140 AED), and Ultimate (200 AED) tiers. |
+| **Wallet** | Your prepaid balance on AUTO.AE — fees are deducted from it automatically. |
 
 ---
 
@@ -88,9 +98,9 @@ To sell faster, you can boost your ad. **Promo duration is 5 days**.
 
 ## ➡ Next step
 
-This concludes the Showroom Section. Return to main guide?
+Still have questions? Check the full Business FAQ.
 
-- [[Introduction|001-What-is-AUTO.AE]]
+- [[Business – FAQ|066-Business-FAQ]]
 
 ---
 

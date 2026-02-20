@@ -14,6 +14,18 @@ Connecting with a plate seller is direct. Unlike car dealers who might have rece
 - [Related pages](#-related-pages)
 - [Next step](#-next-step)
 
+## 🔑 Key concepts explained
+
+
+
+| Term | Definition |
+| :--- | :--- |
+| **Caller ID** | Your real phone number is visible to the seller when you call — numbers are not masked. |
+| **Ownership Certificate** | The document (Mulkiya) proving the seller legally owns the plate. |
+| **WhatsApp** | The most common asynchronous communication method preferred by plate sellers. |
+
+
+
 ---
 
 ## 📞 Contact Methods
@@ -36,7 +48,7 @@ Connecting with a plate seller is direct. Unlike car dealers who might have rece
 
 <div align="center">
 
-![Contact Options](images/vip_contact.png)
+![Contact Options](images/039_vip_contact_buttons.png)
 <br>
 *Figure 1: Choose Call or WhatsApp. Note that phone numbers are visible to both parties.*
 

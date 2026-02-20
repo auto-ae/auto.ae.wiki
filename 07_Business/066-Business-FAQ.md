@@ -15,6 +15,16 @@ Common questions from dealers and [showroom managers](https://auto.ae/sale/my/) 
 
 ---
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Dealer Package** | The plan that determines how many active listings a showroom can maintain. |
+| **Core Specs** | Make, model, and drivetrain — cannot be changed after approval; requires a new listing. |
+| **Rental Listing** | A car listed for rent — only registered businesses can post rental ads on the platform. |
+
+---
+
 ## ❓ Questions for Dealers
 
 ### Q: How do I create a dealer account on AUTO.AE?
@@ -61,7 +71,7 @@ Reach out to AUTO.AE support via the contact options on the platform.
 
 <div align="center">
 
-![Dealer Dashboard](images/060_dealer_dashboard.png)
+![Dealer Dashboard](images/051_dashboard.png)
 <br>
 *Figure 1: The dealer interface for managing listings and leads.*
 

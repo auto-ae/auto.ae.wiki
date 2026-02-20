@@ -20,7 +20,6 @@ Unlike Price or Deposit, the **Mileage Limit** (how many kilometers you can driv
 | Term | Definition |
 | :--- | :--- |
 | **Mileage Limit** | The maximum number of kilometers you are allowed to drive per day (e.g., 250 km). |
-| **Excess Mileage** | A fee charged for every kilometer driven over the daily limit (e.g., 5 AED/km). |
 | **Description** | The text section of the listing where sellers usually write the mileage limits. |
 
 ---

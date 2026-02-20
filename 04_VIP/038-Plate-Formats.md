@@ -22,6 +22,18 @@ When you buy a plate on [AUTO.AE](https://auto.ae/sale/vrp/), you are purchasing
 - [Related pages](#-related-pages)
 - [Next step](#-next-step)
 
+## 🔑 Key concepts explained
+
+
+
+| Term | Definition |
+| :--- | :--- |
+| **Private Plate** | The standard plate category for personal vehicles — sedans, SUVs, sports cars. |
+| **Classic Plate** | A special plate restricted to vehicles registered as 'Classic' (older than 30 years). |
+| **Short Plate** | A compact physical plate format (Euro/Sport) suitable for narrow bumper recesses. |
+
+
+
 ---
 
 ## 🎯 What this page covers

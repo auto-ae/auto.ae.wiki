@@ -16,6 +16,16 @@ Cars come in many shapes. On AUTO.AE, you can filter by body type when searching
 
 ---
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Body-on-Frame** | A truck-based construction used in true SUVs (Patrol, Land Cruiser) — stronger for off-road. |
+| **Unibody** | A car-based construction used in crossovers (RAV4, X-Trail) — lighter and more fuel-efficient. |
+| **Clearance** | Ground clearance in mm — 200mm+ is needed for desert driving. Check the Specifications tab. |
+
+---
+
 ## 🚗 Common Body Types
 
 When searching for cars on the **Buy** or **Rent** pages, you can filter by body type:

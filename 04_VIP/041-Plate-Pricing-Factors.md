@@ -20,6 +20,18 @@ Understanding these factors is crucial before you buy or sell.
 - [Related pages](#-related-pages)
 - [Next step](#-next-step)
 
+## 🔑 Key concepts explained
+
+
+
+| Term | Definition |
+| :--- | :--- |
+| **Digit Count** | The number of digits in a plate — fewer digits means higher value. |
+| **Pattern** | The arrangement of numbers (e.g., Sandwich '60006', Sequential '12345') that affects price. |
+| **Repeater** | A plate where all digits are identical (e.g., 66666) — extremely rare and expensive. |
+
+
+
 ---
 
 ## 🎯 What this page covers

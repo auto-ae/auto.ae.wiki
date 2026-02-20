@@ -22,8 +22,8 @@ The UAE [car market](https://auto.ae/sale/car/all/) is unique. The combination o
 | Term | Definition |
 | :--- | :--- |
 | **Salvage Title** | A car that was declared "Total Loss" abroad (usually US/Canada) and rebuilt cheaply. |
-| **Odometer Fraud** | Rewinding the mileage counter to make the car look newer. |
 | **GCC Specs** | Cars built for the Gulf. Imports often lack proper cooling for UAE summers. |
+| **CarFax** | A vehicle history report service. Essential when buying non-GCC spec cars to check for accidents and flood damage. |
 
 ---
 

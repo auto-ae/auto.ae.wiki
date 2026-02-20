@@ -17,6 +17,16 @@ When you open a car model page (e.g., Toyota Land Cruiser), you are presented wi
 
 ---
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Generation** | A design era of a model identified by year range and body shape (e.g., 300 Series 2021–2026). |
+| **Trim** | A specific package level within a generation (e.g., GXR, VXR) with different equipment and price. |
+| **Specifications Tab** | The filter-button interface that shows detailed technical data for every modification. |
+
+---
+
 ## 🎛 The 3 Filtering Modes
 
 At the top of the page, you will see a navigation bar with three options:

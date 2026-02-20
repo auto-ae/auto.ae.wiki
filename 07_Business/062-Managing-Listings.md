@@ -18,6 +18,16 @@ Once your ads are live, the work isn't done. The [Showroom Dashboard](https://au
 
 ---
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Performance Indicator** | A colored badge (Green/Yellow) showing how well your ad ranks in search results. |
+| **Re-Moderation** | A quick review triggered when you edit photos, description, or specs on a live listing. |
+| **Dashboard Tabs** | The Active / Moderation / Rejected / Sold / Drafts categories for managing your listings. |
+
+---
+
 ## 📂 The Dashboard Tabs
 
 Showrooms organize listings into distinct tabs for easy management:

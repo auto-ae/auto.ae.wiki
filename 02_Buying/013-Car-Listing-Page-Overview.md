@@ -23,9 +23,9 @@ When you click on any car in the [search results](https://auto.ae/sale/car/all/)
 
 | Term | Definition |
 | :--- | :--- |
-| **Listing ID** | A unique reference number for the ad, useful if you need to report an issue to support. |
 | **Original Price** | The currency and price the seller actually set (e.g., if you view in Euros but they listed in Dirhams). |
 | **Dealer Badge** | A "Showroom" tag indicates a professional seller, while no tag usually means a private owner. |
+| **Display Currency** | The currency you have selected to view prices in. It may differ from the seller's listing currency. |
 
 ---
 

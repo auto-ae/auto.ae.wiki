@@ -22,7 +22,7 @@ On [AUTO.AE](https://auto.ae/rent/car/), "Long-Term Rental" offers **maximum fle
 | :--- | :--- |
 | **Long-Term Discount** | A lower daily rate automatically applied when you select dates totaling 30+ days. |
 | **Dynamic Tiers** | Price brackets set by the seller (e.g., 3-7 days, 8-28 days) that trigger discounts. |
-| **Duration Limit** | The maximum number of days a car can be rented in one booking (e.g., max 28 days). |
+| **Tariffs** | The specific rates a seller defines for each duration bracket (e.g., 2,400 AED/day for 1-2 days). |
 
 ---
 

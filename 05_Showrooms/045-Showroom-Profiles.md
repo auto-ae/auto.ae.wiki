@@ -17,6 +17,16 @@ A [Showroom Profile](https://auto.ae/showrooms/all/) is the dealer's digital hea
 
 ---
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Inventory** | The full list of cars and plates a showroom currently has for sale on the platform. |
+| **Subscribe** | A follow button on a showroom profile — you get notified when the dealer uploads new listings. |
+| **Pop-Up** | The overlay menu that appears when you click the phone icon, showing the number and a Google Map. |
+
+---
+
 ## 🏪 Profile Features
 
 When you visit a Showroom page, you will see:
@@ -73,7 +83,7 @@ You can tap the **"Subscribe"** (Follow) button on any profile.
 
 How do you know if a showroom is trustworthy? Check reviews and track record.
 
-- [[Showrooms – Trustworthy Showrooms|047-Verified-Showrooms]]
+- [[Showrooms – Finding Dealers|046-Finding-Dealers]]
 
 ---
 

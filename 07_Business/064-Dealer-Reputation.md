@@ -17,6 +17,16 @@ Your reputation is your most valuable asset. On AUTO.AE, trust is built through 
 
 ---
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Verified Interaction** | A call, WhatsApp, or chat between buyer and seller — required before a review can be left. |
+| **Review** | A star rating linked to a specific car inquiry — not a generic showroom comment. |
+| **Reporting** | The process of flagging a malicious or fake review for investigation by Support. |
+
+---
+
 ## ⭐ How Reviews Work
 
 Buyers cannot just leave a review for a random showroom.
@@ -55,9 +65,9 @@ We aggressively protect dealers from spam and competitor attacks.
 
 ## ➡ Next step
 
-Ready to grow? Check the FAQ.
+Explore promotion plans and pricing.
 
-- [[Showrooms – Dealer FAQ|065-Dealer-Packages]]
+- [[Business – Dealer Packages|065-Dealer-Packages]]
 
 ---
 

@@ -16,6 +16,16 @@ Common questions about how we organize the car data.
 
 ---
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Dynamic Price** | The catalog price range that updates automatically based on current active listings. |
+| **Facelift** | A cosmetic update to a car (new lights, grille) within the same mechanical generation. |
+| **Generation Card** | The photo card in the Catalog that shows the year range and body shape of a specific era. |
+
+---
+
 ## 🎯 Accuracy & Sources
 
 ### Q: Where do you get these specs?

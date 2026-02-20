@@ -22,6 +22,18 @@ From the ruling families to high-net-worth individuals, having a low-digit, spec
 - [Related pages](#-related-pages)
 - [Next step](#-next-step)
 
+## 🔑 Key concepts explained
+
+
+
+| Term | Definition |
+| :--- | :--- |
+| **VIP License Plate** | A car registration number valued as a status symbol and investment asset in the UAE. |
+| **Code** | The letter prefix on a plate (e.g., A, AA, BB) that indicates the generation and series. |
+| **Liquid Asset** | An asset that can be quickly sold at or near its market value — VIP plates are considered liquid. |
+
+
+
 ---
 
 ## 🎯 What this page covers

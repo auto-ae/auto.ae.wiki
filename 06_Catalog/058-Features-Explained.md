@@ -16,6 +16,16 @@ In the Catalog, technical specifications are organized into easy-to-read **Tags*
 
 ---
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Tags** | The clickable filter buttons in the Specifications tab (e.g., Dimensions, Engine, Fuel). |
+| **Modification** | A specific combination of engine, gearbox, and drive type within one trim level. |
+| **Wheelbase** | The distance between front and rear axles — longer wheelbase usually means more rear legroom. |
+
+---
+
 ## 🏷 The Specifications Tags System
 
 When you select the [**Specifications**](https://auto.ae/catalog/) tab, you see a row of filter buttons at the top. Each button opens a detailed data table below.

@@ -21,8 +21,8 @@ Negotiation is a common part of purchasing a car in the UAE, but it depends enti
 
 | Term | Definition |
 | :--- | :--- |
-| **Lowballing** | Making an offensively low offer (e.g., 50% of asking price). This usually blocks further talk. |
 | **Leverage** | Using facts (scratches, needed repairs, bald tires) to justify a lower price offer. |
+| **Fixed Price** | A listing where the seller sets a specific price. In the UAE, most prices are still open to discussion. |
 
 ---
 

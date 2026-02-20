@@ -18,6 +18,16 @@ The inventory upload process is the heart of your dealership's operation. A smoo
 
 ---
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **VIN** | The 17-digit chassis number entered first — the system auto-fills make, model, and year from it. |
+| **Draft** | A saved listing that is not yet published — use it when waiting for photos. |
+| **Manual Override** | Entering car details by hand when the VIN is not found in the global database. |
+
+---
+
 ## 🧬 Step 1: VIN Entry
 
 Every listing starts with the VIN.

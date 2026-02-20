@@ -16,6 +16,16 @@ Can't decide between a Nissan Patrol and a Toyota Land Cruiser? AUTO.AE offers t
 
 ---
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Compare Button** | The Split Car icon on listing cards — click it to add a model or listing to your comparison. |
+| **Comparison Bucket** | The temporary list of cars you have added for side-by-side comparison. |
+| **Asking Price** | The seller's listed price shown in the comparison table — used to spot the best deal. |
+
+---
+
 ## ⚖ Comparing Models (Catalog)
 
 Use this to compare **models** side-by-side based on technical specifications from the Catalog.

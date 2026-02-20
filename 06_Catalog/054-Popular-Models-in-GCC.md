@@ -16,6 +16,16 @@ The GCC market is unique. Cars that are popular here (e.g., Nissan Patrol, Toyot
 
 ---
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Resale Value** | How much of the original price a car retains over time — popular GCC models hold value best. |
+| **Liquidity** | How quickly a car can be sold — high-demand models like Patrol sell almost instantly. |
+| **Depreciation** | The rate at which a car loses value — niche brands depreciate faster than mainstream ones. |
+
+---
+
 ## 🏆 The Big Three
 
 In the **GCC**, three models dominate the landscape. You will see them at the top of the "Popular" list.

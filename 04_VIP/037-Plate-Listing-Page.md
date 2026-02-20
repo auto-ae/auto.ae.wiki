@@ -15,6 +15,18 @@ A [Plate Listing](https://auto.ae/sale/vrp/) is simple. It shows the number, the
 - [Related pages](#-related-pages)
 - [Next step](#-next-step)
 
+## 🔑 Key concepts explained
+
+
+
+| Term | Definition |
+| :--- | :--- |
+| **Generated Image** | A digital preview of the plate created automatically by the system — not a photo. |
+| **Direct Transfer** | The standard ownership transfer method, done in person at an RTA center. |
+| **Promotion** | A paid feature that makes contact buttons visible directly in search results. |
+
+
+
 ---
 
 ## 🖼 The Generated Image
@@ -70,7 +82,7 @@ You will see "Call" or "WhatsApp" buttons.
 
 Ready to make an offer?
 
-- [[VIP Plates – Negotiating Plate Prices|041-Plate-Pricing-Factors]]
+- [[VIP Plates – Plate Formats|038-Plate-Formats]]
 
 ---
 

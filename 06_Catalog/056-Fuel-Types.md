@@ -16,6 +16,16 @@ The energy source of your car affects your wallet and your range. The Catalog tr
 
 ---
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Fuel Consumption** | Measured in L/100km — lower means more economical. Found in the Specifications tab. |
+| **HEV (Hybrid)** | A car with a small battery that saves fuel in traffic — no plug needed (e.g., Camry Hybrid). |
+| **Tank Capacity** | The fuel tank size in liters — critical for desert trips where petrol stations are sparse. |
+
+---
+
 ## ⛽ Fuel Options
 
 *   **Petrol (Gasoline)**: The most common fuel type in the UAE.
@@ -46,7 +56,7 @@ In the **Specifications** tab, look for these tags:
 
 <div align="center">
 
-![Fuel Specs Tab](images/051_fuel_tab.png)
+![Fuel Specs Tab](images/056_fuel_tab.png)
 <br>
 *Figure 1: The 'Fuel consumption' tab is selected — click it to see consumption data for every modification.*
 

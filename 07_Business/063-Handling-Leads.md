@@ -17,6 +17,16 @@ Getting the lead is half the battle. Closing the deal requires speed and profess
 
 ---
 
+## 🔑 Key concepts explained
+
+| Term | Definition |
+| :--- | :--- |
+| **Lead** | A buyer inquiry received via Call, WhatsApp, or In-App Chat — respond within 15 minutes. |
+| **Follow Up** | A polite message sent after 24 hours of silence from a potential buyer. |
+| **Lowball** | A ridiculously low price offer — decline politely without getting frustrated. |
+
+---
+
 ## 📥 Lead Sources
 
 Leads come from three main channels:

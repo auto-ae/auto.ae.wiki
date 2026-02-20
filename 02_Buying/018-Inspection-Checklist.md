@@ -21,9 +21,9 @@ A thorough physical inspection is your best defense against buying a problematic
 
 | Term | Definition |
 | :--- | :--- |
-| **Paint Meter** | A device that measures paint thickness. Uneven numbers indicate repainting/putty. |
-| **Chassis Damage** | Structural damage to the frame. The biggest red flag—never buy such a car. |
-| **Putty** | Body filler used to hide dents under the paint. Detectable with a magnet or meter. |
+| **Cold Start** | Checking the car when the engine hasn't been warmed up. Reveals rattles, smoke, and other hidden issues. |
+| **Chassis Damage** | Structural damage to the frame. The biggest red flag — never buy such a car. |
+| **Overspray** | Paint found on rubber seals or trim, a clear sign that a panel was repainted after an accident. |
 
 ---
 

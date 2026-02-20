@@ -24,7 +24,7 @@ When searching for a car on AUTO.AE, you will encounter two distinct types of se
 | :--- | :--- |
 | **Showroom** | A licensed business. Prices are higher, but they offer consumer protection and warranty. |
 | **Private Seller** | An individual selling their personal car. Cheaper, but "Sold as Seen" (no warranty). |
-| **Consignment** | A private car sold *through* a showroom. The dealer handles the sale for a fee. |
+| **VAT** | A 5% tax applied when buying from a dealer. Private-to-private sales are usually VAT-free. |
 
 ---
 
